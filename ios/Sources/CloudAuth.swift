@@ -73,7 +73,7 @@ actor CloudAuth {
               let refresh = value["refresh_token"] as? String, let user = value["user"] as? [String: Any], let rawID = user["id"] as? String, let id = UUID(uuidString: rawID) else { throw CloudFailure.message("Сервер не підтвердив вхід.") }
         return CloudSession(accessToken: access, refreshToken: refresh, expiresAt: Date(timeIntervalSinceNow: value["expires_in"] as? Double ?? 3600), userID: id)
     }
-    private func auth(_ path: String, body: [String: String], bearer: String? = nil) async throws -> Data {
+    private func auth(_ path: String, body: [String: Any], bearer: String? = nil) async throws -> Data {
         guard let configuration = CloudConfiguration.current else { throw SocialError.unavailable }
         let parts = path.split(separator: "?", maxSplits: 1).map(String.init)
         var url = URLComponents(url: configuration.supabaseURL.appending(path: "auth/v1/" + parts[0]), resolvingAgainstBaseURL: false)!
@@ -81,7 +81,7 @@ actor CloudAuth {
         var request = URLRequest(url: url.url!); request.httpMethod = "POST"; request.timeoutInterval = 30
         request.setValue(configuration.publishableKey, forHTTPHeaderField: "apikey"); request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         if let bearer { request.setValue("Bearer " + bearer, forHTTPHeaderField: "Authorization") }
-        request.httpBody = try JSONEncoder().encode(body)
+        request.httpBody = try JSONSerialization.data(withJSONObject: body)
         let (data, response) = try await URLSession.shared.data(for: request)
         guard let response = response as? HTTPURLResponse, (200..<300).contains(response.statusCode) else {
             if path == "token?grant_type=refresh_token", let response = response as? HTTPURLResponse, [400,401].contains(response.statusCode) { clearSession() }
