@@ -11,8 +11,18 @@ struct Profile: Codable, Identifiable {
     var avatarRemoteURL: URL? = nil
     var avatarRevision: UUID? = nil
     var avatarVideoFile: String? = nil
+    var bannerRemoteURL: URL? = nil
+    var portraitRemoteURL: URL? = nil
+    var avatarVideoRemoteURL: URL? = nil
 
-    var bannerURL: URL? { bannerFile.map { LocalStore.directory.appending(path: $0) } }
+    var bannerURL: URL? { resolvedMedia(bannerFile, remote: bannerRemoteURL) }
+    var portraitURL: URL? { resolvedMedia(portraitFile, remote: portraitRemoteURL) }
+    var avatarVideoURL: URL? { resolvedMedia(avatarVideoFile, remote: avatarVideoRemoteURL) }
+    private func resolvedMedia(_ name: String?, remote: URL?) -> URL? {
+        let local = name.map { LocalStore.directory.appendingPathComponent($0) }
+        if let local, FileManager.default.fileExists(atPath: local.path) { return local }
+        return remote ?? local
+    }
 }
 
 enum MediaKind: String, Codable { case video, photo }
@@ -22,7 +32,10 @@ struct PostMedia: Codable, Identifiable, Equatable {
     let kind: MediaKind
     let file: String
     var remoteURL: URL?
-    var url: URL { remoteURL ?? LocalStore.directory.appending(path: file) }
+    var url: URL {
+        let local = LocalStore.directory.appending(path: file)
+        return FileManager.default.fileExists(atPath: local.path) ? local : remoteURL ?? local
+    }
 }
 
 struct PostOptions: Codable, Equatable {
@@ -61,6 +74,7 @@ struct Clip: Codable, Identifiable, Equatable {
 
     var url: URL? {
         if authorID == nil { return Bundle.main.url(forResource: file, withExtension: "mp4") }
+        if let first = media?.first { return first.url }
         return LocalStore.directory.appending(path: file)
     }
 }
@@ -87,6 +101,10 @@ final class LocalStore {
         var bookmarks: [String: Set<UUID>] = [:]
         var comments: [String: [Comment]] = [:]
         var following: [UUID: Set<UUID>] = [:]
+        var cloudProfileIDs: Set<UUID>? = nil
+        var cloudDirtyOwners: Set<UUID>? = nil
+        var cloudFingerprints: [String: String]? = nil
+        var cloudPublishedPosts: Set<String>? = nil
     }
 
     static let directory = URL.applicationSupportDirectory.appending(path: "Kadr", directoryHint: .isDirectory)
@@ -120,12 +138,15 @@ final class LocalStore {
     private var canSave = true
     var isRestoringBackup = false
     var isApplyingRemote = false
+    var isCloudEnabled = false
+    var cloudLastError: String?
+    var cloudLastSync: Date?
     private(set) var localRevision = 0
     var cleanupTask: Task<Void, Never>?
-    var profiles: [Profile] { state.profiles }
+    var profiles: [Profile] { isCloudEnabled ? state.profiles.filter { state.cloudProfileIDs?.contains($0.id) == true } : state.profiles }
     var active: Profile? { profile(state.activeID) }
     var allClips: [Clip] {
-        (state.clips.filter { $0.isDraft != true && (!$0.settings.onlyMe || $0.authorID == state.activeID) } + Clip.samples).filter { clip in
+        (state.clips.filter { $0.isDraft != true && (!$0.settings.onlyMe || $0.authorID == state.activeID) && (!isCloudEnabled || $0.authorID.map { state.cloudProfileIDs?.contains($0) == true } == true) } + (isCloudEnabled ? [] : Clip.samples)).filter { clip in
             let preferences = studio.preferences
             return !preferences.hiddenPosts.contains(clip.id) && !(clip.authorID.map { preferences.blocked.contains($0) || preferences.hiddenAuthors.contains($0) } ?? false)
                
@@ -134,7 +155,19 @@ final class LocalStore {
     var draft: Clip? { state.clips.first { $0.authorID == state.activeID && $0.isDraft == true } }
 
 
-    func profile(_ id: UUID?) -> Profile? { state.profiles.first { $0.id == id } }
+    func profile(_ id: UUID?) -> Profile? {
+        guard let id, !isCloudEnabled || state.cloudProfileIDs?.contains(id) == true else { return nil }
+        return state.profiles.first { $0.id == id }
+    }
+
+    func acceptCloudProfile(_ profile: Profile) {
+        let previous = isApplyingRemote; isApplyingRemote = true; defer { isApplyingRemote = previous }
+        updateState { state in
+            if let index = state.profiles.firstIndex(where: { $0.id == profile.id }) { state.profiles[index] = profile }
+            else { state.profiles.append(profile) }
+            var ids = state.cloudProfileIDs ?? []; ids.insert(profile.id); state.cloudProfileIDs = ids
+        }
+    }
 
     func feed(_ section: FeedSection) -> [Clip] {
         let visible = allClips.filter { studio.preferences.mediaFilter == "all" || (studio.preferences.mediaFilter == "photo") == $0.isPhoto }
@@ -170,7 +203,7 @@ final class LocalStore {
         var next = state
         if next.following[id, default: []].remove(profile.id) == nil {
             next.following[id, default: []].insert(profile.id)
-            next.activity = (next.activity ?? []) + [ActivityEntry(recipientID: profile.id, actorID: id, kind: "follow")]
+            if !isCloudEnabled { next.activity = (next.activity ?? []) + [ActivityEntry(recipientID: profile.id, actorID: id, kind: "follow")] }
         }
         _ = save(next)
     }
@@ -370,7 +403,7 @@ final class LocalStore {
         var users = next[keyPath: keyPath][clip.id, default: []]
         if users.remove(id) == nil {
             users.insert(id)
-            if !bookmark, let author = clip.authorID, author != id { next.activity = (next.activity ?? []) + [ActivityEntry(recipientID: author, actorID: id, kind: "like", postID: clip.id)] }
+            if !isCloudEnabled, !bookmark, let author = clip.authorID, author != id { next.activity = (next.activity ?? []) + [ActivityEntry(recipientID: author, actorID: id, kind: "like", postID: clip.id)] }
         }
         next[keyPath: keyPath][clip.id] = users
         _ = save(next)
@@ -386,7 +419,7 @@ final class LocalStore {
         guard !commentPreferences.mutedWords.contains(where: { !$0.isEmpty && text.localizedCaseInsensitiveContains($0) }) else { return false }
         next.comments[clip.id, default: []].append(Comment(id: UUID(), authorID: id, text: text, parentID: parentID, createdAt: Date()))
         if let author = clip.authorID, author != id {
-            next.activity = (next.activity ?? []) + [ActivityEntry(recipientID: author, actorID: id, kind: "comment", postID: clip.id)]
+            if !isCloudEnabled { next.activity = (next.activity ?? []) + [ActivityEntry(recipientID: author, actorID: id, kind: "comment", postID: clip.id)] }
         }
         return save(next)
     }
@@ -493,9 +526,13 @@ final class LocalStore {
         }
     }
 
-    private func save(_ next: State) -> Bool {
+    private func save(_ proposed: State) -> Bool {
         guard !isRestoringBackup else { errorMessage = "Дочекайся завершення відновлення копії."; return false }
         guard canSave else { errorMessage = "Локальні дані недоступні для запису."; return false }
+        var next = proposed
+        if isCloudEnabled, !isApplyingRemote, let owner = next.activeID {
+            var dirty = next.cloudDirtyOwners ?? []; dirty.insert(owner); next.cloudDirtyOwners = dirty
+        }
         state = next
         if !isApplyingRemote { localRevision += 1 }
         writer.onFailure = { [weak self] in

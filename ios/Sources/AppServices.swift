@@ -14,11 +14,54 @@ final class AppServices: SocialRepository {
         let engine = FeatureSyncEngine(store: store, transport: HTTPFeatureTransport(baseURL: serverURL, token: token))
         sync = engine; backend = SyncedSocialRepository(store: store, engine: engine)
     }
+    func configureCloud(serverURL: URL, token: @escaping @Sendable () async throws -> String) {
+        sync?.cancel()
+        let engine = FeatureSyncEngine(store: store, transport: CloudTransport(baseURL: serverURL, token: token))
+        sync = engine
+        backend = CloudSocialRepository(store: store, remote: RemoteSocialRepository(baseURL: serverURL, token: token), engine: engine)
+    }
     func search(handle: String) async throws -> [Profile] { try await backend.search(handle: handle) }
     func setFollowing(_ following: Bool, profileID: UUID) async throws { try await backend.setFollowing(following, profileID: profileID) }
     func conversations() async throws -> [ConversationSummary] { try await backend.conversations() }
     func messages(with profileID: UUID) async throws -> [ChatMessage] { try await backend.messages(with: profileID) }
     func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage { try await backend.send(text: text, to: profileID, id: id) }
+}
+
+@MainActor private final class CloudSocialRepository: SocialRepository {
+    private let store: LocalStore
+    private let remote: RemoteSocialRepository
+    private let engine: FeatureSyncEngine
+    init(store: LocalStore, remote: RemoteSocialRepository, engine: FeatureSyncEngine) { self.store = store; self.remote = remote; self.engine = engine }
+    func search(handle: String) async throws -> [Profile] {
+        let profiles = try await remote.search(handle: handle)
+        profiles.forEach(store.acceptCloudProfile); return profiles
+    }
+    func setFollowing(_ following: Bool, profileID: UUID) async throws {
+        try await remote.setFollowing(following, profileID: profileID)
+        try await LocalSocialRepository(store: store).setFollowing(following, profileID: profileID)
+    }
+    func conversations() async throws -> [ConversationSummary] {
+        let rows = try await remote.conversations()
+        rows.forEach { store.acceptCloudProfile($0.profile) }; return rows
+    }
+    func messages(with profileID: UUID) async throws -> [ChatMessage] {
+        let messages = try await remote.messages(with: profileID)
+        let pending = Dictionary(store.messages(with: profileID).map { ($0.id, $0) }, uniquingKeysWith: { _, next in next })
+        return messages.map { message in
+            guard message.senderID == store.active?.id, let local = pending[message.id], message.attachmentFile == nil, local.attachmentFile != nil else { return message }
+            var value = message; value.attachmentFile = local.attachmentFile; value.attachmentKind = local.attachmentKind
+            value.replyTo = local.replyTo; value.postID = local.postID; return value
+        }
+    }
+    func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage {
+        let message = try await remote.send(text: text, to: profileID, id: id)
+        store.updateState { state in
+            if let index = state.messages?.firstIndex(where: { $0.id == message.id }) { state.messages?[index] = message }
+            else { state.messages = (state.messages ?? []) + [message] }
+        }
+        NotificationCenter.default.post(name: .kadrMessagesDidChange, object: store)
+        return message
+    }
 }
 
 @MainActor

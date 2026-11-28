@@ -307,6 +307,7 @@ final class FeedController: UIViewController, UICollectionViewDataSource, UIColl
         sound.isHidden = active == nil || active?.isPhoto == true
         if let active {
             author.text = store.profile(active.authorID).map { "@\($0.handle)" } ?? active.credit
+            if store.isCloudEnabled, active.authorID == store.active?.id, store.state.cloudPublishedPosts?.contains(active.id) != true { author.text = (author.text ?? "") + " · Очікує синхронізації" }
             caption.show(active.caption)
             updateReactions()
         }

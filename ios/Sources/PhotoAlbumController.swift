@@ -12,8 +12,16 @@ enum PhotoLoader {
     static func image(_ url: URL, maxPixel: CGFloat = 1800) async -> UIImage? {
         let key = (url.absoluteString + "#" + String(Int(maxPixel))) as NSString
         if let image = cache.object(forKey: key) { return image }
+        var remoteData: Data?
+        if !url.isFileURL {
+            guard let (data, response) = try? await URLSession.shared.data(from: url), let response = response as? HTTPURLResponse,
+                  (200..<300).contains(response.statusCode) else { return nil }
+            remoteData = data
+        }
+        let downloaded = remoteData
         return await Task.detached(priority: .userInitiated) {
-            guard let source = CGImageSourceCreateWithURL(url as CFURL, nil),
+            let source = downloaded.flatMap { CGImageSourceCreateWithData($0 as CFData, nil) } ?? (url.isFileURL ? CGImageSourceCreateWithURL(url as CFURL, nil) : nil)
+            guard let source,
                   let image = CGImageSourceCreateThumbnailAtIndex(source, 0, [
                     kCGImageSourceCreateThumbnailFromImageAlways: true,
                     kCGImageSourceCreateThumbnailWithTransform: true,

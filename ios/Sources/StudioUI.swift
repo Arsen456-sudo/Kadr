@@ -100,7 +100,7 @@ final class StudioController: ActionListController {
         reloadRows = { [weak self] in self?.homeRows() ?? [] }
     }
     private func homeRows() -> [StudioRow] {
-        [StudioRow(title: "Оновлення", detail: AppUpdates.current.version, icon: "sparkles", action: { [weak self] in self?.push(UpdatesController()) }), StudioRow(title: "Оформлення профілю", icon: "paintpalette", action: { [weak self] in self?.appearance() }),
+        [StudioRow(title: "Синхронізація", icon: "network", action: { [weak self] in guard let self else { return }; self.push(CloudStatusController(store: self.store)) }), StudioRow(title: "Оновлення", detail: AppUpdates.current.version, icon: "sparkles", action: { [weak self] in self?.push(UpdatesController()) }), StudioRow(title: "Оформлення профілю", icon: "paintpalette", action: { [weak self] in self?.appearance() }),
          StudioRow(title: "Чернетки", detail: "\(store.drafts.count)", icon: "square.and.pencil", action: { [weak self] in self?.drafts() }),
          StudioRow(title: "Колекції та збережене", icon: "bookmark", action: { [weak self] in self?.collections() }),
          StudioRow(title: "Історія переглядів", icon: "clock", action: { [weak self] in self?.history(false) }),

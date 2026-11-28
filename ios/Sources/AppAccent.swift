@@ -17,6 +17,7 @@ enum AppAccent {
     private let store: LocalStore
     private weak var window: UIWindow?
     private var observer: NSObjectProtocol?
+    private var remoteObserver: NSObjectProtocol?
     private var task: Task<Void, Never>?
     private var key = ""
     init(store: LocalStore, window: UIWindow) {
@@ -24,6 +25,7 @@ enum AppAccent {
         observer = NotificationCenter.default.addObserver(forName: .kadrLocalDidChange, object: store, queue: .main) { [weak self] _ in
             Task { @MainActor in self?.refresh() }
         }
+        remoteObserver = NotificationCenter.default.addObserver(forName: .kadrCloudDidChange, object: store, queue: .main) { [weak self] _ in Task { @MainActor in self?.refresh() } }
         refresh()
     }
     private func refresh() {
@@ -35,8 +37,7 @@ enum AppAccent {
         guard appearance.accentMode == "background" else { apply(AppAccent.color(appearance.accent)); return }
         task = Task { [weak self] in
             var image: UIImage?
-            if let file {
-                let url = LocalStore.directory.appendingPathComponent(file)
+            if let url = appearance.theme == "atmosphere" ? profile?.portraitURL : profile?.bannerURL {
                 if ["mov", "mp4", "m4v"].contains(url.pathExtension.lowercased()) {
                     if let cg = await VideoPoster.image(for: url, at: 0) { image = UIImage(cgImage: cg) }
                 } else { image = await PhotoLoader.image(url, maxPixel: 480) }
@@ -62,7 +63,7 @@ enum AppAccent {
         if let window { refresh(window) }
         NotificationCenter.default.post(name: .kadrAccentDidChange, object: nil)
     }
-    deinit { task?.cancel(); if let observer { NotificationCenter.default.removeObserver(observer) } }
+    deinit { task?.cancel(); if let observer { NotificationCenter.default.removeObserver(observer) }; if let remoteObserver { NotificationCenter.default.removeObserver(remoteObserver) } }
 }
 
 extension Notification.Name { static let kadrAccentDidChange = Notification.Name("Kadr.accentDidChange") }

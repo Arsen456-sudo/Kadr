@@ -124,13 +124,15 @@ final class AvatarMenuController: UIViewController {
     private let data: Data?
     private let editable: Bool
     private let videoFile: String?
+    private let remoteVideoURL: URL?
     private let video = VideoSurface(frame: .zero)
     var onChoose: (() -> Void)?
 
-    init(data: Data?, editable: Bool, videoFile: String? = nil) {
+    init(data: Data?, editable: Bool, videoFile: String? = nil, videoURL: URL? = nil) {
         self.data = data
         self.editable = editable
         self.videoFile = videoFile
+        self.remoteVideoURL = videoURL
         super.init(nibName: nil, bundle: nil)
     }
     required init?(coder: NSCoder) { fatalError("Use init(data:editable:)") }
@@ -144,7 +146,7 @@ final class AvatarMenuController: UIViewController {
         image.pin(to: view, insets: .init(top: 100, leading: 16, bottom: 120, trailing: 16))
         if let videoFile {
             video.pin(to: view, insets: .init(top: 100, leading: 16, bottom: 120, trailing: 16))
-            video.load(LocalStore.directory.appendingPathComponent(videoFile), fitsAllMedia: true)
+            video.load(remoteVideoURL ?? LocalStore.directory.appendingPathComponent(videoFile), fitsAllMedia: true)
         }
         navigationItem.leftBarButtonItem = UIBarButtonItem(systemItem: .close, primaryAction: UIAction { [weak self] _ in self?.dismiss(animated: true) })
         if editable {

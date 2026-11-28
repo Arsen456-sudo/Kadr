@@ -18,6 +18,12 @@ backend/*.sqlite3*
 backend/__pycache__/
 
 backend/assets/
+backend/node_modules/
+backend/.wrangler/
+backend/.dev.vars*
+backend/supabase/.temp/
+backend/supabase/.branches/
+backend/cloud-deploy*.log
 
 # Android local toolchains and generated output
 /android/.gradle/

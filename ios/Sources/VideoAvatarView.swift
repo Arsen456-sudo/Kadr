@@ -17,7 +17,7 @@ final class VideoAvatarView: UIImageView {
     required init?(coder: NSCoder) { fatalError("Use init(frame:)") }
     func show(_ profile: Profile, animate: Bool = true) {
         image = profile.avatar.flatMap { UIImage(data: $0) } ?? AppSymbol.image("person.crop.circle")
-        let file = animate ? profile.avatarVideoFile : nil
+        let file = animate ? profile.avatarVideoURL?.absoluteString : nil
         guard self.file != file else { updatePlayback(); return }
         self.file = file; player?.pause(); looper?.disableLooping(); videoLayer.player = nil; player = nil; looper = nil
         updatePlayback()
@@ -30,8 +30,7 @@ final class VideoAvatarView: UIImageView {
         while let next = responder { if let profile = next as? ProfileController { preview = profile.isPreview; break }; responder = next.next }
         if !preview && window != nil && UIApplication.shared.applicationState == .active && !UIAccessibility.isReduceMotionEnabled {
             if player == nil, let file {
-                let url = LocalStore.directory.appendingPathComponent(file)
-                if FileManager.default.fileExists(atPath: url.path) {
+                if let url = URL(string: file), !url.isFileURL || FileManager.default.fileExists(atPath: url.path) {
                     let queue = AVQueuePlayer(); queue.isMuted = true
                     looper = AVPlayerLooper(player: queue, templateItem: AVPlayerItem(url: url)); player = queue; videoLayer.player = queue
                 }

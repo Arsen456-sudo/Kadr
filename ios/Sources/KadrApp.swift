@@ -78,14 +78,18 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     private var nativeTrailing: UIBarButtonItem?
     private var syncTask: Task<Void, Never>?
     private var syncRequested = false
-    var sceneActive = false { didSet { updatePlayback(); if sceneActive { synchronizeIfConfigured() } } }
+    private var cloudBootstrap: Task<Void, Never>?
+    private let realtime = CloudRealtime()
+    var sceneActive = false { didSet { updatePlayback(); if sceneActive { synchronizeIfConfigured(); realtime.start() } else { realtime.stop() } } }
 
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = .black
         delegate = self
+        configureCloudConnection()
         NotificationCenter.default.addObserver(self, selector: #selector(synchronizeIfConfigured), name: .kadrLocalDidChange, object: store)
         NotificationCenter.default.addObserver(self, selector: #selector(accentDidChange), name: .kadrAccentDidChange, object: nil)
+        NotificationCenter.default.addObserver(self, selector: #selector(cloudSessionChanged), name: .kadrCloudSessionChanged, object: nil)
         tabBar.tintColor = .kadrPeach
         feed.tabBarItem = UITabBarItem(title: "Стрічка", image: AppSymbol.image( "house"),
                                        selectedImage: AppSymbol.image( "house.fill"))
@@ -108,8 +112,9 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         updatePlayback()
         guard !welcomePresented else { return }
         welcomePresented = true
-        if store.active == nil && !UserDefaults.standard.bool(forKey: "hasSeenWelcome") {
-            UserDefaults.standard.set(true, forKey: "hasSeenWelcome")
+        let welcomeKey = CloudConfiguration.current == nil ? "hasSeenWelcome" : "hasSeenCloudWelcome"
+        if store.active == nil && !UserDefaults.standard.bool(forKey: welcomeKey) {
+            UserDefaults.standard.set(true, forKey: welcomeKey)
             openAccount()
         } else {
             showStoreError()
@@ -364,6 +369,49 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     }
 
     @objc private func accentDidChange() { toolbarState.accentRevision += 1; tabBar.tintColor = .kadrPeach }
+    @objc private func cloudSessionChanged() { realtime.stop(); configureCloudConnection() }
+
+    private func configureCloudConnection() {
+        guard let configuration = CloudConfiguration.current else { return }
+        store.isCloudEnabled = true
+        realtime.onChange = { [weak self] in
+            guard let self else { return }
+            self.synchronizeIfConfigured()
+            NotificationCenter.default.post(name: .kadrMessagesDidChange, object: self.store)
+        }
+        cloudBootstrap?.cancel()
+        cloudBootstrap = Task { [weak self] in
+            guard let self else { return }
+            let owner = await CloudAuth.shared.userID
+            self.bindCloudServices(owner: owner)
+            if let owner, self.store.profile(owner) != nil { self.selectCloudProfile(owner) }
+            else { self.selectCloudProfile(nil) }
+            if owner != nil {
+                do {
+                    let transport = CloudTransport(baseURL: configuration.apiURL, token: { try await CloudAuth.shared.accessToken() })
+                    let data = try await transport.data("me")
+                    let profile = try JSONDecoder().decode(Profile.self, from: data)
+                    guard profile.id == owner, !Task.isCancelled else { return }
+                    if self.store.state.cloudDirtyOwners?.contains(profile.id) != true { self.store.acceptCloudProfile(profile) }
+                    self.selectCloudProfile(profile.id)
+                } catch { /* Keep an already authenticated cache available offline. */ }
+            }
+            self.refresh(animated: false); self.synchronizeIfConfigured()
+            if self.sceneActive { self.realtime.start() }
+        }
+    }
+    private func bindCloudServices(owner: UUID?) {
+        guard let configuration = CloudConfiguration.current else { return }
+        services.configureCloud(serverURL: configuration.apiURL, token: {
+            guard await CloudAuth.shared.userID == owner else { throw CancellationError() }
+            return try await CloudAuth.shared.accessToken()
+        })
+    }
+    private func selectCloudProfile(_ id: UUID?) {
+        guard store.state.activeID != id else { return }
+        let previous = store.isApplyingRemote; store.isApplyingRemote = true; store.select(id); store.isApplyingRemote = previous
+        NotificationCenter.default.post(name: .kadrCloudDidChange, object: store)
+    }
 
     @objc private func synchronizeIfConfigured() {
         guard let engine = services.sync else { return }
@@ -379,8 +427,19 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
             do {
                 try await Task.sleep(for: .milliseconds(600))
                 try await engine.synchronize()
+                self.store.cloudLastError = nil; self.store.cloudLastSync = Date()
                 self.refresh(animated: false)
-            } catch { /* The durable local state remains available while offline. */ }
+                if self.store.isCloudEnabled {
+                    NotificationCenter.default.post(name: .kadrMessagesDidChange, object: self.store)
+                    NotificationCenter.default.post(name: .kadrCloudDidChange, object: self.store)
+                }
+            } catch {
+                if !(error is CancellationError) {
+                    self.store.cloudLastError = error.localizedDescription
+                    self.refresh(animated: false)
+                    NotificationCenter.default.post(name: .kadrCloudDidChange, object: self.store)
+                }
+            }
         }
     }
 
@@ -392,6 +451,14 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     func saveForBackground() { store.flushForBackground() }
 
     private func signOut() {
+        if CloudConfiguration.current != nil {
+            Task { [weak self] in
+                await CloudAuth.shared.signOut()
+                guard let self else { return }; self.selectCloudProfile(nil); self.bindCloudServices(owner: nil)
+                self.realtime.stop(); if self.sceneActive { self.realtime.start() }; self.refresh(); self.synchronizeIfConfigured()
+            }
+            return
+        }
         store.select(nil)
         if store.active == nil { feed.selectSection(.recommended) }
         refresh()
@@ -433,6 +500,17 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     }
 
     private func openAccount(afterAuthentication: (() -> Void)? = nil) {
+        if CloudConfiguration.current != nil {
+            let account = CloudAccountController(store: store)
+            account.onGuest = { [weak self] in self?.closeSheet() }
+            account.onAuthenticated = { [weak self] profile in
+                guard let self else { return }
+                self.store.acceptCloudProfile(profile); self.selectCloudProfile(profile.id); self.bindCloudServices(owner: profile.id)
+                self.realtime.stop(); if self.sceneActive { self.realtime.start() }
+                self.closeSheet { [weak self] in self?.refresh(); self?.synchronizeIfConfigured(); afterAuthentication?() }
+            }
+            showSheet(account); return
+        }
         let account = AccountController(store: store)
         account.onGuest = { [weak self] in self?.closeSheet() }
         account.onAuthenticated = { [weak self] in

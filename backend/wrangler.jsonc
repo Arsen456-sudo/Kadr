@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kadr-api",
+  "account_id": "4ceb6c71b56431de269cd53510082f39",
+  "main": "cloud/worker.mjs",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": true,
+  "vars": {
+    "SUPABASE_URL": "https://hbjoppiriajyzvogcskk.supabase.co",
+    "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_DQ4cu7BY_lEA_Wmy82u6pA_ORG2JBbK"
+  },
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "kadr-originals-hbjoppir" }],
+  "observability": { "enabled": true, "head_sampling_rate": 0.1, "logs": { "enabled": true, "invocation_logs": false } }
+}

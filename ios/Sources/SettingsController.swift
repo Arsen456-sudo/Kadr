@@ -16,7 +16,7 @@ final class SettingsController: ActionListController, UISearchResultsUpdating, U
     }
     private func settingsRows() -> [StudioRow] {
         let preferences = store.studio.preferences
-        let rows = [StudioRow(title: "Акцент застосунку", detail: "Колір активних кнопок та іконок", icon: "paintpalette", action: { [weak self] in guard let self else { return }; self.push(AccentSettingsController(store: self.store)) }), StudioRow(title: "Оновлення", detail: AppUpdates.current.version, icon: "sparkles", action: { [weak self] in self?.push(UpdatesController()) }), StudioRow(title: "Тактильні відгуки", detail: preferences.haptics ? "Увімкнено" : "Вимкнено", icon: "hand.tap", action: { [weak self] in
+        let rows = [StudioRow(title: "Синхронізація", detail: "Акаунт, з’єднання та завантаження", icon: "network", action: { [weak self] in guard let self else { return }; self.push(CloudStatusController(store: self.store)) }), StudioRow(title: "Акцент застосунку", detail: "Колір активних кнопок та іконок", icon: "paintpalette", action: { [weak self] in guard let self else { return }; self.push(AccentSettingsController(store: self.store)) }), StudioRow(title: "Оновлення", detail: AppUpdates.current.version, icon: "sparkles", action: { [weak self] in self?.push(UpdatesController()) }), StudioRow(title: "Тактильні відгуки", detail: preferences.haptics ? "Увімкнено" : "Вимкнено", icon: "hand.tap", action: { [weak self] in
             self?.store.changeStudio { $0.preferences.haptics.toggle() }; self?.reload()
         }), StudioRow(title: "Автоматичний звук", detail: preferences.autoSound ? "Увімкнено" : "Вимкнено", icon: "speaker.wave.2", action: { [weak self] in
             self?.store.changeStudio { $0.preferences.autoSound.toggle() }; self?.reload()
@@ -40,7 +40,9 @@ final class SettingsController: ActionListController, UISearchResultsUpdating, U
             PhotoLoader.clearCache(); VideoPoster.clearCache(); URLCache.shared.removeAllCachedResponses(); self?.reload()
         }), StudioRow(title: "Резервна копія", icon: "externaldrive.badge.plus", action: { [weak self] in self?.backup() }),
         StudioRow(title: "Відновити резервну копію", icon: "arrow.clockwise", action: { [weak self] in
-            guard let self else { return }; let picker = UIDocumentPickerViewController(forOpeningContentTypes: [.folder], asCopy: false); picker.delegate = self; self.present(picker, animated: true)
+            guard let self else { return }
+            guard !self.store.isCloudEnabled else { self.showMessage("Серверний акаунт відновлюється через вхід. Архіви локального прототипу доступні лише в локальному режимі."); return }
+            let picker = UIDocumentPickerViewController(forOpeningContentTypes: [.folder], asCopy: false); picker.delegate = self; self.present(picker, animated: true)
         }), StudioRow(title: "Доступність", detail: "Розмір тексту, VoiceOver, зменшення руху й прозорості — системні налаштування iOS", icon: "accessibility", action: {
             if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
         })]
@@ -48,6 +50,7 @@ final class SettingsController: ActionListController, UISearchResultsUpdating, U
     }
     func updateSearchResults(for searchController: UISearchController) { query = searchController.searchBar.text ?? ""; reload() }
     private func backup() {
+        guard !store.isCloudEnabled else { showMessage("Для серверного акаунта використовуй синхронізацію. Експорт спільного кешу кількох акаунтів вимкнений."); return }
         guard backupTask == nil else { return }
         let spinner = UIActivityIndicatorView(style: .medium); spinner.startAnimating()
         navigationItem.rightBarButtonItem = UIBarButtonItem(customView: spinner)
@@ -83,6 +86,7 @@ final class SettingsController: ActionListController, UISearchResultsUpdating, U
 
 extension LocalStore {
     @MainActor func restoreBackup(_ source: URL) async throws {
+        guard !isCloudEnabled else { throw CocoaError(.fileReadNoPermission) }
         guard !isRestoringBackup else { throw CocoaError(.fileWriteFileExists) }
         isRestoringBackup = true; defer { isRestoringBackup = false }
         await cleanupTask?.value

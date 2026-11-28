@@ -332,7 +332,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         }
         let changedText = visibleProfile?.name != profile?.name || visibleProfile?.bio != profile?.bio || visibleProfile?.handle != profile?.handle
         let resetScroll = visibleProfile?.id != profile?.id
-        let changedBanner = visibleProfile?.bannerFile != profile?.bannerFile || visibleProfile?.portraitFile != profile?.portraitFile
+        let changedBanner = visibleProfile?.bannerFile != profile?.bannerFile || visibleProfile?.portraitFile != profile?.portraitFile || visibleProfile?.bannerRemoteURL != profile?.bannerRemoteURL || visibleProfile?.portraitRemoteURL != profile?.portraitRemoteURL
         let changedAvatar = visibleProfile?.avatar != profile?.avatar
         if resetScroll || changedAppearance || changedText || changedBanner || changedAvatar { cachedHeroHeight = nil }
         visibleProfile = profile
@@ -551,7 +551,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
 
     private func editIdentity(handle: Bool) {
         guard let profile = store.active, !preview, profileID == nil || profileID == profile.id else { return }
-        let alert = UIAlertController(title: handle ? "Імʼя користувача" : "Імʼя", message: handle ? "Унікальний @нікнейм: 3–24 латинські літери, цифри або _." : nil, preferredStyle: .alert)
+        let alert = UIAlertController(title: handle ? "Імʼя користувача" : "Імʼя", message: handle ? (store.isCloudEnabled ? "Унікальний @нікнейм: 3–30 латинських літер, цифри, крапка або _." : "Унікальний @нікнейм: 3–24 латинські літери, цифри або _.") : nil, preferredStyle: .alert)
         alert.addTextField { field in
             field.autocapitalizationType = handle ? .none : .words
             field.autocorrectionType = handle ? .no : .default
@@ -560,6 +560,24 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         alert.addAction(UIAlertAction(title: "Скасувати", style: .cancel))
         alert.addAction(UIAlertAction(title: "Зберегти", style: .default) { [weak self, weak alert] _ in
             guard let self, self.store.active?.id == profile.id, let value = alert?.textFields?.first?.text else { return }
+            if let configuration = CloudConfiguration.current {
+                Task { [weak self] in
+                    guard let self else { return }
+                    do {
+                        let transport = CloudTransport(baseURL: configuration.apiURL, token: { try await CloudAuth.shared.accessToken() })
+                        var remote = try JSONDecoder().decode(Profile.self, from: try await transport.data("me"))
+                        let text = value.trimmingCharacters(in: .whitespacesAndNewlines)
+                        if handle { remote.handle = (text.hasPrefix("@") ? String(text.dropFirst()) : text).lowercased() } else { remote.name = text }
+                        let object = try JSONSerialization.jsonObject(with: JSONEncoder().encode(remote)) as! [String: Any]
+                        let result = try await transport.data("profiles", method: "POST", object: object)
+                        let confirmed = try JSONDecoder().decode(Profile.self, from: result)
+                        guard var local = self.store.active, local.id == confirmed.id else { return }
+                        local.handle = confirmed.handle; local.name = confirmed.name
+                        self.store.acceptCloudProfile(local); self.refresh(); self.onChange?()
+                    } catch { self.showMessage(error.localizedDescription) }
+                }
+                return
+            }
             let error = self.store.updateIdentity(name: handle ? nil : value, handle: handle ? value : nil)
             if let error { self.showMessage(error) }
             else { self.refresh(); self.onChange?() }
@@ -570,7 +588,10 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
     func signOutFromProfile() {
         guard !preview, visibleProfile?.id == store.active?.id else { return }
         if let onSignOut { onSignOut() }
-        else { store.select(nil); refresh(); onChange?() }
+        else {
+            if CloudConfiguration.current != nil { Task { await CloudAuth.shared.signOut() } }
+            store.select(nil); refresh(); onChange?()
+        }
     }
 
     private func configureBannerMenu() {
@@ -641,7 +662,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         guard let profile = visibleProfile else { return }
         if store.state.studio?.accounts[profile.id.uuidString]?.appearance.theme == "atmosphere",
            !preview, store.active?.id == profile.id { openPortraitPicker(for: profile.id); return }
-        let menu = AvatarMenuController(data: profile.avatar, editable: !preview && store.active?.id == profile.id, videoFile: profile.avatarVideoFile)
+        let menu = AvatarMenuController(data: profile.avatar, editable: !preview && store.active?.id == profile.id, videoFile: profile.avatarVideoFile, videoURL: profile.avatarVideoURL)
         menu.onChoose = { [weak self] in
             guard let self, self.store.active?.id == profile.id else { return }
             self.pickerOwner = profile.id
@@ -904,7 +925,7 @@ private final class ProfileBackdrop: UIView {
         let portrait = theme == "atmosphere"
         self.portrait = portrait
         layer.mask = portrait ? edgeMask : nil
-        let url = portrait ? profile?.portraitFile.map { LocalStore.directory.appendingPathComponent($0) } : profile?.bannerURL
+        let url = portrait ? profile?.portraitURL : profile?.bannerURL
         isVideo = url.flatMap { UTType(filenameExtension: $0.pathExtension) }?.conforms(to: .movie) == true
         artwork.image = nil
         blurredBackdrop.image = nil; blurredBackdrop.isHidden = !portrait

@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "apiURL": "https://kadr-api.kadr-cloud.workers.dev",
+  "supabaseURL": "https://hbjoppiriajyzvogcskk.supabase.co",
+  "publishableKey": "sb_publishable_DQ4cu7BY_lEA_Wmy82u6pA_ORG2JBbK",
+  "appleSignInEnabled": false
+}

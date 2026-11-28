@@ -1,4 +1,5 @@
 import Foundation
+import CryptoKit
 
 struct ResourceRecord: Codable {
     var owner: UUID
@@ -78,6 +79,9 @@ final class FeatureSyncEngine {
     private let transport: any FeatureSyncTransport
     private var activeSync: Task<Void, Error>?
     private var capturedRevision = 0
+    private var lastCursor = 0
+    private var cursorOwner: UUID?
+    private var protectedResources = Set<String>()
     init(store: LocalStore, transport: any FeatureSyncTransport) { self.store = store; self.transport = transport }
     func synchronize() async throws {
         if let activeSync { try await activeSync.value; return }
@@ -86,12 +90,39 @@ final class FeatureSyncEngine {
         defer { activeSync = nil }
         try await task.value
     }
+    func cancel() { activeSync?.cancel() }
     private func performSync() async throws {
-        guard let owner = store.active?.id else { return }
+        guard let owner = store.active?.id else {
+            if store.isCloudEnabled { capturedRevision = store.localRevision; try await pullRemote(owner: nil) }
+            return
+        }
         try await store.flush()
         let snapshot = store.state
         capturedRevision = store.localRevision
-        let records = try await Task.detached(priority: .utility) { try Self.records(snapshot, owner: owner) }.value
+        let allRecords = try await Task.detached(priority: .utility) { try Self.records(snapshot, owner: owner) }.value
+        if store.isCloudEnabled, snapshot.cloudDirtyOwners?.contains(owner) != true {
+            try await pullRemote(owner: owner)
+            if store.localRevision == capturedRevision {
+                let refreshed = try Self.records(store.state, owner: owner)
+                rememberAcknowledged(refreshed)
+            }
+            try await store.flush(); return
+        }
+        let records = store.isCloudEnabled ? allRecords.filter {
+            if $0.resource == "draft", (try? JSONSerialization.jsonObject(with: $0.payload) as? [String: Any])?["deleted"] as? Bool != true { return false }
+            return snapshot.cloudFingerprints?[Self.key($0)] != Self.fingerprint($0.payload)
+        } : allRecords
+        let pendingPosts = Set(snapshot.clips.filter { $0.authorID == owner && $0.isDraft != true && snapshot.cloudPublishedPosts?.contains($0.id) != true }.map(\.id))
+        func waitsForMedia(_ record: ResourceRecord) -> Bool {
+            if !Self.mediaFiles(in: [record]).isEmpty { return true }
+            if let value = try? JSONSerialization.jsonObject(with: record.payload) as? [String: Any], let postID = value["postID"] as? String { return pendingPosts.contains(postID) }
+            return false
+        }
+        let immediate = store.isCloudEnabled ? records.filter { !waitsForMedia($0) } : []
+        let mediaRecords = store.isCloudEnabled ? records.filter(waitsForMedia) : records
+        protectedResources = Set(mediaRecords.map(Self.key)); defer { protectedResources.removeAll() }
+        try await pushBatches(immediate)
+        if store.isCloudEnabled { rememberAcknowledged(immediate) }
         var files = Set<String>()
         for clip in snapshot.clips where clip.authorID == owner {
             for media in clip.media ?? [] { files.insert(media.file) }
@@ -104,47 +135,116 @@ final class FeatureSyncEngine {
         for message in snapshot.messages ?? [] where message.senderID == owner {
             if let file = message.attachmentFile { files.insert(file) }
         }
-        for file in files {
-            guard URL(fileURLWithPath: file).lastPathComponent == file, !file.contains("..") else { throw SocialError.unavailable }
-            try await transport.upload(file: LocalStore.directory.appendingPathComponent(file))
+        if store.isCloudEnabled { files = Self.mediaFiles(in: records) }
+        do {
+            for file in files {
+                guard URL(fileURLWithPath: file).lastPathComponent == file, !file.contains("..") else { throw SocialError.unavailable }
+                try await transport.upload(file: LocalStore.directory.appendingPathComponent(file))
+            }
+            try await pushBatches(mediaRecords)
+        } catch {
+            if store.isCloudEnabled { try? await pullRemote(owner: owner) }
+            throw error
         }
-        // Bounded batches prevent a large history or conversation from making a
-        // single oversized request. A failed batch is safe to retry as an upsert.
-        for start in stride(from: 0, to: records.count, by: 50) { try await transport.push(Array(records[start..<min(start + 50, records.count)])) }
+        protectedResources.removeAll()
         guard store.active?.id == owner else { return }
-        var cursor = 0
+        if store.isCloudEnabled { rememberAcknowledged(records) }
+        try await pullRemote(owner: owner)
+        let cutoff = snapshot.studio?.outbox.filter { $0.owner == owner }.map(\.createdAt).max() ?? .distantPast
+        store.isApplyingRemote = true
+        store.updateState { state in
+            state.studio?.outbox.removeAll { $0.owner == owner && $0.createdAt <= cutoff }
+            if self.store.localRevision == self.capturedRevision { state.cloudDirtyOwners?.remove(owner) }
+        }
+        store.isApplyingRemote = false
+        try await store.flush()
+    }
+    private func pushBatches(_ records: [ResourceRecord]) async throws {
+        var batch: [ResourceRecord] = []; var bytes = 2
+        for record in records {
+            let estimate = record.payload.count * 14 / 10 + record.entityID.utf8.count + 256
+            if store.isCloudEnabled && estimate > 7000000 { throw CloudFailure.message("Дані цієї зміни надто великі для синхронізації.") }
+            if !batch.isEmpty && (batch.count == 50 || (store.isCloudEnabled && bytes + estimate > 6000000)) {
+                try await transport.push(batch); batch.removeAll(keepingCapacity: true); bytes = 2
+            }
+            batch.append(record); bytes += estimate
+        }
+        if !batch.isEmpty { try await transport.push(batch) }
+    }
+    private func rememberAcknowledged(_ records: [ResourceRecord]) {
+        let old = store.isApplyingRemote; store.isApplyingRemote = true; defer { store.isApplyingRemote = old }
+        store.updateState { state in
+            var values = state.cloudFingerprints ?? [:]
+            for record in records { values[Self.key(record)] = Self.fingerprint(record.payload) }
+            state.cloudFingerprints = values
+        }
+    }
+    nonisolated private static func key(_ record: ResourceRecord) -> String { record.owner.uuidString + ":" + record.resource + ":" + record.entityID }
+    nonisolated private static func fingerprint(_ data: Data) -> String {
+        let sets: Set<String> = ["ids", "blocked", "hiddenPosts", "hiddenAuthors", "preferredTags", "pinnedChats", "interests"]
+        let ids: Set<String> = ["id", "authorID", "senderID", "recipientID", "parentID", "avatarRevision"]
+        func normalize(_ value: Any, key: String = "") -> Any {
+            if let dictionary = value as? [String: Any] {
+                var result: [String: Any] = [:]
+                for (name, item) in dictionary { result[name] = normalize(item, key: name) }
+                return result
+            }
+            if let array = value as? [Any] { let items = array.map { normalize($0, key: key) }; return sets.contains(key) ? items.sorted { String(describing: $0) < String(describing: $1) } : items }
+            if let text = value as? String, ids.contains(key), let id = UUID(uuidString: text) { return id.uuidString.lowercased() }
+            return value
+        }
+        let canonical = (try? JSONSerialization.jsonObject(with: data)).flatMap { try? JSONSerialization.data(withJSONObject: normalize($0), options: [.sortedKeys]) } ?? data
+        return SHA256.hash(data: canonical).map { String(format: "%02x", $0) }.joined()
+    }
+    nonisolated private static func mediaFiles(in records: [ResourceRecord]) -> Set<String> {
+        var files = Set<String>()
+        for record in records {
+            guard let value = try? JSONSerialization.jsonObject(with: record.payload) as? [String: Any] else { continue }
+            for key in ["bannerFile", "portraitFile", "avatarVideoFile", "attachmentFile"] { if let file = value[key] as? String { files.insert(file) } }
+            if ["post", "draft"].contains(record.resource) {
+                for item in value["media"] as? [[String: Any]] ?? [] { if let file = item["file"] as? String { files.insert(file) } }
+                if let extras = value["extras"] as? [String: Any], let file = extras["coverFile"] as? String { files.insert(file) }
+            }
+        }
+        return files
+    }
+    private func pullRemote(owner: UUID?) async throws {
+        if owner != cursorOwner { lastCursor = 0; cursorOwner = owner }
+        var cursor = store.isCloudEnabled ? lastCursor : 0
         while true {
             let page = try await transport.pull(after: cursor)
             guard store.active?.id == owner else { return }
             for record in page.records {
-                if ["post", "draft"].contains(record.resource), let clip = try? JSONDecoder().decode(Clip.self, from: record.payload) {
-                    for media in clip.media ?? [] where !FileManager.default.fileExists(atPath: media.url.path) { _ = try await transport.download(name: media.file) }
+                if ["post", "privatePost", "draft"].contains(record.resource), let clip = try? JSONDecoder().decode(Clip.self, from: record.payload) {
+                    for media in clip.media ?? [] where media.remoteURL == nil && !FileManager.default.fileExists(atPath: media.url.path) { _ = try await transport.download(name: media.file) }
                 }
                 if record.resource == "profile", let profile = try? JSONDecoder().decode(Profile.self, from: record.payload), let file = profile.bannerFile,
-                   !FileManager.default.fileExists(atPath: LocalStore.directory.appendingPathComponent(file).path) { _ = try await transport.download(name: file) }
+                   profile.bannerRemoteURL == nil, !FileManager.default.fileExists(atPath: LocalStore.directory.appendingPathComponent(file).path) { _ = try await transport.download(name: file) }
                 if record.resource == "message", let message = try? JSONDecoder().decode(ChatMessage.self, from: record.payload), let file = message.attachmentFile,
-                   !FileManager.default.fileExists(atPath: LocalStore.directory.appendingPathComponent(file).path) { _ = try await transport.download(name: file) }
+                   message.attachmentRemoteURL == nil, !FileManager.default.fileExists(atPath: LocalStore.directory.appendingPathComponent(file).path) { _ = try await transport.download(name: file) }
                 if record.resource == "profile", let profile = try? JSONDecoder().decode(Profile.self, from: record.payload), let file = profile.portraitFile,
-                   !FileManager.default.fileExists(atPath: LocalStore.directory.appendingPathComponent(file).path) { _ = try await transport.download(name: file) }
+                   profile.portraitRemoteURL == nil, !FileManager.default.fileExists(atPath: LocalStore.directory.appendingPathComponent(file).path) { _ = try await transport.download(name: file) }
                 if record.resource == "profile", let profile = try? JSONDecoder().decode(Profile.self, from: record.payload), let file = profile.avatarVideoFile,
-                   !FileManager.default.fileExists(atPath: LocalStore.directory.appendingPathComponent(file).path) { _ = try await transport.download(name: file) }
+                   profile.avatarVideoRemoteURL == nil, !FileManager.default.fileExists(atPath: LocalStore.directory.appendingPathComponent(file).path) { _ = try await transport.download(name: file) }
                 apply(record, owner: owner)
             }
             if page.cursor <= cursor { break }
             cursor = page.cursor
         }
-        store.isApplyingRemote = true
-        store.updateState { state in state.studio?.outbox.removeAll { $0.owner == owner && $0.createdAt <= (snapshot.studio?.outbox.map(\.createdAt).max() ?? .distantPast) } }
-        store.isApplyingRemote = false
-        try await store.flush()
+        if store.isCloudEnabled { lastCursor = cursor }
     }
     nonisolated private static func records(_ state: LocalStore.State, owner: UUID) throws -> [ResourceRecord] {
         let encoder = JSONEncoder()
         var result: [ResourceRecord] = []
         func add<T: Encodable>(_ resource: String, id: String, value: T) throws { result.append(ResourceRecord(owner: owner, resource: resource, entityID: id, payload: try encoder.encode(value))) }
-        if let profile = state.profiles.first(where: { $0.id == owner }) { try add("profile", id: owner.uuidString, value: profile) }
+        if var profile = state.profiles.first(where: { $0.id == owner }) {
+            profile.bannerRemoteURL = nil; profile.portraitRemoteURL = nil; profile.avatarVideoRemoteURL = nil; profile.avatarRemoteURL = nil
+            try add("profile", id: owner.uuidString, value: profile)
+        }
         for clip in state.clips where clip.authorID == owner {
-            try add(clip.isDraft == true ? "draft" : "post", id: clip.id, value: clip)
+            var content = clip
+            content.media = clip.media?.map { var media = $0; media.remoteURL = nil; return media }
+            try add(clip.isDraft == true ? "draft" : "post", id: clip.id, value: content)
             if clip.isDraft != true { result.append(ResourceRecord(owner: owner, resource: "draft", entityID: clip.id, payload: Data("{\"deleted\":true}".utf8))) }
         }
         for (postID, comments) in state.comments {
@@ -163,7 +263,7 @@ final class FeatureSyncEngine {
         for id in postIDs { try add("reaction", id: id, value: ReactionResource(postID: id, liked: state.likes[id]?.contains(owner) == true, bookmarked: state.bookmarks[id]?.contains(owner) == true)) }
         try add("following", id: owner.uuidString, value: FollowingResource(ids: state.following[owner] ?? []))
         for message in state.messages ?? [] where message.senderID == owner || message.recipientID == owner {
-            if message.senderID == owner { var value = message; value.reactions = nil; try add("message", id: message.id.uuidString, value: value) }
+            if message.senderID == owner { var value = message; value.reactions = nil; value.attachmentRemoteURL = nil; try add("message", id: message.id.uuidString, value: value) }
             try add("messageReaction", id: message.id.uuidString, value: MessageReactionResource(messageID: message.id, emoji: message.reactions?[owner.uuidString] ?? ""))
         }
         if let account = state.studio?.accounts[owner.uuidString] {
@@ -175,17 +275,25 @@ final class FeatureSyncEngine {
         }
         return result
     }
-    private func apply(_ record: ResourceRecord, owner: UUID) {
+    private func apply(_ record: ResourceRecord, owner: UUID?) {
         guard !store.isRestoringBackup else { return }
         if record.owner == owner, store.localRevision != capturedRevision { return }
+        if record.owner == owner {
+            let kind = record.resource == "privatePost" ? "post" : record.resource
+            let key = record.owner.uuidString + ":" + kind + ":" + record.entityID
+            if protectedResources.contains(key) { return }
+        }
         store.isApplyingRemote = true; defer { store.isApplyingRemote = false }
         let decoder = JSONDecoder()
         if let object = try? JSONSerialization.jsonObject(with: record.payload) as? [String: Any], object["deleted"] as? Bool == true {
             store.updateState { state in
                 switch record.resource {
-                case "post", "draft": state.clips.removeAll { $0.id == record.entityID && $0.authorID == record.owner && ($0.isDraft == true) == (record.resource == "draft") }
+                case "post", "privatePost", "draft":
+                    state.clips.removeAll { $0.id == record.entityID && $0.authorID == record.owner && ($0.isDraft == true) == (record.resource == "draft") }
+                    state.cloudPublishedPosts?.remove(record.entityID)
                 case "message": state.messages?.removeAll { $0.id.uuidString.lowercased() == record.entityID.lowercased() && $0.senderID == record.owner }
                 case "comment": for id in Array(state.comments.keys) { state.comments[id]?.removeAll { $0.id.uuidString.lowercased() == record.entityID.lowercased() && $0.authorID == record.owner } }
+                case "activity": state.activity?.removeAll { $0.id.uuidString.lowercased() == record.entityID.lowercased() && $0.recipientID == owner }
                 default: break
                 }
             }; return
@@ -195,10 +303,17 @@ final class FeatureSyncEngine {
             case "profile":
                 if let value = try? decoder.decode(Profile.self, from: record.payload), value.id == record.owner {
                     if let index = state.profiles.firstIndex(where: { $0.id == value.id }) { state.profiles[index] = value } else { state.profiles.append(value) }
+                    if self.store.isCloudEnabled { var ids = state.cloudProfileIDs ?? []; ids.insert(value.id); state.cloudProfileIDs = ids }
                 }
-            case "post", "draft":
+            case "activity":
+                if let owner, record.owner == owner, let value = try? decoder.decode(ActivityEntry.self, from: record.payload), value.recipientID == owner {
+                    if let index = state.activity?.firstIndex(where: { $0.id == value.id }) { state.activity?[index] = value }
+                    else { state.activity = (state.activity ?? []) + [value] }
+                }
+            case "post", "privatePost", "draft":
                 if let value = try? decoder.decode(Clip.self, from: record.payload), value.authorID == record.owner {
                     if let index = state.clips.firstIndex(where: { $0.id == value.id }) { state.clips[index] = value } else { state.clips.append(value) }
+                    if self.store.isCloudEnabled, value.isDraft != true { var ids = state.cloudPublishedPosts ?? []; ids.insert(value.id); state.cloudPublishedPosts = ids }
                 }
             case "comment":
                 if var value = try? decoder.decode(CommentResource.self, from: record.payload), value.comment.authorID == record.owner {
@@ -231,7 +346,11 @@ final class FeatureSyncEngine {
             case "reaction":
                 if let value = try? decoder.decode(ReactionResource.self, from: record.payload) {
                     if value.liked { state.likes[value.postID, default: []].insert(record.owner) } else { state.likes[value.postID]?.remove(record.owner) }
-                    if record.owner == owner { if value.bookmarked { state.bookmarks[value.postID, default: []].insert(owner) } else { state.bookmarks[value.postID]?.remove(owner) } }
+                    if !self.store.isCloudEnabled, let owner, record.owner == owner { if value.bookmarked { state.bookmarks[value.postID, default: []].insert(owner) } else { state.bookmarks[value.postID]?.remove(owner) } }
+                }
+            case "bookmark":
+                if let owner, record.owner == owner, let value = try? JSONSerialization.jsonObject(with: record.payload) as? [String: Any], let postID = value["postID"] as? String {
+                    if value["bookmarked"] as? Bool == true { state.bookmarks[postID, default: []].insert(owner) } else { state.bookmarks[postID]?.remove(owner) }
                 }
             case "appearance":
                 if let value = try? decoder.decode(CreatorAppearance.self, from: record.payload) {
@@ -239,7 +358,7 @@ final class FeatureSyncEngine {
                     account.appearance = value; studio.accounts[record.owner.uuidString] = account; state.studio = studio
                 }
             case "preferences":
-                if record.owner == owner, let value = try? decoder.decode(AccountStudio.self, from: record.payload) {
+                if let owner, record.owner == owner, let value = try? decoder.decode(AccountStudio.self, from: record.payload) {
                     var studio = state.studio ?? StudioState(); studio.accounts[owner.uuidString] = value; state.studio = studio
                 }
             default: break

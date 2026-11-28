@@ -352,7 +352,8 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { visibleRows.count }
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         let message = visibleRows[indexPath.row]
-        let cell = tableView.dequeueReusableCell(withIdentifier: "message") ?? UITableViewCell(style: .subtitle, reuseIdentifier: "message")
+        let cell = tableView.dequeueReusableCell(withIdentifier: "message") as? CloudMessageCell ?? CloudMessageCell(style: .subtitle, reuseIdentifier: "message")
+        cell.mediaTask?.cancel(); cell.representedID = message.id
         var content = cell.defaultContentConfiguration()
         let mine = message.senderID == accountID
         content.text = (message.replyTo.flatMap { id in rows.first { $0.id == id } }.map { "↪ " + String($0.text.prefix(60)) + "\n" } ?? "") + message.text
@@ -362,6 +363,14 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         if message.attachmentKind == "photo", let file = message.attachmentFile {
             content.image = UIImage(contentsOfFile: LocalStore.directory.appendingPathComponent(file).path)
             content.imageProperties.maximumSize = CGSize(width: 160, height: 160)
+            if content.image == nil, let url = message.attachmentRemoteURL {
+                content.image = AppSymbol.image("photo")
+                cell.mediaTask = Task { [weak cell] in
+                    guard let image = await PhotoLoader.image(url, maxPixel: 480), !Task.isCancelled, let cell, cell.representedID == message.id,
+                          var content = cell.contentConfiguration as? UIListContentConfiguration else { return }
+                    content.image = image; cell.contentConfiguration = content
+                }
+            }
         }
         content.textProperties.numberOfLines = 0
         content.textProperties.alignment = .natural
@@ -386,10 +395,20 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         let message = visibleRows[indexPath.row]
         if let postID = message.postID, let clip = store.allClips.first(where: { $0.id == postID }) { navigationController?.pushViewController(ClipPreviewController(clip: clip, store: store), animated: true) }
         if let file = message.attachmentFile, message.attachmentKind == "audio" {
-            do { audioPlayer = try AVAudioPlayer(contentsOf: LocalStore.directory.appendingPathComponent(file)); audioPlayer?.play() } catch { showMessage(error.localizedDescription) }
+            Task { [weak self] in
+                guard let self else { return }
+                do {
+                    var local = LocalStore.directory.appendingPathComponent(file)
+                    if !FileManager.default.fileExists(atPath: local.path), let configuration = CloudConfiguration.current {
+                        local = try await CloudTransport(baseURL: configuration.apiURL, token: { try await CloudAuth.shared.accessToken() }).download(name: file)
+                    }
+                    guard self.store.active?.id == self.accountID else { return }
+                    self.audioPlayer = try AVAudioPlayer(contentsOf: local); self.audioPlayer?.play()
+                } catch { self.showMessage(error.localizedDescription) }
+            }
         }
         if let file = message.attachmentFile, message.attachmentKind == "photo" {
-            let album = PhotoAlbumController(media: [PostMedia(id: UUID(), kind: .photo, file: file)])
+            let album = PhotoAlbumController(media: [PostMedia(id: UUID(), kind: .photo, file: file, remoteURL: message.attachmentRemoteURL)])
             navigationController?.pushViewController(album, animated: true)
         }
     }

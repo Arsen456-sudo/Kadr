@@ -1,0 +1,5 @@
+{
+  "project_id": "kadr",
+  "api": { "enabled": true, "schemas": ["public"], "extra_search_path": ["public", "extensions"], "max_rows": 1000 },
+  "auth": { "enabled": true, "site_url": "kadr://auth", "additional_redirect_urls": ["kadr://auth/callback"] }
+}

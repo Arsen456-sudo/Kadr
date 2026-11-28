@@ -1,0 +1,69 @@
+import Foundation
+
+/// Supabase Realtime protocol v1; events invalidate the cache, never bypass RLS.
+@MainActor final class CloudRealtime {
+    private var loop: Task<Void, Never>?
+    private var heartbeat: Task<Void, Never>?
+    private var socket: URLSessionWebSocketTask?
+    private var sequence = 1
+    private var joinReference = ""
+    var onChange: (() -> Void)?
+    func start() {
+        guard loop == nil, let configuration = CloudConfiguration.current else { return }
+        loop = Task { [weak self] in
+            var delay: UInt64 = 1
+            while !Task.isCancelled {
+                guard let self else { return }
+                do {
+                    let bearer = try await CloudAuth.shared.accessToken()
+                    var url = URLComponents(url: configuration.supabaseURL.appending(path: "realtime/v1/websocket"), resolvingAgainstBaseURL: false)!
+                    url.scheme = "wss"; url.queryItems = [URLQueryItem(name: "apikey", value: configuration.publishableKey), URLQueryItem(name: "vsn", value: "1.0.0")]
+                    let socket = URLSession.shared.webSocketTask(with: url.url!); self.socket = socket; socket.resume()
+                    let tables = ["profiles", "posts", "messages", "message_reactions", "post_likes", "comments", "follows", "activities"]
+                    var payload: [String: Any] = ["config": ["private": false, "broadcast": ["ack": false, "self": false], "presence": ["enabled": false], "postgres_changes": tables.map { ["event": "*", "schema": "public", "table": $0] }]]
+                    if !bearer.isEmpty { payload["access_token"] = bearer }
+                    try await self.send(socket, topic: "realtime:kadr", event: "phx_join", payload: payload, join: true)
+                    self.heartbeat = Task { [weak self, weak socket] in
+                        var currentToken = bearer
+                        while !Task.isCancelled {
+                            do {
+                                try await Task.sleep(for: .seconds(20))
+                                guard let self, let socket else { return }
+                                let next = try await CloudAuth.shared.accessToken()
+                                if next != currentToken { try await self.send(socket, topic: "realtime:kadr", event: "access_token", payload: ["access_token": next], join: true); currentToken = next }
+                                try await self.send(socket, topic: "phoenix", event: "heartbeat", payload: [:], join: false)
+                            } catch { socket?.cancel(with: .goingAway, reason: nil); return }
+                        }
+                    }
+                    self.onChange?(); delay = 1
+                    while !Task.isCancelled {
+                        let message = try await socket.receive()
+                        let data: Data
+                        switch message { case .string(let text): data = Data(text.utf8); case .data(let value): data = value; @unknown default: continue }
+                        guard let value = try? JSONSerialization.jsonObject(with: data) as? [String: Any], let event = value["event"] as? String else { continue }
+                        if event == "postgres_changes" { self.onChange?() }
+                        if ["phx_error", "phx_close"].contains(event) { throw SocialError.unavailable }
+                        if event == "phx_reply", let payload = value["payload"] as? [String: Any], payload["status"] as? String == "error" { throw SocialError.unavailable }
+                    }
+                } catch {
+                    self.heartbeat?.cancel(); self.socket?.cancel(with: .goingAway, reason: nil)
+                    guard !Task.isCancelled else { return }
+                    self.onChange?()
+                    try? await Task.sleep(for: .seconds(delay)); delay = min(delay * 2, 30)
+                }
+            }
+        }
+    }
+    private func send(_ socket: URLSessionWebSocketTask, topic: String, event: String, payload: [String: Any], join: Bool) async throws {
+        sequence += 1
+        if event == "phx_join" { joinReference = String(sequence) }
+        var message: [String: Any] = ["topic": topic, "event": event, "payload": payload, "ref": String(sequence)]
+        if join { message["join_ref"] = joinReference }
+        let data = try JSONSerialization.data(withJSONObject: message)
+        try await socket.send(.string(String(decoding: data, as: UTF8.self)))
+    }
+    func stop() { loop?.cancel(); heartbeat?.cancel(); socket?.cancel(with: .goingAway, reason: nil); loop = nil; heartbeat = nil; socket = nil }
+    deinit { loop?.cancel(); heartbeat?.cancel(); socket?.cancel(with: .goingAway, reason: nil) }
+}
+
+extension Notification.Name { static let kadrCloudDidChange = Notification.Name("Kadr.cloudDidChange") }

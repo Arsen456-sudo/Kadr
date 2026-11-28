@@ -11,6 +11,7 @@ struct ChatMessage: Codable, Identifiable {
     var edited: Bool? = nil
     var attachmentFile: String? = nil
     var attachmentKind: String? = nil
+    var attachmentRemoteURL: URL? = nil
     var postID: String? = nil
 }
 
@@ -89,7 +90,8 @@ final class RemoteSocialRepository: SocialRepository {
         request.httpMethod = method
         request.httpBody = body
         request.timeoutInterval = 20
-        request.setValue("Bearer \(try await token())", forHTTPHeaderField: "Authorization")
+        let bearer = try await token()
+        if !bearer.isEmpty { request.setValue("Bearer \(bearer)", forHTTPHeaderField: "Authorization") }
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         let (data, response) = try await session.data(for: request)
         guard let response = response as? HTTPURLResponse else { throw SocialError.unavailable }
@@ -98,7 +100,16 @@ final class RemoteSocialRepository: SocialRepository {
             throw NSError(domain: "Kadr.API", code: response.statusCode, userInfo: [NSLocalizedDescriptionKey: message])
         }
         let decoder = JSONDecoder()
-        decoder.dateDecodingStrategy = .iso8601
+        decoder.dateDecodingStrategy = .custom { decoder in
+            let value = try decoder.singleValueContainer()
+            if let number = try? value.decode(Double.self) { return Date(timeIntervalSinceReferenceDate: number) }
+            let text = try value.decode(String.self)
+            let formatter = ISO8601DateFormatter(); formatter.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+            if let date = formatter.date(from: text) { return date }
+            formatter.formatOptions = [.withInternetDateTime]
+            guard let date = formatter.date(from: text) else { throw DecodingError.dataCorruptedError(in: value, debugDescription: "Invalid date") }
+            return date
+        }
         return try decoder.decode(T.self, from: data)
     }
     func search(handle: String) async throws -> [Profile] {
