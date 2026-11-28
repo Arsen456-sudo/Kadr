@@ -80,6 +80,7 @@ final class FeatureSyncEngine {
     private var activeSync: Task<Void, Error>?
     private var capturedRevision = 0
     private var lastCursor = 0
+    private var lastFullPull: Date?
     private var cursorOwner: UUID?
     private var protectedResources = Set<String>()
     init(store: LocalStore, transport: any FeatureSyncTransport) { self.store = store; self.transport = transport }
@@ -209,8 +210,10 @@ final class FeatureSyncEngine {
         return files
     }
     private func pullRemote(owner: UUID?) async throws {
-        if owner != cursorOwner { lastCursor = 0; cursorOwner = owner }
+        if owner != cursorOwner { lastCursor = 0; lastFullPull = nil; cursorOwner = owner }
+        if store.isCloudEnabled, lastFullPull.map({ Date().timeIntervalSince($0) >= 300 }) ?? true { lastCursor = 0 }
         var cursor = store.isCloudEnabled ? lastCursor : 0
+        let fullPull = cursor == 0
         while true {
             let page = try await transport.pull(after: cursor)
             guard store.active?.id == owner else { return }
@@ -231,7 +234,7 @@ final class FeatureSyncEngine {
             if page.cursor <= cursor { break }
             cursor = page.cursor
         }
-        if store.isCloudEnabled { lastCursor = cursor }
+        if store.isCloudEnabled { lastCursor = cursor; if fullPull { lastFullPull = Date() } }
     }
     nonisolated private static func records(_ state: LocalStore.State, owner: UUID) throws -> [ResourceRecord] {
         let encoder = JSONEncoder()

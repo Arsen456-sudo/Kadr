@@ -25,6 +25,7 @@ import Foundation
                     try await self.send(socket, topic: "realtime:kadr", event: "phx_join", payload: payload, join: true)
                     self.heartbeat = Task { [weak self, weak socket] in
                         var currentToken = bearer
+                        var ticks = 0
                         while !Task.isCancelled {
                             do {
                                 try await Task.sleep(for: .seconds(20))
@@ -32,6 +33,8 @@ import Foundation
                                 let next = try await CloudAuth.shared.accessToken()
                                 if next != currentToken { try await self.send(socket, topic: "realtime:kadr", event: "access_token", payload: ["access_token": next], join: true); currentToken = next }
                                 try await self.send(socket, topic: "phoenix", event: "heartbeat", payload: [:], join: false)
+                                ticks += 1
+                                if ticks % 15 == 0 { self.onChange?() }
                             } catch { socket?.cancel(with: .goingAway, reason: nil); return }
                         }
                     }
