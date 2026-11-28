@@ -16,6 +16,7 @@ import Foundation
                 guard let self else { return }
                 do {
                     let bearer = try await CloudAuth.shared.accessToken()
+                    try Task.checkCancellation()
                     var url = URLComponents(url: configuration.supabaseURL.appending(path: "realtime/v1/websocket"), resolvingAgainstBaseURL: false)!
                     url.scheme = "wss"; url.queryItems = [URLQueryItem(name: "apikey", value: configuration.publishableKey), URLQueryItem(name: "vsn", value: "1.0.0")]
                     let socket = URLSession.shared.webSocketTask(with: url.url!); self.socket = socket; socket.resume()
@@ -49,8 +50,8 @@ import Foundation
                         if event == "phx_reply", let payload = value["payload"] as? [String: Any], payload["status"] as? String == "error" { throw SocialError.unavailable }
                     }
                 } catch {
-                    self.heartbeat?.cancel(); self.socket?.cancel(with: .goingAway, reason: nil)
                     guard !Task.isCancelled else { return }
+                    self.heartbeat?.cancel(); self.socket?.cancel(with: .goingAway, reason: nil)
                     self.onChange?()
                     try? await Task.sleep(for: .seconds(delay)); delay = min(delay * 2, 30)
                 }

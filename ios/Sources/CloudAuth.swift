@@ -11,6 +11,7 @@ actor CloudAuth {
     static let shared = CloudAuth()
     private var session: CloudSession?
     private var refreshTask: Task<CloudSession, Error>?
+    private var sessionGeneration = UUID()
     private let service = "app.kadr.cloud.session"
     init() {
         let query: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: "app.kadr.cloud.session", kSecAttrAccount as String: "session", kSecReturnData as String: true, kSecMatchLimit as String: kSecMatchLimitOne]
@@ -21,10 +22,18 @@ actor CloudAuth {
     func accessToken() async throws -> String {
         guard let session else { return "" }
         if session.expiresAt.timeIntervalSinceNow > 60 { return session.accessToken }
-        if let refreshTask { return try await refreshTask.value.accessToken }
+        if let refreshTask {
+            let generation = sessionGeneration
+            let next = try await refreshTask.value
+            guard generation == sessionGeneration else { throw CancellationError() }
+            return next.accessToken
+        }
+        let generation = sessionGeneration
         let task = Task { try await self.authenticate("token?grant_type=refresh_token", body: ["refresh_token": session.refreshToken]) }
-        refreshTask = task; defer { refreshTask = nil }
-        let next = try await task.value; try save(next); return next.accessToken
+        refreshTask = task; defer { if generation == sessionGeneration { refreshTask = nil } }
+        let next = try await task.value
+        guard generation == sessionGeneration else { throw CancellationError() }
+        try save(next); return next.accessToken
     }
     func requestCode(email: String) async throws {
         _ = try await auth("otp", body: ["email": email, "create_user": true])
@@ -52,6 +61,7 @@ actor CloudAuth {
         if let old { Task { _ = try? await self.auth("logout?scope=local", body: [:], bearer: old.accessToken) } }
     }
     private func clearSession() {
+        sessionGeneration = UUID(); refreshTask?.cancel(); refreshTask = nil
         session = nil
         SecItemDelete([kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: service, kSecAttrAccount as String: "session"] as CFDictionary)
         Task { @MainActor in NotificationCenter.default.post(name: .kadrCloudSessionChanged, object: nil) }
@@ -64,6 +74,7 @@ actor CloudAuth {
             var insert = query; insert[kSecValueData as String] = data; insert[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
             guard SecItemAdd(insert as CFDictionary, nil) == errSecSuccess else { throw CloudFailure.message("Не вдалося захистити сесію у В’язці ключів.") }
         } else if result != errSecSuccess { throw CloudFailure.message("Не вдалося зберегти сесію.") }
+        if session?.userID != value.userID { sessionGeneration = UUID(); refreshTask?.cancel(); refreshTask = nil }
         session = value
         Task { @MainActor in NotificationCenter.default.post(name: .kadrCloudSessionChanged, object: nil) }
     }
