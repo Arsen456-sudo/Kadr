@@ -9,6 +9,25 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
     private var conversationKey = ""
     private var conversationSnapshot: [ConversationSummary] = []
     private var query = ""
+    private var loadedOwner: UUID?
+    private var savedKey = ""
+    private var savedSnapshot: [ChatMessage] = []
+    private var savedMessages: [ChatMessage] {
+        guard let owner = store.active?.id else { return [] }
+        let key = "\(owner):\(store.localRevision)"
+        if key != savedKey { savedSnapshot = store.messages(with: owner); savedKey = key }
+        return savedSnapshot
+    }
+    private var showSavedChat: Bool {
+        guard store.active != nil, !activityMode else { return false }
+        let matches = query.isEmpty || "Збережене Saved Messages Нотатки".localizedCaseInsensitiveContains(query) || savedMessages.contains { $0.text.localizedCaseInsensitiveContains(query) }
+        return matches && (chatFilter != 2 || savedMessages.contains { $0.attachmentFile != nil || $0.postID != nil })
+    }
+    private func isSavedRow(_ indexPath: IndexPath) -> Bool { showSavedChat && indexPath.row == 0 }
+    private func conversation(at indexPath: IndexPath) -> ConversationSummary? {
+        let index = indexPath.row - (showSavedChat ? 1 : 0)
+        return conversations.indices.contains(index) ? conversations[index] : nil
+    }
     private var activityMode = false
     private var chatFilter = 0
     private let filterButton = UIButton(configuration: .glass())
@@ -19,6 +38,7 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
         let owner = store.active?.id
         let mediaPeers = Set((store.state.messages ?? []).filter { ($0.senderID == owner || $0.recipientID == owner) && ($0.attachmentFile != nil || $0.postID != nil) }.map { $0.senderID == owner ? $0.recipientID : $0.senderID })
         conversationSnapshot = rows.filter { row in
+        guard row.id != owner else { return false }
         let matchesQuery = query.isEmpty || row.profile.handle.localizedCaseInsensitiveContains(query) || row.profile.name.localizedCaseInsensitiveContains(query) || row.lastMessage.text.localizedCaseInsensitiveContains(query)
         let matchesFilter = chatFilter == 0 || (chatFilter == 1 && store.studio.pinnedChats.contains(row.id)) || (chatFilter == 2 && mediaPeers.contains(row.id))
         return matchesQuery && matchesFilter
@@ -104,7 +124,7 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
         showEmpty(nil); tableView.reloadData()
         if store.active == nil {
             showEmpty(EmptyStateView(title: "Твої повідомлення", message: "Увійди, щоб почати розмову.", symbol: "bubble.left.and.bubble.right", action: textButton("Увійти") { [weak self] in self?.onAccount?() }))
-        } else if activityMode ? activities.isEmpty : conversations.isEmpty {
+        } else if activityMode ? activities.isEmpty : (conversations.isEmpty && !showSavedChat) {
             showEmpty(EmptyStateView(title: activityMode ? "Активності поки немає" : "Розмов не знайдено", message: activityMode ? "Тут зʼявляться підписки, реакції та коментарі." : "Спробуй інший запит, зміни фільтр або почни нову розмову.", symbol: activityMode ? "bell" : "bubble.left.and.bubble.right"))
         }
     }
@@ -124,6 +144,8 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
             return
         }
         let accountID = store.active?.id
+        if loadedOwner != accountID { rows = []; loadedOwner = accountID }
+        reloadInbox()
         request = Task { [weak self] in
             guard let self else { return }
             defer { self.tableView.refreshControl?.endRefreshing() }
@@ -133,11 +155,14 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
                 self.rows = rows
                 self.reloadInbox()
             } catch {
-                if !Task.isCancelled { self.showMessage(error.localizedDescription) }
+                if !Task.isCancelled, self.store.active?.id == accountID {
+                    self.rows = self.store.conversations(); self.reloadInbox()
+                    if !self.showSavedChat { self.showMessage(error.localizedDescription) }
+                }
             }
         }
     }
-    override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { activityMode ? activities.count : conversations.count }
+    override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { activityMode ? activities.count : conversations.count + (showSavedChat ? 1 : 0) }
     override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         if activityMode {
             let entry = activities[indexPath.row]
@@ -152,7 +177,15 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
             cell.imageView?.image = AppSymbol.image(entry.kind == "follow" ? "person.badge.plus" : entry.kind == "like" ? "heart" : "bubble.left")
             return cell
         }
-        let row = conversations[indexPath.row]
+        if isSavedRow(indexPath), let profile = store.active {
+            let cell = tableView.dequeueReusableCell(withIdentifier: "conversation") as? InboxConversationCell ?? InboxConversationCell(style: .default, reuseIdentifier: "conversation")
+            let draft = store.studio.chatDrafts[profile.id.uuidString] ?? ""
+            let last = savedMessages.last
+            let preview = !draft.isEmpty ? "Чернетка: " + draft : last.map { $0.text.isEmpty ? "Вкладення" : $0.text } ?? "Нотатки, посилання, фото та файли"
+            cell.showSaved(profile: profile, preview: preview, date: last?.createdAt, draft: !draft.isEmpty)
+            return cell
+        }
+        guard let row = conversation(at: indexPath) else { return UITableViewCell() }
         let cell = tableView.dequeueReusableCell(withIdentifier: "conversation") as? InboxConversationCell ?? InboxConversationCell(style: .default, reuseIdentifier: "conversation")
         let pinned = store.studio.pinnedChats.contains(row.id)
         let draft = store.studio.chatDrafts[row.id.uuidString] ?? ""
@@ -165,12 +198,13 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
         if activityMode {
             let entry = activities[indexPath.row]
             if let post = store.allClips.first(where: { $0.id == entry.postID }) { onPost?(post) } else { onProfile?(entry.actorID) }
-        } else { onChat?(conversations[indexPath.row].profile) }
+        } else if isSavedRow(indexPath), let profile = store.active { onChat?(profile) }
+        else if let row = conversation(at: indexPath) { onChat?(row.profile) }
     }
     func updateSearchResults(for searchController: UISearchController) { query = searchController.searchBar.text ?? ""; reloadInbox() }
     func tableView(_ tableView: UITableView, trailingSwipeActionsConfigurationForRowAt indexPath: IndexPath) -> UISwipeActionsConfiguration? {
-        guard !activityMode else { return nil }
-        let id = conversations[indexPath.row].id
+        guard !activityMode, !isSavedRow(indexPath), let row = conversation(at: indexPath) else { return nil }
+        let id = row.id
         let pinned = store.studio.pinnedChats.contains(id)
         let action = UIContextualAction(style: .normal, title: pinned ? "Відкріпити" : "Закріпити") { [weak self] _, _, done in
             guard let self else { done(false); return }
@@ -180,7 +214,13 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
         action.image = AppSymbol.image(pinned ? "pin.slash" : "pin"); return UISwipeActionsConfiguration(actions: [action])
     }
     func tableView(_ tableView: UITableView, contextMenuConfigurationForRowAt indexPath: IndexPath, point: CGPoint) -> UIContextMenuConfiguration? {
-        guard !activityMode else { return nil }; let peer = conversations[indexPath.row].profile
+        guard !activityMode else { return nil }
+        if isSavedRow(indexPath), let profile = store.active {
+            return UIContextMenuConfiguration(identifier: nil, previewProvider: nil) { [weak self] _ in
+                UIMenu(children: [UIAction(title: "Відкрити Збережене", image: AppSymbol.image("bookmark")) { [weak self] _ in self?.onChat?(profile) }])
+            }
+        }
+        guard let peer = conversation(at: indexPath)?.profile else { return nil }
         return UIContextMenuConfiguration(identifier: nil, previewProvider: nil) { [weak self] _ in
             UIMenu(children: [UIAction(title: "Написати", image: AppSymbol.image("bubble.left")) { _ in self?.onChat?(peer) }, UIAction(title: "Відкрити профіль", image: AppSymbol.image("person.crop.circle")) { _ in self?.onProfile?(peer.id) }])
         }

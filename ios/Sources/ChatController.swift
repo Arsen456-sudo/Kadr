@@ -9,6 +9,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     private let repository: any SocialRepository
     private let peer: Profile
     private let accountID: UUID?
+    private var isSaved: Bool { accountID == peer.id }
     private let table = UITableView()
     private var query = ""
     private var replyTo: UUID?
@@ -46,7 +47,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     required init?(coder: NSCoder) { fatalError("Use init(store:repository:peer:)") }
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "@\(peer.handle)"
+        title = isSaved ? "Збережене" : "@\(peer.handle)"
         navigationItem.largeTitleDisplayMode = .never
         navigationController?.navigationBar.prefersLargeTitles = false
         navigationItem.leftBarButtonItem = UIBarButtonItem(image: AppSymbol.image("chevron.backward"), primaryAction: UIAction { [weak self] _ in
@@ -71,9 +72,10 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         avatarButton.imageView?.layer.cornerRadius = 15; avatarButton.imageView?.clipsToBounds = true
         avatarButton.accessibilityLabel = "Відкрити профіль @" + peer.handle
         NSLayoutConstraint.activate([avatarButton.widthAnchor.constraint(equalToConstant: 44), avatarButton.heightAnchor.constraint(equalToConstant: 44)])
+        if isSaved { avatarButton.configuration?.image = AppSymbol.image("bookmark.fill"); avatarButton.accessibilityLabel = "Про Збережене" }
         avatarButton.addAction(UIAction { [weak self] _ in self?.openProfile() }, for: .primaryActionTriggered)
         navigationItem.rightBarButtonItem = UIBarButtonItem(customView: avatarButton)
-        if peer.avatar == nil, let url = peer.avatarRemoteURL {
+        if !isSaved, peer.avatar == nil, let url = peer.avatarRemoteURL {
             avatarTask = Task { [weak self] in
                 let image = await PhotoLoader.image(url, maxPixel: 100)
                 guard !Task.isCancelled, let image else { return }
@@ -132,7 +134,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
             }) }; self.navigationController?.pushViewController(page, animated: true)
         }, UIAction(title: "Файл", image: AppSymbol.image("doc")) { [weak self] _ in
             guard let self else { return }
-            let types: [UTType] = self.store.isCloudEnabled ? [.image, .audio, .movie] : [.item]
+            let types: [UTType] = self.store.isCloudEnabled && !self.isSaved ? [.image, .audio, .movie] : [.item]
             let picker = UIDocumentPickerViewController(forOpeningContentTypes: types, asCopy: true)
             picker.delegate = self; self.present(picker, animated: true)
         }, UIAction(title: "Шпалери з фото", image: AppSymbol.image("photo.artframe")) { [weak self] _ in
@@ -196,7 +198,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                     self.table.scrollToRow(at: IndexPath(row: self.visibleRows.count - 1, section: 0), at: .bottom, animated: !first && !UIAccessibility.isReduceMotionEnabled)
                 }
                 if messages.isEmpty {
-                    let empty = makeLabel(.body, text: "Почни розмову з @" + self.peer.handle, color: .secondaryLabel)
+                    let empty = makeLabel(.body, text: self.isSaved ? "Зберігай тут нотатки, посилання, фото та файли. Вони залишаться після перезапуску." : "Почни розмову з @" + self.peer.handle, color: .secondaryLabel)
                     empty.textAlignment = .center; empty.numberOfLines = 0; self.table.backgroundView = empty
                 } else { self.table.backgroundView = nil }
             } catch {
@@ -206,7 +208,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     }
     private func updateSend() {
         let text = (field.text ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
-        send.isEnabled = sendTask == nil && !text.isEmpty && text.count <= 4000 && accountID == store.active?.id && !store.studio.preferences.blocked.contains(peer.id)
+        send.isEnabled = sendTask == nil && !text.isEmpty && text.count <= 4000 && accountID == store.active?.id && (isSaved || !store.studio.preferences.blocked.contains(peer.id))
     }
     private func sendMessage() {
         guard sendTask == nil, accountID != nil, accountID == store.active?.id else { return }
@@ -323,6 +325,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         }
     }
     private func openProfile() {
+        if isSaved { showMessage("Твій особистий чат для нотаток, посилань і вкладень. Зараз він зберігається на цьому пристрої окремо для твого акаунта.", title: "Збережене"); return }
         let profile = ProfileController(store: store, profileID: peer.id)
         profile.onMessage = { [weak self] in self?.navigationController?.popViewController(animated: true) }
         profile.onClip = { [weak self] clip in

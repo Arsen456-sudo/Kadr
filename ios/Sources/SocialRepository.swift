@@ -13,6 +13,7 @@ struct ChatMessage: Codable, Identifiable {
     var attachmentKind: String? = nil
     var attachmentRemoteURL: URL? = nil
     var postID: String? = nil
+    var isSavedMessage: Bool { senderID == recipientID }
 }
 
 struct ConversationSummary: Codable, Identifiable {

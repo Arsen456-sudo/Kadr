@@ -232,11 +232,13 @@ final class LocalStore {
 
     func sendMessage(_ text: String, to peer: UUID, id: UUID) throws -> ChatMessage {
         guard let me = state.activeID else { throw SocialError.accountRequired }
-        guard let profile = profile(peer), peer != me else { throw SocialError.unavailable }
-        guard !studio.preferences.blocked.contains(peer) else { throw SocialError.unavailable }
-        let recipient = state.studio?.accounts[peer.uuidString]?.preferences ?? AppPreferences()
-        guard !recipient.blocked.contains(me) else { throw SocialError.unavailable }
-        guard !messages(with: peer).isEmpty || recipient.messagePermission == "everyone" || (recipient.messagePermission == "following" && follows(profile)) else { throw SocialError.followRequired }
+        guard let profile = profile(peer) else { throw SocialError.unavailable }
+        if peer != me {
+            guard !studio.preferences.blocked.contains(peer) else { throw SocialError.unavailable }
+            let recipient = state.studio?.accounts[peer.uuidString]?.preferences ?? AppPreferences()
+            guard !recipient.blocked.contains(me) else { throw SocialError.unavailable }
+            guard !messages(with: peer).isEmpty || recipient.messagePermission == "everyone" || (recipient.messagePermission == "following" && follows(profile)) else { throw SocialError.followRequired }
+        }
         let text = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !text.isEmpty, text.count <= 4000 else { throw SocialError.invalidMessage }
         if let existing = (state.messages ?? []).first(where: { $0.id == id }) {
@@ -482,7 +484,7 @@ final class LocalStore {
             let posts = Set(next.clips.map(\.id))
             for clip in state.clips where clip.authorID == owner && !posts.contains(clip.id) { tombstone(clip.isDraft == true ? "draft" : "post", clip.id) }
             let messages = Set((next.messages ?? []).map(\.id))
-            for message in state.messages ?? [] where message.senderID == owner && !messages.contains(message.id) { tombstone("message", message.id.uuidString) }
+            for message in state.messages ?? [] where message.senderID == owner && !message.isSavedMessage && !messages.contains(message.id) { tombstone("message", message.id.uuidString) }
             let comments = Set(next.comments.values.flatMap { $0.map(\.id) })
             for comment in state.comments.values.flatMap({ $0 }) where comment.authorID == owner && !comments.contains(comment.id) { tombstone("comment", comment.id.uuidString) }
             next.studio = studio

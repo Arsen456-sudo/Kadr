@@ -51,12 +51,13 @@ final class VoiceRecorderController: FormController {
 extension LocalStore {
     func attachMessage(_ id: UUID, source: URL?, kind: String?, reply: UUID?, postID: String?) async throws {
         guard let owner = active?.id, state.messages?.contains(where: { $0.id == id && $0.senderID == owner }) == true else { throw SocialError.accountRequired }
+        let saved = state.messages?.first(where: { $0.id == id })?.isSavedMessage == true
         var name: String?
         if let source {
             let suffix = source.pathExtension.lowercased()
             let type = UTType(filenameExtension: suffix)
             guard !suffix.isEmpty, suffix.count <= 12, suffix.allSatisfy({ $0.isASCII && ($0.isLetter || $0.isNumber) }),
-                  !isCloudEnabled || type.map({ $0.conforms(to: .image) || $0.conforms(to: .audio) || $0.conforms(to: .movie) }) == true else { throw CocoaError(.fileReadUnsupportedScheme) }
+                  !isCloudEnabled || saved || type.map({ $0.conforms(to: .image) || $0.conforms(to: .audio) || $0.conforms(to: .movie) }) == true else { throw CocoaError(.fileReadUnsupportedScheme) }
             let file = UUID().uuidString + "." + suffix
             try await Task.detached(priority: .utility) {
                 try FileManager.default.createDirectory(at: Self.directory, withIntermediateDirectories: true)

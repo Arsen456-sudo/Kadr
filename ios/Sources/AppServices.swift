@@ -4,10 +4,12 @@ import Foundation
 final class AppServices: SocialRepository {
     private let store: LocalStore
     private var backend: any SocialRepository
+    private let savedMessages: any SavedMessagesRepository
     private(set) var sync: FeatureSyncEngine?
     var social: any SocialRepository { self }
-    init(store: LocalStore, serverURL: URL? = nil, token: (@Sendable () async throws -> String)? = nil) {
+    init(store: LocalStore, serverURL: URL? = nil, token: (@Sendable () async throws -> String)? = nil, savedMessages: (any SavedMessagesRepository)? = nil) {
         self.store = store; backend = LocalSocialRepository(store: store)
+        self.savedMessages = savedMessages ?? LocalSavedMessagesRepository(store: store)
         if let serverURL, let token { configure(serverURL: serverURL, token: token) }
     }
     func configure(serverURL: URL, token: @escaping @Sendable () async throws -> String) {
@@ -23,8 +25,14 @@ final class AppServices: SocialRepository {
     func search(handle: String) async throws -> [Profile] { try await backend.search(handle: handle) }
     func setFollowing(_ following: Bool, profileID: UUID) async throws { try await backend.setFollowing(following, profileID: profileID) }
     func conversations() async throws -> [ConversationSummary] { try await backend.conversations() }
-    func messages(with profileID: UUID) async throws -> [ChatMessage] { try await backend.messages(with: profileID) }
-    func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage { try await backend.send(text: text, to: profileID, id: id) }
+    func messages(with profileID: UUID) async throws -> [ChatMessage] {
+        if profileID == store.active?.id { return try await savedMessages.messages(ownerID: profileID) }
+        return try await backend.messages(with: profileID)
+    }
+    func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage {
+        if profileID == store.active?.id { return try await savedMessages.send(text: text, ownerID: profileID, id: id) }
+        return try await backend.send(text: text, to: profileID, id: id)
+    }
 }
 
 @MainActor private final class CloudSocialRepository: SocialRepository {

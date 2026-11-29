@@ -7,16 +7,6 @@ struct ProfileQRStyle: Codable, Equatable {
     var roundedEyes = true
     var gradientStart: String? = nil
     var gradientEnd: String? = nil
-    static let paletteNames = ["Сутінки", "Океан", "Аврора", "Персик"]
-    static let patternNames = ["Чистий", "Орбіти", "Хвилі", "Крапки"]
-    private var baseColors: [UIColor] {
-        switch palette {
-        case 1: return [UIColor(red: 0.03, green: 0.35, blue: 0.48, alpha: 1), UIColor(red: 0.04, green: 0.10, blue: 0.26, alpha: 1)]
-        case 2: return [UIColor(red: 0.12, green: 0.43, blue: 0.36, alpha: 1), UIColor(red: 0.12, green: 0.12, blue: 0.32, alpha: 1)]
-        case 3: return [UIColor(red: 0.55, green: 0.26, blue: 0.28, alpha: 1), UIColor(red: 0.20, green: 0.10, blue: 0.24, alpha: 1)]
-        default: return [UIColor(red: 0.36, green: 0.22, blue: 0.57, alpha: 1), UIColor(red: 0.10, green: 0.12, blue: 0.28, alpha: 1)]
-        }
-    }
     var colors: [UIColor] {
         [gradientStart.flatMap(Self.color) ?? baseColors[0], gradientEnd.flatMap(Self.color) ?? baseColors[1]]
     }
@@ -154,28 +144,50 @@ final class ProfileQRController: UIViewController, UIColorPickerViewControllerDe
     }
     private func showBackgroundOptions() {
         let page = FormController(); page.loadViewIfNeeded()
-        let palette = UISegmentedControl(items: ProfileQRStyle.paletteNames)
-        palette.selectedSegmentIndex = min(max(style.palette, 0), ProfileQRStyle.paletteNames.count - 1)
-        palette.accessibilityLabel = "Палітра фону"
-        palette.addAction(UIAction { [weak self, weak palette] _ in
-            guard let self, let palette else { return }
-            self.style.palette = palette.selectedSegmentIndex
-            self.style.gradientStart = nil; self.style.gradientEnd = nil; self.saveStyle()
-        }, for: .valueChanged)
-        page.content.addArrangedSubview(makeLabel(.headline, text: "Градієнт")); page.content.addArrangedSubview(palette)
+        page.content.addArrangedSubview(makeLabel(.headline, text: "Палітра"))
+        let grid = UIStackView(); grid.axis = .vertical; grid.spacing = 8
+        let columns = traitCollection.preferredContentSizeCategory.isAccessibilityCategory ? 2 : 3
+        for start in stride(from: 0, to: ProfileQRStyle.paletteNames.count, by: columns) {
+            let row = UIStackView(); row.distribution = .fillEqually; row.spacing = 8
+            for index in start..<min(start + columns, ProfileQRStyle.paletteNames.count) {
+                let button = textButton(ProfileQRStyle.paletteNames[index]) { }
+                button.tag = index; button.isSelected = style.palette == index && style.gradientStart == nil && style.gradientEnd == nil
+                button.configuration?.buttonSize = .medium
+                button.configuration?.baseBackgroundColor = ProfileQRStyle.palettes[index].start
+                button.configuration?.baseForegroundColor = .white
+                button.configuration?.titleTextAttributesTransformer = UIConfigurationTextAttributesTransformer { attributes in
+                    var result = attributes; result.font = .preferredFont(forTextStyle: .footnote); return result
+                }
+                button.addAction(UIAction { [weak self, weak grid] _ in
+                    guard let self else { return }; self.style.palette = index; self.style.gradientStart = nil; self.style.gradientEnd = nil; self.saveStyle()
+                    for case let row as UIStackView in grid?.arrangedSubviews ?? [] {
+                        for case let choice as UIButton in row.arrangedSubviews { choice.isSelected = choice.tag == index }
+                    }
+                }, for: .primaryActionTriggered)
+                row.addArrangedSubview(button)
+            }
+            if row.arrangedSubviews.count < columns { row.addArrangedSubview(UIView()) }
+            grid.addArrangedSubview(row)
+        }
+        page.content.addArrangedSubview(grid)
         let colors = UIStackView(arrangedSubviews: [
             textButton("Перший колір", symbol: "circle.lefthalf.filled") { [weak self, weak page] in self?.chooseColor(0, from: page) },
             textButton("Другий колір", symbol: "circle.righthalf.filled") { [weak self, weak page] in self?.chooseColor(1, from: page) }
         ])
         colors.spacing = 10; colors.distribution = .fillEqually; page.content.addArrangedSubview(colors)
-        let pattern = UISegmentedControl(items: ProfileQRStyle.patternNames)
-        pattern.selectedSegmentIndex = min(max(style.pattern, 0), ProfileQRStyle.patternNames.count - 1)
+        let pattern = textButton(ProfileQRStyle.patternNames[min(max(style.pattern, 0), ProfileQRStyle.patternNames.count - 1)], symbol: "circle.hexagongrid") { }
         pattern.accessibilityLabel = "Візерунок фону"
-        pattern.addAction(UIAction { [weak self, weak pattern] _ in
-            guard let self, let pattern else { return }; self.style.pattern = pattern.selectedSegmentIndex; self.saveStyle()
-        }, for: .valueChanged)
+        pattern.menu = patternMenu(for: pattern); pattern.showsMenuAsPrimaryAction = true
         page.content.addArrangedSubview(makeLabel(.headline, text: "Візерунок")); page.content.addArrangedSubview(pattern)
         showWindow(page, title: "Фон QR-коду")
+    }
+    private func patternMenu(for button: UIButton) -> UIMenu {
+        UIMenu(title: "Візерунок", options: .singleSelection, children: ProfileQRStyle.patternNames.enumerated().map { index, name in
+            UIAction(title: name, state: style.pattern == index ? .on : .off) { [weak self, weak button] _ in
+                guard let self, let button else { return }; self.style.pattern = index; self.saveStyle()
+                button.configuration?.title = name; button.menu = self.patternMenu(for: button)
+            }
+        })
     }
     private func showCodeOptions() {
         let page = FormController(); page.loadViewIfNeeded()
@@ -258,20 +270,7 @@ private final class QRBackdropView: UIView {
         CATransaction.commit()
     }
     private func updatePattern() {
-        let path = UIBezierPath(); let width = bounds.width, height = bounds.height
-        guard width > 0, height > 0 else { return }
-        switch style.pattern {
-        case 1:
-            for index in 1...8 { let radius = CGFloat(index) * width * 0.22; path.append(UIBezierPath(ovalIn: CGRect(x: -radius, y: height * 0.25 - radius, width: radius * 2, height: radius * 2))) }
-        case 2:
-            for index in 0..<12 {
-                let y = CGFloat(index) * height / 10
-                path.move(to: CGPoint(x: -20, y: y)); path.addCurve(to: CGPoint(x: width + 20, y: y + 100), controlPoint1: CGPoint(x: width * 0.3, y: y - 100), controlPoint2: CGPoint(x: width * 0.7, y: y + 150))
-            }
-        case 3:
-            for x in stride(from: CGFloat(14), to: width, by: 26) { for y in stride(from: CGFloat(14), to: height, by: 26) { path.append(UIBezierPath(ovalIn: CGRect(x: x, y: y, width: 2, height: 2))) } }
-        default: break
-        }
+        let path = QRBackgroundPattern.path(style.pattern, size: bounds.size)
         pattern.path = path.cgPath
     }
 }
@@ -310,7 +309,7 @@ enum ProfileQRRenderer {
             let ctx = renderer.cgContext
             let gradient = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(), colors: style.colors.map(\.cgColor) as CFArray, locations: [0, 1])!
             ctx.drawLinearGradient(gradient, start: .zero, end: CGPoint(x: 900, y: 1600), options: [.drawsBeforeStartLocation, .drawsAfterEndLocation])
-            drawPattern(style.pattern, in: ctx)
+            drawPattern(style, in: ctx)
             let panel = CGRect(x: 70, y: 420, width: 760, height: 760)
             ctx.saveGState(); UIBezierPath(roundedRect: panel, cornerRadius: 50).addClip()
             ctx.interpolationQuality = .none; code.draw(in: panel); ctx.restoreGState()
@@ -322,22 +321,10 @@ enum ProfileQRRenderer {
         let paragraph = NSMutableParagraphStyle(); paragraph.alignment = .center; paragraph.lineBreakMode = .byTruncatingTail
         (text as NSString).draw(in: rect, withAttributes: [.font: UIFont.systemFont(ofSize: size, weight: weight), .foregroundColor: color, .paragraphStyle: paragraph])
     }
-    private static func drawPattern(_ pattern: Int, in ctx: CGContext) {
+    private static func drawPattern(_ style: ProfileQRStyle, in ctx: CGContext) {
         ctx.saveGState(); defer { ctx.restoreGState() }
-        ctx.setStrokeColor(UIColor.white.withAlphaComponent(0.10).cgColor); ctx.setLineWidth(2)
-        switch pattern {
-        case 1:
-            for index in 0..<7 { let radius = CGFloat(100 + index * 82); ctx.strokeEllipse(in: CGRect(x: -radius, y: 180 - radius, width: radius * 2, height: radius * 2)) }
-        case 2:
-            for index in 0..<12 {
-                let y = CGFloat(index * 105)
-                ctx.move(to: CGPoint(x: -60, y: y)); ctx.addCurve(to: CGPoint(x: 960, y: y + 150), control1: CGPoint(x: 300, y: y - 210), control2: CGPoint(x: 540, y: y + 320)); ctx.strokePath()
-            }
-        case 3:
-            ctx.setFillColor(UIColor.white.withAlphaComponent(0.13).cgColor)
-            for x in stride(from: 32, to: 900, by: 48) { for y in stride(from: 28, to: 1062, by: 48) { ctx.fillEllipse(in: CGRect(x: CGFloat(x), y: CGFloat(y), width: 4, height: 4)) } }
-        default: break
-        }
+        ctx.setStrokeColor(style.textColor.withAlphaComponent(0.10).cgColor); ctx.setLineWidth(900 / 390)
+        ctx.addPath(QRBackgroundPattern.path(style.pattern, size: CGSize(width: 900, height: 1600)).cgPath); ctx.strokePath()
     }
     private static func roundedMatrix(message: Data, roundedEyes: Bool) -> UIImage? {
         let filter = CIFilter.qrCodeGenerator(); filter.message = message; filter.correctionLevel = "H"

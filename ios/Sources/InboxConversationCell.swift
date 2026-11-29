@@ -39,6 +39,7 @@ final class InboxConversationCell: UITableViewCell {
     required init?(coder: NSCoder) { fatalError("Use init(style:reuseIdentifier:)") }
     func show(profile: Profile, preview: String, date: Date, pinned: Bool, draft: Bool) {
         avatarTask?.cancel(); representedID = profile.id
+        avatar.contentMode = .scaleAspectFill; avatar.backgroundColor = .tertiarySystemFill; avatar.tintColor = .label
         name.text = profile.name; handle.text = "@" + profile.handle
         handle.isHidden = profile.name == profile.handle
         self.preview.text = preview; self.preview.textColor = draft ? .kadrPeach : .secondaryLabel
@@ -53,6 +54,15 @@ final class InboxConversationCell: UITableViewCell {
         }
         pin.isHidden = !pinned
         accessibilityLabel = profile.name + ", @" + profile.handle + ", " + preview + (pinned ? ", закріплено" : "")
+    }
+    func showSaved(profile: Profile, preview: String, date: Date?, draft: Bool) {
+        show(profile: profile, preview: preview, date: date ?? Date(), pinned: true, draft: draft)
+        avatarTask?.cancel(); avatarTask = nil
+        name.text = "Збережене"; handle.text = "Твій особистий чат"; handle.isHidden = false
+        avatar.contentMode = .center; avatar.image = AppSymbol.image("bookmark.fill", withConfiguration: UIImage.SymbolConfiguration(pointSize: 25, weight: .medium))
+        avatar.tintColor = .kadrPeach; avatar.backgroundColor = UIColor.kadrPeach.withAlphaComponent(0.16)
+        if date == nil { time.text = nil }
+        accessibilityLabel = "Збережене, особистий чат, " + preview
     }
     override func setHighlighted(_ highlighted: Bool, animated: Bool) {
         super.setHighlighted(highlighted, animated: animated)
