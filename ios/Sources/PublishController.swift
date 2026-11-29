@@ -22,6 +22,7 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
     private let privacy = UISwitch()
     private var coverTask: Task<Void, Never>?
     private var importing = false
+    private var isFinishing = false
     private var importTask: Task<Void, Never>?
     var onPublish: ((Clip) -> Void)?
     var onClose: (() -> Void)?
@@ -41,6 +42,7 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         tableView.contentInset = .init(top: 8, left: 0, bottom: 24, right: 0)
         tableView.topEdgeEffect.style = .soft
         tableView.bottomEdgeEffect.style = .soft
+        setContentScrollView(tableView, for: .all)
         tableView.keyboardDismissMode = .interactive
         tableView.register(MediaEditCell.self, forCellReuseIdentifier: "media")
         tableView.allowsSelectionDuringEditing = true
@@ -55,7 +57,11 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
             field.autocorrectionType = .no
         }
         comments.isOn = true
-        navigationItem.leftBarButtonItem = UIBarButtonItem(systemItem: .close, primaryAction: UIAction { [weak self] _ in self?.close() })
+        let pushed = navigationController.map { $0.viewControllers.first !== self } ?? false
+        navigationItem.leftBarButtonItem = pushed
+            ? UIBarButtonItem(image: AppSymbol.image("chevron.backward"), primaryAction: UIAction { [weak self] _ in self?.close() })
+            : UIBarButtonItem(systemItem: .close, primaryAction: UIAction { [weak self] _ in self?.close() })
+        navigationItem.leftBarButtonItem?.accessibilityLabel = pushed ? "Назад" : "Закрити публікацію"
         let drafts = UIBarButtonItem(image: AppSymbol.image("doc.on.doc"), primaryAction: UIAction { [weak self] _ in self?.chooseDraft() })
         drafts.accessibilityLabel = "Чернетки"
         let arrange = UIBarButtonItem(image: AppSymbol.image("arrow.up.arrow.down"), primaryAction: UIAction { [weak self] _ in
@@ -82,6 +88,14 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         NotificationCenter.default.addObserver(self, selector: #selector(saveOnBackground), name: UIApplication.willResignActiveNotification, object: nil)
         loading = false
         reloadEditor()
+    }
+
+    override func viewWillDisappear(_ animated: Bool) {
+        super.viewWillDisappear(animated)
+        // Native back/swipe navigation must retain edits newer than the debounce.
+        if isMovingFromParent, !isFinishing, !loading, !importing, caption.text.count <= 2200 {
+            autosaveTask?.cancel(); save(draft: true, silently: true)
+        }
     }
 
     func textViewDidChange(_ textView: UITextView) { scheduleAutosave() }
@@ -398,6 +412,7 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         media = (post.media ?? []).map { ($0.url, $0.kind) }
         draftID = post.id
         if silently { return }
+        isFinishing = true
         autosaveTask?.cancel()
         if store.studio.preferences.haptics { UINotificationFeedbackGenerator().notificationOccurred(.success) }
         if draft { onClose?() } else { onPublish?(post) }
@@ -407,7 +422,7 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         guard !media.isEmpty else { onClose?(); return }
         let alert = UIAlertController(title: "Зберегти публікацію?", message: nil, preferredStyle: .actionSheet)
         alert.addAction(UIAlertAction(title: "Зберегти чернетку", style: .default) { [weak self] _ in self?.save(draft: true) })
-        alert.addAction(UIAlertAction(title: "Закрити редактор", style: .destructive) { [weak self] _ in self?.onClose?() })
+        alert.addAction(UIAlertAction(title: "Закрити редактор", style: .destructive) { [weak self] _ in self?.isFinishing = true; self?.onClose?() })
         alert.addAction(UIAlertAction(title: "Продовжити", style: .cancel))
         alert.popoverPresentationController?.barButtonItem = navigationItem.leftBarButtonItem
         present(alert, animated: true)

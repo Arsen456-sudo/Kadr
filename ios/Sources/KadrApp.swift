@@ -98,7 +98,6 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         addTab.tabBarItem = UITabBarItem(title: "Додати", image: AppSymbol.image( "plus.circle.fill"), selectedImage: nil)
         inbox.tabBarItem = UITabBarItem(title: "Вхідні", image: AppSymbol.image( "tray"),
                                          selectedImage: AppSymbol.image( "tray.fill"))
-        inbox.additionalSafeAreaInsets.top = 58
         setViewControllers([feed, addTab, inbox, profile], animated: false)
         selectedScreen = feed
         configureActions()
@@ -543,9 +542,12 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     private func openPublisher() {
         guard store.active != nil else { openAccount(); return }
         let publisher = PublishController(store: store)
-        publisher.onClose = { [weak self] in self?.closeSheet() }
-        publisher.onPublish = { [weak self] clip in
-            self?.closeSheet {
+        publisher.onClose = { [weak self, weak publisher] in
+            guard let publisher else { return }; self?.closePublisher(publisher)
+        }
+        publisher.onPublish = { [weak self, weak publisher] clip in
+            guard let publisher else { return }
+            self?.closePublisher(publisher) {
                 guard let self else { return }
                 self.selectedViewController = self.feed
                 self.selectedScreen = self.feed
@@ -553,7 +555,23 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
                 self.refresh()
             }
         }
-        showFullScreen(publisher)
+        if let navigationController {
+            feed.playbackEnabled = false
+            publisher.hidesBottomBarWhenPushed = true
+            navigationController.pushViewController(publisher, animated: !UIAccessibility.isReduceMotionEnabled)
+        } else { showFullScreen(publisher) }
+    }
+
+    private func closePublisher(_ publisher: PublishController, completion: (() -> Void)? = nil) {
+        guard let navigation = publisher.navigationController else { return }
+        if navigation.viewControllers.first === publisher {
+            closeSheet(completion: completion)
+        } else {
+            navigation.popViewController(animated: !UIAccessibility.isReduceMotionEnabled)
+            if let transition = navigation.transitionCoordinator {
+                transition.animate(alongsideTransition: nil) { _ in completion?() }
+            } else { completion?() }
+        }
     }
 
     private func openAuthor(_ id: UUID) {

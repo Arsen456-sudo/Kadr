@@ -13,7 +13,7 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
     private var chatFilter = 0
     private let filterButton = UIButton(configuration: .glass())
     private let header = UIView()
-    private let sectionHeading = makeLabel(.title2, text: "Твої розмови")
+    private var headerInsetConfigured = false
     private var conversations: [ConversationSummary] {
         let key = "\(store.localRevision):\(store.active?.id.uuidString ?? "guest"):\(chatFilter):\(query)"
         if key == conversationKey { return conversationSnapshot }
@@ -60,14 +60,11 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
         sections.accessibilityIdentifier = "inbox.sections"
         sections.onIndexSelection = { [weak self] index in
             self?.activityMode = index == 1; self?.filterButton.isEnabled = index == 0
-            self?.sectionHeading.text = index == 1 ? "Твоя активність" : "Твої розмови"; self?.reloadInbox()
+            self?.reloadInbox()
         }
-        let island = glassIsland()
-        sections.pin(to: island.contentView)
-        island.heightAnchor.constraint(equalToConstant: 44).isActive = true
-        let heading = sectionHeading
-        heading.font = heading.font.withTraits(.traitBold)
-        heading.accessibilityTraits.insert(.header)
+        // Match the profile picker: its native toolbar supplies the material.
+        // A second glass wrapper produces two overlapping capsules.
+        sections.heightAnchor.constraint(equalToConstant: 44).isActive = true
         filterButton.configuration?.image = AppSymbol.image("line.3.horizontal.decrease")
         filterButton.configuration?.cornerStyle = .capsule
         filterButton.accessibilityLabel = "Фільтр розмов"
@@ -79,11 +76,9 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
         compose.accessibilityLabel = "Нова розмова"
         compose.widthAnchor.constraint(equalToConstant: 44).isActive = true; compose.heightAnchor.constraint(equalToConstant: 44).isActive = true
         compose.addAction(UIAction { [weak self] _ in self?.onSearch?() }, for: .primaryActionTriggered)
-        let actions = UIStackView(arrangedSubviews: [filterButton, heading, compose]); actions.spacing = 12; actions.alignment = .center
-        heading.textAlignment = .center
-        let stack = UIStackView(arrangedSubviews: [actions, island]); stack.axis = .vertical; stack.spacing = 16
-        header.frame = CGRect(x: 0, y: 0, width: view.bounds.width, height: 140)
-        stack.pin(to: header, insets: .init(top: 12, leading: 16, bottom: 16, trailing: 16))
+        let stack = UIStackView(arrangedSubviews: [filterButton, sections, compose]); stack.spacing = 8; stack.alignment = .center
+        header.frame = CGRect(x: 0, y: 0, width: view.bounds.width, height: 62)
+        stack.pin(to: header, insets: .init(top: 6, leading: 16, bottom: 12, trailing: 16))
         tableView.tableHeaderView = header
         tableView.backgroundColor = .systemBackground
         tableView.rowHeight = UITableView.automaticDimension; tableView.estimatedRowHeight = 88
@@ -97,12 +92,27 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
     }
     override func viewDidLayoutSubviews() {
         super.viewDidLayoutSubviews()
+        // The root is full-bleed. Account for the actual shared navigation bar
+        // once, instead of stacking a fixed safe-area gap over UIKit's inset.
+        if let bar = navigationController?.navigationBar, !bar.isHidden {
+            let barBottom = bar.convert(bar.bounds, to: tableView.superview).maxY
+            let automaticTop = tableView.adjustedContentInset.top - tableView.contentInset.top
+            let top = max(0, barBottom - tableView.frame.minY - automaticTop)
+            if abs(tableView.contentInset.top - top) > 0.5 {
+                let resting = !headerInsetConfigured || abs(tableView.contentOffset.y + tableView.adjustedContentInset.top) < 1
+                tableView.contentInset.top = top
+                if resting { tableView.contentOffset.y = -tableView.adjustedContentInset.top }
+            }
+            headerInsetConfigured = true
+        }
         let width = tableView.bounds.width
         let size = header.systemLayoutSizeFitting(CGSize(width: width, height: 0), withHorizontalFittingPriority: .required, verticalFittingPriority: .fittingSizeLevel)
         if abs(header.frame.height - size.height) > 0.5 || header.frame.width != width {
             header.frame = CGRect(x: 0, y: 0, width: width, height: size.height); tableView.tableHeaderView = header
         }
     }
+    func tableView(_ tableView: UITableView, heightForHeaderInSection section: Int) -> CGFloat { .leastNormalMagnitude }
+    func tableView(_ tableView: UITableView, heightForFooterInSection section: Int) -> CGFloat { .leastNormalMagnitude }
     private func updateFilterMenu() {
         filterButton.menu = UIMenu(title: "Розмови", options: .singleSelection, children: ["Усі", "Закріплені", "З медіа"].enumerated().map { index, title in
             UIAction(title: title, image: AppSymbol.image(["bubble.left.and.bubble.right", "pin", "photo.stack"][index]), state: chatFilter == index ? .on : .off) { [weak self] _ in
