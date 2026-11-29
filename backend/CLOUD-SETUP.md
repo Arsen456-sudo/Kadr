@@ -7,7 +7,7 @@
 - Six migrations applied; all 14 public tables have RLS. Security advisor reports no findings.
 - Worker: `https://kadr-api.kadr-cloud.workers.dev`, account `4ceb6c71b56431de269cd53510082f39`.
 - ASSET_SIGNING_SECRET is in Cloudflare secret storage. No service-role key is used. Bundled Supabase keys are publishable keys.
-- Current deployment has no R2 binding: the account owner must activate R2. Media endpoints report unavailable until this is completed.
+- Owner activated R2 on 2026-11-29. Private Standard bucket `kadr-originals-hbjoppir` was created in WEUR and bound as MEDIA in the deployed Worker. Live health reports storage configured.
 
 ## Implemented
 
@@ -19,14 +19,14 @@ Original media uses resumable 8 MiB parts, Range downloads and signed URLs. No t
 
 ## Owner configuration still required
 
-1. Activate R2 in Cloudflare Dashboard; the owner reviews billing/terms. Then create private bucket `kadr-originals-hbjoppir` and deploy canonical wrangler.jsonc with MEDIA binding.
+1. R2 activation and binding are complete. Keep the bucket private and use the canonical wrangler.jsonc for subsequent deployments.
 2. In Supabase Auth allow `kadr://auth/callback`; configure numeric OTP email templates and production SMTP. The app also accepts an original Supabase verification link. Default mail delivery is restricted.
 3. Configure Google OAuth using the owner's developer project. Configure Apple and the iOS entitlement when developer credentials are available. Both providers are currently disabled; credentials are never committed.
 
-Before R2 activation, deploy using the ignored bootstrap config in .wrangler without r2_buckets and with main ../cloud/worker.mjs. Canonical configuration includes R2 for the completed deployment.
+Deploy using the canonical wrangler.jsonc. The ignored bootstrap config without R2 was used only before activation and must not be used for future deployments.
 
 ## Verification and limits
 
-Worker syntax/build checks passed. Live health reports database configured, storage unavailable. Rolled-back database checks verified nickname collisions, private bookmarks, follow-gated messages and post privacy revocation; no test accounts/messages remain. Security advisor reports no findings. These checks do not validate iPhone login, real R2 upload or production delivery.
+Worker syntax/build checks passed. Live health reports database and storage configured. A small temporary object was uploaded to R2, downloaded and compared by SHA-256, then removed. Rolled-back database checks verified nickname collisions, private bookmarks, follow-gated messages and post privacy revocation; no test accounts/messages remain. Security advisor reports no findings. These checks do not validate iPhone login, the authenticated multipart API flow or production delivery.
 
 Realtime is foreground-only; APNs is not configured. Original media bytes are preserved, but network/device playback performance is not guaranteed. The old development server is separate; unrelated Android edits are excluded.
