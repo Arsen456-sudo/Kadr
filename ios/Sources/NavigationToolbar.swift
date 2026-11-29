@@ -38,7 +38,7 @@ final class KadrToolbarState: ObservableObject {
     @Published var accentRevision = 0
     var onSection: ((FeedSection) -> Void)?
     var onOverview: (() -> Void)?
-    var onStudio: (() -> Void)?
+    var onSettings: (() -> Void)?
     var onSearch: (() -> Void)?
     var onSignOut: (() -> Void)?
     var onChooseBanner: (() -> Void)?

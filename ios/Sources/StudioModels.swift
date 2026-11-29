@@ -47,6 +47,7 @@ struct AccountStudio: Codable {
     var pinnedChats: Set<UUID> = []
     var searchSort = "date"
     var dailyViews: [String: Int]? = nil
+    var qrAppearance: ProfileQRStyle? = nil
 }
 struct SyncMutation: Codable, Identifiable {
     var id = UUID()

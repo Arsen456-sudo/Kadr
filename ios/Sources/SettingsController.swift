@@ -2,7 +2,7 @@ import UIKit
 import UniformTypeIdentifiers
 
 final class SettingsController: ActionListController, UISearchResultsUpdating, UIDocumentPickerDelegate {
-    private let store: LocalStore
+    let store: LocalStore
     var onRestore: (() -> Void)?
     private var query = ""
     private var backupTask: Task<Void, Never>?
@@ -12,18 +12,21 @@ final class SettingsController: ActionListController, UISearchResultsUpdating, U
         super.viewDidLoad()
         let search = UISearchController(); search.searchResultsUpdater = self; search.obscuresBackgroundDuringPresentation = false
         navigationItem.searchController = search
-        reloadRows = { [weak self] in self?.settingsRows() ?? [] }
+        search.searchBar.placeholder = "Знайти функцію або налаштування"
+        definesPresentationContext = true
+        navigationItem.largeTitleDisplayMode = .never
+        reloadSections = { [weak self] in self?.catalogSections() ?? [] }
     }
-    private func settingsRows() -> [StudioRow] {
+    private func preferenceRows() -> [StudioRow] {
         let preferences = store.studio.preferences
-        let rows = [StudioRow(title: "Синхронізація", detail: "Акаунт, з’єднання та завантаження", icon: "network", action: { [weak self] in guard let self else { return }; self.push(CloudStatusController(store: self.store)) }), StudioRow(title: "Акцент застосунку", detail: "Колір активних кнопок та іконок", icon: "paintpalette", action: { [weak self] in guard let self else { return }; self.push(AccentSettingsController(store: self.store)) }), StudioRow(title: "Оновлення", detail: AppUpdates.current.version, icon: "sparkles", action: { [weak self] in self?.push(UpdatesController()) }), StudioRow(title: "Тактильні відгуки", detail: preferences.haptics ? "Увімкнено" : "Вимкнено", icon: "hand.tap", action: { [weak self] in
-            self?.store.changeStudio { $0.preferences.haptics.toggle() }; self?.reload()
+        let rows = [StudioRow(title: "Синхронізація", detail: "Акаунт, з’єднання та завантаження", icon: "network", action: { [weak self] in guard let self else { return }; self.push(CloudStatusController(store: self.store)) }), StudioRow(title: "Оновлення", detail: AppUpdates.current.version, icon: "sparkles", action: { [weak self] in self?.push(UpdatesController()) }), StudioRow(title: "Тактильні відгуки", detail: preferences.haptics ? "Увімкнено" : "Вимкнено", icon: "hand.tap", action: { [weak self] in
+            self?.store.changeStudio { $0.preferences.haptics.toggle() }; self?.refreshSettings()
         }), StudioRow(title: "Автоматичний звук", detail: preferences.autoSound ? "Увімкнено" : "Вимкнено", icon: "speaker.wave.2", action: { [weak self] in
-            self?.store.changeStudio { $0.preferences.autoSound.toggle() }; self?.reload()
+            self?.store.changeStudio { $0.preferences.autoSound.toggle() }; self?.refreshSettings()
         }), StudioRow(title: "Швидкість відео", detail: "\(preferences.playbackRate)×", icon: "speedometer", action: { [weak self] in
-            self?.options("Швидкість", values: ["0.5", "0.75", "1", "1.25", "1.5", "2"]) { value in self?.store.changeStudio { $0.preferences.playbackRate = Float(value) ?? 1 }; self?.reload() }
+            self?.options("Швидкість", values: ["0.5", "0.75", "1", "1.25", "1.5", "2"]) { value in self?.store.changeStudio { $0.preferences.playbackRate = Float(value) ?? 1 }; self?.refreshSettings() }
         }), StudioRow(title: "Хто може починати чат", detail: StudioLabels.title(preferences.messagePermission), icon: "lock", action: { [weak self] in
-            self?.options("Повідомлення", values: ["following", "everyone", "nobody"].map(StudioLabels.title)) { value in self?.store.changeStudio { $0.preferences.messagePermission = StudioLabels.key(value, among: ["following", "everyone", "nobody"]) }; self?.reload() }
+            self?.options("Повідомлення", values: ["following", "everyone", "nobody"].map(StudioLabels.title)) { value in self?.store.changeStudio { $0.preferences.messagePermission = StudioLabels.key(value, among: ["following", "everyone", "nobody"]) }; self?.refreshSettings() }
         }), StudioRow(title: "Заблоковані користувачі", detail: "\(preferences.blocked.count)", icon: "person.slash", action: { [weak self] in
             guard let self else { return }; let page = ActionListController("Заблоковані")
             page.reloadRows = { [weak self, weak page] in
@@ -33,37 +36,147 @@ final class SettingsController: ActionListController, UISearchResultsUpdating, U
                 }
             }; self.push(page)
         }), StudioRow(title: "Фільтр слів у коментарях", icon: "text.badge.checkmark", action: { [weak self] in
-            guard let self else { return }; self.prompt("Слова через кому", value: preferences.mutedWords.joined(separator: ", ")) { text in
-                self.store.changeStudio { $0.preferences.mutedWords = text.split(separator: ",").map { $0.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() }.filter { !$0.isEmpty } }
+            guard let self else { return }; self.prompt("Слова через кому", value: self.store.studio.preferences.mutedWords.joined(separator: ", ")) { text in
+                self.store.changeStudio { $0.preferences.mutedWords = text.split(separator: ",").map { $0.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() }.filter { !$0.isEmpty } }; self.refreshSettings()
             }
         }), StudioRow(title: "Кеш", detail: ByteCountFormatter.string(fromByteCount: Int64(URLCache.shared.currentDiskUsage), countStyle: .file), icon: "internaldrive", action: { [weak self] in
-            PhotoLoader.clearCache(); VideoPoster.clearCache(); URLCache.shared.removeAllCachedResponses(); self?.reload()
+            PhotoLoader.clearCache(); VideoPoster.clearCache(); URLCache.shared.removeAllCachedResponses(); self?.refreshSettings()
         }), StudioRow(title: "Резервна копія", icon: "externaldrive.badge.plus", action: { [weak self] in self?.backup() }),
         StudioRow(title: "Відновити резервну копію", icon: "arrow.clockwise", action: { [weak self] in
             guard let self else { return }
-            guard !self.store.isCloudEnabled else { self.showMessage("Серверний акаунт відновлюється через вхід. Архіви локального прототипу доступні лише в локальному режимі."); return }
-            let picker = UIDocumentPickerViewController(forOpeningContentTypes: [.folder], asCopy: false); picker.delegate = self; self.present(picker, animated: true)
+            guard !self.store.isCloudEnabled else { self.settingsPresenter.showMessage("Серверний акаунт відновлюється через вхід. Архіви локального прототипу доступні лише в локальному режимі."); return }
+            let picker = UIDocumentPickerViewController(forOpeningContentTypes: [.folder], asCopy: false); picker.delegate = self; self.settingsPresenter.present(picker, animated: true)
         }), StudioRow(title: "Доступність", detail: "Розмір тексту, VoiceOver, зменшення руху й прозорості — системні налаштування iOS", icon: "accessibility", action: {
             if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
         })]
-        return rows.filter { query.isEmpty || $0.title.localizedCaseInsensitiveContains(query) || $0.detail.localizedCaseInsensitiveContains(query) }
+        return rows
+    }
+    private struct Category {
+        let title: String
+        let detail: String
+        let icon: String
+        let rows: (ActionListController) -> [StudioRow]
+    }
+    private func categories() -> [Category] {
+        let preferences = preferenceRows()
+        func selecting(_ titles: [String]) -> [StudioRow] { titles.compactMap { title in preferences.first { $0.title == title } } }
+        return [
+            Category(title: "Профіль і оформлення", detail: "Стиль, акцент, посилання та QR-код", icon: "person.crop.rectangle", rows: { [weak self] page in
+                guard let self else { return [] }
+                return self.appearanceRows(from: page) + [
+                    StudioRow(title: "Мій QR-код", detail: "Градієнти, візерунки та поширення", icon: "qrcode", action: { [weak self] in self?.qr() }),
+                    StudioRow(title: "Сканувати QR-код", icon: "qrcode.viewfinder", action: { [weak self] in self?.scanProfile() }),
+                    StudioRow(title: "Попередній перегляд профілю", icon: "eye", action: { [weak self] in
+                        guard let self, let me = self.store.active else { return }
+                        self.push(ProfileController(store: self.store, profileID: me.id, preview: true))
+                    })]
+            }),
+            Category(title: "Публікації та аналітика", detail: "Публікації, чернетки й статистика", icon: "square.grid.2x2", rows: { [weak self] _ in
+                guard let self else { return [] }
+                return [
+                    StudioRow(title: "Мої публікації", detail: "Редагування, обкладинки та приватні нотатки", icon: "play.rectangle", action: { [weak self] in
+                        guard let self else { return }; self.postList("Мої публікації", clips: self.store.allClips.filter { $0.authorID == self.store.active?.id && $0.isDraft != true })
+                    }),
+                    StudioRow(title: "Чернетки", detail: "\(self.store.drafts.count)", icon: "square.and.pencil", action: { [weak self] in self?.drafts() }),
+                    StudioRow(title: "Моя статистика", detail: "Дані на цьому пристрої", icon: "chart.bar", action: { [weak self] in self?.statistics() })]
+            }),
+            Category(title: "Бібліотека", detail: "Збережене, колекції та історія переглядів", icon: "square.stack", rows: { [weak self] _ in [
+                StudioRow(title: "Колекції та збережене", icon: "bookmark", action: { [weak self] in self?.collections() }),
+                StudioRow(title: "Історія переглядів", icon: "clock", action: { [weak self] in self?.history(false) }),
+                StudioRow(title: "Продовжити перегляд", icon: "play.circle", action: { [weak self] in self?.history(true) })]
+            }),
+            Category(title: "Стрічка й відтворення", detail: "Інтереси, звук і швидкість відео", icon: "play.circle", rows: { [weak self] _ in
+                [StudioRow(title: "Мої інтереси", icon: "sparkles", action: { [weak self] in self?.interests() })] + selecting(["Автоматичний звук", "Швидкість відео"])
+            }),
+            Category(title: "Приватність і спілкування", detail: "Повідомлення, блокування та фільтр слів", icon: "hand.raised", rows: { _ in selecting(["Хто може починати чат", "Заблоковані користувачі", "Фільтр слів у коментарях"]) }),
+            Category(title: "Дані й синхронізація", detail: "З’єднання, кеш і локальні резервні копії", icon: "externaldrive", rows: { _ in selecting(["Синхронізація", "Кеш", "Резервна копія", "Відновити резервну копію"]) }),
+            Category(title: "Застосунок", detail: "Тактильні відгуки, доступність та оновлення", icon: "app.badge", rows: { _ in selecting(["Тактильні відгуки", "Доступність", "Оновлення"]) })
+        ]
+    }
+    private func catalogSections() -> [SettingsSection] {
+        let categories = categories()
+        let term = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        if !term.isEmpty {
+            return categories.compactMap { category in
+                let rows = category.rows(self).filter {
+                    $0.title.localizedCaseInsensitiveContains(term) || $0.detail.localizedCaseInsensitiveContains(term) || category.title.localizedCaseInsensitiveContains(term)
+                }
+                return rows.isEmpty ? nil : SettingsSection(title: category.title, rows: rows)
+            }
+        }
+        func row(_ category: Category) -> StudioRow {
+            StudioRow(title: category.title, detail: category.detail, icon: category.icon, action: { [weak self] in self?.openCategory(category.title) })
+        }
+        return [
+            SettingsSection(title: "Твій простір", rows: categories.prefix(3).map(row)),
+            SettingsSection(title: "Твої вподобання", rows: categories[3...4].map(row)),
+            SettingsSection(title: "Робота застосунку", footer: "Пошук знаходить функції в усіх категоріях.", rows: categories.suffix(2).map(row))
+        ]
+    }
+    func openCategory(_ title: String) {
+        let page = ActionListController(title)
+        page.reloadSections = { [weak self, weak page] in
+            guard let self, let page, let category = self.categories().first(where: { $0.title == title }) else { return [] }
+            let rows = category.rows(page)
+            func group(_ name: String, _ titles: [String], footer: String? = nil) -> SettingsSection {
+                SettingsSection(title: name, footer: footer, rows: titles.compactMap { title in rows.first { $0.title == title } })
+            }
+            switch title {
+            case "Профіль і оформлення": return [
+                group("Вигляд", ["Стиль", "Акцент"]),
+                group("Про тебе", ["Знайомство з автором", "Посилання"]),
+                group("Вміст профілю", ["Кадр початку відеобанера", "Закріплені публікації"]),
+                group("Поділитися профілем", ["Мій QR-код", "Сканувати QR-код", "Попередній перегляд профілю"])
+            ].filter { !$0.rows.isEmpty }
+            case "Дані й синхронізація": return [
+                group("Підключення та пам’ять", ["Синхронізація", "Кеш"]),
+                group("Локальні дані", ["Резервна копія", "Відновити резервну копію"], footer: "Копії локального режиму залишаються доступними. Серверний акаунт відновлюється через вхід і синхронізацію.")
+            ]
+            case "Публікації та аналітика": return [
+                group("Твої матеріали", ["Мої публікації", "Чернетки"]),
+                group("Аналітика", ["Моя статистика"], footer: "Статистика на цьому пристрої збережена окремо від серверної аналітики.")
+            ]
+            case "Застосунок": return [group("Взаємодія", ["Тактильні відгуки", "Доступність"]), group("Про Kadr", ["Оновлення"])]
+            default: return [SettingsSection(title: category.title, rows: rows)]
+            }
+        }
+        push(page)
+    }
+    private func scanProfile() {
+        let scanner = ProfileScannerController()
+        scanner.onCode = { [weak self, weak scanner] text in
+            guard let self, let url = URL(string: text), url.scheme == "kadr", url.host == "profile",
+                  let handle = url.pathComponents.last,
+                  let profile = self.store.profiles.first(where: { $0.handle.caseInsensitiveCompare(handle) == .orderedSame }) else {
+                scanner?.showMessage("Цей профіль ще недоступний локально."); return
+            }
+            scanner?.navigationController?.popViewController(animated: false)
+            self.push(ProfileController(store: self.store, profileID: profile.id))
+        }
+        push(scanner)
     }
     func updateSearchResults(for searchController: UISearchController) { query = searchController.searchBar.text ?? ""; reload() }
+    private var settingsPresenter: UIViewController { navigationController?.topViewController ?? self }
+    private func refreshSettings() {
+        reload()
+        if let page = navigationController?.topViewController as? ActionListController, page !== self { page.reload() }
+    }
     private func backup() {
-        guard !store.isCloudEnabled else { showMessage("Для серверного акаунта використовуй синхронізацію. Експорт спільного кешу кількох акаунтів вимкнений."); return }
+        guard !store.isCloudEnabled else { settingsPresenter.showMessage("Для серверного акаунта використовуй синхронізацію. Експорт спільного кешу кількох акаунтів вимкнений."); return }
         guard backupTask == nil else { return }
         let spinner = UIActivityIndicatorView(style: .medium); spinner.startAnimating()
-        navigationItem.rightBarButtonItem = UIBarButtonItem(customView: spinner)
+        let presenter = settingsPresenter
+        presenter.navigationItem.rightBarButtonItem = UIBarButtonItem(customView: spinner)
         backupTask = Task { [weak self] in
             guard let self else { return }
-            defer { self.backupTask = nil; self.navigationItem.rightBarButtonItem = nil }
+            defer { self.backupTask = nil; presenter.navigationItem.rightBarButtonItem = nil }
             do {
                 try await self.store.flush()
                 let folder = FileManager.default.temporaryDirectory.appendingPathComponent("Kadr-Backup-" + UUID().uuidString)
                 try await Task.detached(priority: .utility) { try FileManager.default.copyItem(at: LocalStore.directory, to: folder) }.value
-                guard self.view.window != nil else { return }
-                self.present(UIDocumentPickerViewController(forExporting: [folder], asCopy: true), animated: true)
-            } catch { self.showMessage(error.localizedDescription) }
+                guard presenter.view.window != nil else { return }
+                presenter.present(UIDocumentPickerViewController(forExporting: [folder], asCopy: true), animated: true)
+            } catch { self.settingsPresenter.showMessage(error.localizedDescription) }
         }
     }
     func documentPicker(_ controller: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) {
@@ -77,10 +190,10 @@ final class SettingsController: ActionListController, UISearchResultsUpdating, U
                 let accessed = source.startAccessingSecurityScopedResource(); defer { if accessed { source.stopAccessingSecurityScopedResource() } }
                 let spinner = UIActivityIndicatorView(style: .medium); spinner.startAnimating(); self.navigationItem.rightBarButtonItem = UIBarButtonItem(customView: spinner)
                 defer { self.navigationItem.rightBarButtonItem = nil }
-                do { try await self.store.restoreBackup(source); self.reload(); self.onRestore?() } catch { self.showMessage(error.localizedDescription) }
+                do { try await self.store.restoreBackup(source); self.refreshSettings(); self.onRestore?() } catch { self.settingsPresenter.showMessage(error.localizedDescription) }
             }
         })
-        present(confirmation, animated: true)
+        settingsPresenter.present(confirmation, animated: true)
     }
 }
 

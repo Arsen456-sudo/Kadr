@@ -12,7 +12,7 @@ enum AtmosphereProfile {
 
     static func header(_ profile: Profile, width: CGFloat, top: CGFloat, appearance: CreatorAppearance, own: Bool,
                        following: Bool?, counts: (Int, Int, Int), onPhoto: @escaping () -> Void,
-                       onPeople: @escaping (Bool) -> Void, onStudio: @escaping () -> Void,
+                       onPeople: @escaping (Bool) -> Void, onSettings: @escaping () -> Void,
                        onMessage: @escaping () -> Void, onFollow: @escaping () -> Void,
                        onShare: @escaping () -> Void) -> UIStackView {
         let stack = UIStackView(); stack.axis = .vertical; stack.spacing = 12
@@ -63,7 +63,7 @@ enum AtmosphereProfile {
             actions.addArrangedSubview(action(following ? "Стежу" : "Стежити", symbol: following ? "person.badge.checkmark" : "person.badge.plus", onTap: onFollow))
             if following { actions.addArrangedSubview(action("Написати", symbol: "bubble.left.fill", onTap: onMessage)) }
         }
-        if own { actions.addArrangedSubview(action("Студія", symbol: "slider.horizontal.3", onTap: onStudio)) }
+        if own { actions.addArrangedSubview(action("Налаштування", symbol: "gearshape", onTap: onSettings)) }
         actions.addArrangedSubview(action("Поділитися", symbol: "square.and.arrow.up", onTap: onShare))
         let more = action("Ще", symbol: "ellipsis", onTap: nil)
         if let button = more.arrangedSubviews.first as? UIButton {

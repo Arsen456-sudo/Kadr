@@ -464,8 +464,8 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         view.setCover(for: profile, width: collectionView.bounds.width, top: self.view.safeAreaInsets.top)
         view.show(profile, store: store, appearanceOverride: appearanceOverride, own: profile.id == store.active?.id && (!preview || appearanceOverride != nil), following: follow, onPeople: { [weak self] followers in
             guard let self else { return }; self.showChild(PeopleListController(store: self.store, profile: profile, followers: followers))
-        }, onStudio: { [weak self] in
-            guard let self else { return }; self.showChild(StudioController(store: self.store))
+        }, onSettings: { [weak self] in
+            guard let self else { return }; self.showChild(SettingsController(store: self.store))
         }, onAvatar: { [weak self] in self?.openAvatar() }, onMessage: { [weak self] in
             guard let self else { return }
             if let onMessage = self.onMessage { onMessage(); return }
@@ -517,7 +517,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         case .settings:
             if own { showChild(SettingsController(store: store)) }
         case .appearance:
-            if own { showChild(StudioController(store: store)) }
+            if own { showChild(SettingsController(store: store)) }
         case .library:
             if own { select(.saved) }
         case .community:
@@ -544,7 +544,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
 
     func openQRCode() {
         guard let profile = visibleProfile ?? store.active else { return }
-        showChild(ProfileQRController(profile: profile))
+        showChild(ProfileQRController(profile: profile, store: store))
     }
 
     func profileEditMenu() -> UIMenu {
@@ -825,16 +825,16 @@ final class ProfileHero: UICollectionReusableView {
     }
     static func height(for profile: Profile, width: CGFloat, top: CGFloat, showsFollow: Bool, appearance: CreatorAppearance = CreatorAppearance(), own: Bool = false) -> CGFloat {
         let stack = makeContent(profile, width: width, top: top, appearance: appearance, own: own, following: showsFollow ? false : nil,
-                                counts: (0,0,0), onAvatar: {}, onPeople: { _ in }, onStudio: {}, onMessage: {}, onFollow: {}, onShare: {})
+                                counts: (0,0,0), onAvatar: {}, onPeople: { _ in }, onSettings: {}, onMessage: {}, onFollow: {}, onShare: {})
         return ceil(stack.systemLayoutSizeFitting(CGSize(width: width, height: 0), withHorizontalFittingPriority: .required, verticalFittingPriority: .fittingSizeLevel).height)
     }
-    func show(_ profile: Profile, store: LocalStore, appearanceOverride: CreatorAppearance? = nil, own: Bool, following: Bool?, onPeople: @escaping (Bool) -> Void, onStudio: @escaping () -> Void,
+    func show(_ profile: Profile, store: LocalStore, appearanceOverride: CreatorAppearance? = nil, own: Bool, following: Bool?, onPeople: @escaping (Bool) -> Void, onSettings: @escaping () -> Void,
               onAvatar: @escaping () -> Void, onMessage: @escaping () -> Void, onFollow: @escaping () -> Void) {
         appearance = appearanceOverride ?? store.state.studio?.accounts[profile.id.uuidString]?.appearance ?? CreatorAppearance()
         content.arrangedSubviews.forEach { $0.removeFromSuperview() }
         let counts = (store.allClips.filter { $0.authorID == profile.id }.count, store.people(followersOf: profile.id).count, store.people(followedBy: profile.id).count)
         let stack = Self.makeContent(profile, width: width, top: top, appearance: appearance, own: own, following: following, counts: counts,
-            onAvatar: onAvatar, onPeople: onPeople, onStudio: onStudio, onMessage: onMessage, onFollow: onFollow, onShare: {
+            onAvatar: onAvatar, onPeople: onPeople, onSettings: onSettings, onMessage: onMessage, onFollow: onFollow, onShare: {
                 guard let controller = self.nearestController else { return }
                 controller.present(UIActivityViewController(activityItems: [URL(string: "kadr://profile/" + profile.handle)!], applicationActivities: nil), animated: true)
             })
@@ -842,15 +842,15 @@ final class ProfileHero: UICollectionReusableView {
         cover = content.arrangedSubviews.first?.constraints.first { $0.firstAttribute == .height }
     }
     private static func makeContent(_ profile: Profile, width: CGFloat, top: CGFloat, appearance: CreatorAppearance, own: Bool, following: Bool?, counts: (Int,Int,Int),
-                                    onAvatar: @escaping () -> Void, onPeople: @escaping (Bool) -> Void, onStudio: @escaping () -> Void,
+                                    onAvatar: @escaping () -> Void, onPeople: @escaping (Bool) -> Void, onSettings: @escaping () -> Void,
                                     onMessage: @escaping () -> Void, onFollow: @escaping () -> Void, onShare: @escaping () -> Void) -> UIStackView {
         if appearance.theme == "atmosphere" {
             return AtmosphereProfile.header(profile, width: width, top: top, appearance: appearance, own: own,
                 following: following, counts: counts, onPhoto: onAvatar, onPeople: onPeople,
-                onStudio: onStudio, onMessage: onMessage, onFollow: onFollow, onShare: onShare)
+                onSettings: onSettings, onMessage: onMessage, onFollow: onFollow, onShare: onShare)
         }
         return LegacyProfileDesign.header(profile, width: width, top: top, appearance: appearance, own: own,
-            following: following, counts: counts, onAvatar: onAvatar, onPeople: onPeople, onStudio: onStudio,
+            following: following, counts: counts, onAvatar: onAvatar, onPeople: onPeople, onSettings: onSettings,
             onMessage: onMessage, onFollow: onFollow, onShare: onShare)
     }
     private static func accent(_ value: String) -> UIColor {

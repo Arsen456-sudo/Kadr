@@ -20,8 +20,7 @@ struct ProfileDashboardRow {
                 ProfileDashboardRow(title: "Твоя бібліотека", detail: "\(store.feed(.saved).count) збережених · \(store.drafts.count) чернеток", symbol: "square.stack", destination: .library),
                 ProfileDashboardRow(title: "Уподобання", detail: "Кадри, які тобі сподобались", symbol: "heart", destination: .liked),
                 ProfileDashboardRow(title: "Твої коментарі", detail: "Повернися до обговорень", symbol: "bubble.left.and.bubble.right", destination: .comments),
-                ProfileDashboardRow(title: "Налаштування", detail: "Приватність, відтворення та повідомлення", symbol: "gearshape", destination: .settings),
-                ProfileDashboardRow(title: "Оформлення", detail: "Стиль профілю та твої акценти", symbol: "paintpalette", destination: .appearance)
+                ProfileDashboardRow(title: "Налаштування", detail: "Оформлення, бібліотека, приватність і застосунок", symbol: "gearshape", destination: .settings)
             ]
         } else {
             rows.append(ProfileDashboardRow(title: "Про автора", detail: profile.bio.isEmpty ? "@" + profile.handle : profile.bio, symbol: "person.text.rectangle", destination: .about))

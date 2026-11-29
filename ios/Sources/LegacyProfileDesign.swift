@@ -4,7 +4,7 @@ import UIKit
 enum LegacyProfileDesign {
     static func header(_ profile: Profile, width: CGFloat, top: CGFloat, appearance: CreatorAppearance, own: Bool,
                        following: Bool?, counts: (Int, Int, Int), onAvatar: @escaping () -> Void,
-                       onPeople: @escaping (Bool) -> Void, onStudio: @escaping () -> Void,
+                       onPeople: @escaping (Bool) -> Void, onSettings: @escaping () -> Void,
                        onMessage: @escaping () -> Void, onFollow: @escaping () -> Void,
                        onShare: @escaping () -> Void) -> UIStackView {
         let cinema = appearance.theme == "cinema", vivid = appearance.theme == "vivid"
@@ -64,7 +64,7 @@ enum LegacyProfileDesign {
             actions.addArrangedSubview(textButton(following ? "Стежу" : "Стежити", symbol: "person.badge.plus", prominent: !following, action: onFollow))
             if following { actions.addArrangedSubview(textButton("Написати", symbol: "bubble.left", action: onMessage)) }
         }
-        if own { actions.addArrangedSubview(textButton("Студія", symbol: "slider.horizontal.3", action: onStudio)) }
+        if own { actions.addArrangedSubview(textButton("Налаштування", symbol: "gearshape", action: onSettings)) }
         actions.addArrangedSubview(textButton("Поділитися", symbol: "square.and.arrow.up", action: onShare))
         let actionHost = UIView(); actions.pin(to: actionHost, insets: .init(top: 0, leading: 20, bottom: 0, trailing: 20)); stack.addArrangedSubview(actionHost)
         for link in appearance.links {

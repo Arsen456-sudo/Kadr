@@ -39,3 +39,6 @@ backend/cloud-deploy*.log
 *.aab
 *.jks
 *.keystore
+
+# Local iOS artifact tooling
+/ios/ci/__pycache__/

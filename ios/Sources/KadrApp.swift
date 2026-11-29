@@ -155,8 +155,8 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
             self?.profile.setSectionToolbarHost(host, removing: removing)
         }
 
-        toolbarState.onStudio = { [weak self] in
-            guard let self else { return }; self.showSheet(StudioController(store: self.store))
+        toolbarState.onSettings = { [weak self] in
+            guard let self else { return }; self.showSheet(SettingsController(store: self.store))
         }
         toolbarState.onSearch = { [weak self] in self?.openSearch() }
         toolbarState.onSignOut = { [weak self] in self?.signOut() }
@@ -359,7 +359,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
                 nativeLeading?.accessibilityLabel = "QR-код профілю"
             } else if context.canSignOut {
                 var actions = [
-                    UIAction(title: "Студія та налаштування", image: AppSymbol.image("slider.horizontal.3")) { [weak self] _ in self?.toolbarState.onStudio?() },
+                    UIAction(title: "Налаштування", image: AppSymbol.image("gearshape")) { [weak self] _ in self?.toolbarState.onSettings?() },
                     UIAction(title: context.usesPortrait ? "Вибрати фото профілю" : "Вибрати фото або відео", image: AppSymbol.image("photo.on.rectangle")) { [weak self] _ in self?.toolbarState.onChooseBanner?() }
                 ]
                 if context.hasBanner && !context.usesPortrait {

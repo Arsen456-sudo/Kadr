@@ -28,3 +28,27 @@ Workflow **iOS device build** автоматично збирає `Kadr-unsigned
    ```
 
 4. Встанови `Kadr.ipa` на зареєстрований iPhone через Xcode або Apple Configurator. За потреби ввімкни Developer Mode. [Інструкція Apple](https://developer.apple.com/documentation/xcode/distributing-your-app-to-registered-devices/)
+
+
+## Стабільні версії та зберігання IPA
+
+[Releases](https://github.com/Arsen456-sudo/Kadr/releases) призначені для версій, які перевірені на iPhone. Успішна компіляція сама по собі не означає стабільність. Журнал Actions залишається для діагностики; тестові артефакти живуть 7 днів і автоматично не стають релізами.
+
+Після перевірки конкретної збірки запусти **Publish stable iOS release** із її `run_id` та підтвердженням перевірки на iPhone. Workflow використовує вже зібраний артефакт, перевіряє iPhoneOS, arm64, версію та нотатки з вихідного коміту, створює чернетку з IPA й SHA-256 та публікує її лише після завантаження файлів. Наявні стабільні релізи не перезаписуються. IPA залишається без підпису.
+
+Після завантаження ZIP артефакту замінюй локальний IPA через скрипт (Python 3.11+):
+
+```powershell
+python ios/ci/manage_ipa.py install --artifact C:/Kadr/ios/build/ipa/Kadr-iOS-0.8.0.zip --commit COMMIT_SHA --sha256 ARTIFACT_SHA256
+```
+
+Скрипт перевіряє SHA-256 ZIP, цілісність IPA, bundle ID, версію й arm64. Лише після перевірки він атомарно оновлює `C:/Kadr/ios/build/ipa/Kadr-unsigned.ipa` і очищає старі копії. Залишаються найперша збірка та три найновіші різні версії; для кожної нової версії зберігається її найновіша збірка. `Kadr-unsigned.ipa` — копія найновішої для встановлення. Сторонні файли не видаляються.
+
+Перегляд плану очищення без змін та явне застосування:
+
+```powershell
+python ios/ci/manage_ipa.py prune --directory C:/Kadr/ios/build/ipa --clean-downloads
+python ios/ci/manage_ipa.py prune --directory C:/Kadr/ios/build/ipa --clean-downloads --apply
+```
+
+Перевірки зберігання: `python -m unittest discover -s ios/ci -p test_manage_ipa.py`.
