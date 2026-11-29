@@ -15,6 +15,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
     }
     private let repository: any SocialRepository
     private var followTask: Task<Void, Never>?
+    var onMessage: (() -> Void)?
     private var selectedSection = ProfileSection.posts
     private var sectionIsland = ProfileSectionPicker()
     private var atmosphere = false
@@ -467,7 +468,12 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
             guard let self else { return }; self.showChild(StudioController(store: self.store))
         }, onAvatar: { [weak self] in self?.openAvatar() }, onMessage: { [weak self] in
             guard let self else { return }
-            self.navigationController?.pushViewController(ChatController(store: self.store, repository: self.repository, peer: profile), animated: true)
+            if let onMessage = self.onMessage { onMessage(); return }
+            guard self.store.active != nil else { self.onAccount?(); return }
+            let chat = ChatController(store: self.store, repository: self.repository, peer: profile)
+            let navigation = UINavigationController(rootViewController: chat)
+            navigation.modalPresentationStyle = .fullScreen
+            self.present(navigation, animated: true)
         }) { [weak self] in
             guard let self else { return }
             guard self.store.active != nil else { self.onAccount?(); return }

@@ -1,5 +1,6 @@
 import UIKit
 import AVFoundation
+import UniformTypeIdentifiers
 
 final class VoiceRecorderController: FormController {
     private let file = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).appendingPathExtension("m4a")
@@ -48,14 +49,24 @@ final class VoiceRecorderController: FormController {
 }
 
 extension LocalStore {
-    func attachMessage(_ id: UUID, source: URL?, kind: String?, reply: UUID?, postID: String?) throws {
+    func attachMessage(_ id: UUID, source: URL?, kind: String?, reply: UUID?, postID: String?) async throws {
+        guard let owner = active?.id, state.messages?.contains(where: { $0.id == id && $0.senderID == owner }) == true else { throw SocialError.accountRequired }
         var name: String?
         if let source {
             let suffix = source.pathExtension.lowercased()
-            guard ["jpg", "jpeg", "png", "heic", "m4a"].contains(suffix) else { throw CocoaError(.fileReadUnsupportedScheme) }
+            let type = UTType(filenameExtension: suffix)
+            guard !suffix.isEmpty, suffix.count <= 12, suffix.allSatisfy({ $0.isASCII && ($0.isLetter || $0.isNumber) }),
+                  !isCloudEnabled || type.map({ $0.conforms(to: .image) || $0.conforms(to: .audio) || $0.conforms(to: .movie) }) == true else { throw CocoaError(.fileReadUnsupportedScheme) }
             let file = UUID().uuidString + "." + suffix
-            try FileManager.default.copyItem(at: source, to: Self.directory.appendingPathComponent(file))
+            try await Task.detached(priority: .utility) {
+                try FileManager.default.createDirectory(at: Self.directory, withIntermediateDirectories: true)
+                try FileManager.default.copyItem(at: source, to: Self.directory.appendingPathComponent(file))
+            }.value
             name = file
+        }
+        guard active?.id == owner else {
+            if let name { try? FileManager.default.removeItem(at: Self.directory.appendingPathComponent(name)) }
+            throw CancellationError()
         }
         guard updateState({ state in
             guard let index = state.messages?.firstIndex(where: { $0.id == id && $0.senderID == state.activeID }) else { return }

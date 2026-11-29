@@ -45,13 +45,37 @@ final class AppServices: SocialRepository {
         rows.forEach { store.acceptCloudProfile($0.profile) }; return rows
     }
     func messages(with profileID: UUID) async throws -> [ChatMessage] {
+        let owner = store.active?.id
         let messages = try await remote.messages(with: profileID)
+        guard owner == store.active?.id else { throw CancellationError() }
+        let hasPendingChanges = owner.map { store.state.cloudDirtyOwners?.contains($0) == true } ?? false
         let pending = Dictionary(store.messages(with: profileID).map { ($0.id, $0) }, uniquingKeysWith: { _, next in next })
-        return messages.map { message in
-            guard message.senderID == store.active?.id, let local = pending[message.id], message.attachmentFile == nil, local.attachmentFile != nil else { return message }
-            var value = message; value.attachmentFile = local.attachmentFile; value.attachmentKind = local.attachmentKind
-            value.replyTo = local.replyTo; value.postID = local.postID; return value
+        let merged = messages.map { message -> ChatMessage in
+            var value = message
+            if let local = pending[message.id] {
+                if hasPendingChanges, message.senderID == owner { value = local; value.attachmentRemoteURL = message.attachmentRemoteURL ?? local.attachmentRemoteURL }
+                value.reactions = local.reactions ?? message.reactions
+                if message.senderID == owner, message.attachmentFile == nil, local.attachmentFile != nil {
+                    value.attachmentFile = local.attachmentFile; value.attachmentKind = local.attachmentKind
+                    value.replyTo = local.replyTo; value.postID = local.postID
+                }
+            }
+            return value
         }
+        // Incoming messages must be cached before local reply/reaction actions.
+        // Keep owned pending edits intact until the sync engine acknowledges them.
+        let previous = store.isApplyingRemote; store.isApplyingRemote = true
+        store.updateState { state in
+            var cache = state.messages ?? []
+            for message in merged {
+                if let index = cache.firstIndex(where: { $0.id == message.id }) {
+                    if message.senderID != owner || !hasPendingChanges { cache[index] = message }
+                } else { cache.append(message) }
+            }
+            state.messages = cache
+        }
+        store.isApplyingRemote = previous
+        return merged
     }
     func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage {
         let message = try await remote.send(text: text, to: profileID, id: id)

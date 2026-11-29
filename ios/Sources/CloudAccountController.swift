@@ -11,6 +11,7 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
     private let handle = UITextField()
     private let displayName = UITextField()
     private var avatar: Data?
+    private let avatarButton = UIButton(configuration: .glass())
     private var task: Task<Void, Never>?
     private var webSession: ASWebAuthenticationSession?
     private var verifier: String?
@@ -30,11 +31,15 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
     }
     private func clearForm() { content.arrangedSubviews.forEach { $0.removeFromSuperview() } }
     private func field(_ field: UITextField, placeholder: String, type: UITextContentType? = nil) {
-        field.placeholder = placeholder; field.borderStyle = .roundedRect
+        field.placeholder = placeholder; field.borderStyle = .none
         field.font = .preferredFont(forTextStyle: .body); field.adjustsFontForContentSizeCategory = true
         field.textContentType = type; field.autocorrectionType = .no; field.autocapitalizationType = .none
-        field.heightAnchor.constraint(greaterThanOrEqualToConstant: 50).isActive = true
-        content.addArrangedSubview(field)
+        field.clearButtonMode = .whileEditing
+        field.textColor = .label
+        let island = glassIsland(interactive: false)
+        field.pin(to: island.contentView, insets: .init(top: 14, leading: 20, bottom: 14, trailing: 20))
+        island.heightAnchor.constraint(greaterThanOrEqualToConstant: 56).isActive = true
+        content.addArrangedSubview(island)
     }
     private func signInForm() {
         clearForm()
@@ -49,7 +54,7 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
             guard let (data, _) = try? await URLSession.shared.data(for: request),
                   let value = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
                   let providers = value["providers"] as? [String: Bool],
-                  self.code.superview == nil, await CloudAuth.shared.userID == nil else { return }
+                  self.email.isDescendant(of: self.content), await CloudAuth.shared.userID == nil else { return }
             if providers["google"] == true { self.content.insertArrangedSubview(textButton("Продовжити з Google", symbol: "person.crop.circle") { [weak self] in self?.google() }, at: 2) }
             if providers["apple"] == true, configuration.appleSignInEnabled == true {
                 let apple = ASAuthorizationAppleIDButton(type: .signIn, style: .whiteOutline)
@@ -102,12 +107,26 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
         clearForm(); title = "Створи профіль"
         content.addArrangedSubview(makeLabel(.largeTitle, text: "Як тебе знайти?"))
         content.addArrangedSubview(makeLabel(.body, text: "Нікнейм унікальний для всього Кадру. Літери a–z, цифри, крапка й підкреслення; від 3 до 30 символів.", color: .secondaryLabel))
-        field(displayName, placeholder: "Твоє ім’я", type: .name); displayName.autocapitalizationType = .words
-        field(handle, placeholder: "@нікнейм", type: .username)
-        content.addArrangedSubview(textButton("Фото профілю — необов’язково", symbol: "photo") { [weak self] in
+        avatarButton.configuration?.cornerStyle = .capsule
+        avatarButton.configuration?.image = avatar.flatMap { UIImage(data: $0) } ?? AppSymbol.image("person.fill")
+        avatarButton.configuration?.preferredSymbolConfigurationForImage = UIImage.SymbolConfiguration(pointSize: 40, weight: .medium)
+        avatarButton.configuration?.baseForegroundColor = .label
+        avatarButton.accessibilityLabel = "Вибрати фото профілю"
+        avatarButton.widthAnchor.constraint(equalToConstant: 104).isActive = true
+        avatarButton.heightAnchor.constraint(equalToConstant: 104).isActive = true
+        let avatarRow = UIStackView(arrangedSubviews: [UIView(), avatarButton, UIView()]); avatarRow.alignment = .center
+        avatarRow.arrangedSubviews[0].widthAnchor.constraint(equalTo: avatarRow.arrangedSubviews[2].widthAnchor).isActive = true
+        content.addArrangedSubview(avatarRow)
+        let avatarAction = UIAction.Identifier("onboarding.avatar")
+        avatarButton.removeAction(identifiedBy: avatarAction, for: .primaryActionTriggered)
+        avatarButton.addAction(UIAction(identifier: avatarAction) { [weak self] _ in
             guard let self else { return }; var configuration = PHPickerConfiguration(); configuration.filter = .images; configuration.selectionLimit = 1
             let picker = PHPickerViewController(configuration: configuration); picker.delegate = self; self.present(picker, animated: true)
-        })
+        }, for: .primaryActionTriggered)
+        let hint = makeLabel(.caption1, text: "Торкнись силуету, щоб додати фото", color: .secondaryLabel); hint.textAlignment = .center
+        content.addArrangedSubview(hint)
+        field(displayName, placeholder: "Твоє ім’я", type: .name); displayName.autocapitalizationType = .words
+        field(handle, placeholder: "@нікнейм", type: .username)
         content.addArrangedSubview(textButton("Створити профіль", prominent: true) { [weak self] in self?.createProfile() })
     }
     private func createProfile() {
@@ -134,8 +153,15 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
                 DispatchQueue.main.async {
                     guard let self, let image = object as? UIImage else { return }
                     let crop = PhotoCropController(image: image, shape: .avatar)
-                    crop.onCrop = { [weak self] image in self?.avatar = image.jpegData(compressionQuality: 0.9) }
-                    self.present(crop, animated: true)
+                    crop.onCrop = { [weak self] image in
+                        self?.avatar = image.jpegData(compressionQuality: 0.9)
+                        self?.avatarButton.configuration?.image = (image.preparingThumbnail(of: CGSize(width: 72, height: 72)) ?? image).withRenderingMode(.alwaysOriginal)
+                        self?.avatarButton.imageView?.layer.cornerRadius = 36
+                        self?.avatarButton.imageView?.clipsToBounds = true
+                    }
+                    let navigation = UINavigationController(rootViewController: crop)
+                    navigation.modalPresentationStyle = .fullScreen
+                    self.present(navigation, animated: true)
                 }
             }
         }

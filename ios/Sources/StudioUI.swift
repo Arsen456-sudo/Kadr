@@ -246,9 +246,11 @@ final class StudioController: ActionListController {
         postList("Чернетки", clips: store.drafts) { [weak self] clip in
             guard let self else { return }
             let editor = PublishController(store: self.store, draft: clip)
-            editor.onClose = { [weak editor] in editor?.navigationController?.popViewController(animated: true) }
-            editor.onPublish = { [weak editor] _ in editor?.navigationController?.popViewController(animated: true) }
-            self.push(editor)
+            editor.onClose = { [weak editor] in editor?.dismiss(animated: true) }
+            editor.onPublish = { [weak editor] _ in editor?.dismiss(animated: true) }
+            let navigation = UINavigationController(rootViewController: editor)
+            navigation.modalPresentationStyle = .fullScreen
+            self.present(navigation, animated: true)
         }
     }
     private func statistics() {

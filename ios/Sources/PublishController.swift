@@ -36,6 +36,11 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
     override func viewDidLoad() {
         super.viewDidLoad()
         title = "Нова публікація"
+        navigationItem.largeTitleDisplayMode = .never
+        navigationController?.navigationBar.prefersLargeTitles = false
+        tableView.contentInset = .init(top: 8, left: 0, bottom: 24, right: 0)
+        tableView.topEdgeEffect.style = .soft
+        tableView.bottomEdgeEffect.style = .soft
         tableView.keyboardDismissMode = .interactive
         tableView.register(MediaEditCell.self, forCellReuseIdentifier: "media")
         tableView.allowsSelectionDuringEditing = true
@@ -51,7 +56,14 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         }
         comments.isOn = true
         navigationItem.leftBarButtonItem = UIBarButtonItem(systemItem: .close, primaryAction: UIAction { [weak self] _ in self?.close() })
-        navigationItem.rightBarButtonItems = [editButtonItem, UIBarButtonItem(title: "Чернетки", primaryAction: UIAction { [weak self] _ in self?.chooseDraft() })]
+        let drafts = UIBarButtonItem(image: AppSymbol.image("doc.on.doc"), primaryAction: UIAction { [weak self] _ in self?.chooseDraft() })
+        drafts.accessibilityLabel = "Чернетки"
+        let arrange = UIBarButtonItem(image: AppSymbol.image("arrow.up.arrow.down"), primaryAction: UIAction { [weak self] _ in
+            guard let self else { return }; self.setEditing(!self.isEditing, animated: true)
+        })
+        arrange.accessibilityLabel = "Змінити порядок або видалити медіа"
+        navigationItem.rightBarButtonItems = [drafts, arrange]
+        tableView.dragInteractionEnabled = true
         if let draft = editingDraft ?? store.draft {
             media = (draft.media ?? []).map { ($0.url, $0.kind) }
             options = draft.settings
@@ -333,7 +345,7 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         proposed.section == 1 ? proposed : source
     }
     override func tableView(_ tableView: UITableView, moveRowAt source: IndexPath, to destination: IndexPath) {
-        let cover = media[options.coverIndex].0
+        let cover = media.indices.contains(options.coverIndex) ? media[options.coverIndex].0 : nil
         var captions = media.indices.map { extras.photoCaptions[String($0)] ?? "" }
         let movedCaption = captions.remove(at: source.row); captions.insert(movedCaption, at: destination.row)
         extras.photoCaptions = Dictionary(uniqueKeysWithValues: captions.enumerated().map { (String($0.offset), $0.element) })

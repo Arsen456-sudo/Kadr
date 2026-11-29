@@ -553,7 +553,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
                 self.refresh()
             }
         }
-        showSheet(publisher)
+        showFullScreen(publisher)
     }
 
     private func openAuthor(_ id: UUID) {
@@ -575,7 +575,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
 
     private func openChat(_ peer: Profile) {
         guard store.active != nil else { openAccount(); return }
-        showSheet(ChatController(store: store, repository: social, peer: peer))
+        showFullScreen(ChatController(store: store, repository: social, peer: peer))
     }
 
     private func openClip(_ clip: Clip, from presenter: UIViewController? = nil) {
@@ -588,6 +588,14 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         } else {
             showSheet(player)
         }
+    }
+
+    private func showFullScreen(_ controller: UIViewController) {
+        guard presentedViewController == nil else { return }
+        feed.playbackEnabled = false
+        let navigation = UINavigationController(rootViewController: controller)
+        navigation.modalPresentationStyle = .fullScreen
+        present(navigation, animated: true)
     }
 
     private func showSheet(_ controller: UIViewController,

@@ -184,7 +184,7 @@ final class LocalStore {
             let followed = state.following[id, default: []]
             let preferred = visible.filter { $0.authorID.map(followed.contains) ?? false }
             let others = visible.filter { $0.authorID != nil && !($0.authorID.map(followed.contains) ?? false) }
-            let samples = id.uuid.0.isMultiple(of: 2) ? Clip.samples : Array(Clip.samples.reversed())
+            let samples = isCloudEnabled ? [] : (id.uuid.0.isMultiple(of: 2) ? Clip.samples : Array(Clip.samples.reversed()))
             let interests = studio.preferences.preferredTags.union(studio.appearance.interests)
             let ranked = others.sorted { a, b in
                 interests.filter { a.settings.tags.localizedCaseInsensitiveContains($0) }.count > interests.filter { b.settings.tags.localizedCaseInsensitiveContains($0) }.count
