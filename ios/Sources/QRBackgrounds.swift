@@ -51,7 +51,15 @@ enum QRBackgroundPattern {
         case 6:
             for i in 1...10 { let r = CGFloat(i) * 32 * u; path.append(UIBezierPath(ovalIn: CGRect(x: w * 0.7 - r, y: h * 0.36 - r, width: r * 2, height: r * 2))) }
         case 7:
-            let nodes = (0..<24).map { i in CGPoint(x: CGFloat((i * 73 + 13) % 101) / 100 * w, y: CGFloat((i * 37 + 7) % 101) / 100 * h) }
+            var nodes: [CGPoint] = []
+            nodes.reserveCapacity(24)
+            for index in 0..<24 {
+                let horizontalSeed: Int = (index * 73 + 13) % 101
+                let verticalSeed: Int = (index * 37 + 7) % 101
+                let x: CGFloat = CGFloat(horizontalSeed) * w / 100
+                let y: CGFloat = CGFloat(verticalSeed) * h / 100
+                nodes.append(CGPoint(x: x, y: y))
+            }
             for (i, node) in nodes.enumerated() {
                 path.append(UIBezierPath(ovalIn: CGRect(x: node.x, y: node.y, width: 3 * u, height: 3 * u)))
                 if i % 3 != 0 { path.move(to: nodes[i - 1]); path.addLine(to: node) }
