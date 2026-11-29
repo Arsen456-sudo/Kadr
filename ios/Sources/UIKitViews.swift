@@ -124,7 +124,7 @@ func glassGroup(spacing: CGFloat = 12) -> UIVisualEffectView {
 
 class GlassSectionPicker: UIView {
     private var control = UISegmentedControl()
-    private let titles: [String]
+    private var titles: [String]
     private var controlHeight: NSLayoutConstraint!
     private var toolbarWidth: NSLayoutConstraint?
     var onIndexSelection: ((Int) -> Void)?
@@ -205,6 +205,20 @@ class GlassSectionPicker: UIView {
     func selectIndex(_ index: Int) {
         control.selectedSegmentIndex = index
         control.accessibilityValue = titles[index]
+    }
+
+    /// Reuse one native title picker across feed/inbox toolbar transitions.
+    func updateTitles(_ values: [String], selectedIndex: Int) {
+        guard values != titles else { selectIndex(selectedIndex); return }
+        let changes = {
+            self.titles = values
+            self.control.removeAllSegments()
+            for (index, title) in values.enumerated() { self.control.insertSegment(withTitle: title, at: index, animated: false) }
+            self.selectIndex(selectedIndex)
+        }
+        if window != nil, !UIAccessibility.isReduceMotionEnabled {
+            UIView.transition(with: control, duration: 0.22, options: [.transitionCrossDissolve, .beginFromCurrentState, .allowUserInteraction], animations: changes)
+        } else { changes() }
     }
 }
 

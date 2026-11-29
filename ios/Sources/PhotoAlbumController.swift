@@ -34,72 +34,120 @@ enum PhotoLoader {
     }
 }
 
-final class PhotoAlbumController: UIPageViewController, UIPageViewControllerDataSource, UIPageViewControllerDelegate {
+final class PhotoAlbumController: UIViewController, UICollectionViewDataSource, UICollectionViewDelegate, UICollectionViewDataSourcePrefetching {
     private let media: [PostMedia]
-    private let counter = UILabel()
-    private var index = 0
+    private let dots = UIPageControl()
+    private let layout = UICollectionViewFlowLayout()
+    private lazy var pager = UICollectionView(frame: .zero, collectionViewLayout: layout)
+    private var pages: [Int: PhotoPage] = [:]
+    private var index: Int
     private var immersive = false
     private let compact: Bool
     private let extras: PostExtras
+    private var pageSize = CGSize.zero
+    private var arrangingPages = false
 
     init(media: [PostMedia], index: Int = 0, compact: Bool = false, extras: PostExtras = PostExtras()) {
-        self.extras = extras
-        self.compact = compact
-        self.media = media
+        self.media = media; self.extras = extras; self.compact = compact
         self.index = min(max(0, index), max(0, media.count - 1))
-        super.init(transitionStyle: .scroll, navigationOrientation: .horizontal)
+        super.init(nibName: nil, bundle: nil)
     }
-
     required init?(coder: NSCoder) { fatalError("Use init(media:)") }
-
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = .black
-        dataSource = self
-        delegate = self
-        if !media.isEmpty { setViewControllers([page(index)], direction: .forward, animated: false) }
-        counter.textAlignment = .center
-        counter.font = .preferredFont(forTextStyle: .caption1)
-        counter.textColor = .white
-        counter.backgroundColor = UIColor.black.withAlphaComponent(0.45)
-        counter.layer.cornerRadius = 14
-        counter.clipsToBounds = true
-        counter.translatesAutoresizingMaskIntoConstraints = false
-        view.addSubview(counter)
+        layout.scrollDirection = .horizontal; layout.minimumLineSpacing = 0; layout.minimumInteritemSpacing = 0
+        pager.dataSource = self; pager.delegate = self; pager.prefetchDataSource = self
+        pager.isPagingEnabled = true; pager.alwaysBounceHorizontal = media.count > 1
+        pager.showsHorizontalScrollIndicator = false; pager.showsVerticalScrollIndicator = false
+        pager.contentInsetAdjustmentBehavior = .never; pager.backgroundColor = .clear
+        pager.semanticContentAttribute = .forceLeftToRight
+        pager.register(PhotoPageCell.self, forCellWithReuseIdentifier: "photo.page")
+        pager.pin(to: view)
+        dots.numberOfPages = media.count; dots.hidesForSinglePage = true
+        dots.currentPageIndicatorTintColor = .white; dots.pageIndicatorTintColor = UIColor.white.withAlphaComponent(0.45)
+        dots.preferredIndicatorImage = Self.dot(diameter: 4)
+        dots.preferredCurrentPageIndicatorImage = Self.dot(diameter: 8)
+        dots.backgroundStyle = .minimal; dots.allowsContinuousInteraction = true
+        dots.semanticContentAttribute = .forceLeftToRight
+        dots.addAction(UIAction { [weak self] _ in
+            guard let self, self.media.indices.contains(self.dots.currentPage) else { return }
+            self.index = self.dots.currentPage
+            self.pager.scrollToItem(at: IndexPath(item: self.index, section: 0), at: .centeredHorizontally, animated: false)
+            self.updateIndicator(); self.trimPages()
+        }, for: .valueChanged)
+        dots.translatesAutoresizingMaskIntoConstraints = false; view.addSubview(dots)
         NSLayoutConstraint.activate([
-            counter.centerXAnchor.constraint(equalTo: view.centerXAnchor),
-            counter.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor, constant: compact ? -12 : -82),
-            counter.widthAnchor.constraint(greaterThanOrEqualToConstant: 72),
-            counter.heightAnchor.constraint(equalToConstant: 28)
+            dots.centerXAnchor.constraint(equalTo: view.centerXAnchor),
+            dots.leadingAnchor.constraint(greaterThanOrEqualTo: view.leadingAnchor, constant: 16),
+            dots.trailingAnchor.constraint(lessThanOrEqualTo: view.trailingAnchor, constant: -16),
+            dots.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor, constant: compact ? -12 : -82),
+            dots.heightAnchor.constraint(equalToConstant: 28)
         ])
-        updateCounter()
+        updateIndicator()
     }
+    private static func dot(diameter: CGFloat) -> UIImage {
+        UIGraphicsImageRenderer(size: CGSize(width: 10, height: 10)).image { _ in
+            UIColor.white.setFill()
+            UIBezierPath(ovalIn: CGRect(x: (10 - diameter) / 2, y: (10 - diameter) / 2, width: diameter, height: diameter)).fill()
+        }.withRenderingMode(.alwaysTemplate)
+    }
+    override func viewDidLayoutSubviews() {
+        super.viewDidLayoutSubviews()
+        let size = pager.bounds.size
+        guard size.width > 0, size.height > 0, size != pageSize else { return }
+        arrangingPages = true
+        pageSize = size; layout.itemSize = size; layout.invalidateLayout(); pager.layoutIfNeeded()
+        if media.indices.contains(index) { pager.scrollToItem(at: IndexPath(item: index, section: 0), at: .centeredHorizontally, animated: false) }
+        arrangingPages = false; updateIndicator(); trimPages()
+    }
+    func setImmersive(_ enabled: Bool) { immersive = enabled; if isViewLoaded { updateIndicator() } }
+    private func page(_ index: Int) -> PhotoPage {
+        if let page = pages[index] { return page }
+        let page = PhotoPage(url: media[index].url, index: index, caption: extras.photoCaptions[String(index)] ?? "", layout: extras.albumLayout)
+        pages[index] = page; return page
+    }
+    private func updateIndicator() {
+        dots.currentPage = index; dots.isHidden = immersive || media.count < 2
+        dots.accessibilityLabel = "Фотографії"
+        dots.accessibilityValue = "Фото \(index + 1) із \(media.count)"
+    }
+    func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int { media.count }
+    func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
+        let cell = collectionView.dequeueReusableCell(withReuseIdentifier: "photo.page", for: indexPath) as! PhotoPageCell
+        cell.show(page(indexPath.item), parent: self); return cell
+    }
+    func collectionView(_ collectionView: UICollectionView, didEndDisplaying cell: UICollectionViewCell, forItemAt indexPath: IndexPath) {
+        (cell as? PhotoPageCell)?.detach(index: indexPath.item)
+    }
+    func collectionView(_ collectionView: UICollectionView, prefetchItemsAt indexPaths: [IndexPath]) {
+        for path in indexPaths where abs(path.item - index) <= 1 { page(path.item).loadViewIfNeeded() }
+    }
+    func scrollViewDidScroll(_ scrollView: UIScrollView) {
+        guard !arrangingPages, scrollView.bounds.width > 0, !media.isEmpty else { return }
+        let current = min(media.count - 1, max(0, Int((scrollView.contentOffset.x / scrollView.bounds.width).rounded())))
+        guard current != index else { return }
+        index = current; updateIndicator()
+    }
+    func scrollViewDidEndDecelerating(_ scrollView: UIScrollView) { trimPages() }
+    func scrollViewDidEndDragging(_ scrollView: UIScrollView, willDecelerate decelerate: Bool) { if !decelerate { trimPages() } }
+    private func trimPages() {
+        for key in Array(pages.keys) where abs(key - index) > 1 && pages[key]?.parent == nil { pages.removeValue(forKey: key) }
+    }
+}
 
-    func setImmersive(_ enabled: Bool) {
-        immersive = enabled
-        counter.isHidden = enabled || media.count < 2
+private final class PhotoPageCell: UICollectionViewCell {
+    private var page: PhotoPage?
+    func show(_ page: PhotoPage, parent: UIViewController) {
+        guard self.page !== page else { return }
+        detach(); self.page = page
+        parent.addChild(page); page.view.pin(to: contentView); page.didMove(toParent: parent)
     }
-
-    private func page(_ index: Int) -> PhotoPage { PhotoPage(url: media[index].url, index: index, caption: extras.photoCaptions[String(index)] ?? "", layout: extras.albumLayout) }
-    private func updateCounter() {
-        counter.text = "  \(index + 1) / \(media.count)  "
-        counter.isHidden = media.count < 2 || immersive
-        counter.accessibilityLabel = "Фото \(index + 1) із \(media.count)"
+    func detach(index: Int? = nil) {
+        guard let page, index == nil || page.index == index else { return }
+        page.willMove(toParent: nil); page.view.removeFromSuperview(); page.removeFromParent(); self.page = nil
     }
-    func pageViewController(_ pageViewController: UIPageViewController, viewControllerBefore controller: UIViewController) -> UIViewController? {
-        guard let current = controller as? PhotoPage, current.index > 0 else { return nil }
-        return page(current.index - 1)
-    }
-    func pageViewController(_ pageViewController: UIPageViewController, viewControllerAfter controller: UIViewController) -> UIViewController? {
-        guard let current = controller as? PhotoPage, current.index + 1 < media.count else { return nil }
-        return page(current.index + 1)
-    }
-    func pageViewController(_ pageViewController: UIPageViewController, didFinishAnimating finished: Bool,
-                            previousViewControllers: [UIViewController], transitionCompleted completed: Bool) {
-        guard completed, let current = viewControllers?.first as? PhotoPage else { return }
-        index = current.index
-        updateCounter()
-    }
+    override func prepareForReuse() { super.prepareForReuse(); detach() }
 }
 
 private final class PhotoPage: UIViewController, UIScrollViewDelegate {
@@ -142,12 +190,13 @@ private final class PhotoPage: UIViewController, UIScrollViewDelegate {
             let result = await PhotoLoader.image(url)
             guard !Task.isCancelled else { return }
             self?.image.image = result
-            let wide = (result?.size.width ?? 0) > (result?.size.height ?? 0)
-            self?.backdrop.isHidden = !wide
-            if wide, let cgImage = result?.cgImage {
+            // Every fitted photo can leave uncovered space, including portraits
+            // and square images. The foreground obscures the blur when it fills.
+            if let cgImage = result?.cgImage {
                 MediaBackdropRenderer.render(CIImage(cgImage: cgImage)) { [weak self] image in
                     guard let self, let image else { return }
                     self.backdrop.image = UIImage(cgImage: image)
+                    self.backdrop.isHidden = false
                 }
             }
         }

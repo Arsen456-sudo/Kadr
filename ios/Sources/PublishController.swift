@@ -58,10 +58,10 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         }
         comments.isOn = true
         let pushed = navigationController.map { $0.viewControllers.first !== self } ?? false
-        navigationItem.leftBarButtonItem = pushed
-            ? UIBarButtonItem(image: AppSymbol.image("chevron.backward"), primaryAction: UIAction { [weak self] _ in self?.close() })
-            : UIBarButtonItem(systemItem: .close, primaryAction: UIAction { [weak self] _ in self?.close() })
-        navigationItem.leftBarButtonItem?.accessibilityLabel = pushed ? "Назад" : "Закрити публікацію"
+        // Keep UIKit's own Back item and interactive edge-swipe in a stack.
+        navigationItem.hidesBackButton = false
+        navigationItem.leftBarButtonItem = pushed ? nil : UIBarButtonItem(systemItem: .close, primaryAction: UIAction { [weak self] _ in self?.close() })
+        navigationItem.leftBarButtonItem?.accessibilityLabel = "Закрити публікацію"
         let drafts = UIBarButtonItem(image: AppSymbol.image("doc.on.doc"), primaryAction: UIAction { [weak self] _ in self?.chooseDraft() })
         drafts.accessibilityLabel = "Чернетки"
         let arrange = UIBarButtonItem(image: AppSymbol.image("arrow.up.arrow.down"), primaryAction: UIAction { [weak self] _ in

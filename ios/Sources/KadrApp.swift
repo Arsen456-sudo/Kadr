@@ -129,6 +129,12 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         inbox.onProfile = { [weak self] id in self?.openAuthor(id) }
         inbox.onPost = { [weak self] clip in self?.openClip(clip) }
         inbox.onChat = { [weak self] peer in self?.openChat(peer) }
+        inbox.onHeaderChange = { [weak self] in self?.updateSystemHeader(animated: false) }
+        toolbarState.onInboxSection = { [weak self] index in
+            guard let self else { return }
+            self.toolbarState.inboxSection = index
+            self.inbox.selectSection(index)
+        }
         feed.onDescription = { [weak self] clip in
             guard let self else { return }
             self.showSheet(PostDescriptionController(clip: clip, store: self.store), detents: [.medium(), .large()], continuePlayback: true)
@@ -255,7 +261,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     }
 
     private func refresh(animated: Bool = true) {
-        if selectedViewController === inbox { inbox.refresh() }
+        if selectedViewController === inbox { inbox.refresh(); updateSystemHeader(animated: false) }
         if selectedViewController === profile { profile.refresh() }
         if selectedViewController === feed { feed.refresh() }
         updateChrome(for: selectedViewController, animated: animated)
@@ -327,7 +333,9 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         let changed = nativeHeaderContext != context || nativeHeaderItem !== item
         if changed {
             nativeHeaderContext = context; nativeHeaderItem = item
-            if context.canSignOut && context.usesPortrait {
+            if context.screen == .inbox {
+                nativeTrailing = UIBarButtonItem(image: AppSymbol.image("square.and.pencil"), primaryAction: UIAction { [weak self] _ in self?.inbox.onSearch?() })
+            } else if context.canSignOut && context.usesPortrait {
                 nativeTrailing = UIBarButtonItem(image: AppSymbol.image("pencil"), menu: profile.profileEditMenu())
             } else if context.canSignOut {
                 let action = UIAction { [weak self] _ in self?.toolbarState.onSignOut?() }
@@ -337,9 +345,12 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
             } else {
                 nativeTrailing = UIBarButtonItem(image: AppSymbol.image("magnifyingglass"), primaryAction: UIAction { [weak self] _ in self?.toolbarState.onSearch?() })
             }
-            nativeTrailing?.accessibilityLabel = context.canSignOut ? (context.usesPortrait ? "Редагувати профіль" : "Вийти") : "Пошук"
+            nativeTrailing?.accessibilityLabel = context.screen == .inbox ? "Нова розмова" : context.canSignOut ? (context.usesPortrait ? "Редагувати профіль" : "Вийти") : "Пошук"
             nativeTrailing?.accessibilityIdentifier = "header.action"
-            if context.screen == .feed {
+            if context.screen == .inbox {
+                nativeLeading = UIBarButtonItem(image: AppSymbol.image("line.3.horizontal.decrease"), menu: inbox.filterMenu ?? UIMenu(children: []))
+                nativeLeading?.accessibilityLabel = "Фільтр розмов"
+            } else if context.screen == .feed {
                 nativeLeading = UIBarButtonItem(image: AppSymbol.image("arrow.up.left.and.arrow.down.right"), primaryAction: UIAction { [weak self] _ in self?.toolbarState.onImmersive?() })
                 nativeLeading?.accessibilityLabel = "Безкінечний екран"
                 nativeLeading?.accessibilityIdentifier = "feed.immersive"
@@ -358,6 +369,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
                 nativeLeading?.accessibilityLabel = context.usesPortrait ? "Змінити фото профілю" : "Змінити банер"
             } else { nativeLeading = nil }
         }
+        if context.screen == .inbox { nativeLeading?.menu = inbox.filterMenu; nativeLeading?.isEnabled = !inbox.showingActivity }
         let animate = changed && animated && !UIAccessibility.isReduceMotionEnabled
         if changed || item.leftBarButtonItems?.first !== nativeLeading {
             item.setLeftBarButtonItems(nativeLeading.map { [$0] } ?? [], animated: animate)
@@ -558,6 +570,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         if let navigationController {
             feed.playbackEnabled = false
             publisher.hidesBottomBarWhenPushed = true
+            navigationController.topViewController?.navigationItem.backButtonDisplayMode = .minimal
             navigationController.pushViewController(publisher, animated: !UIAccessibility.isReduceMotionEnabled)
         } else { showFullScreen(publisher) }
     }

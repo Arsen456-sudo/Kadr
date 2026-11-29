@@ -747,6 +747,8 @@ final class VideoSurface: UIView {
         backdrop.clipsToBounds = true
         backdrop.isHidden = true
         addSubview(backdrop)
+        foreground.backgroundColor = UIColor.clear.cgColor
+        foreground.isOpaque = false
         layer.addSublayer(foreground)
     }
 
@@ -757,7 +759,7 @@ final class VideoSurface: UIView {
         backdrop.frame = bounds
         CATransaction.begin()
         CATransaction.setDisableActions(true)
-        if landscape {
+        if (landscape || fitsAllMedia), aspectRatio > 0 {
             let width = min(bounds.width, bounds.height * aspectRatio)
             let height = width / aspectRatio
             foreground.frame = CGRect(x: bounds.midX - width / 2, y: bounds.midY - height / 2,
@@ -807,7 +809,7 @@ final class VideoSurface: UIView {
             self.onProgress?(progress.seconds, progress.duration)
         }
 
-        guard adaptsLandscape else { return }
+        guard adaptsLandscape || fitsAllMedia else { return }
         itemObservation = queue.observe(\.currentItem, options: [.initial, .new]) { [weak self] player, _ in
             Task { @MainActor [weak self] in
                 guard let self, self.revision == loadRevision else { return }

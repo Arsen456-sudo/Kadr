@@ -12,7 +12,6 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
     private var activityMode = false
     private var chatFilter = 0
     private let filterButton = UIButton(configuration: .glass())
-    private let header = UIView()
     private var headerInsetConfigured = false
     private var conversations: [ConversationSummary] {
         let key = "\(store.localRevision):\(store.active?.id.uuidString ?? "guest"):\(chatFilter):\(query)"
@@ -38,6 +37,14 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
     var onSearch: (() -> Void)?
     var onAccount: (() -> Void)?
     var onChat: ((Profile) -> Void)?
+    var onHeaderChange: (() -> Void)?
+    var filterMenu: UIMenu? { filterButton.menu }
+    var showingActivity: Bool { activityMode }
+
+    func selectSection(_ index: Int) {
+        activityMode = index == 1
+        reloadInbox(); onHeaderChange?()
+    }
 
     init(store: LocalStore, repository: any SocialRepository) {
         self.store = store
@@ -52,34 +59,10 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
     override func viewDidLoad() {
         super.viewDidLoad()
         NotificationCenter.default.addObserver(self, selector: #selector(refresh), name: .kadrMessagesDidChange, object: store)
-        let search = UISearchController(); search.searchResultsUpdater = self; search.obscuresBackgroundDuringPresentation = false
-        search.searchBar.placeholder = "Імʼя, @нікнейм або повідомлення"
-        navigationItem.searchController = search
-        navigationItem.hidesSearchBarWhenScrolling = false
-        let sections = GlassSectionPicker(titles: ["Розмови", "Активність"], symbols: ["bubble.left.and.bubble.right", "bell"], toolbarHosted: true)
-        sections.accessibilityIdentifier = "inbox.sections"
-        sections.onIndexSelection = { [weak self] index in
-            self?.activityMode = index == 1; self?.filterButton.isEnabled = index == 0
-            self?.reloadInbox()
-        }
-        // Match the profile picker: its native toolbar supplies the material.
-        // A second glass wrapper produces two overlapping capsules.
-        sections.heightAnchor.constraint(equalToConstant: 44).isActive = true
-        filterButton.configuration?.image = AppSymbol.image("line.3.horizontal.decrease")
-        filterButton.configuration?.cornerStyle = .capsule
-        filterButton.accessibilityLabel = "Фільтр розмов"
-        filterButton.widthAnchor.constraint(equalToConstant: 44).isActive = true
-        filterButton.heightAnchor.constraint(equalToConstant: 44).isActive = true
+        // Header controls are hosted once in the shared navigation bar.
+        navigationItem.searchController = nil
+        tableView.tableHeaderView = nil
         updateFilterMenu()
-        let compose = UIButton(configuration: .glass())
-        compose.configuration?.image = AppSymbol.image("square.and.pencil"); compose.configuration?.cornerStyle = .capsule
-        compose.accessibilityLabel = "Нова розмова"
-        compose.widthAnchor.constraint(equalToConstant: 44).isActive = true; compose.heightAnchor.constraint(equalToConstant: 44).isActive = true
-        compose.addAction(UIAction { [weak self] _ in self?.onSearch?() }, for: .primaryActionTriggered)
-        let stack = UIStackView(arrangedSubviews: [filterButton, sections, compose]); stack.spacing = 8; stack.alignment = .center
-        header.frame = CGRect(x: 0, y: 0, width: view.bounds.width, height: 62)
-        stack.pin(to: header, insets: .init(top: 6, leading: 16, bottom: 12, trailing: 16))
-        tableView.tableHeaderView = header
         tableView.backgroundColor = .systemBackground
         tableView.rowHeight = UITableView.automaticDimension; tableView.estimatedRowHeight = 88
         tableView.keyboardDismissMode = .onDrag; tableView.topEdgeEffect.style = .soft
@@ -105,11 +88,6 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
             }
             headerInsetConfigured = true
         }
-        let width = tableView.bounds.width
-        let size = header.systemLayoutSizeFitting(CGSize(width: width, height: 0), withHorizontalFittingPriority: .required, verticalFittingPriority: .fittingSizeLevel)
-        if abs(header.frame.height - size.height) > 0.5 || header.frame.width != width {
-            header.frame = CGRect(x: 0, y: 0, width: width, height: size.height); tableView.tableHeaderView = header
-        }
     }
     func tableView(_ tableView: UITableView, heightForHeaderInSection section: Int) -> CGFloat { .leastNormalMagnitude }
     func tableView(_ tableView: UITableView, heightForFooterInSection section: Int) -> CGFloat { .leastNormalMagnitude }
@@ -120,6 +98,7 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
             }
         })
         filterButton.showsMenuAsPrimaryAction = true
+        onHeaderChange?()
     }
     private func reloadInbox() {
         showEmpty(nil); tableView.reloadData()

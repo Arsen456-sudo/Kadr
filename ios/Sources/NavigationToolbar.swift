@@ -31,6 +31,7 @@ final class KadrToolbarState: ObservableObject {
     @Published var immersive = false
     @Published var feedSection = FeedSection.recommended
     @Published var overview = false
+    @Published var inboxSection = 0
     @Published var compactTitle: String?
     @Published var profileDocked = false
     @Published var profileSection = ProfileSection.posts
@@ -45,6 +46,7 @@ final class KadrToolbarState: ObservableObject {
     var onImmersive: (() -> Void)?
     var onProfileSection: ((ProfileSection) -> Void)?
     var onProfileSectionHost: ((UIView, Bool) -> Void)?
+    var onInboxSection: ((Int) -> Void)?
 }
 
 struct KadrNavigationShell: View {
@@ -69,6 +71,7 @@ struct KadrNavigationShell: View {
     }
 
     private var navigationTitle: String {
+        if state.screen == .inbox { return "" }
         guard state.screen == .profile else { return state.screen.title }
         return state.usesPortrait ? "" : (state.compactTitle ?? state.screen.title)
     }
@@ -110,8 +113,8 @@ private struct KadrPrincipalContent: View {
     private var regularWidth: CGFloat { min(216, max(132, availableWidth - 172)) }
 
     @ViewBuilder var body: some View {
-        if state.screen == .feed {
-            FeedPickerContent(state: state).frame(width: 236, height: 44)
+        if state.screen == .feed || state.screen == .inbox {
+            MainPickerContent(state: state).frame(width: min(236, max(160, availableWidth - 128)), height: 44)
         } else if state.screen == .profile && state.usesPortrait {
             AtmosphereToolbarTitle(state: state, availableWidth: availableWidth)
         } else if state.screen == .profile && state.profileDocked {
@@ -146,22 +149,25 @@ private struct KadrTabContent: UIViewControllerRepresentable {
     }
 }
 
-private struct FeedPickerContent: UIViewRepresentable {
+private struct MainPickerContent: UIViewRepresentable {
     @ObservedObject var state: KadrToolbarState
 
-    func makeUIView(context: Context) -> FeedSectionPicker {
-        let picker = FeedSectionPicker()
-        picker.onSelection = { [weak picker] section in
-            state.onSection?(section)
-            picker?.updateSelection(state.feedSection, overview: state.overview)
+    func makeUIView(context: Context) -> GlassSectionPicker {
+        let picker = GlassSectionPicker(titles: ["Для тебе", "Підписки", "Огляд"])
+        picker.onIndexSelection = { index in
+            if state.screen == .inbox { state.onInboxSection?(index) }
+            else if index == 2 { state.onOverview?() }
+            else { state.onSection?(index == 1 ? .following : .recommended) }
         }
-        picker.onOverview = { state.onOverview?() }
         return picker
     }
 
-    func updateUIView(_ view: FeedSectionPicker, context: Context) {
+    func updateUIView(_ view: GlassSectionPicker, context: Context) {
         view.matchSearchHeight(44)
-        view.updateSelection(state.feedSection, overview: state.overview)
+        let inbox = state.screen == .inbox
+        let selection = inbox ? state.inboxSection : state.overview ? 2 : state.feedSection == .following ? 1 : 0
+        view.updateTitles(inbox ? ["Чати", "Активність"] : ["Для тебе", "Підписки", "Огляд"], selectedIndex: selection)
+        view.accessibilityIdentifier = inbox ? "inbox.sections" : "feed.sections"
     }
 }
 
