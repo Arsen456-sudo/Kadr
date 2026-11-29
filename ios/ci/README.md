@@ -39,7 +39,7 @@ Workflow **iOS device build** автоматично збирає `Kadr-unsigned
 Після завантаження ZIP артефакту замінюй локальний IPA через скрипт (Python 3.11+):
 
 ```powershell
-python ios/ci/manage_ipa.py install --artifact C:/Kadr/ios/build/ipa/Kadr-iOS-0.8.0.zip --commit COMMIT_SHA --sha256 ARTIFACT_SHA256
+python ios/ci/manage_ipa.py install --artifact C:/Kadr/ios/build/ipa/Kadr-iOS-0.7.4.zip --commit COMMIT_SHA --sha256 ARTIFACT_SHA256
 ```
 
 Скрипт перевіряє SHA-256 ZIP, цілісність IPA, bundle ID, версію й arm64. Лише після перевірки він атомарно оновлює `C:/Kadr/ios/build/ipa/Kadr-unsigned.ipa` і очищає старі копії. Залишаються найперша збірка та три найновіші різні версії; для кожної нової версії зберігається її найновіша збірка. `Kadr-unsigned.ipa` — копія найновішої для встановлення. Сторонні файли не видаляються.
