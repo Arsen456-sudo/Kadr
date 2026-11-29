@@ -15,9 +15,9 @@ final class EditorToolsController: ActionListController {
         super.viewDidLoad()
         reloadRows = { [weak self] in
             guard let self else { return [] }
-            var rows = [StudioRow(title: "Приховати кількість лайків", detail: self.extras.hideLikes ? "Так" : "Ні", icon: "heart.slash", action: {
-                self.extras.hideLikes.toggle(); self.changed()
-            })]
+            var rows = [StudioRow(title: "Приховати кількість лайків", icon: "heart.slash", switchValue: self.extras.hideLikes, onSwitch: { [weak self] value in
+                guard let self else { return }; self.extras.hideLikes = value; self.onChange?(self.extras)
+            }, action: {})]
             if self.media.first?.1 == .photo {
                 rows += [StudioRow(title: "Формат альбому", detail: StudioLabels.title(self.extras.albumLayout), icon: "aspectratio", action: {
                     self.options("Формат", values: ["fit", "square", "portrait"].map(StudioLabels.title)) { value in self.extras.albumLayout = StudioLabels.key(value, among: ["fit", "square", "portrait"]); self.changed() }

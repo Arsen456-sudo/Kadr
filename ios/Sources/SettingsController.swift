@@ -19,11 +19,11 @@ final class SettingsController: ActionListController, UISearchResultsUpdating, U
     }
     private func preferenceRows() -> [StudioRow] {
         let preferences = store.studio.preferences
-        let rows = [StudioRow(title: "Синхронізація", detail: "Акаунт, з’єднання та завантаження", icon: "network", action: { [weak self] in guard let self else { return }; self.push(CloudStatusController(store: self.store)) }), StudioRow(title: "Оновлення", detail: AppUpdates.current.version, icon: "sparkles", action: { [weak self] in self?.push(UpdatesController()) }), StudioRow(title: "Тактильні відгуки", detail: preferences.haptics ? "Увімкнено" : "Вимкнено", icon: "hand.tap", action: { [weak self] in
-            self?.store.changeStudio { $0.preferences.haptics.toggle() }; self?.refreshSettings()
-        }), StudioRow(title: "Автоматичний звук", detail: preferences.autoSound ? "Увімкнено" : "Вимкнено", icon: "speaker.wave.2", action: { [weak self] in
-            self?.store.changeStudio { $0.preferences.autoSound.toggle() }; self?.refreshSettings()
-        }), StudioRow(title: "Швидкість відео", detail: "\(preferences.playbackRate)×", icon: "speedometer", action: { [weak self] in
+        let rows = [StudioRow(title: "Синхронізація", detail: "Акаунт, з’єднання та завантаження", icon: "network", action: { [weak self] in guard let self else { return }; self.push(CloudStatusController(store: self.store)) }), StudioRow(title: "Оновлення", detail: AppUpdates.current.version, icon: "sparkles", action: { [weak self] in self?.push(UpdatesController()) }), StudioRow(title: "Тактильні відгуки", icon: "hand.tap", switchValue: preferences.haptics, onSwitch: { [weak self] value in
+            self?.store.changeStudio { $0.preferences.haptics = value }
+        }, action: {}), StudioRow(title: "Автоматичний звук", icon: "speaker.wave.2", switchValue: preferences.autoSound, onSwitch: { [weak self] value in
+            self?.store.changeStudio { $0.preferences.autoSound = value }
+        }, action: {}), StudioRow(title: "Швидкість відео", detail: "\(preferences.playbackRate)×", icon: "speedometer", action: { [weak self] in
             self?.options("Швидкість", values: ["0.5", "0.75", "1", "1.25", "1.5", "2"]) { value in self?.store.changeStudio { $0.preferences.playbackRate = Float(value) ?? 1 }; self?.refreshSettings() }
         }), StudioRow(title: "Хто може починати чат", detail: StudioLabels.title(preferences.messagePermission), icon: "lock", action: { [weak self] in
             self?.options("Повідомлення", values: ["following", "everyone", "nobody"].map(StudioLabels.title)) { value in self?.store.changeStudio { $0.preferences.messagePermission = StudioLabels.key(value, among: ["following", "everyone", "nobody"]) }; self?.refreshSettings() }
@@ -248,13 +248,13 @@ final class PostEditController: ActionListController {
             guard let self else { return [] }
             return [StudioRow(title: "Опис", detail: self.clip.caption, icon: "text.alignleft", action: {
                 self.prompt("Опис", value: self.clip.caption) { text in self.clip.caption = String(text.prefix(2200)); self.save() }
-            }), StudioRow(title: "Коментарі", detail: self.clip.settings.allowsComments ? "Увімкнені" : "Вимкнені", icon: "bubble.left", action: {
-                var options = self.clip.settings; options.allowsComments.toggle(); self.clip.options = options; self.save()
-            }), StudioRow(title: "Видимість", detail: self.clip.settings.onlyMe ? "Тільки я" : "Усі", icon: "eye", action: {
-                var options = self.clip.settings; options.onlyMe.toggle(); self.clip.options = options; self.save()
-            }), StudioRow(title: "Кількість лайків", detail: self.clip.extras?.hideLikes == true ? "Прихована" : "Видима", icon: "heart", action: {
-                var extras = self.clip.extras ?? PostExtras(); extras.hideLikes.toggle(); self.clip.extras = extras; self.save()
-            }), StudioRow(title: "Обкладинка", icon: "photo", action: {
+            }), StudioRow(title: "Коментарі", icon: "bubble.left", switchValue: self.clip.settings.allowsComments, onSwitch: { [weak self] value in
+                guard let self else { return }; var options = self.clip.settings; options.allowsComments = value; self.clip.options = options; self.save(refresh: false)
+            }, action: {}), StudioRow(title: "Приватна публікація", detail: "Доступна тільки тобі", icon: "lock", switchValue: self.clip.settings.onlyMe, onSwitch: { [weak self] value in
+                guard let self else { return }; var options = self.clip.settings; options.onlyMe = value; self.clip.options = options; self.save(refresh: false)
+            }, action: {}), StudioRow(title: "Приховати кількість лайків", icon: "heart.slash", switchValue: self.clip.extras?.hideLikes == true, onSwitch: { [weak self] value in
+                guard let self else { return }; var extras = self.clip.extras ?? PostExtras(); extras.hideLikes = value; self.clip.extras = extras; self.save(refresh: false)
+            }, action: {}), StudioRow(title: "Обкладинка", icon: "photo", action: {
                 if self.clip.isPhoto {
                     self.options("Номер фото", values: (self.clip.media ?? []).indices.map { String($0 + 1) }) { number in var options = self.clip.settings; options.coverIndex = max(0, (Int(number) ?? 1) - 1); self.clip.options = options; self.save() }
                 } else { self.prompt("Кадр у секундах", value: String(self.clip.extras?.coverTime ?? 0.5)) { text in
@@ -263,5 +263,5 @@ final class PostEditController: ActionListController {
             })]
         }
     }
-    private func save() { store.editPost(clip, caption: clip.caption, options: clip.settings, extras: clip.extras ?? PostExtras()); reload() }
+    private func save(refresh: Bool = true) { store.editPost(clip, caption: clip.caption, options: clip.settings, extras: clip.extras ?? PostExtras()); if refresh { reload() } }
 }

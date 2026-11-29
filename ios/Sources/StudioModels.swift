@@ -47,6 +47,7 @@ struct AccountStudio: Codable {
     var pinnedChats: Set<UUID> = []
     var searchSort = "date"
     var dailyViews: [String: Int]? = nil
+    var dailyWatchedPosts: [String: Set<String>]? = nil
     var qrAppearance: ProfileQRStyle? = nil
 }
 struct SyncMutation: Codable, Identifiable {
@@ -117,14 +118,20 @@ extension LocalStore {
         profiles.filter { state.following[id]?.contains($0.id) == true }
     }
     func recordWatch(_ clip: Clip, seconds: Double, duration: Double) {
-        guard seconds.isFinite, duration.isFinite else { return }
+        guard seconds.isFinite, duration.isFinite, seconds > 0, duration > 0 else { return }
+        let now = Date()
         changeStudio { account in
-            account.watches[clip.id] = WatchRecord(postID: clip.id, seconds: seconds, duration: duration)
-            let date = Calendar.current.dateComponents([.year, .month, .day], from: Date())
-            let key = String(format: "%04d-%02d-%02d", date.year ?? 0, date.month ?? 0, date.day ?? 0)
-            var days = account.dailyViews ?? [:]; days[key, default: 0] += 1; account.dailyViews = days
+            account.watches[clip.id] = WatchRecord(postID: clip.id, seconds: min(seconds, duration), duration: duration, updatedAt: now)
+            let key = StatisticsCalendar.key(now)
+            var unique = account.dailyWatchedPosts ?? [:]
+            let inserted = unique[key, default: []].insert(clip.id).inserted
+            account.dailyWatchedPosts = unique
+            if inserted {
+                var days = account.dailyViews ?? [:]; days[key, default: 0] += 1; account.dailyViews = days
+            }
         }
     }
+
     func addToCollection(_ clip: Clip, collectionID: UUID) {
         guard active != nil else { return }
         if !bookmarked(clip) { toggleReaction(clip, bookmark: true) }

@@ -11,6 +11,8 @@ struct StudioRow {
     var navigates = true
     var thumbnail: URL? = nil
     var videoThumbnail = false
+    var switchValue: Bool? = nil
+    var onSwitch: ((Bool) -> Void)? = nil
     var action: () -> Void
 }
 
@@ -67,14 +69,20 @@ class ActionListController: UITableViewController {
         content.imageProperties.tintColor = .kadrPeach
         cell.contentConfiguration = content
         cell.loadThumbnail(row)
-        cell.accessoryType = row.navigates ? .disclosureIndicator : .none
-        cell.selectionStyle = row.navigates ? .default : .none
+        cell.configureSwitch(value: row.switchValue, title: row.title) { [weak self] value in
+            guard let self else { return }
+            if self.sections != nil { self.sections?[indexPath.section].rows[indexPath.row].switchValue = value }
+            else { self.rows[indexPath.row].switchValue = value }
+            row.onSwitch?(value)
+        }
+        cell.accessoryType = row.switchValue == nil && row.navigates ? .disclosureIndicator : .none
+        cell.selectionStyle = row.switchValue == nil && row.navigates ? .default : .none
         return cell
     }
     override func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
         tableView.deselectRow(at: indexPath, animated: true)
         let row = row(at: indexPath)
-        if row.navigates { row.action() }
+        if row.switchValue == nil && row.navigates { row.action() }
     }
     func prompt(_ title: String, value: String = "", completion: @escaping (String) -> Void) {
         let alert = UIAlertController(title: title, message: nil, preferredStyle: .alert)
@@ -97,6 +105,21 @@ class ActionListController: UITableViewController {
 
 private final class StudioActionCell: UITableViewCell {
     private var task: Task<Void, Never>?
+    private let toggle = UISwitch()
+    private var onToggle: ((Bool) -> Void)?
+    override init(style: UITableViewCell.CellStyle, reuseIdentifier: String?) {
+        super.init(style: style, reuseIdentifier: reuseIdentifier)
+        toggle.onTintColor = .kadrPeach
+        toggle.addAction(UIAction { [weak self] _ in
+            guard let self else { return }; self.onToggle?(self.toggle.isOn)
+        }, for: .valueChanged)
+    }
+    required init?(coder: NSCoder) { fatalError("Use init(style:reuseIdentifier:)") }
+    func configureSwitch(value: Bool?, title: String, onChange: @escaping (Bool) -> Void) {
+        onToggle = value == nil ? nil : onChange
+        accessoryView = value == nil ? nil : toggle
+        if let value { toggle.onTintColor = .kadrPeach; toggle.setOn(value, animated: false); toggle.accessibilityLabel = title }
+    }
     override func prepareForReuse() { task?.cancel(); super.prepareForReuse() }
     func loadThumbnail(_ row: StudioRow) {
         task?.cancel()
@@ -232,14 +255,8 @@ extension SettingsController {
         }
     }
     func statistics() {
-        let mine = store.allClips.filter { $0.authorID == store.active?.id }
-        var days: [String: Int] = [:]
-        if let saved = store.studio.dailyViews { days = saved }
-        else { for watch in store.studio.watches.values { days[watch.updatedAt.formatted(date: .abbreviated, time: .omitted), default: 0] += 1 } }
-        let page = ActionListController("Моя статистика")
-        page.rows = [StudioRow(title: "Публікації: \(mine.count)", navigates: false, action: {}), StudioRow(title: "Лайки публікацій: \(mine.reduce(0) { $0 + store.likes($1) })", navigates: false, action: {}), StudioRow(title: "Переглянуто: \(store.studio.watches.count)", navigates: false, action: {})]
-            + days.keys.sorted().map { day in StudioRow(title: day, detail: "\(days[day] ?? 0) переглядів", navigates: false, action: {}) }
-        push(page)
+        guard let profile = store.active else { return }
+        push(StatisticsController(store: store, profileID: profile.id, includePrivate: true))
     }
     func qr() {
         guard let me = store.active else { return }

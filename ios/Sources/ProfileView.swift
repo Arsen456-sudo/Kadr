@@ -527,18 +527,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
             page.rows = [StudioRow(title: profile.name, detail: profile.bio.isEmpty ? "@" + profile.handle : profile.bio, navigates: false, action: {})]
             showChild(page)
         case .statistics:
-            let posts = store.allClips.filter { $0.authorID == profile.id && (own || !$0.settings.onlyMe) }
-            let page = ActionListController("Статистика")
-            page.rows = [
-                StudioRow(title: "Публікації", detail: "\(posts.count)", navigates: false, action: {}),
-                StudioRow(title: "Уподобання публікацій", detail: "\(posts.reduce(0) { $0 + store.likes($1) })", navigates: false, action: {}),
-                StudioRow(title: "Підписники", detail: "\(store.people(followersOf: profile.id).count)", navigates: false, action: {})
-            ]
-            if own {
-                page.rows.append(StudioRow(title: "Чернетки", detail: "\(store.drafts.count)", navigates: false, action: {}))
-                page.rows.append(StudioRow(title: "Джерело даних", detail: "Локальні дані цього пристрою", navigates: false, action: {}))
-            }
-            showChild(page)
+            showChild(StatisticsController(store: store, profileID: profile.id, includePrivate: own))
         }
     }
 

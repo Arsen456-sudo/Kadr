@@ -32,6 +32,10 @@ jobs:
       - name: Select compatible fallback Xcode
         if: startsWith(inputs.runner, 'macos-15')
         run: sudo xcode-select -s /Applications/Xcode_26.3.app/Contents/Developer
+      - name: Check statistics aggregation
+        run: |
+          swiftc ios/Sources/StatisticsData.swift ios/ci/statistics-checks/main.swift -o "$RUNNER_TEMP/kadr-statistics-checks"
+          "$RUNNER_TEMP/kadr-statistics-checks"
       - name: Generate Xcode project
         run: |
           xcodebuild -version

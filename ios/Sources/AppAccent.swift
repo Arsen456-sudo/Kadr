@@ -76,7 +76,12 @@ final class AccentSettingsController: ActionListController {
         super.viewDidLoad()
         reloadRows = { [weak self] in
             guard let self else { return [] }; let appearance = self.store.studio.appearance
-            let modes = [StudioRow(title: "Колір фону профілю", detail: appearance.accentMode == "background" ? "Увімкнено · оновлюється зі зміною фото" : "Автоматично з фото або банера", icon: "photo", action: { [weak self] in self?.store.changeStudio { $0.appearance.accentMode = "background" }; self?.reload() })]
+            let modes = [StudioRow(title: "Колір фону профілю", detail: "Автоматично з фото або банера", icon: "photo", switchValue: appearance.accentMode == "background", onSwitch: { [weak self] value in
+                guard let self else { return }
+                self.store.changeStudio { $0.appearance.accentMode = value ? "background" : "fixed" }
+                self.rows = self.reloadRows?() ?? []
+                self.tableView.reconfigureRows(at: (1..<self.rows.count).map { IndexPath(row: $0, section: 0) })
+            }, action: {})]
             return modes + ["peach", "mint", "violet", "blue", "rose"].map { key in
                 StudioRow(title: StudioLabels.title(key), detail: appearance.accentMode != "background" && appearance.accent == key ? "Обрано" : "Фіксований акцент", icon: "circle.lefthalf.filled", action: { [weak self] in self?.store.changeStudio { $0.appearance.accent = key; $0.appearance.accentMode = "fixed" }; self?.reload() })
             }
