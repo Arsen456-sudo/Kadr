@@ -1,0 +1,63 @@
+{
+  "fill": {
+    "automatic-gradient": "display-p3:0.045000,0.285000,0.430000,1.000000"
+  },
+  "groups": [
+    {
+      "name": "01 · Рамка кадру",
+      "layers": [
+        {
+          "name": "01 · Рамка кадру",
+          "image-name": "01-frame.svg",
+          "glass": true,
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.2
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.28
+      }
+    },
+    {
+      "name": "02 · Рух",
+      "layers": [
+        {
+          "name": "02 · Рух",
+          "image-name": "02-motion.svg",
+          "glass": true,
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.24
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.12
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  },
+  "version": 1
+}

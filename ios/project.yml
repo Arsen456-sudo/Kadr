@@ -3,6 +3,9 @@ options:
   deploymentTarget:
     iOS: "26.0"
   developmentLanguage: uk
+  fileTypes:
+    icon:
+      file: true
 settings:
   base:
     SWIFT_VERSION: "5.0"
@@ -12,6 +15,9 @@ targets:
     platform: iOS
     sources:
       - path: Sources
+      - path: AppIcon.icon
+        type: file
+        buildPhase: resources
       - path: Media
         buildPhase: resources
     info:
@@ -32,8 +38,9 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.kadr.prototype
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         TARGETED_DEVICE_FAMILY: "1"
-        MARKETING_VERSION: "0.7.6"
+        MARKETING_VERSION: "0.7.7"
         CURRENT_PROJECT_VERSION: "1"
     scheme:
       testTargets:

@@ -58,6 +58,10 @@ jobs:
           notes = json.loads((app / 'Updates.json').read_text())
           assert notes and notes[0]['version'] == version, 'Release notes must match the installed app version'
           assert notes[0]['summary'] and notes[0]['sections'], 'Release notes must include summary and full details'
+          info = plistlib.loads((app / 'Info.plist').read_bytes())
+          primary_icon = info.get('CFBundleIcons', {}).get('CFBundlePrimaryIcon', {})
+          assert primary_icon.get('CFBundleIconName') == 'AppIcon', 'The app must include its configured primary icon'
+          assert (app / 'Assets.car').is_file(), 'Compiled icon asset catalog is missing'
           PY
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleSupportedPlatforms:0' "$app/Info.plist")" = iPhoneOS
           lipo "$app/Kadr" -verify_arch arm64
