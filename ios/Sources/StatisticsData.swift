@@ -37,7 +37,7 @@ struct StatisticsSnapshot {
         let previous = publications ? previousPublished : previousWatched
         guard previous > 0 else { return current == 0 ? L("Поки без активності") : L("Є активність після тихого періоду") }
         let percent = Int(((Double(current) - Double(previous)) / Double(previous) * 100).rounded())
-        let formatted = ((Double(current) - Double(previous)) / Double(previous)).formatted(.percent.precision(.fractionLength(0)).sign(strategy: .always))
+        let formatted = ((Double(current) - Double(previous)) / Double(previous)).formatted(.percent.precision(.fractionLength(0)).sign(strategy: .always()))
         return percent == 0 ? L("На рівні попереднього періоду") : L("%1$@ до попереднього періоду", formatted)
     }
     var rhythm: String {
@@ -83,3 +83,4 @@ struct StatisticsSnapshot {
         return Array(stride(from: 0, through: ceiling, by: step))
     }
 }
+
