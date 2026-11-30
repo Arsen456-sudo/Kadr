@@ -74,17 +74,17 @@ final class OverviewPostCell: FeedMediaCell {
         like.configuration?.image = AppSymbol.image( store.liked(clip) ? "heart.fill" : "heart")
         like.configuration?.title = clip.extras?.hideLikes == true ? nil : String(store.likes(clip))
         like.configuration?.baseForegroundColor = store.liked(clip) ? .kadrPeach : .label
-        like.accessibilityLabel = "Подобається"
+        like.accessibilityLabel = L("Подобається")
         like.accessibilityValue = String(store.likes(clip))
         comments.configuration?.image = AppSymbol.image( "bubble")
         comments.configuration?.title = String(store.comments(clip).count)
         comments.isHidden = !clip.settings.allowsComments
-        comments.accessibilityLabel = "Коментарі"
+        comments.accessibilityLabel = L("Коментарі")
         bookmark.configuration?.image = AppSymbol.image( store.bookmarked(clip) ? "bookmark.fill" : "bookmark")
-        bookmark.accessibilityLabel = "Зберегти"
+        bookmark.accessibilityLabel = L("Зберегти")
         sound.isHidden = clip.isPhoto
         sound.configuration?.image = AppSymbol.image( muted ? "speaker.slash" : "speaker.wave.2")
-        sound.accessibilityLabel = muted ? "Увімкнути звук" : "Вимкнути звук"
+        sound.accessibilityLabel = muted ? L("Увімкнути звук") : L("Вимкнути звук")
         let hasDescription = !clip.caption.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
         descriptionHeight.constant = hasDescription ? OverviewMetrics.caption : 0
         descriptionRow.show(clip.caption)
@@ -102,13 +102,13 @@ final class PostDescriptionController: UIViewController {
     required init?(coder: NSCoder) { fatalError("Use init(clip:store:)") }
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "Опис публікації"
+        title = L("Опис публікації")
         navigationItem.rightBarButtonItem = UIBarButtonItem(image: AppSymbol.image("ellipsis"), menu: postMenu(clip, store: store))
         view.backgroundColor = .systemBackground
         let scroll = UIScrollView()
         scroll.pin(to: view)
         let author = makeLabel(.headline, text: store.profile(clip.authorID).map { "@\($0.handle)" } ?? clip.credit)
-        let text = makeLabel(.body, text: clip.caption.isEmpty ? "Без опису" : clip.caption)
+        let text = makeLabel(.body, text: clip.caption.isEmpty ? L("Без опису") : clip.caption)
         let tags = UIStackView(); tags.axis = .vertical; tags.spacing = 6
         for tag in clip.settings.tags.split(whereSeparator: { $0.isWhitespace || $0 == "#" }).map(String.init) {
             tags.addArrangedSubview(textButton("#" + tag, symbol: "number") { [weak self] in

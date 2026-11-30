@@ -2,7 +2,7 @@ name: Kadr
 options:
   deploymentTarget:
     iOS: "26.0"
-  developmentLanguage: uk
+  developmentLanguage: en
   fileTypes:
     icon:
       file: true
@@ -23,12 +23,14 @@ targets:
     info:
       path: Info.plist
       properties:
-        CFBundleDisplayName: Кадр
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, uk, ar, bg, ca, hr, cs, da, nl, fi, fr, de, el, he, hi, hu, id, it, ja, kk, ko, ms, pl, ro, ru, sk, sv, th, tr, vi, bn, gu, kn, ml, mr, or, pa, ta, te, ur, lt, sl, nb, es, pt, zh-Hans, en-AU, en-GB, en-US, es-419, es-MX, fr-CA, pt-BR, pt-PT, zh-Hant, zh-Hant-HK, zh-HK]
+        CFBundleDisplayName: Kadr
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen: {}
-        NSMicrophoneUsageDescription: Запис голосових повідомлень перед надсиланням.
-        NSCameraUsageDescription: Сканування QR-кодів профілів.
+        NSMicrophoneUsageDescription: Record voice messages before sending.
+        NSCameraUsageDescription: Scan profile QR codes.
         CFBundleURLTypes:
           - CFBundleURLSchemes: [kadr]
         UIApplicationSceneManifest:
@@ -40,7 +42,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: app.kadr.prototype
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         TARGETED_DEVICE_FAMILY: "1"
-        MARKETING_VERSION: "0.7.7"
+        MARKETING_VERSION: "0.7.8"
         CURRENT_PROJECT_VERSION: "1"
     scheme:
       testTargets:

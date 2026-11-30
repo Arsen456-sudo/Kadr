@@ -70,20 +70,20 @@ extension Notification.Name { static let kadrAccentDidChange = Notification.Name
 
 final class AccentSettingsController: ActionListController {
     private let store: LocalStore
-    init(store: LocalStore) { self.store = store; super.init("Акцент застосунку") }
+    init(store: LocalStore) { self.store = store; super.init(L("Акцент застосунку")) }
     required init?(coder: NSCoder) { fatalError("Use init(store:)") }
     override func viewDidLoad() {
         super.viewDidLoad()
         reloadRows = { [weak self] in
             guard let self else { return [] }; let appearance = self.store.studio.appearance
-            let modes = [StudioRow(title: "Колір фону профілю", detail: "Автоматично з фото або банера", icon: "photo", switchValue: appearance.accentMode == "background", onSwitch: { [weak self] value in
+            let modes = [StudioRow(title: L("Колір фону профілю"), detail: L("Автоматично з фото або банера"), icon: "photo", switchValue: appearance.accentMode == "background", onSwitch: { [weak self] value in
                 guard let self else { return }
                 self.store.changeStudio { $0.appearance.accentMode = value ? "background" : "fixed" }
                 self.rows = self.reloadRows?() ?? []
                 self.tableView.reconfigureRows(at: (1..<self.rows.count).map { IndexPath(row: $0, section: 0) })
             }, action: {})]
             return modes + ["peach", "mint", "violet", "blue", "rose"].map { key in
-                StudioRow(title: StudioLabels.title(key), detail: appearance.accentMode != "background" && appearance.accent == key ? "Обрано" : "Фіксований акцент", icon: "circle.lefthalf.filled", action: { [weak self] in self?.store.changeStudio { $0.appearance.accent = key; $0.appearance.accentMode = "fixed" }; self?.reload() })
+                StudioRow(title: StudioLabels.title(key), detail: appearance.accentMode != "background" && appearance.accent == key ? L("Обрано") : L("Фіксований акцент"), icon: "circle.lefthalf.filled", action: { [weak self] in self?.store.changeStudio { $0.appearance.accent = key; $0.appearance.accentMode = "fixed" }; self?.reload() })
             }
         }
     }

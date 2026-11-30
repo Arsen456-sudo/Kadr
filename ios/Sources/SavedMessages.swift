@@ -1,8 +1,7 @@
 import Foundation
 
-// The owner is the thread identity. Stable message UUIDs and the complete ChatMessage
-// model are retained so a future authenticated server adapter can synchronize this store.
-// This repository intentionally stays local until that adapter is explicitly configured.
+// Adapter for local prototype accounts. Cloud accounts use the same authenticated
+// participant-only server repository as ordinary conversations.
 @MainActor protocol SavedMessagesRepository {
     func messages(ownerID: UUID) async throws -> [ChatMessage]
     func send(text: String, ownerID: UUID, id: UUID) async throws -> ChatMessage

@@ -13,15 +13,15 @@ struct QRBackgroundPalette {
 extension ProfileQRStyle {
     // Keep the first four indices stable for existing saved designs.
     static let palettes = [
-        QRBackgroundPalette("Сутінки", 0x5C3891, 0x1A1F47), QRBackgroundPalette("Океан", 0x08597A, 0x0A1A42),
-        QRBackgroundPalette("Аврора", 0x1F6E5C, 0x1F1F52), QRBackgroundPalette("Персик", 0x8C4247, 0x331A3D),
-        QRBackgroundPalette("Сапфір", 0x214BA8, 0x141E50), QRBackgroundPalette("Лаванда", 0x6955A6, 0x34325F),
-        QRBackgroundPalette("Манго", 0xA7632A, 0x51263E), QRBackgroundPalette("М’ята", 0x286F69, 0x153E50),
-        QRBackgroundPalette("Графіт", 0x434C5B, 0x151C2B), QRBackgroundPalette("Рубін", 0x943A57, 0x3E1D40),
-        QRBackgroundPalette("Світанок", 0xA45A70, 0x5B3A6C), QRBackgroundPalette("Північ", 0x174653, 0x101D37)
+        QRBackgroundPalette(L("Сутінки"), 0x5C3891, 0x1A1F47), QRBackgroundPalette(L("Океан"), 0x08597A, 0x0A1A42),
+        QRBackgroundPalette(L("Аврора"), 0x1F6E5C, 0x1F1F52), QRBackgroundPalette(L("Персик"), 0x8C4247, 0x331A3D),
+        QRBackgroundPalette(L("Сапфір"), 0x214BA8, 0x141E50), QRBackgroundPalette(L("Лаванда"), 0x6955A6, 0x34325F),
+        QRBackgroundPalette(L("Манго"), 0xA7632A, 0x51263E), QRBackgroundPalette(L("М’ята"), 0x286F69, 0x153E50),
+        QRBackgroundPalette(L("Графіт"), 0x434C5B, 0x151C2B), QRBackgroundPalette(L("Рубін"), 0x943A57, 0x3E1D40),
+        QRBackgroundPalette(L("Світанок"), 0xA45A70, 0x5B3A6C), QRBackgroundPalette(L("Північ"), 0x174653, 0x101D37)
     ]
     static var paletteNames: [String] { palettes.map { $0.name } }
-    static let patternNames = ["Чистий", "Орбіти", "Хвилі", "Крапки", "Сітка", "Діагоналі", "Кільця", "Сузір’я", "Промені", "Пелюстки", "Мозаїка", "Контури"]
+    static let patternNames = [L("Чистий"), L("Орбіти"), L("Хвилі"), L("Крапки"), L("Сітка"), L("Діагоналі"), L("Кільця"), L("Сузір’я"), L("Промені"), L("Пелюстки"), L("Мозаїка"), L("Контури")]
     var baseColors: [UIColor] {
         let palette = Self.palettes[min(max(self.palette, 0), Self.palettes.count - 1)]
         return [palette.start, palette.end]

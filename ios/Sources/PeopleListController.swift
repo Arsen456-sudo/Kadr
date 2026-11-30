@@ -7,7 +7,7 @@ final class PeopleListController: ActionListController, UISearchResultsUpdating 
     private var query = ""
     init(store: LocalStore, profile: Profile, followers: Bool) {
         self.store = store; self.profile = profile; self.followers = followers
-        super.init(followers ? "Підписники" : "Підписки")
+        super.init(followers ? L("Підписники") : L("Підписки"))
     }
     required init?(coder: NSCoder) { fatalError("Use init(store:profile:followers:)") }
     override func viewDidLoad() {
@@ -29,15 +29,15 @@ final class PeopleListController: ActionListController, UISearchResultsUpdating 
 final class InterestPickerController: ActionListController {
     private let store: LocalStore
     var onComplete: (() -> Void)?
-    init(store: LocalStore) { self.store = store; super.init("Що тобі цікаво?") }
+    init(store: LocalStore) { self.store = store; super.init(L("Що тобі цікаво?")) }
     required init?(coder: NSCoder) { fatalError("Use init(store:)") }
     override func viewDidLoad() {
         super.viewDidLoad()
-        navigationItem.rightBarButtonItem = UIBarButtonItem(title: "Готово", primaryAction: UIAction { [weak self] _ in self?.onComplete?() })
+        navigationItem.rightBarButtonItem = UIBarButtonItem(title: L("Готово"), primaryAction: UIAction { [weak self] _ in self?.onComplete?() })
         let tags = ["подорожі", "музика", "спорт", "кіно", "мистецтво", "технології", "природа", "їжа", "ігри", "гумор"]
         reloadRows = { [weak self] in
             guard let self else { return [] }
-            return tags.map { tag in StudioRow(title: (self.store.studio.appearance.interests.contains(tag) ? "✓ " : "") + tag, icon: "number", action: {
+            return tags.map { tag in StudioRow(title: (self.store.studio.appearance.interests.contains(tag) ? "✓ " : "") + L(tag), icon: "number", action: {
                 self.store.changeStudio { account in
                     if account.appearance.interests.contains(tag) { account.appearance.interests.removeAll { $0 == tag }; account.preferences.preferredTags.remove(tag) }
                     else { account.appearance.interests.append(tag); account.preferences.preferredTags.insert(tag) }

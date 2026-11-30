@@ -32,7 +32,7 @@ final class SearchMediaPairCell: UITableViewCell {
             previews[index].isHidden = !exists; buttons[index].isHidden = !exists
             if exists {
                 previews[index].show(clips[index], modern: true)
-                buttons[index].accessibilityLabel = (clips[index].isPhoto ? "Фото. " : "Відео. ") + clips[index].caption
+                buttons[index].accessibilityLabel = (clips[index].isPhoto ? L("Фото. ") : L("Відео. ")) + clips[index].caption
             }
         }
     }

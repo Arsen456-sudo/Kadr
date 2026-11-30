@@ -26,10 +26,10 @@ enum SocialError: LocalizedError {
     case accountRequired, followRequired, unavailable, invalidMessage
     var errorDescription: String? {
         switch self {
-        case .accountRequired: return "Спочатку увійди в акаунт."
-        case .followRequired: return "Підпишись на користувача, щоб почати чат."
-        case .unavailable: return "Не вдалося завантажити дані. Спробуй ще раз."
-        case .invalidMessage: return "Повідомлення має містити від 1 до 4000 символів."
+        case .accountRequired: return L("Спочатку увійди в акаунт.")
+        case .followRequired: return L("Підпишись на користувача, щоб почати чат.")
+        case .unavailable: return L("Не вдалося завантажити дані. Спробуй ще раз.")
+        case .invalidMessage: return L("Повідомлення має містити від 1 до 4000 символів.")
         }
     }
 }
@@ -41,6 +41,7 @@ protocol SocialRepository {
     func conversations() async throws -> [ConversationSummary]
     func messages(with profileID: UUID) async throws -> [ChatMessage]
     func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage
+    func send(message: ChatMessage) async throws -> ChatMessage
 }
 
 @MainActor
@@ -61,6 +62,16 @@ final class LocalSocialRepository: SocialRepository {
     func messages(with profileID: UUID) async throws -> [ChatMessage] {
         guard store.active != nil else { throw SocialError.accountRequired }
         return store.messages(with: profileID)
+    }
+    func send(message: ChatMessage) async throws -> ChatMessage {
+        guard message.senderID == store.active?.id else { throw SocialError.accountRequired }
+        _ = try store.sendMessage(message.text, to: message.recipientID, id: message.id)
+        guard store.updateState({ state in
+            if let index = state.messages?.firstIndex(where: { $0.id == message.id }) { state.messages?[index] = message }
+        }) else { throw SocialError.unavailable }
+        try await store.flush()
+        NotificationCenter.default.post(name: .kadrMessagesDidChange, object: store)
+        return message
     }
     func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage {
         let message = try store.sendMessage(text, to: profileID, id: id)
@@ -112,6 +123,9 @@ final class RemoteSocialRepository: SocialRepository {
             return date
         }
         return try decoder.decode(T.self, from: data)
+    }
+    func send(message: ChatMessage) async throws -> ChatMessage {
+        try await request("conversations/\(message.recipientID.uuidString)/messages", method: "POST", body: JSONEncoder().encode(message))
     }
     func search(handle: String) async throws -> [Profile] {
         try await request("users", query: [URLQueryItem(name: "handle", value: handle)])

@@ -6,6 +6,8 @@ enum AppSymbol {
     private static let cache = NSCache<NSString, UIImage>()
     static func name(_ name: String) -> String {
         switch name {
+        case "chevron.right": return "chevron.forward"
+        case "chevron.left": return "chevron.backward"
         case "house", "house.fill", "play.rectangle.on.rectangle.fill": return "play.rectangle.on.rectangle"
         case "tray": return "bubble.left.and.bubble.right"
         case "tray.fill": return "bubble.left.and.bubble.right"

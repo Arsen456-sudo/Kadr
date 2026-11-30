@@ -91,12 +91,12 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         NotificationCenter.default.addObserver(self, selector: #selector(accentDidChange), name: .kadrAccentDidChange, object: nil)
         NotificationCenter.default.addObserver(self, selector: #selector(cloudSessionChanged), name: .kadrCloudSessionChanged, object: nil)
         tabBar.tintColor = .kadrPeach
-        feed.tabBarItem = UITabBarItem(title: "Стрічка", image: AppSymbol.image( "house"),
+        feed.tabBarItem = UITabBarItem(title: L("Стрічка"), image: AppSymbol.image( "house"),
                                        selectedImage: AppSymbol.image( "house.fill"))
-        profile.tabBarItem = UITabBarItem(title: "Профіль", image: AppSymbol.image( "person"),
+        profile.tabBarItem = UITabBarItem(title: L("Профіль"), image: AppSymbol.image( "person"),
                                           selectedImage: AppSymbol.image( "person.fill"))
-        addTab.tabBarItem = UITabBarItem(title: "Додати", image: AppSymbol.image( "plus.circle.fill"), selectedImage: nil)
-        inbox.tabBarItem = UITabBarItem(title: "Вхідні", image: AppSymbol.image( "tray"),
+        addTab.tabBarItem = UITabBarItem(title: L("Додати"), image: AppSymbol.image( "plus.circle.fill"), selectedImage: nil)
+        inbox.tabBarItem = UITabBarItem(title: L("Вхідні"), image: AppSymbol.image( "tray"),
                                          selectedImage: AppSymbol.image( "tray.fill"))
         setViewControllers([feed, addTab, inbox, profile], animated: false)
         selectedScreen = feed
@@ -341,32 +341,32 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
                 let action = UIAction { [weak self] _ in self?.toolbarState.onSignOut?() }
                 nativeTrailing = context.usesPortrait
                     ? UIBarButtonItem(image: AppSymbol.image("rectangle.portrait.and.arrow.right"), primaryAction: action)
-                    : UIBarButtonItem(title: "Вийти", primaryAction: action)
+                    : UIBarButtonItem(title: L("Вийти"), primaryAction: action)
             } else {
                 nativeTrailing = UIBarButtonItem(image: AppSymbol.image("magnifyingglass"), primaryAction: UIAction { [weak self] _ in self?.toolbarState.onSearch?() })
             }
-            nativeTrailing?.accessibilityLabel = context.screen == .inbox ? "Нова розмова" : context.canSignOut ? (context.usesPortrait ? "Редагувати профіль" : "Вийти") : "Пошук"
+            nativeTrailing?.accessibilityLabel = context.screen == .inbox ? L("Нова розмова") : context.canSignOut ? (context.usesPortrait ? L("Редагувати профіль") : L("Вийти")) : L("Пошук")
             nativeTrailing?.accessibilityIdentifier = "header.action"
             if context.screen == .inbox {
                 nativeLeading = UIBarButtonItem(image: AppSymbol.image("line.3.horizontal.decrease"), menu: inbox.filterMenu ?? UIMenu(children: []))
-                nativeLeading?.accessibilityLabel = "Фільтр розмов"
+                nativeLeading?.accessibilityLabel = L("Фільтр розмов")
             } else if context.screen == .feed {
                 nativeLeading = UIBarButtonItem(image: AppSymbol.image("arrow.up.left.and.arrow.down.right"), primaryAction: UIAction { [weak self] _ in self?.toolbarState.onImmersive?() })
-                nativeLeading?.accessibilityLabel = "Безкінечний екран"
+                nativeLeading?.accessibilityLabel = L("Безкінечний екран")
                 nativeLeading?.accessibilityIdentifier = "feed.immersive"
             } else if context.canSignOut && context.usesPortrait {
                 nativeLeading = UIBarButtonItem(image: AppSymbol.image("qrcode"), primaryAction: UIAction { [weak self] _ in self?.profile.openQRCode() })
-                nativeLeading?.accessibilityLabel = "QR-код профілю"
+                nativeLeading?.accessibilityLabel = L("QR-код профілю")
             } else if context.canSignOut {
                 var actions = [
-                    UIAction(title: "Налаштування", image: AppSymbol.image("gearshape")) { [weak self] _ in self?.toolbarState.onSettings?() },
-                    UIAction(title: context.usesPortrait ? "Вибрати фото профілю" : "Вибрати фото або відео", image: AppSymbol.image("photo.on.rectangle")) { [weak self] _ in self?.toolbarState.onChooseBanner?() }
+                    UIAction(title: L("Налаштування"), image: AppSymbol.image("gearshape")) { [weak self] _ in self?.toolbarState.onSettings?() },
+                    UIAction(title: context.usesPortrait ? L("Вибрати фото профілю") : L("Вибрати фото або відео"), image: AppSymbol.image("photo.on.rectangle")) { [weak self] _ in self?.toolbarState.onChooseBanner?() }
                 ]
                 if context.hasBanner && !context.usesPortrait {
-                    actions.append(UIAction(title: "Прибрати банер", image: AppSymbol.image("trash"), attributes: .destructive) { [weak self] _ in self?.toolbarState.onRemoveBanner?() })
+                    actions.append(UIAction(title: L("Прибрати банер"), image: AppSymbol.image("trash"), attributes: .destructive) { [weak self] _ in self?.toolbarState.onRemoveBanner?() })
                 }
                 nativeLeading = UIBarButtonItem(image: AppSymbol.image("photo.on.rectangle"), menu: UIMenu(children: actions))
-                nativeLeading?.accessibilityLabel = context.usesPortrait ? "Змінити фото профілю" : "Змінити банер"
+                nativeLeading?.accessibilityLabel = context.usesPortrait ? L("Змінити фото профілю") : L("Змінити банер")
             } else { nativeLeading = nil }
         }
         if context.screen == .inbox { nativeLeading?.menu = inbox.filterMenu; nativeLeading?.isEnabled = !inbox.showingActivity }
@@ -483,7 +483,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
             guard let self else { return }
             if link.host == "profile", let profile = self.store.profiles.first(where: { $0.handle == key }) { self.openAuthor(profile.id) }
             else if link.host == "post", let clip = self.store.allClips.first(where: { $0.id == key }) { self.openClip(clip) }
-            else { self.showMessage("Цей матеріал ще недоступний локально.") }
+            else { self.showMessage(L("Цей матеріал ще недоступний локально.")) }
         }
         if presentedViewController != nil { closeSheet(completion: action) } else { action() }
     }

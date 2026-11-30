@@ -9,9 +9,9 @@ final class KadrToolbarState: ObservableObject {
         var title: String {
             switch self {
             case .feed: return ""
-            case .saved: return "Збережене"
-            case .inbox: return "Вхідні"
-            case .profile: return "Профіль"
+            case .saved: return L("Збережене")
+            case .inbox: return L("Вхідні")
+            case .profile: return L("Профіль")
             }
         }
     }
@@ -100,8 +100,8 @@ struct KadrNavigationShell: View {
             Image(systemName: state.immersive ? "arrow.down.right.and.arrow.up.left" : "arrow.up.left.and.arrow.down.right")
                 .contentTransition(.symbolEffect(.replace))
         }
-        .accessibilityLabel("Безкінечний екран")
-        .accessibilityValue(state.immersive ? "Увімкнено" : "Вимкнено")
+        .accessibilityLabel(L("Безкінечний екран"))
+        .accessibilityValue(state.immersive ? L("Увімкнено") : L("Вимкнено"))
         .accessibilityIdentifier("feed.immersive")
     }
 }
@@ -153,7 +153,7 @@ private struct MainPickerContent: UIViewRepresentable {
     @ObservedObject var state: KadrToolbarState
 
     func makeUIView(context: Context) -> GlassSectionPicker {
-        let picker = GlassSectionPicker(titles: ["Для тебе", "Підписки", "Огляд"])
+        let picker = GlassSectionPicker(titles: [L("Для тебе"), L("Підписки"), L("Огляд")])
         picker.onIndexSelection = { index in
             if state.screen == .inbox { state.onInboxSection?(index) }
             else if index == 2 { state.onOverview?() }
@@ -166,7 +166,7 @@ private struct MainPickerContent: UIViewRepresentable {
         view.matchSearchHeight(44)
         let inbox = state.screen == .inbox
         let selection = inbox ? state.inboxSection : state.overview ? 2 : state.feedSection == .following ? 1 : 0
-        view.updateTitles(inbox ? ["Чати", "Активність"] : ["Для тебе", "Підписки", "Огляд"], selectedIndex: selection)
+        view.updateTitles(inbox ? [L("Чати"), L("Активність")] : [L("Для тебе"), L("Підписки"), L("Огляд")], selectedIndex: selection)
         view.accessibilityIdentifier = inbox ? "inbox.sections" : "feed.sections"
     }
 }
@@ -205,7 +205,7 @@ private final class ProfileToolbarHostView: UIView, ProfileScrollTitle {
     override init(frame: CGRect) {
         super.init(frame: frame)
         isUserInteractionEnabled = false
-        title.text = "Профіль"; title.font = .preferredFont(forTextStyle: .headline)
+        title.text = L("Профіль"); title.font = .preferredFont(forTextStyle: .headline)
         title.textAlignment = .center; title.textColor = .label
         addSubview(title)
     }

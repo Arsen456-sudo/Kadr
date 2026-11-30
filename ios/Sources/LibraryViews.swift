@@ -49,10 +49,10 @@ final class SavedController: LibraryController {
         clips = store.feed(.saved)
         if clips.isEmpty {
             let guest = store.active == nil
-            let action = guest ? textButton("Увійти або створити акаунт") { [weak self] in self?.onAccount?() } : nil
-            showEmpty(EmptyStateView(title: guest ? "Збережені відео" : "Немає збережених відео",
-                message: guest ? "Увійди, щоб зберігати відео на цьому пристрої."
-                               : "Натисни закладку під відео, щоб додати його сюди.",
+            let action = guest ? textButton(L("Увійти або створити акаунт")) { [weak self] in self?.onAccount?() } : nil
+            showEmpty(EmptyStateView(title: guest ? L("Збережені відео") : L("Немає збережених відео"),
+                message: guest ? L("Увійди, щоб зберігати відео на цьому пристрої.")
+                               : L("Натисни закладку під відео, щоб додати його сюди."),
                 symbol: "bookmark", action: action))
         } else {
             showEmpty(nil)
@@ -95,11 +95,11 @@ final class SearchController: UITableViewController, UISearchResultsUpdating, UI
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "Пошук"
+        title = L("Пошук")
         let search = UISearchController()
-        search.searchBar.placeholder = "Люди, публікації та #теги"
+        search.searchBar.placeholder = L("Люди, публікації та #теги")
         search.searchBar.delegate = self
-        search.searchBar.scopeButtonTitles = ["Усе", "Люди", "Публікації"]
+        search.searchBar.scopeButtonTitles = [L("Усе"), L("Люди"), L("Публікації")]
         search.scopeBarActivation = .manual
         search.searchBar.showsScopeBar = true
         search.searchResultsUpdater = self
@@ -110,7 +110,7 @@ final class SearchController: UITableViewController, UISearchResultsUpdating, UI
         definesPresentationContext = true
         tableView.keyboardDismissMode = .onDrag
         tableView.topEdgeEffect.style = .soft
-        navigationItem.rightBarButtonItem = UIBarButtonItem(image: AppSymbol.image("clock.arrow.circlepath"), menu: UIMenu(children: [UIAction(title: "Очистити історію", image: AppSymbol.image("trash"), attributes: .destructive) { [weak self] _ in
+        navigationItem.rightBarButtonItem = UIBarButtonItem(image: AppSymbol.image("clock.arrow.circlepath"), menu: UIMenu(children: [UIAction(title: L("Очистити історію"), image: AppSymbol.image("trash"), attributes: .destructive) { [weak self] _ in
             self?.store.changeStudio { $0.searches.removeAll() }; self?.tableView.reloadData()
         }]))
         updateSearchResults(for: search)
@@ -145,8 +145,8 @@ final class SearchController: UITableViewController, UISearchResultsUpdating, UI
                 self.contentUnavailableConfiguration = nil
                 if matches.isEmpty && self.posts.isEmpty && self.store.studio.searches.isEmpty {
                     var empty = UIContentUnavailableConfiguration.search()
-                    empty.text = "Нічого не знайдено"
-                    empty.secondaryText = "Спробуй інше імʼя, опис або #тег."
+                    empty.text = L("Нічого не знайдено")
+                    empty.secondaryText = L("Спробуй інше імʼя, опис або #тег.")
                     self.contentUnavailableConfiguration = empty
                 } else { self.contentUnavailableConfiguration = nil }
                 self.tableView.reloadData()
@@ -172,7 +172,7 @@ final class SearchController: UITableViewController, UISearchResultsUpdating, UI
     }
     override func tableView(_ tableView: UITableView, titleForHeaderInSection section: Int) -> String? {
         if self.tableView(tableView, numberOfRowsInSection: section) == 0 { return nil }
-        return ["Автори", "Фото та відео", "Недавні запити", "Теми у кадрах"][section]
+        return [L("Автори"), L("Фото та відео"), L("Недавні запити"), L("Теми у кадрах")][section]
     }
 
     override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
@@ -232,7 +232,7 @@ final class SearchController: UITableViewController, UISearchResultsUpdating, UI
     override func tableView(_ tableView: UITableView, trailingSwipeActionsConfigurationForRowAt indexPath: IndexPath) -> UISwipeActionsConfiguration? {
         guard indexPath.section == 2 else { return nil }
         let term = store.studio.searches[indexPath.row]
-        return UISwipeActionsConfiguration(actions: [UIContextualAction(style: .destructive, title: "Видалити") { [weak self] _, _, done in
+        return UISwipeActionsConfiguration(actions: [UIContextualAction(style: .destructive, title: L("Видалити")) { [weak self] _, _, done in
             self?.store.changeStudio { $0.searches.removeAll { $0 == term } }; self?.tableView.reloadData(); done(true)
         }])
     }

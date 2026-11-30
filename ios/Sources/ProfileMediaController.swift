@@ -39,7 +39,7 @@ final class ProfileMediaController: UICollectionViewController {
         }
         collectionView.reloadData()
         if clips.isEmpty {
-            var empty = UIContentUnavailableConfiguration.empty(); empty.text = "Тут поки немає кадрів"
+            var empty = UIContentUnavailableConfiguration.empty(); empty.text = L("Тут поки немає кадрів")
             empty.image = AppSymbol.image(section.symbol); contentUnavailableConfiguration = empty
         } else { contentUnavailableConfiguration = nil }
     }

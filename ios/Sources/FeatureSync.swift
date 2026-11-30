@@ -133,7 +133,7 @@ final class FeatureSyncEngine {
             if let file = profile.portraitFile { files.insert(file) }
             if let file = profile.avatarVideoFile { files.insert(file) }
         }
-        for message in snapshot.messages ?? [] where message.senderID == owner && !message.isSavedMessage {
+        for message in snapshot.messages ?? [] where message.senderID == owner {
             if let file = message.attachmentFile { files.insert(file) }
         }
         if store.isCloudEnabled { files = Self.mediaFiles(in: records) }
@@ -164,7 +164,7 @@ final class FeatureSyncEngine {
         var batch: [ResourceRecord] = []; var bytes = 2
         for record in records {
             let estimate = record.payload.count * 14 / 10 + record.entityID.utf8.count + 256
-            if store.isCloudEnabled && estimate > 7000000 { throw CloudFailure.message("Дані цієї зміни надто великі для синхронізації.") }
+            if store.isCloudEnabled && estimate > 7000000 { throw CloudFailure.message(L("Дані цієї зміни надто великі для синхронізації.")) }
             if !batch.isEmpty && (batch.count == 50 || (store.isCloudEnabled && bytes + estimate > 6000000)) {
                 try await transport.push(batch); batch.removeAll(keepingCapacity: true); bytes = 2
             }
@@ -265,13 +265,11 @@ final class FeatureSyncEngine {
         let postIDs = Set(state.likes.keys).union(state.bookmarks.keys)
         for id in postIDs { try add("reaction", id: id, value: ReactionResource(postID: id, liked: state.likes[id]?.contains(owner) == true, bookmarked: state.bookmarks[id]?.contains(owner) == true)) }
         try add("following", id: owner.uuidString, value: FollowingResource(ids: state.following[owner] ?? []))
-        for message in state.messages ?? [] where !message.isSavedMessage && (message.senderID == owner || message.recipientID == owner) {
+        for message in state.messages ?? [] where (message.senderID == owner || message.recipientID == owner) {
             if message.senderID == owner { var value = message; value.reactions = nil; value.attachmentRemoteURL = nil; try add("message", id: message.id.uuidString, value: value) }
             try add("messageReaction", id: message.id.uuidString, value: MessageReactionResource(messageID: message.id, emoji: message.reactions?[owner.uuidString] ?? ""))
         }
-        if var account = state.studio?.accounts[owner.uuidString] {
-            account.chatDrafts[owner.uuidString] = nil
-            account.pinnedChats.remove(owner)
+        if let account = state.studio?.accounts[owner.uuidString] {
             try add("preferences", id: owner.uuidString, value: account)
             try add("appearance", id: owner.uuidString, value: account.appearance)
         }
@@ -365,7 +363,6 @@ final class FeatureSyncEngine {
             case "preferences":
                 if let owner, record.owner == owner, let value = try? decoder.decode(AccountStudio.self, from: record.payload) {
                     var studio = state.studio ?? StudioState()
-                    var value = value; value.chatDrafts[owner.uuidString] = studio.accounts[owner.uuidString]?.chatDrafts[owner.uuidString]
                     studio.accounts[owner.uuidString] = value; state.studio = studio
                 }
             default: break

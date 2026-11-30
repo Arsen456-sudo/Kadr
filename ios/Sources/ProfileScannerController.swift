@@ -8,10 +8,10 @@ final class ProfileScannerController: UIViewController, AVCaptureMetadataOutputO
     private var completed = false
     var onCode: ((String) -> Void)?
     override func viewDidLoad() {
-        super.viewDidLoad(); title = "Сканувати QR-код"; view.backgroundColor = .black
+        super.viewDidLoad(); title = L("Сканувати QR-код"); view.backgroundColor = .black
         AVCaptureDevice.requestAccess(for: .video) { [weak self] granted in
             guard let self else { return }
-            guard granted else { DispatchQueue.main.async { self.showMessage("Дозволь доступ до камери в налаштуваннях iOS.") }; return }
+            guard granted else { DispatchQueue.main.async { self.showMessage(L("Дозволь доступ до камери в налаштуваннях iOS.")) }; return }
             self.queue.async {
                 guard let camera = AVCaptureDevice.default(for: .video), let input = try? AVCaptureDeviceInput(device: camera), self.session.canAddInput(input) else { return }
                 self.session.beginConfiguration(); self.session.addInput(input)

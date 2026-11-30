@@ -5,11 +5,11 @@ enum ProfileSection: Int, CaseIterable {
 
     var title: String {
         switch self {
-        case .overview: return "Профіль"
-        case .posts: return "Публікації"
-        case .saved: return "Збережені"
-        case .liked: return "Уподобання"
-        case .comments: return "Коментарі"
+        case .overview: return L("Профіль")
+        case .posts: return L("Публікації")
+        case .saved: return L("Збережені")
+        case .liked: return L("Уподобання")
+        case .comments: return L("Коментарі")
         }
     }
     var symbol: String {

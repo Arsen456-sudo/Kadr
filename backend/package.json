@@ -6,7 +6,10 @@
   "scripts": {
     "check": "node --check cloud/worker.mjs",
     "dev": "wrangler dev",
-    "deploy": "wrangler deploy"
+    "deploy": "wrangler deploy",
+    "test": "node --test cloud/worker.test.mjs"
   },
-  "devDependencies": { "wrangler": "4.169.0" }
+  "devDependencies": {
+    "wrangler": "4.169.0"
+  }
 }

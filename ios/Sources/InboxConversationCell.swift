@@ -53,16 +53,16 @@ final class InboxConversationCell: UITableViewCell {
             }
         }
         pin.isHidden = !pinned
-        accessibilityLabel = profile.name + ", @" + profile.handle + ", " + preview + (pinned ? ", закріплено" : "")
+        accessibilityLabel = profile.name + ", @" + profile.handle + ", " + preview + (pinned ? L(", закріплено") : "")
     }
     func showSaved(profile: Profile, preview: String, date: Date?, draft: Bool) {
         show(profile: profile, preview: preview, date: date ?? Date(), pinned: true, draft: draft)
         avatarTask?.cancel(); avatarTask = nil
-        name.text = "Збережене"; handle.text = "Твій особистий чат"; handle.isHidden = false
+        name.text = L("Збережені повідомлення"); handle.text = L("Твій особистий чат"); handle.isHidden = false
         avatar.contentMode = .center; avatar.image = AppSymbol.image("bookmark.fill", withConfiguration: UIImage.SymbolConfiguration(pointSize: 25, weight: .medium))
         avatar.tintColor = .kadrPeach; avatar.backgroundColor = UIColor.kadrPeach.withAlphaComponent(0.16)
         if date == nil { time.text = nil }
-        accessibilityLabel = "Збережене, особистий чат, " + preview
+        accessibilityLabel = L("Збережене, особистий чат, ") + preview
     }
     override func setHighlighted(_ highlighted: Bool, animated: Bool) {
         super.setHighlighted(highlighted, animated: animated)

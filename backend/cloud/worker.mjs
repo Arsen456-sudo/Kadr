@@ -115,6 +115,7 @@ async function serveAsset(env, request, url, name) {
   const head = await env.MEDIA.head(key); if (!head) throw new APIError(404, 'Файл не знайдено.');
   const headers = new Headers({ 'Accept-Ranges': 'bytes', 'X-Content-Type-Options': 'nosniff', ETag: head.httpEtag, 'Cache-Control': capability?.p ? 'public, max-age=300' : 'private, max-age=60' });
   head.writeHttpMetadata(headers); headers.set('Content-Length', String(head.size));
+  if (row.content_type === 'application/octet-stream') headers.set('Content-Disposition', `attachment; filename="${name}"`);
   if (request.method === 'HEAD') return new Response(null, { headers });
   const range = request.headers.get('Range');
   if (range && !/^bytes=(?:\d+-\d*|-\d+)$/.test(range)) return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${head.size}` } });
@@ -171,7 +172,7 @@ async function route(request, env) {
     if (method === 'POST' && tail === 'uploads') {
       const body = await bodyJSON(request, 10000); const bytes = Number(body.bytes);
       if (!Number.isSafeInteger(bytes) || bytes < 1 || Math.ceil(bytes / CHUNK_BYTES) > 10000) throw new APIError(400, 'Некоректний розмір файлу.');
-      if (typeof body.contentType !== 'string' || !/^(video|image|audio)\/[A-Za-z0-9.+-]+$/.test(body.contentType)) throw new APIError(400, 'Непідтримуваний тип медіа.');
+      if (typeof body.contentType !== 'string' || !/^(?:(?:video|image|audio)\/[A-Za-z0-9.+-]+|application\/octet-stream)$/.test(body.contentType)) throw new APIError(400, 'Непідтримуваний тип медіа.');
       const row = await rpc(env, user.token, 'register_asset', { file_name: name, file_bytes: bytes, mime: body.contentType });
       if (row.ready && await env.MEDIA.head(`${user.id}/${name}`)) return json({ ready: true, chunkBytes: CHUNK_BYTES });
       if (row.upload_id) return json({ uploadId: row.upload_id, parts: row.parts, ready: false, chunkBytes: CHUNK_BYTES });
@@ -232,12 +233,24 @@ async function route(request, env) {
     const peer = uuid(conversation[1]);
     if (method === 'GET') {
       const rows = await database(env, user.token, restPath('messages', { select: 'data,owner', or: `(and(owner.eq.${user.id},recipient.eq.${peer}),and(owner.eq.${peer},recipient.eq.${user.id}))`, order: 'created_at.desc,id.desc', limit: 100 }));
-      return json(await Promise.all(rows.reverse().map(row => decorate(env, user.token, url.origin, row.data, 'message', row.owner))));
+      const reactions = rows.length ? await database(env, user.token, restPath('message_reactions', { select: 'owner,message_id,emoji', message_id: `in.(${rows.map(row => uuid(row.data.id)).join(',')})` })) : [];
+      const grouped = new Map();
+      for (const row of reactions) { const values = grouped.get(row.message_id) ?? {}; values[row.owner.toUpperCase()] = row.emoji; grouped.set(row.message_id, values); }
+      return json(await Promise.all(rows.reverse().map(row => decorate(env, user.token, url.origin, { ...row.data, reactions: grouped.get(row.data.id) ?? {} }, 'message', row.owner))));
     }
     if (method === 'POST') {
-      const body = await bodyJSON(request, 50000); const id = uuid(body.id); const value = { ...body, id, senderID: user.id, recipientID: peer, createdAt: swiftNow() };
+      const body = await bodyJSON(request, 50000); const id = uuid(body.id);
+      const existing = await database(env, user.token, restPath('messages', { select: 'data,owner,recipient', id: `eq.${id}`, limit: 1 }));
+      if (existing.length) {
+        const row = existing[0];
+        if (row.owner !== user.id || row.recipient !== peer || row.data.text !== body.text || (row.data.attachmentFile ?? null) !== (body.attachmentFile ?? null)) throw new APIError(409, 'Message identity conflict');
+        return json(await decorate(env, user.token, url.origin, row.data, 'message', row.owner));
+      }
+      const value = { ...body, id, senderID: user.id, recipientID: peer, createdAt: swiftNow() };
       await rpc(env, user.token, 'apply_sync_batch', { items: [{ owner: user.id, resource: 'message', entityID: id, payload: value }] });
-      return json(value, 201);
+      const stored = await database(env, user.token, restPath('messages', { select: 'data', id: `eq.${id}`, limit: 1 }));
+      if (!stored.length) throw new APIError(503, 'Message acknowledgement unavailable');
+      return json(await decorate(env, user.token, url.origin, stored[0].data, 'message', user.id), 201);
     }
   }
   if (path === '/conversations' && method === 'GET') {

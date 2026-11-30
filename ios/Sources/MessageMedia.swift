@@ -6,20 +6,20 @@ final class VoiceRecorderController: FormController {
     private let file = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).appendingPathExtension("m4a")
     private var recorder: AVAudioRecorder?
     private var player: AVAudioPlayer?
-    private let status = makeLabel(.title2, text: "Голосове повідомлення")
+    private let status = makeLabel(.title2, text: L("Голосове повідомлення"))
     var onSend: ((URL) -> Void)?
     override func viewDidLoad() {
-        super.viewDidLoad(); title = "Голосове повідомлення"
+        super.viewDidLoad(); title = L("Голосове повідомлення")
         content.addArrangedSubview(status)
-        content.addArrangedSubview(textButton("Почати запис", symbol: "mic.fill") { [weak self] in self?.record() })
-        content.addArrangedSubview(textButton("Зупинити запис", symbol: "stop.fill") { [weak self] in
-            self?.recorder?.stop(); self?.status.text = "Записано. Можна прослухати перед надсиланням."
+        content.addArrangedSubview(textButton(L("Почати запис"), symbol: "mic.fill") { [weak self] in self?.record() })
+        content.addArrangedSubview(textButton(L("Зупинити запис"), symbol: "stop.fill") { [weak self] in
+            self?.recorder?.stop(); self?.status.text = L("Записано. Можна прослухати перед надсиланням.")
         })
-        content.addArrangedSubview(textButton("Прослухати", symbol: "play.fill") { [weak self] in
+        content.addArrangedSubview(textButton(L("Прослухати"), symbol: "play.fill") { [weak self] in
             guard let self else { return }; self.recorder?.stop()
             do { self.player = try AVAudioPlayer(contentsOf: self.file); self.player?.play() } catch { self.showMessage(error.localizedDescription) }
         })
-        content.addArrangedSubview(textButton("Надіслати", symbol: "paperplane", prominent: true) { [weak self] in
+        content.addArrangedSubview(textButton(L("Надіслати"), symbol: "paperplane", prominent: true) { [weak self] in
             guard let self else { return }; self.recorder?.stop(); self.player?.stop()
             guard FileManager.default.fileExists(atPath: self.file.path) else { return }
             self.onSend?(self.file)
@@ -29,14 +29,14 @@ final class VoiceRecorderController: FormController {
         AVAudioSession.sharedInstance().requestRecordPermission { [weak self] granted in
             DispatchQueue.main.async {
                 guard let self else { return }
-                guard granted else { self.showMessage("Дозволь доступ до мікрофона в налаштуваннях iOS."); return }
+                guard granted else { self.showMessage(L("Дозволь доступ до мікрофона в налаштуваннях iOS.")); return }
                 do {
                     self.player?.stop()
                     try AVAudioSession.sharedInstance().setCategory(.playAndRecord, mode: .default, options: [.defaultToSpeaker])
                     try AVAudioSession.sharedInstance().setActive(true)
                     self.recorder = try AVAudioRecorder(url: self.file, settings: [AVFormatIDKey: kAudioFormatMPEG4AAC, AVSampleRateKey: 44100, AVNumberOfChannelsKey: 1, AVEncoderAudioQualityKey: AVAudioQuality.high.rawValue])
                     self.recorder?.record(forDuration: 180)
-                    self.status.text = "Запис… До 3 хвилин"
+                    self.status.text = L("Запис… До 3 хвилин")
                 } catch { self.showMessage(error.localizedDescription) }
             }
         }
@@ -49,6 +49,26 @@ final class VoiceRecorderController: FormController {
 }
 
 extension LocalStore {
+    func prepareMessage(_ text: String, to peer: UUID, id: UUID, source: URL?, kind: String?, reply: UUID?, postID: String?) async throws -> ChatMessage {
+        guard let owner = active?.id else { throw SocialError.accountRequired }
+        let text = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty, text.count <= 4000 else { throw SocialError.invalidMessage }
+        var file: String?
+        if let source {
+            let suffix = source.pathExtension.lowercased()
+            guard !suffix.isEmpty, suffix.count <= 12, suffix.allSatisfy({ $0.isASCII && ($0.isLetter || $0.isNumber) }) else { throw CocoaError(.fileReadUnsupportedScheme) }
+            let name = id.uuidString.lowercased() + "." + suffix
+            let target = Self.directory.appendingPathComponent(name)
+            try await Task.detached(priority: .utility) {
+                try FileManager.default.createDirectory(at: Self.directory, withIntermediateDirectories: true)
+                if !FileManager.default.fileExists(atPath: target.path) { try FileManager.default.copyItem(at: source, to: target) }
+            }.value
+            file = name
+        }
+        guard active?.id == owner else { throw CancellationError() }
+        return ChatMessage(id: id, senderID: owner, recipientID: peer, text: text, createdAt: Date(), replyTo: reply,
+                           attachmentFile: file, attachmentKind: kind, postID: postID)
+    }
     func attachMessage(_ id: UUID, source: URL?, kind: String?, reply: UUID?, postID: String?) async throws {
         guard let owner = active?.id, state.messages?.contains(where: { $0.id == id && $0.senderID == owner }) == true else { throw SocialError.accountRequired }
         let saved = state.messages?.first(where: { $0.id == id })?.isSavedMessage == true

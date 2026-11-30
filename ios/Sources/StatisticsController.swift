@@ -31,7 +31,7 @@ final class StatisticsController: UIViewController {
     }
     required init?(coder: NSCoder) { fatalError("Use init(store:profileID:includePrivate:)") }
     override func viewDidLoad() {
-        super.viewDidLoad(); title = "Статистика"; view.overrideUserInterfaceStyle = .dark
+        super.viewDidLoad(); title = L("Статистика"); view.overrideUserInterfaceStyle = .dark
         backdrop.pin(to: view)
         let appearance = UINavigationBarAppearance(); appearance.configureWithTransparentBackground()
         appearance.titleTextAttributes = [.foregroundColor: UIColor.white]
@@ -48,8 +48,8 @@ final class StatisticsController: UIViewController {
             content.bottomAnchor.constraint(equalTo: scroll.contentLayoutGuide.bottomAnchor, constant: -36),
             content.widthAnchor.constraint(equalTo: scroll.frameLayoutGuide.widthAnchor, constant: -40)
         ])
-        let period = UISegmentedControl(items: ["7 днів", "30 днів", "90 днів"]); period.selectedSegmentIndex = 0
-        period.accessibilityLabel = "Період статистики"
+        let period = UISegmentedControl(items: [L("7 днів"), L("30 днів"), L("90 днів")]); period.selectedSegmentIndex = 0
+        period.accessibilityLabel = L("Період статистики")
         period.addAction(UIAction { [weak self, weak period] _ in
             guard let self, let period else { return }; self.days = [7, 30, 90][period.selectedSegmentIndex]; self.reload()
         }, for: .valueChanged)
@@ -65,8 +65,8 @@ final class StatisticsController: UIViewController {
         let chartStack = UIStackView(); chartStack.axis = .vertical; chartStack.spacing = 16
         chartStack.addArrangedSubview(chartTitle)
         if includePrivate {
-            let metric = UISegmentedControl(items: ["Перегляди", "Публікації"]); metric.selectedSegmentIndex = 0
-            metric.accessibilityLabel = "Показник графіка"
+            let metric = UISegmentedControl(items: [L("Перегляди"), L("Публікації")]); metric.selectedSegmentIndex = 0
+            metric.accessibilityLabel = L("Показник графіка")
             metric.addAction(UIAction { [weak self, weak metric] _ in
                 guard let self, let metric else { return }; self.showsPublications = metric.selectedSegmentIndex == 1; self.reload()
             }, for: .valueChanged)
@@ -75,14 +75,14 @@ final class StatisticsController: UIViewController {
         chart = UIHostingController(rootView: StatisticsActivityChart(points: [], publications: false, tint: .cyan))
         addChild(chart); chart.view.backgroundColor = .clear; chartStack.addArrangedSubview(chart.view); chart.didMove(toParent: self)
         chart.view.heightAnchor.constraint(equalToConstant: 240).isActive = true
-        let chartHint = makeLabel(.caption1, text: "Торкнися графіка, щоб побачити день і точне значення.", color: .secondaryLabel)
+        let chartHint = makeLabel(.caption1, text: L("Торкнися графіка, щоб побачити день і точне значення."), color: .secondaryLabel)
         chartStack.addArrangedSubview(chartHint)
         content.addArrangedSubview(card(chartStack))
 
-        let insights = UIStackView(arrangedSubviews: [statBlock("Активних днів", value: activeDays), statBlock("Максимум за день", value: peak)])
+        let insights = UIStackView(arrangedSubviews: [statBlock(L("Активних днів"), value: activeDays), statBlock(L("Максимум за день"), value: peak)])
         insights.distribution = .fillEqually; insights.spacing = 16; content.addArrangedSubview(card(insights))
-        content.addArrangedSubview(makeLabel(.title3, text: "Профіль зараз"))
-        let specifications = [("Публікації", "square.grid.2x2"), ("Уподобання", "heart"), ("Підписники", "person.2"), ("Коментарі", "bubble.left")]
+        content.addArrangedSubview(makeLabel(.title3, text: L("Профіль зараз")))
+        let specifications = [(L("Публікації"), "square.grid.2x2"), (L("Уподобання"), "heart"), (L("Підписники"), "person.2"), (L("Коментарі"), "bubble.left")]
         for row in 0..<2 {
             let pair = UIStackView(); pair.distribution = .fillEqually; pair.spacing = 12
             for index in (row * 2)..<(row * 2 + 2) {
@@ -98,7 +98,7 @@ final class StatisticsController: UIViewController {
             content.addArrangedSubview(pair)
         }
         let distribution = UIStackView(); distribution.axis = .vertical; distribution.spacing = 18
-        distribution.addArrangedSubview(makeLabel(.headline, text: "Формати публікацій"))
+        distribution.addArrangedSubview(makeLabel(.headline, text: L("Формати публікацій")))
         mix = UIHostingController(rootView: StatisticsContentChart(videos: 0, photos: 0))
         addChild(mix); mix.view.backgroundColor = .clear; mix.didMove(toParent: self)
         NSLayoutConstraint.activate([mix.view.widthAnchor.constraint(equalToConstant: 128), mix.view.heightAnchor.constraint(equalToConstant: 128)])
@@ -108,7 +108,7 @@ final class StatisticsController: UIViewController {
         distribution.addArrangedSubview(mixRow); content.addArrangedSubview(card(distribution)); mix.didMove(toParent: self)
         source.textColor = .secondaryLabel; content.addArrangedSubview(source)
         navigationItem.rightBarButtonItem = UIBarButtonItem(image: AppSymbol.image("info.circle"), primaryAction: UIAction { [weak self] _ in
-            self?.showMessage("Перегляди — різні матеріали, які ти дивився протягом дня. Повторні паузи не збільшують лічильник. Один матеріал у різні дні враховується щодня. Публікації згруповані за датою створення; без дати вони є тільки в загальному лічильнику. Профіль зараз показує наявні дані, а не приріст за період. Насиченість фону залежить від переглядів і публікацій за обрані дні.", title: "Як читати статистику")
+            self?.showMessage(L("Перегляди — різні матеріали, які ти дивився протягом дня. Повторні паузи не збільшують лічильник. Один матеріал у різні дні враховується щодня. Публікації згруповані за датою створення; без дати вони є тільки в загальному лічильнику. Профіль зараз показує наявні дані, а не приріст за період. Насиченість фону залежить від переглядів і публікацій за обрані дні."), title: L("Як читати статистику"))
         })
         NotificationCenter.default.addObserver(self, selector: #selector(dataChanged), name: .kadrLocalDidChange, object: store)
         NotificationCenter.default.addObserver(self, selector: #selector(dataChanged), name: .kadrCloudDidChange, object: store)
@@ -129,10 +129,10 @@ final class StatisticsController: UIViewController {
         let color = backdrop.apply(level: snapshot.activityLevel, animated: view.window != nil)
         rhythm.text = snapshot.rhythm
         let publications = showsPublications || !own
-        summaryTitle.text = publications ? "Публікацій за період" : "Переглянуто за період"
+        summaryTitle.text = publications ? L("Публікацій за період") : L("Переглянуто за період")
         total.text = (publications ? snapshot.published : snapshot.watched).formatted()
         comparison.text = snapshot.changeDescription(publications: publications)
-        chartTitle.text = publications ? "Публікації за днями" : "Переглянуті матеріали за днями"
+        chartTitle.text = publications ? L("Публікації за днями") : L("Переглянуті матеріали за днями")
         chart.rootView = StatisticsActivityChart(points: snapshot.points, publications: publications, tint: Color(uiColor: color))
         let visibleActivity = snapshot.points.filter { publications ? $0.published > 0 : $0.watched > 0 }
         activeDays.text = "\(visibleActivity.count) / \(days)"
@@ -142,10 +142,10 @@ final class StatisticsController: UIViewController {
         let photos = posts.filter(\.isPhoto).count
         let videos = posts.count - photos
         mix.rootView = StatisticsContentChart(videos: videos, photos: photos)
-        videoLabel.text = "Відео · \(videos.formatted())"; photoLabel.text = "Фото · \(photos.formatted())"
-        source.text = store.isCloudEnabled ? "Поточні дані, завантажені на цей пристрій. Повна серверна аналітика охоплення ще не підключена." : "Статистика цього пристрою."
-        if own { source.text! += " Перегляди рахуються окремо для кожного дня; власні чернетки не входять до публікацій." }
-        if snapshot.hasLegacyHistory { source.text! += " Старі записи містять лише останній перегляд матеріалу, тому давні дні можуть бути неповними." }
+        videoLabel.text = L("Відео · %1$@", videos.formatted()); photoLabel.text = L("Фото · %1$@", photos.formatted())
+        source.text = store.isCloudEnabled ? L("Поточні дані, завантажені на цей пристрій. Повна серверна аналітика охоплення ще не підключена.") : L("Статистика цього пристрою.")
+        if own { source.text! += L(" Перегляди рахуються окремо для кожного дня; власні чернетки не входять до публікацій.") }
+        if snapshot.hasLegacyHistory { source.text! += L(" Старі записи містять лише останній перегляд матеріалу, тому давні дні можуть бути неповними.") }
     }
     private func statBlock(_ title: String, value: UILabel) -> UIStackView {
         value.font = .preferredFont(forTextStyle: .title2).withTraits(.traitBold)
@@ -174,14 +174,14 @@ private struct StatisticsActivityChart: SwiftUI.View {
         let ticks = StatisticsSnapshot.axisTicks(maximum: points.map(value).max() ?? 0)
         Chart {
             ForEach(points) { point in
-                BarMark(x: .value("День", point.date, unit: .day), y: .value("Кількість", value(point)))
+                BarMark(x: .value(L("День"), point.date, unit: .day), y: .value(L("Кількість"), value(point)))
                     .foregroundStyle(LinearGradient(colors: [tint, tint.opacity(0.35)], startPoint: .top, endPoint: .bottom))
                     .cornerRadius(3)
                     .accessibilityLabel(point.date.formatted(date: .abbreviated, time: .omitted))
                     .accessibilityValue("\(value(point))")
             }
             if let selected {
-                RuleMark(x: .value("Обраний день", selected.date, unit: .day))
+                RuleMark(x: .value(L("Обраний день"), selected.date, unit: .day))
                     .foregroundStyle(.white.opacity(0.35))
                     .annotation(position: .top, alignment: .center, overflowResolution: .init(x: .fit, y: .disabled)) {
                         Text("\(selected.date.formatted(.dateTime.day().month(.abbreviated))) · \(value(selected))")
@@ -195,11 +195,11 @@ private struct StatisticsActivityChart: SwiftUI.View {
         .chartXSelection(value: $selection)
         .animation(reduceMotion ? nil : .smooth(duration: 0.35), value: points)
         .chartPlotStyle { $0.padding(.top, 24) }
-        .environment(\.locale, Locale(identifier: "uk_UA"))
+        .environment(\.locale, Locale.autoupdatingCurrent)
         .preferredColorScheme(.dark)
         .overlay {
             if points.allSatisfy({ value($0) == 0 }) {
-                VStack(spacing: 6) { Image(systemName: "chart.bar"); Text("Поки немає даних за цей період").font(.caption) }
+                VStack(spacing: 6) { Image(systemName: "chart.bar"); Text(L("Поки немає даних за цей період")).font(.caption) }
                     .foregroundStyle(.secondary).allowsHitTesting(false)
             }
         }
@@ -214,16 +214,16 @@ private struct StatisticsContentChart: SwiftUI.View {
             if videos + photos == 0 { Circle().stroke(.white.opacity(0.12), lineWidth: 14).padding(8) }
             else {
                 Chart {
-                    if videos > 0 { SectorMark(angle: .value("Відео", videos), innerRadius: .ratio(0.75), angularInset: 3).foregroundStyle(.cyan) }
-                    if photos > 0 { SectorMark(angle: .value("Фото", photos), innerRadius: .ratio(0.75), angularInset: 3).foregroundStyle(Color(red: 1, green: 0.65, blue: 0.48)) }
+                    if videos > 0 { SectorMark(angle: .value(L("Відео"), videos), innerRadius: .ratio(0.75), angularInset: 3).foregroundStyle(.cyan) }
+                    if photos > 0 { SectorMark(angle: .value(L("Фото"), photos), innerRadius: .ratio(0.75), angularInset: 3).foregroundStyle(Color(red: 1, green: 0.65, blue: 0.48)) }
                 }
                 .chartLegend(.hidden)
             }
             Text((videos + photos).formatted()).font(.title2.bold()).foregroundStyle(.white)
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Формати публікацій")
-        .accessibilityValue("Відео: \(videos), фото: \(photos)")
+        .accessibilityLabel(L("Формати публікацій"))
+        .accessibilityValue(L("Відео: %1$@, фото: %2$@", videos, photos))
     }
 }
 

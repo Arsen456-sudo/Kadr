@@ -50,7 +50,7 @@ final class ProfileQRController: UIViewController, UIColorPickerViewControllerDe
     }
     required init?(coder: NSCoder) { fatalError("Use init(profile:store:)") }
     override func viewDidLoad() {
-        super.viewDidLoad(); title = "QR-код"
+        super.viewDidLoad(); title = L("QR-код")
         backdrop.pin(to: view); backdrop.apply(style)
         let appearance = UINavigationBarAppearance(); appearance.configureWithTransparentBackground()
         appearance.titleTextAttributes = [.foregroundColor: UIColor.white]
@@ -59,7 +59,7 @@ final class ProfileQRController: UIViewController, UIColorPickerViewControllerDe
 
         preview.contentMode = .scaleAspectFit; preview.backgroundColor = .white
         preview.layer.cornerRadius = 24; preview.layer.cornerCurve = .continuous; preview.clipsToBounds = true
-        preview.isAccessibilityElement = true; preview.accessibilityLabel = "QR-код профілю @\(profile.handle)"
+        preview.isAccessibilityElement = true; preview.accessibilityLabel = L("QR-код профілю @%1$@", profile.handle)
         preview.accessibilityIdentifier = "profile.qr.code"
         name.text = profile.name
         name.font = .preferredFont(forTextStyle: .title2).withTraits(.traitBold)
@@ -71,9 +71,9 @@ final class ProfileQRController: UIViewController, UIColorPickerViewControllerDe
         hero.translatesAutoresizingMaskIntoConstraints = false; view.addSubview(hero)
         view.addSubview(dock)
         let buttons = UIStackView(arrangedSubviews: [
-            dockButton("Фон", symbol: "paintpalette", action: { [weak self] in self?.showBackgroundOptions() }),
-            dockButton("Код", symbol: "qrcode", action: { [weak self] in self?.showCodeOptions() }),
-            dockButton("Поділитися", symbol: "square.and.arrow.up", action: { [weak self] in self?.showShareOptions() })
+            dockButton(L("Фон"), symbol: "paintpalette", action: { [weak self] in self?.showBackgroundOptions() }),
+            dockButton(L("Код"), symbol: "qrcode", action: { [weak self] in self?.showCodeOptions() }),
+            dockButton(L("Поділитися"), symbol: "square.and.arrow.up", action: { [weak self] in self?.showShareOptions() })
         ])
         shareButton = buttons.arrangedSubviews.last as? UIButton; shareButton.isEnabled = false
         buttons.distribution = .fillEqually; buttons.spacing = 4
@@ -144,7 +144,7 @@ final class ProfileQRController: UIViewController, UIColorPickerViewControllerDe
     }
     private func showBackgroundOptions() {
         let page = FormController(); page.loadViewIfNeeded()
-        page.content.addArrangedSubview(makeLabel(.headline, text: "Палітра"))
+        page.content.addArrangedSubview(makeLabel(.headline, text: L("Палітра")))
         let grid = UIStackView(); grid.axis = .vertical; grid.spacing = 8
         let columns = traitCollection.preferredContentSizeCategory.isAccessibilityCategory ? 2 : 3
         for start in stride(from: 0, to: ProfileQRStyle.paletteNames.count, by: columns) {
@@ -171,18 +171,18 @@ final class ProfileQRController: UIViewController, UIColorPickerViewControllerDe
         }
         page.content.addArrangedSubview(grid)
         let colors = UIStackView(arrangedSubviews: [
-            textButton("Перший колір", symbol: "circle.lefthalf.filled") { [weak self, weak page] in self?.chooseColor(0, from: page) },
-            textButton("Другий колір", symbol: "circle.righthalf.filled") { [weak self, weak page] in self?.chooseColor(1, from: page) }
+            textButton(L("Перший колір"), symbol: "circle.lefthalf.filled") { [weak self, weak page] in self?.chooseColor(0, from: page) },
+            textButton(L("Другий колір"), symbol: "circle.righthalf.filled") { [weak self, weak page] in self?.chooseColor(1, from: page) }
         ])
         colors.spacing = 10; colors.distribution = .fillEqually; page.content.addArrangedSubview(colors)
         let pattern = textButton(ProfileQRStyle.patternNames[min(max(style.pattern, 0), ProfileQRStyle.patternNames.count - 1)], symbol: "circle.hexagongrid") { }
-        pattern.accessibilityLabel = "Візерунок фону"
+        pattern.accessibilityLabel = L("Візерунок фону")
         pattern.menu = patternMenu(for: pattern); pattern.showsMenuAsPrimaryAction = true
-        page.content.addArrangedSubview(makeLabel(.headline, text: "Візерунок")); page.content.addArrangedSubview(pattern)
-        showWindow(page, title: "Фон QR-коду")
+        page.content.addArrangedSubview(makeLabel(.headline, text: L("Візерунок"))); page.content.addArrangedSubview(pattern)
+        showWindow(page, title: L("Фон QR-коду"))
     }
     private func patternMenu(for button: UIButton) -> UIMenu {
-        UIMenu(title: "Візерунок", options: .singleSelection, children: ProfileQRStyle.patternNames.enumerated().map { index, name in
+        UIMenu(title: L("Візерунок"), options: .singleSelection, children: ProfileQRStyle.patternNames.enumerated().map { index, name in
             UIAction(title: name, state: style.pattern == index ? .on : .off) { [weak self, weak button] _ in
                 guard let self, let button else { return }; self.style.pattern = index; self.saveStyle()
                 button.configuration?.title = name; button.menu = self.patternMenu(for: button)
@@ -192,20 +192,20 @@ final class ProfileQRController: UIViewController, UIColorPickerViewControllerDe
     private func showCodeOptions() {
         let page = FormController(); page.loadViewIfNeeded()
         let markers = UISwitch(); markers.isOn = style.roundedEyes
-        markers.accessibilityLabel = "Заокруглені маркери QR-коду"
+        markers.accessibilityLabel = L("Заокруглені маркери QR-коду")
         markers.addAction(UIAction { [weak self, weak markers] _ in
             guard let self, let markers else { return }; self.style.roundedEyes = markers.isOn
             self.saveStyle(); self.renderCode()
         }, for: .valueChanged)
-        let row = UIStackView(arrangedSubviews: [makeLabel(.body, text: "Заокруглені маркери"), markers]); row.alignment = .center; row.spacing = 12
+        let row = UIStackView(arrangedSubviews: [makeLabel(.body, text: L("Заокруглені маркери")), markers]); row.alignment = .center; row.spacing = 12
         page.content.addArrangedSubview(row)
-        page.content.addArrangedSubview(makeLabel(.subheadline, text: "Код залишається контрастним на білому тлі. Колір та візерунки змінюють фон навколо нього.", color: .secondaryLabel))
-        showWindow(page, title: "Вигляд коду")
+        page.content.addArrangedSubview(makeLabel(.subheadline, text: L("Код залишається контрастним на білому тлі. Колір та візерунки змінюють фон навколо нього."), color: .secondaryLabel))
+        showWindow(page, title: L("Вигляд коду"))
     }
     private func chooseColor(_ index: Int, from presenter: UIViewController?) {
         guard let presenter else { return }; editingColor = index
         let picker = UIColorPickerViewController(); picker.delegate = self; picker.supportsAlpha = false
-        picker.selectedColor = style.colors[index]; picker.title = index == 0 ? "Перший колір" : "Другий колір"
+        picker.selectedColor = style.colors[index]; picker.title = index == 0 ? L("Перший колір") : L("Другий колір")
         presenter.present(picker, animated: true)
     }
     func colorPickerViewControllerDidFinish(_ viewController: UIColorPickerViewController) {
@@ -220,13 +220,13 @@ final class ProfileQRController: UIViewController, UIColorPickerViewControllerDe
             let image = await Task.detached(priority: .userInitiated) { ProfileQRRenderer.code(profile: profile, style: style) }.value
             guard !Task.isCancelled, let self else { return }
             self.preview.image = image; self.shareButton.isEnabled = image != nil
-            if image == nil { (self.presentedViewController ?? self).showMessage("Не вдалося створити QR-код. Спробуй ще раз.") }
+            if image == nil { (self.presentedViewController ?? self).showMessage(L("Не вдалося створити QR-код. Спробуй ще раз.")) }
         }
     }
     private func showShareOptions() {
-        let page = ActionListController("Поділитися")
+        let page = ActionListController(L("Поділитися"))
         page.rows = [
-            StudioRow(title: "Надіслати QR-код", detail: "Зображення з твоїм оформленням", icon: "square.and.arrow.up", action: { [weak self, weak page] in
+            StudioRow(title: L("Надіслати QR-код"), detail: L("Зображення з твоїм оформленням"), icon: "square.and.arrow.up", action: { [weak self, weak page] in
                 guard let self, let page, let code = self.preview.image else { return }
                 let image = ProfileQRRenderer.image(profile: self.profile, style: self.style, code: code)
                 let share = UIActivityViewController(activityItems: [image], applicationActivities: nil)
@@ -234,13 +234,13 @@ final class ProfileQRController: UIViewController, UIColorPickerViewControllerDe
                 share.popoverPresentationController?.sourceRect = CGRect(x: page.view.bounds.midX, y: page.view.bounds.midY, width: 1, height: 1)
                 page.present(share, animated: true)
             }),
-            StudioRow(title: "Скопіювати посилання", icon: "link", action: { [weak self, weak page] in
+            StudioRow(title: L("Скопіювати посилання"), icon: "link", action: { [weak self, weak page] in
                 guard let self else { return }; UIPasteboard.general.string = "kadr://profile/\(self.profile.handle)"
                 page?.dismiss(animated: true)
-                UIAccessibility.post(notification: .announcement, argument: "Посилання скопійовано")
+                UIAccessibility.post(notification: .announcement, argument: L("Посилання скопійовано"))
             })
         ]
-        showWindow(page, title: "Поділитися")
+        showWindow(page, title: L("Поділитися"))
     }
     deinit { renderTask?.cancel() }
 }

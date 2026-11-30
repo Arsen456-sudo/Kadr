@@ -15,32 +15,32 @@ final class AccountController: FormController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "Профіль у Кадрі"
-        content.addArrangedSubview(makeLabel(.body, text: "Створи локальний профіль, щоб ставити лайки, коментувати й додавати відео.", color: .secondaryLabel))
-        content.addArrangedSubview(textButton("Створити локальний акаунт", symbol: "person.badge.plus", prominent: true) { [weak self] in
+        title = L("Профіль у Кадрі")
+        content.addArrangedSubview(makeLabel(.body, text: L("Створи локальний профіль, щоб ставити лайки, коментувати й додавати відео."), color: .secondaryLabel))
+        content.addArrangedSubview(textButton(L("Створити локальний акаунт"), symbol: "person.badge.plus", prominent: true) { [weak self] in
             guard let self else { return }
             let photo = AccountPhotoController(store: self.store)
             photo.onAuthenticated = { [weak self] in self?.onAuthenticated?() }
             self.navigationController?.pushViewController(photo, animated: true)
         })
         for profile in store.profiles {
-            content.addArrangedSubview(textButton("Продовжити як @\(profile.handle)") { [weak self] in
+            content.addArrangedSubview(textButton(L("Продовжити як @%1$@", profile.handle)) { [weak self] in
                 guard let self else { return }
                 self.store.select(profile.id)
                 if self.store.active?.id == profile.id {
                     self.onAuthenticated?()
                 } else {
-                    self.showMessage(self.store.errorMessage ?? "Не вдалося відкрити профіль.")
+                    self.showMessage(self.store.errorMessage ?? L("Не вдалося відкрити профіль."))
                     self.store.errorMessage = nil
                 }
             })
         }
-        content.addArrangedSubview(textButton("Налаштування та відновлення", symbol: "gearshape") { [weak self] in
+        content.addArrangedSubview(textButton(L("Налаштування та відновлення"), symbol: "gearshape") { [weak self] in
             guard let self else { return }; let settings = SettingsController(store: self.store)
             settings.onRestore = { [weak self] in self?.onAuthenticated?() }
             self.navigationController?.pushViewController(settings, animated: true)
         })
-        content.addArrangedSubview(textButton("Дивитися без акаунта") { [weak self] in
+        content.addArrangedSubview(textButton(L("Дивитися без акаунта")) { [weak self] in
             self?.onGuest?()
         })
     }
@@ -62,7 +62,7 @@ private final class AccountPhotoController: FormController, PHPickerViewControll
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "Фото профілю"
+        title = L("Фото профілю")
         let well = UIView()
         avatar.translatesAutoresizingMaskIntoConstraints = false
         well.addSubview(avatar)
@@ -74,7 +74,7 @@ private final class AccountPhotoController: FormController, PHPickerViewControll
             avatar.heightAnchor.constraint(equalToConstant: 96)
         ])
         content.addArrangedSubview(well)
-        content.addArrangedSubview(textButton("Вибрати фото", symbol: "photo") { [weak self] in
+        content.addArrangedSubview(textButton(L("Вибрати фото"), symbol: "photo") { [weak self] in
             guard let self else { return }
             var configuration = PHPickerConfiguration()
             configuration.filter = .images
@@ -82,8 +82,8 @@ private final class AccountPhotoController: FormController, PHPickerViewControll
             picker.delegate = self
             self.present(picker, animated: true)
         })
-        content.addArrangedSubview(textButton("Далі", prominent: true) { [weak self] in self?.advance() })
-        content.addArrangedSubview(textButton("Пропустити фото") { [weak self] in
+        content.addArrangedSubview(textButton(L("Далі"), prominent: true) { [weak self] in self?.advance() })
+        content.addArrangedSubview(textButton(L("Пропустити фото")) { [weak self] in
             self?.photo = nil
             self?.avatar.image = AppSymbol.image( "person.crop.circle.fill")
             self?.advance()
@@ -106,7 +106,7 @@ private final class AccountPhotoController: FormController, PHPickerViewControll
             DispatchQueue.main.async {
                 guard let self, self.generation == request else { return }
                 guard let image = object as? UIImage, image.size.width > 0, image.size.height > 0 else {
-                    self.showMessage("Не вдалося відкрити фото.")
+                    self.showMessage(L("Не вдалося відкрити фото."))
                     return
                 }
                 let size = CGSize(width: 300, height: 300)
@@ -140,10 +140,10 @@ private final class AccountHandleController: FormController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "Нікнейм"
-        content.addArrangedSubview(makeLabel(.body, text: "За @нікнеймом інші зможуть знайти твій профіль."))
+        title = L("Нікнейм")
+        content.addArrangedSubview(makeLabel(.body, text: L("За @нікнеймом інші зможуть знайти твій профіль.")))
         field.borderStyle = .roundedRect
-        field.placeholder = "@нікнейм"
+        field.placeholder = L("@нікнейм")
         field.accessibilityIdentifier = "account.handle"
         field.autocapitalizationType = .none
         field.autocorrectionType = .no
@@ -153,7 +153,7 @@ private final class AccountHandleController: FormController {
         field.returnKeyType = .next
         field.addAction(UIAction { [weak self] _ in self?.advance() }, for: .editingDidEndOnExit)
         content.addArrangedSubview(field)
-        content.addArrangedSubview(textButton("Далі", prominent: true) { [weak self] in self?.advance() })
+        content.addArrangedSubview(textButton(L("Далі"), prominent: true) { [weak self] in self?.advance() })
     }
 
     private func advance() {
@@ -185,17 +185,17 @@ private final class AccountNameController: FormController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "Твоє ім’я"
+        title = L("Твоє ім’я")
         for field in [name, bio] {
             field.borderStyle = .roundedRect
             field.font = .preferredFont(forTextStyle: .body)
             field.adjustsFontForContentSizeCategory = true
             content.addArrangedSubview(field)
         }
-        name.placeholder = "Ім’я"
+        name.placeholder = L("Ім’я")
         name.accessibilityIdentifier = "account.name"
-        bio.placeholder = "Опис профілю"
-        content.addArrangedSubview(textButton("Завершити", prominent: true) { [weak self] in
+        bio.placeholder = L("Опис профілю")
+        content.addArrangedSubview(textButton(L("Завершити"), prominent: true) { [weak self] in
             guard let self else { return }
             if let error = self.store.register(handle: self.handle, name: String((self.name.text ?? "").prefix(60)),
                                                bio: String((self.bio.text ?? "").prefix(200)), avatar: self.avatar) {

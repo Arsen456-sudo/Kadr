@@ -32,9 +32,16 @@ jobs:
       - name: Select compatible fallback Xcode
         if: startsWith(inputs.runner, 'macos-15')
         run: sudo xcode-select -s /Applications/Xcode_26.3.app/Contents/Developer
+      - name: Check message API contract
+        run: node --test backend/cloud/worker.test.mjs
+      - name: Check bundled localizations
+        run: |
+          python3 ios/ci/check_localization.py
+          swiftc ios/Sources/Localization.swift ios/ci/localization-checks/main.swift -o "$RUNNER_TEMP/kadr-localization-checks"
+          "$RUNNER_TEMP/kadr-localization-checks"
       - name: Check statistics aggregation
         run: |
-          swiftc ios/Sources/StatisticsData.swift ios/ci/statistics-checks/main.swift -o "$RUNNER_TEMP/kadr-statistics-checks"
+          swiftc ios/Sources/Localization.swift ios/Sources/StatisticsData.swift ios/ci/statistics-checks/main.swift -o "$RUNNER_TEMP/kadr-statistics-checks"
           "$RUNNER_TEMP/kadr-statistics-checks"
       - name: Generate Xcode project
         run: |
@@ -62,6 +69,15 @@ jobs:
           primary_icon = info.get('CFBundleIcons', {}).get('CFBundlePrimaryIcon', {})
           assert primary_icon.get('CFBundleIconName') == 'AppIcon', 'The app must include its configured primary icon'
           assert (app / 'Assets.car').is_file(), 'Compiled icon asset catalog is missing'
+          assert info.get('CFBundleDevelopmentRegion') == 'en', 'English must be the fallback language'
+          expected = json.loads(pathlib.Path('ios/Localization/coverage.json').read_text())['localizations']
+          for locale in expected:
+              resource = app / (locale + '.lproj')
+              assert (resource / 'Localizable.strings').is_file(), f'Missing compiled UI strings: {locale}'
+              assert (resource / 'InfoPlist.strings').is_file(), f'Missing localized permissions: {locale}'
+          for locale, title in [('en', 'Profile'), ('uk', 'Профіль')]:
+              strings = plistlib.loads((app / (locale + '.lproj') / 'Localizable.strings').read_bytes())
+              assert strings['Профіль'] == title, f'Unexpected profile translation: {locale}'
           PY
           test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleSupportedPlatforms:0' "$app/Info.plist")" = iPhoneOS
           lipo "$app/Kadr" -verify_arch arm64

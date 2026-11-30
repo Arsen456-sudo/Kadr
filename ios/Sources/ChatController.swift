@@ -47,7 +47,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     required init?(coder: NSCoder) { fatalError("Use init(store:repository:peer:)") }
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = isSaved ? "Збережене" : "@\(peer.handle)"
+        title = isSaved ? L("Збережені повідомлення") : "@\(peer.handle)"
         navigationItem.largeTitleDisplayMode = .never
         navigationController?.navigationBar.prefersLargeTitles = false
         navigationItem.leftBarButtonItem = UIBarButtonItem(image: AppSymbol.image("chevron.backward"), primaryAction: UIAction { [weak self] _ in
@@ -55,7 +55,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
             if self.navigationController?.viewControllers.first === self { self.dismiss(animated: true) }
             else { self.navigationController?.popViewController(animated: true) }
         })
-        navigationItem.leftBarButtonItem?.accessibilityLabel = "Назад до розмов"
+        navigationItem.leftBarButtonItem?.accessibilityLabel = L("Назад до розмов")
         view.backgroundColor = .systemBackground
         wallpaper.contentMode = .scaleAspectFill; wallpaper.clipsToBounds = true
         wallpaper.pin(to: view)
@@ -70,9 +70,9 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         avatarButton.configuration?.cornerStyle = .capsule
         avatarButton.configuration?.contentInsets = .init(top: 7, leading: 7, bottom: 7, trailing: 7)
         avatarButton.imageView?.layer.cornerRadius = 15; avatarButton.imageView?.clipsToBounds = true
-        avatarButton.accessibilityLabel = "Відкрити профіль @" + peer.handle
+        avatarButton.accessibilityLabel = L("Відкрити профіль @") + peer.handle
         NSLayoutConstraint.activate([avatarButton.widthAnchor.constraint(equalToConstant: 44), avatarButton.heightAnchor.constraint(equalToConstant: 44)])
-        if isSaved { avatarButton.configuration?.image = AppSymbol.image("bookmark.fill"); avatarButton.accessibilityLabel = "Про Збережене" }
+        if isSaved { avatarButton.configuration?.image = AppSymbol.image("bookmark.fill"); avatarButton.accessibilityLabel = L("Про Збережене") }
         avatarButton.addAction(UIAction { [weak self] _ in self?.openProfile() }, for: .primaryActionTriggered)
         navigationItem.rightBarButtonItem = UIBarButtonItem(customView: avatarButton)
         if !isSaved, peer.avatar == nil, let url = peer.avatarRemoteURL {
@@ -93,56 +93,56 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         table.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(table)
         field.text = store.studio.chatDrafts[peer.id.uuidString]
-        field.placeholder = "Повідомлення"
+        field.placeholder = L("Повідомлення")
         field.returnKeyType = .send
         field.font = .preferredFont(forTextStyle: .body); field.adjustsFontForContentSizeCategory = true
         field.textColor = .label; field.borderStyle = .none
         field.delegate = self
-        field.accessibilityLabel = "Текст повідомлення"
+        field.accessibilityLabel = L("Текст повідомлення")
         field.addAction(UIAction { [weak self] _ in self?.updateSend() }, for: .editingChanged)
         let island = glassIsland()
         field.pin(to: island.contentView, insets: .init(top: 0, leading: 16, bottom: 0, trailing: 16))
         island.heightAnchor.constraint(equalToConstant: 48).isActive = true
         send.configuration?.image = AppSymbol.image("arrow.up", withConfiguration: UIImage.SymbolConfiguration(pointSize: 20, weight: .semibold))
         send.configuration?.cornerStyle = .capsule
-        send.accessibilityLabel = "Надіслати повідомлення"
+        send.accessibilityLabel = L("Надіслати повідомлення")
         send.widthAnchor.constraint(equalToConstant: 48).isActive = true
         send.heightAnchor.constraint(equalToConstant: 48).isActive = true
         send.addAction(UIAction { [weak self] _ in self?.sendMessage() }, for: .primaryActionTriggered)
         let attach = UIButton(configuration: .glass())
         attach.configuration?.image = AppSymbol.image("plus")
-        attach.accessibilityLabel = "Додати вкладення"
+        attach.accessibilityLabel = L("Додати вкладення")
         attach.widthAnchor.constraint(equalToConstant: 48).isActive = true
         attach.heightAnchor.constraint(equalToConstant: 48).isActive = true
         attach.configuration?.cornerStyle = .capsule
-        attach.menu = UIMenu(children: [UIAction(title: "Фотографія", image: AppSymbol.image("photo")) { [weak self] _ in
+        attach.menu = UIMenu(children: [UIAction(title: L("Фотографія"), image: AppSymbol.image("photo")) { [weak self] _ in
             guard let self else { return }; var configuration = PHPickerConfiguration(); configuration.filter = .images; configuration.selectionLimit = 1
             let picker = PHPickerViewController(configuration: configuration); picker.delegate = self; self.present(picker, animated: true)
-        }, UIAction(title: "Голосове повідомлення", image: AppSymbol.image("mic")) { [weak self] _ in
+        }, UIAction(title: L("Голосове повідомлення"), image: AppSymbol.image("mic")) { [weak self] _ in
             guard let self else { return }; let recorder = VoiceRecorderController()
             recorder.onSend = { [weak self, weak recorder] url in
                 let retained = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).appendingPathExtension("m4a")
                 do { try FileManager.default.copyItem(at: url, to: retained) } catch { self?.showMessage(error.localizedDescription); return }
-                self?.attachment = retained; self?.attachmentKind = "audio"; self?.field.text = "Голосове повідомлення"
+                self?.attachment = retained; self?.attachmentKind = "audio"; self?.field.text = L("Голосове повідомлення")
                 self?.sendMessage(); recorder?.navigationController?.popViewController(animated: true)
             }; self.navigationController?.pushViewController(recorder, animated: true)
-        }, UIAction(title: "Публікація", image: AppSymbol.image("play.rectangle")) { [weak self] _ in
-            guard let self else { return }; let page = ActionListController("Надіслати публікацію")
+        }, UIAction(title: L("Публікація"), image: AppSymbol.image("play.rectangle")) { [weak self] _ in
+            guard let self else { return }; let page = ActionListController(L("Надіслати публікацію"))
             page.rows = self.store.allClips.map { clip in StudioRow(title: clip.caption, icon: "play", action: { [weak self, weak page] in
-                self?.sharedPost = clip.id; self?.field.text = clip.caption.isEmpty ? "Публікація" : clip.caption
+                self?.sharedPost = clip.id; self?.field.text = clip.caption.isEmpty ? L("Публікація") : clip.caption
                 self?.sendMessage(); page?.navigationController?.popViewController(animated: true)
             }) }; self.navigationController?.pushViewController(page, animated: true)
-        }, UIAction(title: "Файл", image: AppSymbol.image("doc")) { [weak self] _ in
+        }, UIAction(title: L("Файл"), image: AppSymbol.image("doc")) { [weak self] _ in
             guard let self else { return }
-            let types: [UTType] = self.store.isCloudEnabled && !self.isSaved ? [.image, .audio, .movie] : [.item]
+            let types: [UTType] = [UTType.item]
             let picker = UIDocumentPickerViewController(forOpeningContentTypes: types, asCopy: true)
             picker.delegate = self; self.present(picker, animated: true)
-        }, UIAction(title: "Шпалери з фото", image: AppSymbol.image("photo.artframe")) { [weak self] _ in
+        }, UIAction(title: L("Шпалери з фото"), image: AppSymbol.image("photo.artframe")) { [weak self] _ in
             guard let self else { return }; self.pickingWallpaper = true
             var configuration = PHPickerConfiguration(); configuration.filter = .images; configuration.selectionLimit = 1
             let picker = PHPickerViewController(configuration: configuration); picker.delegate = self; self.present(picker, animated: true)
-        }, UIAction(title: "Прибрати шпалери", image: AppSymbol.image("rectangle")) { [weak self] _ in self?.removeWallpaper() },
-        UIAction(title: "Закріпити / відкріпити розмову", image: AppSymbol.image("pin")) { [weak self] _ in
+        }, UIAction(title: L("Прибрати шпалери"), image: AppSymbol.image("rectangle")) { [weak self] _ in self?.removeWallpaper() },
+        UIAction(title: L("Закріпити / відкріпити розмову"), image: AppSymbol.image("pin")) { [weak self] _ in
             guard let self else { return }; self.store.changeStudio { account in
                 if account.pinnedChats.remove(self.peer.id) == nil { account.pinnedChats.insert(self.peer.id) }
             }
@@ -198,7 +198,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                     self.table.scrollToRow(at: IndexPath(row: self.visibleRows.count - 1, section: 0), at: .bottom, animated: !first && !UIAccessibility.isReduceMotionEnabled)
                 }
                 if messages.isEmpty {
-                    let empty = makeLabel(.body, text: self.isSaved ? "Зберігай тут нотатки, посилання, фото та файли. Вони залишаться після перезапуску." : "Почни розмову з @" + self.peer.handle, color: .secondaryLabel)
+                    let empty = makeLabel(.body, text: self.isSaved ? L("Зберігай тут нотатки, посилання, фото та файли. Вони залишаться після перезапуску.") : L("Почни розмову з @") + self.peer.handle, color: .secondaryLabel)
                     empty.textAlignment = .center; empty.numberOfLines = 0; self.table.backgroundView = empty
                 } else { self.table.backgroundView = nil }
             } catch {
@@ -214,9 +214,10 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         guard sendTask == nil, accountID != nil, accountID == store.active?.id else { return }
         let text = (field.text ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
         guard !text.isEmpty, text.count <= 4000 else { return }
-        let id = retryText == text ? (retryID ?? UUID()) : UUID()
+        let retryKey = [text, attachment?.absoluteString ?? "", attachmentKind ?? "", replyTo?.uuidString ?? "", sharedPost ?? ""].joined(separator: "\n")
+        let id = retryText == retryKey ? (retryID ?? UUID()) : UUID()
         retryID = id
-        retryText = text
+        retryText = retryKey
         field.isEnabled = false
         send.isEnabled = false
         if !UIAccessibility.isReduceMotionEnabled { send.imageView?.addSymbolEffect(.bounce) }
@@ -225,11 +226,12 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
             guard let self else { return }
             defer { self.sendTask = nil; self.field.isEnabled = true; self.updateSend() }
             do {
-                _ = try await self.repository.send(text: text, to: self.peer.id, id: id)
-                try await self.store.attachMessage(id, source: source, kind: kind, reply: reply, postID: post)
+                let message = try await self.store.prepareMessage(text, to: self.peer.id, id: id, source: source, kind: kind, reply: reply, postID: post)
+                _ = try await self.repository.send(message: message)
+                guard self.store.active?.id == self.accountID else { throw CancellationError() }
                 try await self.store.flush()
                 self.attachment = nil; self.attachmentKind = nil; self.sharedPost = nil; self.replyTo = nil
-                self.field.placeholder = "Повідомлення"
+                self.field.placeholder = L("Повідомлення")
                 self.field.text = ""
                 self.store.changeStudio { $0.chatDrafts[self.peer.id.uuidString] = nil }
                 self.retryID = nil
@@ -289,18 +291,18 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         let message = visibleRows[indexPath.row]
         return UIContextMenuConfiguration(identifier: nil, previewProvider: nil) { [weak self] _ in
             guard let self else { return nil }
-            var actions = [UIAction(title: "Відповісти", image: AppSymbol.image("arrowshape.turn.up.left")) { [weak self] _ in
-                self?.replyTo = message.id; self?.field.placeholder = "Відповідь на: " + String(message.text.prefix(32)); self?.field.becomeFirstResponder()
+            var actions = [UIAction(title: L("Відповісти"), image: AppSymbol.image("arrowshape.turn.up.left")) { [weak self] _ in
+                self?.replyTo = message.id; self?.field.placeholder = L("Відповідь на: ") + String(message.text.prefix(32)); self?.field.becomeFirstResponder()
             }]
             actions += ["❤️", "👍", "😂", "🔥"].map { emoji in UIAction(title: emoji) { [weak self] _ in self?.store.reactToMessage(message, emoji: emoji) } }
             if message.senderID == self.accountID {
-                actions.append(UIAction(title: "Редагувати", image: AppSymbol.image("pencil")) { [weak self] _ in
-                    guard let self else { return }; let alert = UIAlertController(title: "Повідомлення", message: nil, preferredStyle: .alert)
+                actions.append(UIAction(title: L("Редагувати"), image: AppSymbol.image("pencil")) { [weak self] _ in
+                    guard let self else { return }; let alert = UIAlertController(title: L("Повідомлення"), message: nil, preferredStyle: .alert)
                     alert.addTextField { $0.text = message.text }
-                    alert.addAction(UIAlertAction(title: "Зберегти", style: .default) { [weak self] _ in self?.store.editMessage(message, text: alert.textFields?.first?.text ?? "") })
-                    alert.addAction(UIAlertAction(title: "Скасувати", style: .cancel)); self.present(alert, animated: true)
+                    alert.addAction(UIAlertAction(title: L("Зберегти"), style: .default) { [weak self] _ in self?.store.editMessage(message, text: alert.textFields?.first?.text ?? "") })
+                    alert.addAction(UIAlertAction(title: L("Скасувати"), style: .cancel)); self.present(alert, animated: true)
                 })
-                actions.append(UIAction(title: "Видалити", image: AppSymbol.image("trash"), attributes: .destructive) { [weak self] _ in self?.store.deleteMessage(message) })
+                actions.append(UIAction(title: L("Видалити"), image: AppSymbol.image("trash"), attributes: .destructive) { [weak self] _ in self?.store.deleteMessage(message) })
             }
             return UIMenu(children: actions)
         }
@@ -318,14 +320,14 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                     let url = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).appendingPathExtension("jpg")
                     do {
                         try await Task.detached(priority: .utility) { try data.write(to: url, options: .atomic) }.value
-                        self.attachment = url; self.attachmentKind = "photo"; self.field.text = "Фотографія"; self.sendMessage()
+                        self.attachment = url; self.attachmentKind = "photo"; self.field.text = L("Фотографія"); self.sendMessage()
                     } catch { self.showMessage(error.localizedDescription) }
                 }
             }
         }
     }
     private func openProfile() {
-        if isSaved { showMessage("Твій особистий чат для нотаток, посилань і вкладень. Зараз він зберігається на цьому пристрої окремо для твого акаунта.", title: "Збережене"); return }
+        if isSaved { showMessage(store.isCloudEnabled ? L("Твій особистий чат для нотаток, посилань і файлів. Повідомлення зберігаються на сервері й синхронізуються між твоїми пристроями.") : L("Твій особистий чат для нотаток, посилань і вкладень. Зараз він зберігається на цьому пристрої окремо для твого акаунта."), title: L("Збережені повідомлення")); return }
         let profile = ProfileController(store: store, profileID: peer.id)
         profile.onMessage = { [weak self] in self?.navigationController?.popViewController(animated: true) }
         profile.onClip = { [weak self] clip in

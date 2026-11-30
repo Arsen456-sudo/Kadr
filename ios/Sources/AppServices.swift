@@ -26,11 +26,24 @@ final class AppServices: SocialRepository {
     func setFollowing(_ following: Bool, profileID: UUID) async throws { try await backend.setFollowing(following, profileID: profileID) }
     func conversations() async throws -> [ConversationSummary] { try await backend.conversations() }
     func messages(with profileID: UUID) async throws -> [ChatMessage] {
-        if profileID == store.active?.id { return try await savedMessages.messages(ownerID: profileID) }
+        if !store.isCloudEnabled, profileID == store.active?.id { return try await savedMessages.messages(ownerID: profileID) }
         return try await backend.messages(with: profileID)
     }
+    func send(message: ChatMessage) async throws -> ChatMessage {
+        let owner = store.active?.id
+        guard owner == message.senderID else { throw SocialError.accountRequired }
+        if store.isCloudEnabled, let file = message.attachmentFile, let configuration = CloudConfiguration.current {
+            let transport = CloudTransport(baseURL: configuration.apiURL, token: {
+                guard await CloudAuth.shared.userID == owner else { throw CancellationError() }
+                return try await CloudAuth.shared.accessToken()
+            })
+            try await transport.upload(file: LocalStore.directory.appendingPathComponent(file))
+        }
+        guard owner == store.active?.id else { throw CancellationError() }
+        return try await backend.send(message: message)
+    }
     func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage {
-        if profileID == store.active?.id { return try await savedMessages.send(text: text, ownerID: profileID, id: id) }
+        if !store.isCloudEnabled, profileID == store.active?.id { return try await savedMessages.send(text: text, ownerID: profileID, id: id) }
         return try await backend.send(text: text, to: profileID, id: id)
     }
 }
@@ -54,7 +67,14 @@ final class AppServices: SocialRepository {
     }
     func messages(with profileID: UUID) async throws -> [ChatMessage] {
         let owner = store.active?.id
-        let messages = try await remote.messages(with: profileID)
+        let messages: [ChatMessage]
+        do { messages = try await remote.messages(with: profileID) }
+        catch {
+            guard owner == store.active?.id else { throw CancellationError() }
+            let cached = store.messages(with: profileID)
+            if !cached.isEmpty { return cached }
+            throw error
+        }
         guard owner == store.active?.id else { throw CancellationError() }
         let hasPendingChanges = owner.map { store.state.cloudDirtyOwners?.contains($0) == true } ?? false
         let pending = Dictionary(store.messages(with: profileID).map { ($0.id, $0) }, uniquingKeysWith: { _, next in next })
@@ -62,7 +82,11 @@ final class AppServices: SocialRepository {
             var value = message
             if let local = pending[message.id] {
                 if hasPendingChanges, message.senderID == owner { value = local; value.attachmentRemoteURL = message.attachmentRemoteURL ?? local.attachmentRemoteURL }
-                value.reactions = local.reactions ?? message.reactions
+                if hasPendingChanges, let owner {
+                    var reactions = message.reactions ?? [:]
+                    reactions[owner.uuidString] = local.reactions?[owner.uuidString]
+                    value.reactions = reactions
+                }
                 if message.senderID == owner, message.attachmentFile == nil, local.attachmentFile != nil {
                     value.attachmentFile = local.attachmentFile; value.attachmentKind = local.attachmentKind
                     value.replyTo = local.replyTo; value.postID = local.postID
@@ -83,16 +107,26 @@ final class AppServices: SocialRepository {
             state.messages = cache
         }
         store.isApplyingRemote = previous
-        return merged
+        return store.messages(with: profileID)
+    }
+    func send(message: ChatMessage) async throws -> ChatMessage {
+        let owner = store.active?.id
+        let result = try await remote.send(message: message)
+        guard owner == store.active?.id, result.senderID == owner else { throw CancellationError() }
+        let previous = store.isApplyingRemote; store.isApplyingRemote = true
+        let saved = store.updateState { state in
+            if let index = state.messages?.firstIndex(where: { $0.id == result.id }) { state.messages?[index] = result }
+            else { state.messages = (state.messages ?? []) + [result] }
+        }
+        store.isApplyingRemote = previous
+        guard saved else { throw SocialError.unavailable }
+        try await store.flush()
+        NotificationCenter.default.post(name: .kadrMessagesDidChange, object: store)
+        return result
     }
     func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage {
-        let message = try await remote.send(text: text, to: profileID, id: id)
-        store.updateState { state in
-            if let index = state.messages?.firstIndex(where: { $0.id == message.id }) { state.messages?[index] = message }
-            else { state.messages = (state.messages ?? []) + [message] }
-        }
-        NotificationCenter.default.post(name: .kadrMessagesDidChange, object: store)
-        return message
+        guard let owner = store.active?.id else { throw SocialError.accountRequired }
+        return try await send(message: ChatMessage(id: id, senderID: owner, recipientID: profileID, text: text, createdAt: Date()))
     }
 }
 
@@ -105,6 +139,10 @@ private final class SyncedSocialRepository: SocialRepository {
     func setFollowing(_ following: Bool, profileID: UUID) async throws { try await local.setFollowing(following, profileID: profileID); try await engine.synchronize() }
     func conversations() async throws -> [ConversationSummary] { try await engine.synchronize(); return try await local.conversations() }
     func messages(with profileID: UUID) async throws -> [ChatMessage] { try await engine.synchronize(); return try await local.messages(with: profileID) }
+    func send(message: ChatMessage) async throws -> ChatMessage {
+        let result = try await local.send(message: message)
+        try await engine.synchronize(); return result
+    }
     func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage {
         let message = try await local.send(text: text, to: profileID, id: id)
         try await engine.synchronize(); return message

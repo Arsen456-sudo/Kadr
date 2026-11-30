@@ -11,16 +11,19 @@ enum AppUpdates {
     static let entries: [UpdateEntry] = {
         guard let url = Bundle.main.url(forResource: "Updates", withExtension: "json"),
               let data = try? Data(contentsOf: url), let entries = try? JSONDecoder().decode([UpdateEntry].self, from: data) else { return [] }
-        return entries
+        return entries.map { entry in
+            UpdateEntry(version: entry.version, title: L(entry.title), summary: entry.summary.map { L($0) },
+                        sections: entry.sections.map { UpdateEntry.Section(title: L($0.title), detail: L($0.detail)) })
+        }
     }()
     static var current: UpdateEntry {
         let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
-        return entries.first { $0.version == version } ?? UpdateEntry(version: version, title: "Оновлення Кадру", summary: ["Встановлена нова версія застосунку."], sections: [])
+        return entries.first { $0.version == version } ?? UpdateEntry(version: version, title: L("Оновлення Кадру"), summary: [L("Встановлена нова версія застосунку.")], sections: [])
     }
 }
 
 final class UpdatesController: UITableViewController {
-    init() { super.init(style: .insetGrouped); title = "Оновлення" }
+    init() { super.init(style: .insetGrouped); title = L("Оновлення") }
     required init?(coder: NSCoder) { fatalError("Use init()") }
     override func viewDidLoad() {
         super.viewDidLoad(); tableView.topEdgeEffect.style = .soft; tableView.bottomEdgeEffect.style = .soft
@@ -66,9 +69,9 @@ final class UpdatesController: UITableViewController {
                 guard presenter.viewIfLoaded?.window != nil, !presenter.isBeingPresented, !presenter.isBeingDismissed,
                       !(presenter is UIAlertController), presenter.transitionCoordinator == nil else { continue }
                 let entry = AppUpdates.current
-                let alert = UIAlertController(title: "Що нового · " + entry.version, message: entry.summary.map { "• " + $0 }.joined(separator: "\n\n"), preferredStyle: .alert)
-                alert.addAction(UIAlertAction(title: "Продовжити", style: .cancel))
-                alert.addAction(UIAlertAction(title: "Налаштування → Оновлення", style: .default) { [weak self, weak presenter] _ in
+                let alert = UIAlertController(title: L("Що нового · ") + entry.version, message: entry.summary.map { "• " + $0 }.joined(separator: "\n\n"), preferredStyle: .alert)
+                alert.addAction(UIAlertAction(title: L("Продовжити"), style: .cancel))
+                alert.addAction(UIAlertAction(title: L("Налаштування → Оновлення"), style: .default) { [weak self, weak presenter] _ in
                     guard let self, let presenter else { return }
                     let settings = SettingsController(store: self.store)
                     let navigation = UINavigationController(rootViewController: settings)

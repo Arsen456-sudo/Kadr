@@ -3,24 +3,24 @@ import Foundation
 enum StudioLabels {
     static func title(_ key: String) -> String {
         switch key {
-        case "atmosphere": return "Атмосфера"
-        case "minimal": return "Мінімалізм"
-        case "cinema": return "Кінематографічний"
-        case "vivid": return "Яскравий"
-        case "peach": return "Персиковий"
-        case "mint": return "Мʼятний"
-        case "violet": return "Фіолетовий"
-        case "blue": return "Синій"
-        case "rose": return "Рожевий"
-        case "following": return "Після підписки"
-        case "everyone": return "Усі"
-        case "nobody": return "Ніхто"
-        case "fit": return "Повне зображення"
-        case "square": return "Квадрат"
-        case "portrait": return "Портрет"
-        case "date": return "За датою"
-        case "author": return "За автором"
-        case "media": return "За типом медіа"
+        case "atmosphere": return L("Атмосфера")
+        case "minimal": return L("Мінімалізм")
+        case "cinema": return L("Кінематографічний")
+        case "vivid": return L("Яскравий")
+        case "peach": return L("Персиковий")
+        case "mint": return L("Мʼятний")
+        case "violet": return L("Фіолетовий")
+        case "blue": return L("Синій")
+        case "rose": return L("Рожевий")
+        case "following": return L("Після підписки")
+        case "everyone": return L("Усі")
+        case "nobody": return L("Ніхто")
+        case "fit": return L("Повне зображення")
+        case "square": return L("Квадрат")
+        case "portrait": return L("Портрет")
+        case "date": return L("За датою")
+        case "author": return L("За автором")
+        case "media": return L("За типом медіа")
         default: return key
         }
     }

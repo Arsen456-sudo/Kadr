@@ -35,7 +35,7 @@ enum AtmosphereProfile {
         stack.addArrangedSubview(identityInset)
 
         let metrics = UIStackView(); metrics.distribution = .fillEqually; metrics.spacing = 12
-        for (index, title) in ["Публікації", "Підписники", "Підписки"].enumerated() {
+        for (index, title) in [L("Публікації"), L("Підписники"), L("Підписки")].enumerated() {
             var style = UIButton.Configuration.plain()
             style.titleAlignment = .center
             style.titleTextAttributesTransformer = UIConfigurationTextAttributesTransformer { attributes in
@@ -44,7 +44,7 @@ enum AtmosphereProfile {
             style.subtitleTextAttributesTransformer = UIConfigurationTextAttributesTransformer { attributes in
                 var result = attributes; result.font = .preferredFont(forTextStyle: .caption1); result.foregroundColor = UIColor.secondaryLabel; return result
             }
-            style.title = String([counts.0, counts.1, counts.2][index]); style.subtitle = title
+            style.title = [counts.0, counts.1, counts.2][index].formatted(); style.subtitle = title
             style.baseForegroundColor = .label
             let button = UIButton(configuration: style)
             button.heightAnchor.constraint(greaterThanOrEqualToConstant: 48).isActive = true
@@ -60,20 +60,20 @@ enum AtmosphereProfile {
 
         let actions = UIStackView(); actions.distribution = .fillEqually; actions.alignment = .top; actions.spacing = 10
         if let following {
-            actions.addArrangedSubview(action(following ? "Стежу" : "Стежити", symbol: following ? "person.badge.checkmark" : "person.badge.plus", onTap: onFollow))
-            if following { actions.addArrangedSubview(action("Написати", symbol: "bubble.left.fill", onTap: onMessage)) }
+            actions.addArrangedSubview(action(following ? L("Стежу") : L("Стежити"), symbol: following ? "person.badge.checkmark" : "person.badge.plus", onTap: onFollow))
+            if following { actions.addArrangedSubview(action(L("Написати"), symbol: "bubble.left.fill", onTap: onMessage)) }
         }
-        if own { actions.addArrangedSubview(action("Налаштування", symbol: "gearshape", onTap: onSettings)) }
-        actions.addArrangedSubview(action("Поділитися", symbol: "square.and.arrow.up", onTap: onShare))
-        let more = action("Ще", symbol: "ellipsis", onTap: nil)
+        if own { actions.addArrangedSubview(action(L("Налаштування"), symbol: "gearshape", onTap: onSettings)) }
+        actions.addArrangedSubview(action(L("Поділитися"), symbol: "square.and.arrow.up", onTap: onShare))
+        let more = action(L("Ще"), symbol: "ellipsis", onTap: nil)
         if let button = more.arrangedSubviews.first as? UIButton {
             let items: [UIAction]
             if own {
-                items = [UIAction(title: "Вийти з акаунта", image: AppSymbol.image("rectangle.portrait.and.arrow.right"), attributes: .destructive) { [weak button] _ in
+                items = [UIAction(title: L("Вийти з акаунта"), image: AppSymbol.image("rectangle.portrait.and.arrow.right"), attributes: .destructive) { [weak button] _ in
                     (presenter(from: button) as? ProfileController)?.signOutFromProfile()
                 }]
             } else {
-                items = [UIAction(title: "Про автора", image: AppSymbol.image("person.text.rectangle")) { [weak button] _ in
+                items = [UIAction(title: L("Про автора"), image: AppSymbol.image("person.text.rectangle")) { [weak button] _ in
                 guard let parent = presenter(from: button) else { return }
                 parent.showMessage(profile.bio.isEmpty ? "@" + profile.handle : profile.bio)
                 }]

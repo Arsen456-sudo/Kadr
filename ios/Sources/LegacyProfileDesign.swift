@@ -18,7 +18,7 @@ enum LegacyProfileDesign {
         avatar.layer.cornerRadius = cinema ? 62 : vivid ? 30 : 44
         let photo = UIButton(type: .custom); avatar.pin(to: photo)
         NSLayoutConstraint.activate([photo.widthAnchor.constraint(equalToConstant: side), photo.heightAnchor.constraint(equalToConstant: side)])
-        photo.accessibilityLabel = "Фото @" + profile.handle
+        photo.accessibilityLabel = L("Фото @") + profile.handle
         photo.addAction(UIAction { _ in onAvatar() }, for: .primaryActionTriggered)
         let labels = UIStackView(); labels.axis = .vertical; labels.spacing = 6
         let name = makeLabel(cinema ? .largeTitle : .title1, text: profile.name)
@@ -27,7 +27,7 @@ enum LegacyProfileDesign {
         name.font = cinema ? UIFontMetrics(forTextStyle: .largeTitle).scaledFont(for: serif) : name.font.withTraits(.traitBold)
         let handle = makeLabel(.subheadline, text: "@" + profile.handle, color: vivid ? color : .secondaryLabel)
         if cinema {
-            let eyebrow = makeLabel(.caption2, text: "ПРОСТІР АВТОРА", color: color); eyebrow.textAlignment = .center; labels.addArrangedSubview(eyebrow)
+            let eyebrow = makeLabel(.caption2, text: L("ПРОСТІР АВТОРА"), color: color); eyebrow.textAlignment = .center; labels.addArrangedSubview(eyebrow)
         }
         labels.addArrangedSubview(name); labels.addArrangedSubview(handle)
         if !profile.bio.isEmpty { labels.addArrangedSubview(makeLabel(.body, text: profile.bio, color: .secondaryLabel)) }
@@ -36,7 +36,7 @@ enum LegacyProfileDesign {
         if cinema { labels.arrangedSubviews.compactMap { $0 as? UILabel }.forEach { $0.textAlignment = .center } }
         let identityHost = UIView(); identity.pin(to: identityHost, insets: .init(top: 0, leading: 24, bottom: 0, trailing: 24)); stack.addArrangedSubview(identityHost)
         let metrics = UIStackView(); metrics.distribution = .fillEqually; metrics.spacing = 8
-        for (index, title) in ["Публікації", "Підписники", "Підписки"].enumerated() {
+        for (index, title) in [L("Публікації"), L("Підписники"), L("Підписки")].enumerated() {
             var configuration = vivid ? UIButton.Configuration.prominentGlass() : .plain()
             configuration.title = String([counts.0, counts.1, counts.2][index]); configuration.subtitle = title
             configuration.titleAlignment = .center; configuration.baseForegroundColor = .label
@@ -61,11 +61,11 @@ enum LegacyProfileDesign {
         }
         let actions = UIStackView(); actions.distribution = .fillEqually; actions.spacing = 10
         if let following {
-            actions.addArrangedSubview(textButton(following ? "Стежу" : "Стежити", symbol: "person.badge.plus", prominent: !following, action: onFollow))
-            if following { actions.addArrangedSubview(textButton("Написати", symbol: "bubble.left", action: onMessage)) }
+            actions.addArrangedSubview(textButton(following ? L("Стежу") : L("Стежити"), symbol: "person.badge.plus", prominent: !following, action: onFollow))
+            if following { actions.addArrangedSubview(textButton(L("Написати"), symbol: "bubble.left", action: onMessage)) }
         }
-        if own { actions.addArrangedSubview(textButton("Налаштування", symbol: "gearshape", action: onSettings)) }
-        actions.addArrangedSubview(textButton("Поділитися", symbol: "square.and.arrow.up", action: onShare))
+        if own { actions.addArrangedSubview(textButton(L("Налаштування"), symbol: "gearshape", action: onSettings)) }
+        actions.addArrangedSubview(textButton(L("Поділитися"), symbol: "square.and.arrow.up", action: onShare))
         let actionHost = UIView(); actions.pin(to: actionHost, insets: .init(top: 0, leading: 20, bottom: 0, trailing: 20)); stack.addArrangedSubview(actionHost)
         for link in appearance.links {
             let host = UIView(); textButton(link, symbol: "link") { if let url = URL(string: link), url.scheme == "https" { UIApplication.shared.open(url) } }.pin(to: host, insets: .init(top: 0, leading: 20, bottom: 0, trailing: 20)); stack.addArrangedSubview(host)

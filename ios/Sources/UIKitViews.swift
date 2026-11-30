@@ -41,9 +41,9 @@ extension UIViewController {
         child.didMove(toParent: self)
     }
 
-    func showMessage(_ message: String, title: String = "Кадр") {
+    func showMessage(_ message: String, title: String = L("Кадр")) {
         let alert = UIAlertController(title: title, message: message, preferredStyle: .alert)
-        alert.addAction(UIAlertAction(title: "Гаразд", style: .default))
+        alert.addAction(UIAlertAction(title: L("Гаразд"), style: .default))
         present(alert, animated: true)
     }
 }
@@ -226,7 +226,7 @@ final class FeedSectionPicker: GlassSectionPicker {
     var onSelection: ((FeedSection) -> Void)?
     var onOverview: (() -> Void)?
     init() {
-        super.init(titles: ["Для тебе", "Підписки", "Огляд"])
+        super.init(titles: [L("Для тебе"), L("Підписки"), L("Огляд")])
         onIndexSelection = { [weak self] index in
             if index == 2 { self?.onOverview?() }
             else { self?.onSelection?(index == 1 ? .following : .recommended) }

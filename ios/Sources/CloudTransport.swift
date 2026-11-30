@@ -16,7 +16,7 @@ struct CloudTransport: FeatureSyncTransport, Sendable {
         guard let response = response as? HTTPURLResponse else { throw SocialError.unavailable }
         guard (200..<300).contains(response.statusCode) else {
             let value = try? JSONSerialization.jsonObject(with: data) as? [String: Any]
-            throw CloudFailure.message(value?["error"] as? String ?? "Не вдалося зв’язатися із сервером.")
+            throw CloudFailure.message(value?["error"] as? String ?? L("Не вдалося зв’язатися із сервером."))
         }
     }
     func data(_ path: String, method: String = "GET", object: [String: Any]? = nil) async throws -> Data {
@@ -39,8 +39,10 @@ struct CloudTransport: FeatureSyncTransport, Sendable {
     func upload(file: URL) async throws {
         guard FileManager.default.fileExists(atPath: file.path) else { return }
         let bytes = try file.resourceValues(forKeys: [.fileSizeKey]).fileSize ?? 0
-        guard bytes > 0 else { throw CloudFailure.message("Файл порожній.") }
-        let mime = UTType(filenameExtension: file.pathExtension)?.preferredMIMEType ?? "video/mp4"
+        guard bytes > 0 else { throw CloudFailure.message(L("Файл порожній.")) }
+        let type = UTType(filenameExtension: file.pathExtension)
+        let isMedia = type.map { $0.conforms(to: .image) || $0.conforms(to: .audio) || $0.conforms(to: .movie) } ?? false
+        let mime = isMedia ? (type?.preferredMIMEType ?? "application/octet-stream") : "application/octet-stream"
         let start = try await data("assets/\(file.lastPathComponent)/uploads", method: "POST", object: ["bytes": bytes, "contentType": mime])
         guard let state = try JSONSerialization.jsonObject(with: start) as? [String: Any] else { throw SocialError.unavailable }
         if state["ready"] as? Bool == true { return }
@@ -54,7 +56,7 @@ struct CloudTransport: FeatureSyncTransport, Sendable {
             let temporary = try await Task.detached(priority: .utility) {
                 let input = try FileHandle(forReadingFrom: file); defer { try? input.close() }
                 try input.seek(toOffset: UInt64(offset))
-                guard let bytes = try input.read(upToCount: length), bytes.count == length else { throw CloudFailure.message("Файл змінився під час завантаження.") }
+                guard let bytes = try input.read(upToCount: length), bytes.count == length else { throw CloudFailure.message(L("Файл змінився під час завантаження.")) }
                 let output = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
                 try bytes.write(to: output, options: .atomic); return output
             }.value

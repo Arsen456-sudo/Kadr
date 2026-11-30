@@ -4,7 +4,7 @@
 
 - Supabase **Kadr**, organization **Mova Works**, Free, Frankfurt: `hbjoppiriajyzvogcskk`.
 - Supabase URL: `https://hbjoppiriajyzvogcskk.supabase.co`.
-- Six migrations applied; all 14 public tables have RLS. Security advisor reports no findings.
+- Seven migrations applied; all 14 public tables have RLS. Security advisor reports no findings.
 - Worker: `https://kadr-api.kadr-cloud.workers.dev`, account `4ceb6c71b56431de269cd53510082f39`.
 - ASSET_SIGNING_SECRET is in Cloudflare secret storage. No service-role key is used. Bundled Supabase keys are publishable keys.
 - Owner activated R2 on 2026-11-29. Private Standard bucket `kadr-originals-hbjoppir` was created in WEUR and bound as MEDIA in the deployed Worker. Live health reports storage configured.
@@ -30,3 +30,12 @@ Deploy using the canonical wrangler.jsonc. The ignored bootstrap config without 
 Worker syntax/build checks passed. Live health reports database and storage configured. A small temporary object was uploaded to R2, downloaded and compared by SHA-256, then removed. Rolled-back database checks verified nickname collisions, private bookmarks, follow-gated messages and post privacy revocation; no test accounts/messages remain. Security advisor reports no findings. These checks do not validate iPhone login, the authenticated multipart API flow or production delivery.
 
 Realtime is foreground-only; APNs is not configured. Original media bytes are preserved, but network/device playback performance is not guaranteed. The old development server is separate; unrelated Android edits are excluded.
+
+
+## Server messaging (0.7.8)
+
+Saved Messages now uses the participant-only `messages` table with sender and recipient equal to the authenticated owner. Local-mode profiles keep their local adapter. The client uploads the complete attachment before creating the message. Stable UUID retries return the acknowledged record without changing its server timestamp. Edits, deletions, reactions, private drafts and pinned chats use account-scoped sync. Unknown document formats upload as `application/octet-stream` and download with `Content-Disposition: attachment`.
+
+`npm test` verifies complete sends, retry identity, self messages, reaction refresh and anonymous denial. `supabase/tests/server_messages.sql` checks sender/recipient visibility, private Saved Messages, outsider denial, follow gating, editing and deletion with rolled-back fixtures. Run this SQL only with an administrative test connection; it ends with ROLLBACK and must not be changed to COMMIT. The hosted check completed successfully and left zero test users or messages.
+
+The security advisor has no new database policy findings. Its existing Auth warning concerns leaked-password protection, which is separate from the current email-code flow: https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection . No account security settings were changed by this update.

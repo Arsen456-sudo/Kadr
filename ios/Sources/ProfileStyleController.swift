@@ -7,10 +7,10 @@ final class ProfileStyleController: FormController {
     init(store: LocalStore) { self.store = store; super.init(nibName: nil, bundle: nil) }
     required init?(coder: NSCoder) { fatalError("Use init(store:)") }
     override func viewDidLoad() {
-        super.viewDidLoad(); title = "Стиль профілю"
+        super.viewDidLoad(); title = L("Стиль профілю")
         content.spacing = 24
-        content.addArrangedSubview(makeLabel(.body, text: "Справжній вигляд твого профілю. Обери стиль — він застосовується одразу.", color: .secondaryLabel))
-        guard let profile = store.active else { content.addArrangedSubview(makeLabel(.body, text: "Увійди, щоб налаштувати оформлення.")); return }
+        content.addArrangedSubview(makeLabel(.body, text: L("Справжній вигляд твого профілю. Обери стиль — він застосовується одразу."), color: .secondaryLabel))
+        guard let profile = store.active else { content.addArrangedSubview(makeLabel(.body, text: L("Увійди, щоб налаштувати оформлення."))); return }
         for theme in ["minimal", "cinema", "vivid", "atmosphere"] {
             var appearance = store.studio.appearance; appearance.theme = theme
             let card = ProfileStylePreview(theme: theme)
@@ -62,9 +62,9 @@ private final class ProfileStylePreview: UIView {
         preview.transform = CGAffineTransform(scaleX: scale, y: scale)
     }
     func setSelected(_ selected: Bool) {
-        button.configuration?.title = selected ? "Обрано" : "Обрати"
+        button.configuration?.title = selected ? L("Обрано") : L("Обрати")
         button.configuration?.image = selected ? AppSymbol.image("checkmark") : nil
         button.configuration?.imagePadding = 6
-        button.accessibilityLabel = (selected ? "Обрано: " : "Обрати: ") + StudioLabels.title(theme)
+        button.accessibilityLabel = (selected ? L("Обрано: ") : L("Обрати: ")) + StudioLabels.title(theme)
     }
 }

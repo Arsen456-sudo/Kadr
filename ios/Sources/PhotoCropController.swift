@@ -23,7 +23,7 @@ final class PhotoCropController: UIViewController, UIScrollViewDelegate {
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = .black
-        title = "Вибери ділянку фото"
+        title = L("Вибери ділянку фото")
         scroll.pin(to: view)
         scroll.contentInsetAdjustmentBehavior = .never
         scroll.showsVerticalScrollIndicator = false
@@ -43,7 +43,7 @@ final class PhotoCropController: UIViewController, UIScrollViewDelegate {
         border.strokeColor = UIColor.white.cgColor
         border.lineWidth = 1.5
         overlay.layer.addSublayer(border)
-        let hint = makeLabel(.subheadline, text: "Перетягуй фото й змінюй масштаб двома пальцями.", color: .white)
+        let hint = makeLabel(.subheadline, text: L("Перетягуй фото й змінюй масштаб двома пальцями."), color: .white)
         hint.textAlignment = .center
         hint.isUserInteractionEnabled = false
         hint.translatesAutoresizingMaskIntoConstraints = false
@@ -138,7 +138,7 @@ final class AvatarMenuController: UIViewController {
     required init?(coder: NSCoder) { fatalError("Use init(data:editable:)") }
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "Фото профілю"
+        title = L("Фото профілю")
         view.backgroundColor = .black
         let image = UIImageView(image: data.flatMap { UIImage(data: $0) } ?? AppSymbol.image( "person.crop.circle"))
         image.contentMode = .scaleAspectFit
@@ -150,7 +150,7 @@ final class AvatarMenuController: UIViewController {
         }
         navigationItem.leftBarButtonItem = UIBarButtonItem(systemItem: .close, primaryAction: UIAction { [weak self] _ in self?.dismiss(animated: true) })
         if editable {
-            let choose = textButton("Вибрати фото або відео", symbol: "photo", prominent: true) { [weak self] in
+            let choose = textButton(L("Вибрати фото або відео"), symbol: "photo", prominent: true) { [weak self] in
                 guard let self else { return }
                 let callback = self.onChoose
                 self.dismiss(animated: true) { callback?() }

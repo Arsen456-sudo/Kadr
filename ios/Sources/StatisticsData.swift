@@ -35,16 +35,17 @@ struct StatisticsSnapshot {
     func changeDescription(publications: Bool) -> String {
         let current = publications ? published : watched
         let previous = publications ? previousPublished : previousWatched
-        guard previous > 0 else { return current == 0 ? "Поки без активності" : "Є активність після тихого періоду" }
+        guard previous > 0 else { return current == 0 ? L("Поки без активності") : L("Є активність після тихого періоду") }
         let percent = Int(((Double(current) - Double(previous)) / Double(previous) * 100).rounded())
-        return percent == 0 ? "На рівні попереднього періоду" : "\(percent > 0 ? "+" : "")\(percent)% до попереднього періоду"
+        let formatted = ((Double(current) - Double(previous)) / Double(previous)).formatted(.percent.precision(.fractionLength(0)).sign(strategy: .always))
+        return percent == 0 ? L("На рівні попереднього періоду") : L("%1$@ до попереднього періоду", formatted)
     }
     var rhythm: String {
         switch activityLevel {
-        case 0: return "Спокійний початок"
-        case ..<0.35: return "Поступово набираєш ритм"
-        case ..<0.7: return "Активний період"
-        default: return "Наповнено енергією"
+        case 0: return L("Спокійний початок")
+        case ..<0.35: return L("Поступово набираєш ритм")
+        case ..<0.7: return L("Активний період")
+        default: return L("Наповнено енергією")
         }
     }
     static func make(days: Int, now: Date = Date(), calendar: Calendar = StatisticsCalendar.current,

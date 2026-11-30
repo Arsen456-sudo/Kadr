@@ -123,7 +123,7 @@ final class LocalStore {
                 state = try JSONDecoder().decode(State.self, from: Data(contentsOf: Self.stateFile))
             } catch {
                 state = State()
-                errorMessage = "Не вдалося відкрити локальні дані."
+                errorMessage = L("Не вдалося відкрити локальні дані.")
                 canSave = false
             }
         } else {
@@ -262,10 +262,10 @@ final class LocalStore {
     func validate(handle: String, excluding profileID: UUID? = nil) -> String? {
         let handle = normalized(handle)
         guard handle.range(of: #"^[a-z0-9_]{3,24}$"#, options: .regularExpression) != nil else {
-            return "Нікнейм має містити 3–24 латинські літери, цифри або _."
+            return L("Нікнейм має містити 3–24 латинські літери, цифри або _.")
         }
         guard !state.profiles.contains(where: { $0.id != profileID && $0.handle == handle }) else {
-            return "Цей @нікнейм уже зайнято. Зміни хоча б один символ."
+            return L("Цей @нікнейм уже зайнято. Зміни хоча б один символ.")
         }
         return nil
     }
@@ -274,27 +274,27 @@ final class LocalStore {
         if let error = validate(handle: handle) { return error }
         let handle = normalized(handle)
         let name = name.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !name.isEmpty else { return "Введи імʼя." }
+        guard !name.isEmpty else { return L("Введи імʼя.") }
         let profile = Profile(id: UUID(), handle: handle, name: name, bio: bio, avatar: avatar)
         var next = state
         next.profiles.append(profile)
         next.activeID = profile.id
-        return save(next) ? nil : "Не вдалося зберегти профіль."
+        return save(next) ? nil : L("Не вдалося зберегти профіль.")
     }
 
     func updateIdentity(name: String? = nil, handle: String? = nil) -> String? {
-        guard let id = state.activeID, let index = state.profiles.firstIndex(where: { $0.id == id }) else { return "Спочатку увійди в акаунт." }
+        guard let id = state.activeID, let index = state.profiles.firstIndex(where: { $0.id == id }) else { return L("Спочатку увійди в акаунт.") }
         var next = state
         if let name {
             let value = name.trimmingCharacters(in: .whitespacesAndNewlines)
-            guard !value.isEmpty, value.count <= 200 else { return "Імʼя має містити від 1 до 200 символів." }
+            guard !value.isEmpty, value.count <= 200 else { return L("Імʼя має містити від 1 до 200 символів.") }
             next.profiles[index].name = value
         }
         if let handle {
             if let error = validate(handle: handle, excluding: id) { return error }
             next.profiles[index].handle = normalized(handle)
         }
-        guard save(next) else { return "Не вдалося зберегти профіль." }
+        guard save(next) else { return L("Не вдалося зберегти профіль.") }
         NotificationCenter.default.post(name: .kadrProfileDidChange, object: self, userInfo: ["profileID": id])
         return nil
     }
@@ -338,7 +338,7 @@ final class LocalStore {
             if let oldVideo { cleanUnreferenced([oldVideo]) }
             NotificationCenter.default.post(name: .kadrProfileDidChange, object: self, userInfo: ["profileID": id])
             return true
-        } catch { errorMessage = "Не вдалося зберегти фото профілю."; return false }
+        } catch { errorMessage = L("Не вдалося зберегти фото профілю."); return false }
     }
 
     @discardableResult
@@ -359,7 +359,7 @@ final class LocalStore {
             cleanUnreferenced(Set(old))
             NotificationCenter.default.post(name: .kadrProfileDidChange, object: self, userInfo: ["profileID": id])
             return true
-        } catch { try? FileManager.default.removeItem(at: target); errorMessage = "Не вдалося зберегти відеоаватарку."; return false }
+        } catch { try? FileManager.default.removeItem(at: target); errorMessage = L("Не вдалося зберегти відеоаватарку."); return false }
     }
 
     @discardableResult
@@ -383,7 +383,7 @@ final class LocalStore {
             return true
         } catch {
             if let destination { try? FileManager.default.removeItem(at: destination) }
-            errorMessage = "Не вдалося зберегти банер."
+            errorMessage = L("Не вдалося зберегти банер.")
             return false
         }
     }
@@ -434,7 +434,7 @@ final class LocalStore {
         guard let authorID = state.activeID, !sources.isEmpty else { return nil }
         guard sources.allSatisfy({ $0.1 == sources[0].1 }),
               sources[0].1 != .video || sources.count == 1 else {
-            errorMessage = "Вибери одне відео або альбом фотографій."
+            errorMessage = L("Вибери одне відео або альбом фотографій.")
             return nil
         }
         var copied: [URL] = []
@@ -466,7 +466,7 @@ final class LocalStore {
             return post
         } catch {
             for url in copied { try? FileManager.default.removeItem(at: url) }
-            errorMessage = "Не вдалося зберегти публікацію. Перевір вільне місце."
+            errorMessage = L("Не вдалося зберегти публікацію. Перевір вільне місце.")
             return nil
         }
     }
@@ -484,7 +484,7 @@ final class LocalStore {
             let posts = Set(next.clips.map(\.id))
             for clip in state.clips where clip.authorID == owner && !posts.contains(clip.id) { tombstone(clip.isDraft == true ? "draft" : "post", clip.id) }
             let messages = Set((next.messages ?? []).map(\.id))
-            for message in state.messages ?? [] where message.senderID == owner && !message.isSavedMessage && !messages.contains(message.id) { tombstone("message", message.id.uuidString) }
+            for message in state.messages ?? [] where message.senderID == owner && !messages.contains(message.id) { tombstone("message", message.id.uuidString) }
             let comments = Set(next.comments.values.flatMap { $0.map(\.id) })
             for comment in state.comments.values.flatMap({ $0 }) where comment.authorID == owner && !comments.contains(comment.id) { tombstone("comment", comment.id.uuidString) }
             next.studio = studio
@@ -529,8 +529,8 @@ final class LocalStore {
     }
 
     private func save(_ proposed: State) -> Bool {
-        guard !isRestoringBackup else { errorMessage = "Дочекайся завершення відновлення копії."; return false }
-        guard canSave else { errorMessage = "Локальні дані недоступні для запису."; return false }
+        guard !isRestoringBackup else { errorMessage = L("Дочекайся завершення відновлення копії."); return false }
+        guard canSave else { errorMessage = L("Локальні дані недоступні для запису."); return false }
         var next = proposed
         if isCloudEnabled, !isApplyingRemote, let owner = next.activeID {
             var dirty = next.cloudDirtyOwners ?? []; dirty.insert(owner); next.cloudDirtyOwners = dirty
@@ -538,7 +538,7 @@ final class LocalStore {
         state = next
         if !isApplyingRemote { localRevision += 1 }
         writer.onFailure = { [weak self] in
-            self?.errorMessage = "Не вдалося зберегти локальні дані. Звільни місце та спробуй ще раз."
+            self?.errorMessage = L("Не вдалося зберегти локальні дані. Звільни місце та спробуй ще раз.")
         }
         writer.submit(next)
         if !isApplyingRemote { NotificationCenter.default.post(name: .kadrLocalDidChange, object: self) }

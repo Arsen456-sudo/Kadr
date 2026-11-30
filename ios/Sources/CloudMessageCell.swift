@@ -21,7 +21,7 @@ final class CloudMessageCell: UITableViewCell {
         bubble.layer.cornerRadius = 24; bubble.layer.cornerCurve = .continuous
         contentView.addSubview(bubble)
         body.numberOfLines = 0; quote.numberOfLines = 2; attachment.numberOfLines = 2
-        time.textAlignment = .right
+        time.textAlignment = .natural
         media.contentMode = .scaleAspectFill; media.clipsToBounds = true
         media.layer.cornerRadius = 16; media.layer.cornerCurve = .continuous
         media.backgroundColor = .tertiarySystemFill
@@ -59,10 +59,10 @@ final class CloudMessageCell: UITableViewCell {
         quote.text = reply.map { "↪ " + $0 }; quote.isHidden = reply == nil
         reactions.text = message.reactions?.values.sorted().joined(separator: " ")
         reactions.isHidden = reactions.text?.isEmpty != false
-        time.text = message.createdAt.formatted(date: .omitted, time: .shortened) + (message.edited == true ? " · змінено" : "")
+        time.text = message.createdAt.formatted(date: .omitted, time: .shortened) + (message.edited == true ? L(" · змінено") : "")
         time.textColor = mine && wallpaper ? body.textColor.withAlphaComponent(0.7) : .secondaryLabel
         attachment.textColor = body.textColor
-        attachment.text = message.attachmentKind == "audio" ? "▶ Голосове повідомлення" : message.attachmentKind == "file" ? "↓ Відкрити файл" : message.postID != nil ? "▶ Переглянути публікацію" : nil
+        attachment.text = message.attachmentKind == "audio" ? L("▶ Голосове повідомлення") : message.attachmentKind == "file" ? L("↓ Відкрити файл") : message.postID != nil ? L("▶ Переглянути публікацію") : nil
         attachment.isHidden = attachment.text == nil
         media.isHidden = message.attachmentKind != "photo"
         media.image = nil
@@ -77,7 +77,7 @@ final class CloudMessageCell: UITableViewCell {
                 }
             }
         }
-        accessibilityLabel = [reply.map { "Відповідь: " + $0 }, message.text, attachment.text, reactions.text, time.text].compactMap { $0 }.joined(separator: ", ")
+        accessibilityLabel = [reply.map { L("Відповідь: ") + $0 }, message.text, attachment.text, reactions.text, time.text].compactMap { $0 }.joined(separator: ", ")
         bubble.transform = .identity; bubble.alpha = 1
     }
     func animateArrival() {

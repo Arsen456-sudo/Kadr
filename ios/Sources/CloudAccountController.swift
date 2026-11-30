@@ -21,7 +21,7 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
     init(store: LocalStore) { self.store = store; super.init(nibName: nil, bundle: nil) }
     required init?(coder: NSCoder) { fatalError("Use init(store:)") }
     override func viewDidLoad() {
-        super.viewDidLoad(); title = "Твій Кадр"
+        super.viewDidLoad(); title = L("Твій Кадр")
         signInForm()
         task = Task { [weak self] in
             guard let self else { return }
@@ -43,11 +43,11 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
     }
     private func signInForm() {
         clearForm()
-        content.addArrangedSubview(makeLabel(.largeTitle, text: "Твоя історія починається тут"))
-        content.addArrangedSubview(makeLabel(.body, text: "Увійди, щоб публікувати кадри, зберігати улюблене й спілкуватися. Без акаунта можна переглядати відкриті публікації.", color: .secondaryLabel))
-        email.keyboardType = .emailAddress; field(email, placeholder: "Електронна пошта", type: .emailAddress)
-        content.addArrangedSubview(textButton("Отримати лист для входу", symbol: "envelope", prominent: true) { [weak self] in self?.sendCode() })
-        content.addArrangedSubview(textButton("Дивитися без акаунта") { [weak self] in self?.onGuest?() })
+        content.addArrangedSubview(makeLabel(.largeTitle, text: L("Твоя історія починається тут")))
+        content.addArrangedSubview(makeLabel(.body, text: L("Увійди, щоб публікувати кадри, зберігати улюблене й спілкуватися. Без акаунта можна переглядати відкриті публікації."), color: .secondaryLabel))
+        email.keyboardType = .emailAddress; field(email, placeholder: L("Електронна пошта"), type: .emailAddress)
+        content.addArrangedSubview(textButton(L("Отримати лист для входу"), symbol: "envelope", prominent: true) { [weak self] in self?.sendCode() })
+        content.addArrangedSubview(textButton(L("Дивитися без акаунта")) { [weak self] in self?.onGuest?() })
         Task { [weak self] in
             guard let self, let configuration = CloudConfiguration.current else { return }
             let request = URLRequest(url: configuration.apiURL.appending(path: "config"))
@@ -55,7 +55,7 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
                   let value = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
                   let providers = value["providers"] as? [String: Bool],
                   self.email.isDescendant(of: self.content), await CloudAuth.shared.userID == nil else { return }
-            if providers["google"] == true { self.content.insertArrangedSubview(textButton("Продовжити з Google", symbol: "person.crop.circle") { [weak self] in self?.google() }, at: 2) }
+            if providers["google"] == true { self.content.insertArrangedSubview(textButton(L("Продовжити з Google"), symbol: "person.crop.circle") { [weak self] in self?.google() }, at: 2) }
             if providers["apple"] == true, configuration.appleSignInEnabled == true {
                 let apple = ASAuthorizationAppleIDButton(type: .signIn, style: .whiteOutline)
                 apple.heightAnchor.constraint(equalToConstant: 50).isActive = true; apple.cornerRadius = 25
@@ -66,17 +66,17 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
     }
     private func sendCode() {
         let address = (email.text ?? "").trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
-        guard address.contains("@"), address.count <= 254 else { showMessage("Вкажи свою електронну пошту."); return }
+        guard address.contains("@"), address.count <= 254 else { showMessage(L("Вкажи свою електронну пошту.")); return }
         guard task == nil || task?.isCancelled == true else { return }
         task = Task { [weak self] in
             guard let self else { return }; defer { self.task = nil }
             do {
                 try await CloudAuth.shared.requestCode(email: address)
-                self.clearForm(); self.content.addArrangedSubview(makeLabel(.title1, text: "Перевір пошту"))
-                self.content.addArrangedSubview(makeLabel(.body, text: "Ми надіслали лист на \(address). Введи код. Якщо лист містить кнопку входу, можна скопіювати її посилання й вставити сюди.", color: .secondaryLabel))
-                self.field(self.code, placeholder: "Код або посилання з листа", type: .oneTimeCode)
-                self.content.addArrangedSubview(textButton("Увійти", prominent: true) { [weak self] in self?.verify(email: address) })
-                self.content.addArrangedSubview(textButton("Інша пошта") { [weak self] in self?.signInForm() })
+                self.clearForm(); self.content.addArrangedSubview(makeLabel(.title1, text: L("Перевір пошту")))
+                self.content.addArrangedSubview(makeLabel(.body, text: L("Ми надіслали лист на %1$@. Введи код. Якщо лист містить кнопку входу, можна скопіювати її посилання й вставити сюди.", address), color: .secondaryLabel))
+                self.field(self.code, placeholder: L("Код або посилання з листа"), type: .oneTimeCode)
+                self.content.addArrangedSubview(textButton(L("Увійти"), prominent: true) { [weak self] in self?.verify(email: address) })
+                self.content.addArrangedSubview(textButton(L("Інша пошта")) { [weak self] in self?.signInForm() })
                 self.code.becomeFirstResponder()
             } catch { self.showMessage(error.localizedDescription) }
         }
@@ -104,14 +104,14 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
         } catch { showMessage(error.localizedDescription) }
     }
     private func onboarding() {
-        clearForm(); title = "Створи профіль"
-        content.addArrangedSubview(makeLabel(.largeTitle, text: "Як тебе знайти?"))
-        content.addArrangedSubview(makeLabel(.body, text: "Нікнейм унікальний для всього Кадру. Літери a–z, цифри, крапка й підкреслення; від 3 до 30 символів.", color: .secondaryLabel))
+        clearForm(); title = L("Створи профіль")
+        content.addArrangedSubview(makeLabel(.largeTitle, text: L("Як тебе знайти?")))
+        content.addArrangedSubview(makeLabel(.body, text: L("Нікнейм унікальний для всього Кадру. Літери a–z, цифри, крапка й підкреслення; від 3 до 30 символів."), color: .secondaryLabel))
         avatarButton.configuration?.cornerStyle = .capsule
         avatarButton.configuration?.image = avatar.flatMap { UIImage(data: $0) } ?? AppSymbol.image("person.fill")
         avatarButton.configuration?.preferredSymbolConfigurationForImage = UIImage.SymbolConfiguration(pointSize: 40, weight: .medium)
         avatarButton.configuration?.baseForegroundColor = .label
-        avatarButton.accessibilityLabel = "Вибрати фото профілю"
+        avatarButton.accessibilityLabel = L("Вибрати фото профілю")
         avatarButton.widthAnchor.constraint(equalToConstant: 104).isActive = true
         avatarButton.heightAnchor.constraint(equalToConstant: 104).isActive = true
         let avatarRow = UIStackView(arrangedSubviews: [UIView(), avatarButton, UIView()]); avatarRow.alignment = .center
@@ -123,18 +123,18 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
             guard let self else { return }; var configuration = PHPickerConfiguration(); configuration.filter = .images; configuration.selectionLimit = 1
             let picker = PHPickerViewController(configuration: configuration); picker.delegate = self; self.present(picker, animated: true)
         }, for: .primaryActionTriggered)
-        let hint = makeLabel(.caption1, text: "Торкнись силуету, щоб додати фото", color: .secondaryLabel); hint.textAlignment = .center
+        let hint = makeLabel(.caption1, text: L("Торкнись силуету, щоб додати фото"), color: .secondaryLabel); hint.textAlignment = .center
         content.addArrangedSubview(hint)
-        field(displayName, placeholder: "Твоє ім’я", type: .name); displayName.autocapitalizationType = .words
-        field(handle, placeholder: "@нікнейм", type: .username)
-        content.addArrangedSubview(textButton("Створити профіль", prominent: true) { [weak self] in self?.createProfile() })
+        field(displayName, placeholder: L("Твоє ім’я"), type: .name); displayName.autocapitalizationType = .words
+        field(handle, placeholder: L("@нікнейм"), type: .username)
+        content.addArrangedSubview(textButton(L("Створити профіль"), prominent: true) { [weak self] in self?.createProfile() })
     }
     private func createProfile() {
         guard task == nil else { return }
         let name = (displayName.text ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
         let raw = (handle.text ?? "").trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
         let username = raw.hasPrefix("@") ? String(raw.dropFirst()) : raw
-        guard !name.isEmpty, name.count <= 80, username.range(of: "^[a-z0-9._]{3,30}$", options: .regularExpression) != nil else { showMessage("Перевір ім’я та нікнейм."); return }
+        guard !name.isEmpty, name.count <= 80, username.range(of: "^[a-z0-9._]{3,30}$", options: .regularExpression) != nil else { showMessage(L("Перевір ім’я та нікнейм.")); return }
         task = Task { [weak self] in
             guard let self, let configuration = CloudConfiguration.current else { return }; defer { self.task = nil }
             do {
@@ -180,7 +180,7 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
                 guard let self else { return }
                 defer { self.webSession = nil; self.verifier = nil }
                 if let error { if (error as? ASWebAuthenticationSessionError)?.code != .canceledLogin { self.showMessage(error.localizedDescription) }; return }
-                guard let callback, let value = URLComponents(url: callback, resolvingAgainstBaseURL: false), let code = value.queryItems?.first(where: { $0.name == "code" })?.value else { self.showMessage("Сервер не підтвердив вхід."); return }
+                guard let callback, let value = URLComponents(url: callback, resolvingAgainstBaseURL: false), let code = value.queryItems?.first(where: { $0.name == "code" })?.value else { self.showMessage(L("Сервер не підтвердив вхід.")); return }
                 do { try await CloudAuth.shared.exchangeCode(code, verifier: verifier); await self.finishSignIn() } catch { self.showMessage(error.localizedDescription) }
             }
         }
@@ -199,7 +199,7 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
     }
     func presentationAnchor(for controller: ASAuthorizationController) -> ASPresentationAnchor { view.window ?? ASPresentationAnchor() }
     func authorizationController(controller: ASAuthorizationController, didCompleteWithAuthorization authorization: ASAuthorization) {
-        guard let credential = authorization.credential as? ASAuthorizationAppleIDCredential, let token = credential.identityToken.flatMap({ String(data: $0, encoding: .utf8) }), let nonce = appleNonce else { showMessage("Apple не підтвердив вхід."); return }
+        guard let credential = authorization.credential as? ASAuthorizationAppleIDCredential, let token = credential.identityToken.flatMap({ String(data: $0, encoding: .utf8) }), let nonce = appleNonce else { showMessage(L("Apple не підтвердив вхід.")); return }
         appleNonce = nil
         if let name = credential.fullName { displayName.text = PersonNameComponentsFormatter.localizedString(from: name, style: .default) }
         task = Task { [weak self] in

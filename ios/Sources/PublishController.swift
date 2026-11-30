@@ -36,7 +36,7 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "Нова публікація"
+        title = L("Нова публікація")
         navigationItem.largeTitleDisplayMode = .never
         navigationController?.navigationBar.prefersLargeTitles = false
         tableView.contentInset = .init(top: 8, left: 0, bottom: 24, right: 0)
@@ -49,9 +49,9 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         caption.delegate = self
         caption.font = .preferredFont(forTextStyle: .body)
         caption.backgroundColor = .clear
-        caption.accessibilityLabel = "Опис публікації"
-        tags.placeholder = "#подорожі #натхнення"
-        location.placeholder = "Додати місце"
+        caption.accessibilityLabel = L("Опис публікації")
+        tags.placeholder = L("#подорожі #натхнення")
+        location.placeholder = L("Додати місце")
         for field in [tags, location] {
             field.font = .preferredFont(forTextStyle: .body)
             field.autocorrectionType = .no
@@ -61,13 +61,13 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         // Keep UIKit's own Back item and interactive edge-swipe in a stack.
         navigationItem.hidesBackButton = false
         navigationItem.leftBarButtonItem = pushed ? nil : UIBarButtonItem(systemItem: .close, primaryAction: UIAction { [weak self] _ in self?.close() })
-        navigationItem.leftBarButtonItem?.accessibilityLabel = "Закрити публікацію"
+        navigationItem.leftBarButtonItem?.accessibilityLabel = L("Закрити публікацію")
         let drafts = UIBarButtonItem(image: AppSymbol.image("doc.on.doc"), primaryAction: UIAction { [weak self] _ in self?.chooseDraft() })
-        drafts.accessibilityLabel = "Чернетки"
+        drafts.accessibilityLabel = L("Чернетки")
         let arrange = UIBarButtonItem(image: AppSymbol.image("arrow.up.arrow.down"), primaryAction: UIAction { [weak self] _ in
             guard let self else { return }; self.setEditing(!self.isEditing, animated: true)
         })
-        arrange.accessibilityLabel = "Змінити порядок або видалити медіа"
+        arrange.accessibilityLabel = L("Змінити порядок або видалити медіа")
         navigationItem.rightBarButtonItems = [drafts, arrange]
         tableView.dragInteractionEnabled = true
         if let draft = editingDraft ?? store.draft {
@@ -121,18 +121,18 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
     }
     override func tableView(_ tableView: UITableView, titleForHeaderInSection section: Int) -> String? {
         switch section {
-        case 0: return "Створи свою історію"
-        case 1: return media.isEmpty ? nil : "Медіа · \(media.count)"
-        case 2: return "Про публікацію"
-        case 3: return "Налаштування"
+        case 0: return L("Створи свою історію")
+        case 1: return media.isEmpty ? nil : L("Медіа · %1$@", media.count)
+        case 2: return L("Про публікацію")
+        case 3: return L("Налаштування")
         default: return nil
         }
     }
     override func tableView(_ tableView: UITableView, titleForFooterInSection section: Int) -> String? {
         if section == 1 && !media.isEmpty {
-            return "Натисни, щоб переглянути. Змахни рядок ліворуч для вибору обкладинки або видалення. «Редагувати» змінює порядок фото."
+            return L("Натисни, щоб переглянути. Змахни рядок ліворуч для вибору обкладинки або видалення. «Редагувати» змінює порядок фото.")
         }
-        if section == 3 { return "Публікації та чернетки поки зберігаються на цьому iPhone." }
+        if section == 3 { return L("Публікації та чернетки поки зберігаються на цьому iPhone.") }
         return nil
     }
     override func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat {
@@ -151,7 +151,7 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         cell.selectionStyle = .none
         switch indexPath.section {
         case 0:
-            content.text = importing ? "Завантаження…" : indexPath.row == 0 ? "Додати фотографії" : "Вибрати відео"
+            content.text = importing ? L("Завантаження…") : indexPath.row == 0 ? L("Додати фотографії") : L("Вибрати відео")
             content.image = AppSymbol.image( indexPath.row == 0 ? "photo.on.rectangle.angled" : "video")
             content.textProperties.font = .preferredFont(forTextStyle: .headline)
             content.imageProperties.tintColor = .kadrPeach
@@ -159,18 +159,18 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         case 2:
             let field: UIView = indexPath.row == 0 ? caption : indexPath.row == 1 ? tags : location
             field.pin(to: cell.contentView, insets: .init(top: 10, leading: 16, bottom: 10, trailing: 16))
-            if indexPath.row == 0 && caption.text.isEmpty { caption.accessibilityHint = "Додай опис своєї публікації" }
+            if indexPath.row == 0 && caption.text.isEmpty { caption.accessibilityHint = L("Додай опис своєї публікації") }
             return cell
         case 3:
             if indexPath.row == 2 {
-                content.text = "Інструменти, підписи та оформлення"; content.image = AppSymbol.image("slider.horizontal.3")
+                content.text = L("Інструменти, підписи та оформлення"); content.image = AppSymbol.image("slider.horizontal.3")
                 cell.contentConfiguration = content; cell.accessoryType = .disclosureIndicator; return cell
             }
-            content.text = indexPath.row == 0 ? "Дозволити коментарі" : "Бачу тільки я"
+            content.text = indexPath.row == 0 ? L("Дозволити коментарі") : L("Бачу тільки я")
             content.image = AppSymbol.image( indexPath.row == 0 ? "bubble.left" : "lock")
             cell.accessoryView = indexPath.row == 0 ? comments : privacy
         default:
-            content.text = indexPath.row == 0 ? "Опублікувати" : "Зберегти чернетку"
+            content.text = indexPath.row == 0 ? L("Опублікувати") : L("Зберегти чернетку")
             content.image = AppSymbol.image( indexPath.row == 0 ? "arrow.up.circle.fill" : "square.and.pencil")
             content.textProperties.font = .preferredFont(forTextStyle: .headline)
             content.textProperties.color = media.isEmpty || importing ? .tertiaryLabel : .kadrPeach
@@ -209,22 +209,22 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         guard !importing else { return }
         autosaveTask?.cancel()
         if !media.isEmpty { save(draft: true, silently: true) }
-        let menu = UIAlertController(title: "Чернетки", message: nil, preferredStyle: .actionSheet)
-        menu.addAction(UIAlertAction(title: "Нова публікація", style: .default) { [weak self] _ in
+        let menu = UIAlertController(title: L("Чернетки"), message: nil, preferredStyle: .actionSheet)
+        menu.addAction(UIAlertAction(title: L("Нова публікація"), style: .default) { [weak self] _ in
             guard let self else { return }
             self.media = []; self.options = PostOptions(); self.extras = PostExtras(); self.draftID = nil
             self.caption.text = ""; self.tags.text = ""; self.location.text = ""; self.comments.isOn = true; self.privacy.isOn = false
             self.reloadEditor()
         })
         for draft in store.drafts {
-            menu.addAction(UIAlertAction(title: draft.caption.isEmpty ? "Чернетка · " + String(draft.id.prefix(6)) : String(draft.caption.prefix(50)), style: .default) { [weak self] _ in
+            menu.addAction(UIAlertAction(title: draft.caption.isEmpty ? L("Чернетка · ") + String(draft.id.prefix(6)) : String(draft.caption.prefix(50)), style: .default) { [weak self] _ in
                 guard let self else { return }; self.media = (draft.media ?? []).map { ($0.url, $0.kind) }; self.options = draft.settings
                 self.extras = draft.extras ?? PostExtras(); self.draftID = draft.id; self.caption.text = draft.caption
                 self.tags.text = draft.settings.tags; self.location.text = draft.settings.location; self.comments.isOn = draft.settings.allowsComments; self.privacy.isOn = draft.settings.onlyMe
                 self.reloadEditor()
             })
         }
-        menu.addAction(UIAlertAction(title: "Скасувати", style: .cancel)); menu.popoverPresentationController?.barButtonItem = navigationItem.rightBarButtonItems?.last
+        menu.addAction(UIAlertAction(title: L("Скасувати"), style: .cancel)); menu.popoverPresentationController?.barButtonItem = navigationItem.rightBarButtonItems?.last
         present(menu, animated: true)
     }
 
@@ -238,7 +238,7 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
         artwork.layer.cornerRadius = 24
         artwork.backgroundColor = .secondarySystemGroupedBackground
         artwork.pin(to: container, insets: .init(top: 16, leading: 20, bottom: 8, trailing: 20))
-        let button = textButton(media.isEmpty ? "Обрати фотографії" : "Переглянути",
+        let button = textButton(media.isEmpty ? L("Обрати фотографії") : L("Переглянути"),
                                 symbol: media.isEmpty ? "photo.badge.plus" : "arrow.up.left.and.arrow.down.right") { [weak self] in
             guard let self, !self.importing else { return }
             if self.media.isEmpty { self.pick(photos: true) }
@@ -311,7 +311,7 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
             self.isModalInPresentation = !self.media.isEmpty
             self.navigationController?.isModalInPresentation = self.isModalInPresentation
             self.reloadEditor()
-            if failed > 0 { self.showMessage("Не вдалося імпортувати файлів: \(failed). Решту додано.") }
+            if failed > 0 { self.showMessage(L("Не вдалося імпортувати файлів: %1$@. Решту додано.", failed)) }
         }
     }
 
@@ -339,7 +339,7 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
     }
 
     private func preview(_ index: Int) {
-        let post = Clip(id: UUID().uuidString, authorID: store.active?.id, caption: "Перегляд",
+        let post = Clip(id: UUID().uuidString, authorID: store.active?.id, caption: L("Перегляд"),
                         file: media[index].0.lastPathComponent, credit: "",
                         media: media.map { PostMedia(id: UUID(), kind: $0.1, file: "", remoteURL: $0.0) })
         if post.isPhoto {
@@ -374,11 +374,11 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
     }
     override func tableView(_ tableView: UITableView, trailingSwipeActionsConfigurationForRowAt indexPath: IndexPath) -> UISwipeActionsConfiguration? {
         guard indexPath.section == 1, !importing else { return nil }
-        let delete = UIContextualAction(style: .destructive, title: "Видалити") { [weak self] _, _, done in
+        let delete = UIContextualAction(style: .destructive, title: L("Видалити")) { [weak self] _, _, done in
             self?.remove(indexPath.row)
             done(true)
         }
-        let cover = UIContextualAction(style: .normal, title: "Обкладинка") { [weak self] _, _, done in
+        let cover = UIContextualAction(style: .normal, title: L("Обкладинка")) { [weak self] _, _, done in
             self?.options.coverIndex = indexPath.row
             self?.reloadEditor()
             done(true)
@@ -399,13 +399,13 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
     private func save(draft: Bool, silently: Bool = false) {
         guard !media.isEmpty, !importing else { return }
         let text = caption.text.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard text.count <= 2200 else { showMessage("Опис може містити до 2200 символів."); return }
+        guard text.count <= 2200 else { showMessage(L("Опис може містити до 2200 символів.")); return }
         options.tags = tags.text?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
         options.location = location.text?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
         options.allowsComments = comments.isOn
         options.onlyMe = privacy.isOn
         guard let post = store.savePost(sources: media, caption: text, options: options, asDraft: draft, extras: extras, draftID: draftID) else {
-            showMessage(store.errorMessage ?? "Не вдалося зберегти публікацію.")
+            showMessage(store.errorMessage ?? L("Не вдалося зберегти публікацію."))
             store.errorMessage = nil
             return
         }
@@ -420,10 +420,10 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
     private func close() {
         guard !importing else { return }
         guard !media.isEmpty else { onClose?(); return }
-        let alert = UIAlertController(title: "Зберегти публікацію?", message: nil, preferredStyle: .actionSheet)
-        alert.addAction(UIAlertAction(title: "Зберегти чернетку", style: .default) { [weak self] _ in self?.save(draft: true) })
-        alert.addAction(UIAlertAction(title: "Закрити редактор", style: .destructive) { [weak self] _ in self?.isFinishing = true; self?.onClose?() })
-        alert.addAction(UIAlertAction(title: "Продовжити", style: .cancel))
+        let alert = UIAlertController(title: L("Зберегти публікацію?"), message: nil, preferredStyle: .actionSheet)
+        alert.addAction(UIAlertAction(title: L("Зберегти чернетку"), style: .default) { [weak self] _ in self?.save(draft: true) })
+        alert.addAction(UIAlertAction(title: L("Закрити редактор"), style: .destructive) { [weak self] _ in self?.isFinishing = true; self?.onClose?() })
+        alert.addAction(UIAlertAction(title: L("Продовжити"), style: .cancel))
         alert.popoverPresentationController?.barButtonItem = navigationItem.leftBarButtonItem
         present(alert, animated: true)
     }
@@ -445,8 +445,8 @@ private final class MediaEditCell: UITableViewCell {
     func show(_ media: (URL, MediaKind), number: Int, cover: Bool) {
         task?.cancel()
         var configuration = defaultContentConfiguration()
-        configuration.text = media.1 == .photo ? "Фото \(number)" : "Відео"
-        configuration.secondaryText = cover ? "Обкладинка" : nil
+        configuration.text = media.1 == .photo ? L("Фото %1$@", number) : L("Відео")
+        configuration.secondaryText = cover ? L("Обкладинка") : nil
         configuration.image = AppSymbol.image( media.1 == .photo ? "photo" : "video")
         configuration.imageProperties.maximumSize = CGSize(width: 64, height: 72)
         configuration.imageProperties.cornerRadius = 10

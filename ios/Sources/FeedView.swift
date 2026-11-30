@@ -21,11 +21,11 @@ final class FeedController: UIViewController, UICollectionViewDataSource, UIColl
     private var pageSize: CGSize = .zero
     private let author = makeLabel(.headline)
     private let caption = InlineCaptionView()
-    private let like = GlyphButton(symbol: "heart", label: "Подобається", compact: true)
-    private let comments = GlyphButton(symbol: "bubble", label: "Коментарі", compact: true)
-    private let bookmark = GlyphButton(symbol: "bookmark", label: "Зберегти", compact: true)
-    private let empty = EmptyStateView(title: "У підписках поки немає відео",
-                                       message: "Підпишись на авторів, щоб бачити їхні публікації.",
+    private let like = GlyphButton(symbol: "heart", label: L("Подобається"), compact: true)
+    private let comments = GlyphButton(symbol: "bubble", label: L("Коментарі"), compact: true)
+    private let bookmark = GlyphButton(symbol: "bookmark", label: L("Зберегти"), compact: true)
+    private let empty = EmptyStateView(title: L("У підписках поки немає відео"),
+                                       message: L("Підпишись на авторів, щоб бачити їхні публікації."),
                                        symbol: "person.2")
     private let reactionIsland = glassIsland(interactive: true)
     private let actionGlass = glassGroup()
@@ -307,7 +307,7 @@ final class FeedController: UIViewController, UICollectionViewDataSource, UIColl
         sound.isHidden = active == nil || active?.isPhoto == true
         if let active {
             author.text = store.profile(active.authorID).map { "@\($0.handle)" } ?? active.credit
-            if store.isCloudEnabled, active.authorID == store.active?.id, store.state.cloudPublishedPosts?.contains(active.id) != true { author.text = (author.text ?? "") + " · Очікує синхронізації" }
+            if store.isCloudEnabled, active.authorID == store.active?.id, store.state.cloudPublishedPosts?.contains(active.id) != true { author.text = (author.text ?? "") + L(" · Очікує синхронізації") }
             caption.show(active.caption)
             updateReactions()
         }
@@ -321,8 +321,8 @@ final class FeedController: UIViewController, UICollectionViewDataSource, UIColl
         style?.symbolContentTransition = UIAccessibility.isReduceMotionEnabled ? nil : UISymbolContentTransition(.replace)
         style?.baseForegroundColor = .label
         sound.configuration = style
-        sound.accessibilityLabel = muted ? "Увімкнути звук" : "Вимкнути звук"
-        sound.accessibilityValue = muted ? "Звук вимкнено" : "Звук увімкнено"
+        sound.accessibilityLabel = muted ? L("Увімкнути звук") : L("Вимкнути звук")
+        sound.accessibilityValue = muted ? L("Звук вимкнено") : L("Звук увімкнено")
     }
 
     @objc private func profileDidChange(_ notification: Notification) {
@@ -348,7 +348,7 @@ final class FeedController: UIViewController, UICollectionViewDataSource, UIColl
         authorAvatar.imageView?.layer.cornerRadius = 18
         authorAvatar.imageView?.clipsToBounds = true
         authorAvatar.isEnabled = profile != nil
-        authorAvatar.accessibilityLabel = profile.map { "Відкрити профіль @\($0.handle)" } ?? "Автор демонстраційного відео"
+        authorAvatar.accessibilityLabel = profile.map { L("Відкрити профіль @%1$@", $0.handle) } ?? L("Автор демонстраційного відео")
     }
 
     func updateReactions(bounce: Reaction? = nil) {
@@ -363,10 +363,10 @@ final class FeedController: UIViewController, UICollectionViewDataSource, UIColl
         comments.isHidden = !clip.settings.allowsComments
         let liked = store.liked(clip)
         let saved = store.bookmarked(clip)
-        like.update(symbol: liked ? "heart.fill" : "heart", label: liked ? "Прибрати лайк" : "Подобається",
+        like.update(symbol: liked ? "heart.fill" : "heart", label: liked ? L("Прибрати лайк") : L("Подобається"),
                     color: liked ? .kadrPeach : .label, count: clip.extras?.hideLikes == true ? nil : store.likes(clip), animated: bounce == .like, selected: liked)
-        comments.update(symbol: "bubble", label: "Коментарі", count: store.comments(clip).count, animated: false)
-        bookmark.update(symbol: saved ? "bookmark.fill" : "bookmark", label: saved ? "Прибрати зі збереженого" : "Зберегти",
+        comments.update(symbol: "bubble", label: L("Коментарі"), count: store.comments(clip).count, animated: false)
+        bookmark.update(symbol: saved ? "bookmark.fill" : "bookmark", label: saved ? L("Прибрати зі збереженого") : L("Зберегти"),
                         color: saved ? .kadrPeach : .label, animated: bounce == .bookmark, selected: saved)
         if bounce == .like && liked { like.bounce() }
         if bounce == .bookmark && saved { bookmark.bounce() }
@@ -530,7 +530,7 @@ final class FeedController: UIViewController, UICollectionViewDataSource, UIColl
 private final class VideoPage: UIViewController {
     let clip: Clip
     private let video = VideoSurface(frame: .zero)
-    private let playbackButton = makePlaybackButton(symbol: "pause.fill", label: "Призупинити")
+    private let playbackButton = makePlaybackButton(symbol: "pause.fill", label: L("Призупинити"))
     private let tapArea = UIButton(type: .custom)
     private var enabled = false
     private var paused = false
@@ -566,7 +566,7 @@ private final class VideoPage: UIViewController {
         tapArea.accessibilityIdentifier = "video.playbackArea"
         tapArea.isAccessibilityElement = true
         tapArea.accessibilityTraits = .button
-        tapArea.accessibilityLabel = "Призупинити відео"
+        tapArea.accessibilityLabel = L("Призупинити відео")
         tapArea.pin(to: view)
         tapArea.addAction(UIAction { [weak self] _ in
             guard let self else { return }
@@ -588,7 +588,7 @@ private final class VideoPage: UIViewController {
 
     private func installTimeline() {
         timeline.translatesAutoresizingMaskIntoConstraints = false; timeline.isHidden = true
-        timeline.isContinuous = false; timeline.accessibilityLabel = "Позиція відтворення"
+        timeline.isContinuous = false; timeline.accessibilityLabel = L("Позиція відтворення")
         view.addSubview(timeline)
         NSLayoutConstraint.activate([timeline.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 18), timeline.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -18), timeline.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor, constant: -4)])
         timeline.addAction(UIAction { [weak self] _ in
@@ -597,7 +597,7 @@ private final class VideoPage: UIViewController {
         video.onProgress = { [weak self] seconds, duration in
             guard let self, !self.timeline.isHidden, !self.timeline.isTracking else { return }
             self.timeline.maximumValue = Float(max(1, duration)); self.timeline.setValue(Float(seconds), animated: !UIAccessibility.isReduceMotionEnabled)
-            self.timeline.accessibilityValue = "\(Int(seconds)) з \(Int(duration)) секунд"
+            self.timeline.accessibilityValue = L("%1$@ з %2$@ секунд", Int(seconds), Int(duration))
         }
         let single = UITapGestureRecognizer(target: self, action: #selector(surfaceTapped))
         let double = UITapGestureRecognizer(target: self, action: #selector(seekDoubleTapped(_:))); double.numberOfTapsRequired = 2
@@ -640,7 +640,7 @@ private final class VideoPage: UIViewController {
     private func setPaused(_ value: Bool) {
         paused = value
         playbackButton.isSelected = value
-        tapArea.accessibilityLabel = value ? "Відтворити відео" : "Призупинити відео"
+        tapArea.accessibilityLabel = value ? L("Відтворити відео") : L("Призупинити відео")
         video.setPlaying(enabled && !value)
         if !immersive { showControls() }
     }
@@ -694,7 +694,7 @@ func makePlaybackButton(symbol: String, label: String) -> PlaybackButton {
             withConfiguration: UIImage.SymbolConfiguration(pointSize: 30, weight: .semibold))
         configuration?.symbolContentTransition = UIAccessibility.isReduceMotionEnabled ? nil : UISymbolContentTransition(.replace)
         button.configuration = configuration
-        button.accessibilityLabel = button.isSelected ? "Відтворити" : "Призупинити"
+        button.accessibilityLabel = button.isSelected ? L("Відтворити") : L("Призупинити")
     }
     button.accessibilityLabel = label
     button.translatesAutoresizingMaskIntoConstraints = false

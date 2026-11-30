@@ -109,8 +109,8 @@ final class PhotoAlbumController: UIViewController, UICollectionViewDataSource, 
     }
     private func updateIndicator() {
         dots.currentPage = index; dots.isHidden = immersive || media.count < 2
-        dots.accessibilityLabel = "Фотографії"
-        dots.accessibilityValue = "Фото \(index + 1) із \(media.count)"
+        dots.accessibilityLabel = L("Фотографії")
+        dots.accessibilityValue = L("Фото %1$@ із %2$@", index + 1, media.count)
     }
     func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int { media.count }
     func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
@@ -178,7 +178,7 @@ private final class PhotoPage: UIViewController, UIScrollViewDelegate {
         scroll.maximumZoomScale = 4
         scroll.contentInsetAdjustmentBehavior = .never
         image.contentMode = .scaleAspectFit
-        image.isAccessibilityElement = true; image.accessibilityLabel = "Фотографія \(index + 1)" + (captionText.isEmpty ? "" : ". " + captionText)
+        image.isAccessibilityElement = true; image.accessibilityLabel = L("Фотографія %1$@", index + 1) + (captionText.isEmpty ? "" : ". " + captionText)
         scroll.addSubview(image)
         if !captionText.isEmpty {
             let text = makeLabel(.body, text: captionText)

@@ -5,7 +5,7 @@ final class CloudStatusController: ActionListController {
     private var available: Bool?
     private var mediaReady = false
     private var task: Task<Void, Never>?
-    init(store: LocalStore) { self.store = store; super.init("Синхронізація") }
+    init(store: LocalStore) { self.store = store; super.init(L("Синхронізація")) }
     required init?(coder: NSCoder) { fatalError("Use init(store:)") }
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -14,16 +14,16 @@ final class CloudStatusController: ActionListController {
     }
     private func statusRows() -> [StudioRow] {
         var rows = [
-            StudioRow(title: "Акаунт", detail: store.active.map { "@" + $0.handle } ?? "Перегляд без входу", icon: "person.crop.circle", navigates: false, action: {}),
-            StudioRow(title: "З’єднання", detail: available.map { $0 ? "Сервер доступний" : "Немає з’єднання" } ?? "Перевіряємо…", icon: "network", navigates: false, action: {}),
-            StudioRow(title: "Медіафайли", detail: mediaReady ? "Завантаження доступне" : "Сховище тимчасово недоступне", icon: "photo.stack", navigates: false, action: {}),
-            StudioRow(title: "Остання синхронізація", detail: store.cloudLastSync?.formatted(date: .abbreviated, time: .shortened) ?? "Ще не завершена", icon: "arrow.triangle.2.circlepath", navigates: false, action: {})
+            StudioRow(title: L("Акаунт"), detail: store.active.map { "@" + $0.handle } ?? L("Перегляд без входу"), icon: "person.crop.circle", navigates: false, action: {}),
+            StudioRow(title: L("З’єднання"), detail: available.map { $0 ? L("Сервер доступний") : L("Немає з’єднання") } ?? L("Перевіряємо…"), icon: "network", navigates: false, action: {}),
+            StudioRow(title: L("Медіафайли"), detail: mediaReady ? L("Завантаження доступне") : L("Сховище тимчасово недоступне"), icon: "photo.stack", navigates: false, action: {}),
+            StudioRow(title: L("Остання синхронізація"), detail: store.cloudLastSync?.formatted(date: .abbreviated, time: .shortened) ?? L("Ще не завершена"), icon: "arrow.triangle.2.circlepath", navigates: false, action: {})
         ]
         if let owner = store.active?.id, store.state.cloudDirtyOwners?.contains(owner) == true {
-            rows.append(StudioRow(title: "Є незавершені зміни", detail: "Вони залишаються на пристрої до успішної синхронізації.", icon: "clock", navigates: false, action: {}))
+            rows.append(StudioRow(title: L("Є незавершені зміни"), detail: L("Вони залишаються на пристрої до успішної синхронізації."), icon: "clock", navigates: false, action: {}))
         }
-        if let error = store.cloudLastError { rows.append(StudioRow(title: "Не вдалося завершити", detail: error, icon: "exclamationmark.circle", navigates: false, action: {})) }
-        rows.append(StudioRow(title: "Повторити синхронізацію", icon: "arrow.clockwise", action: { [weak self] in self?.synchronize() }))
+        if let error = store.cloudLastError { rows.append(StudioRow(title: L("Не вдалося завершити"), detail: error, icon: "exclamationmark.circle", navigates: false, action: {})) }
+        rows.append(StudioRow(title: L("Повторити синхронізацію"), icon: "arrow.clockwise", action: { [weak self] in self?.synchronize() }))
         return rows
     }
     private func checkConnection() {

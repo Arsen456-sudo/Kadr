@@ -104,6 +104,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
     var onSignOut: (() -> Void)?
     var onCompact: ((String?) -> Void)?
     private var compact = false
+    private var topEdgeVisible = false
     private var displayedAppearance: CreatorAppearance?
     private var displayedTheme: String?
 
@@ -177,17 +178,6 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         return height
     }
 
-    func scrollViewWillEndDragging(_ scrollView: UIScrollView, withVelocity velocity: CGPoint,
-                                  targetContentOffset: UnsafeMutablePointer<CGPoint>) {
-        guard !atmosphere, let profile = visibleProfile else { return }
-        let pin = sectionPinTop ?? (navigationController == nil ? view.safeAreaInsets.top + 46 : view.safeAreaInsets.top + 2)
-        let pinOffset = max(0, heroHeight(for: profile) - 50 - pin)
-        let proposed = targetContentOffset.pointee.y
-        // Let UIKit finish the existing deceleration; do not run another animation
-        // or intercept the pan. A fast fling that reaches the pinned tabs continues.
-        if proposed > 0, proposed < pinOffset { targetContentOffset.pointee.y = 0 }
-    }
-
     private func setAmbientColor(_ color: UIColor) {
         paletteColor = color
         view.backgroundColor = color
@@ -202,8 +192,10 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         let height = ProfileHero.coverSize(for: profile, width: view.bounds.width, top: view.safeAreaInsets.top, theme: appearance(for: profile).theme) + 100
         let offset = grid.contentOffset.y
         let frame = CGRect(x: 0, y: 0, width: view.bounds.width, height: max(0, height - offset))
+        CATransaction.begin(); CATransaction.setDisableActions(true)
         if backdrop.frame != frame { backdrop.frame = frame }
         backdrop.setScroll(offset: offset, mediaHeight: height)
+        backdrop.layoutIfNeeded(); CATransaction.commit()
     }
 
     private func updateSectionPosition() {
@@ -218,7 +210,12 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         }
         let headerHeight = heroHeight(for: profile)
         let identityTop = AtmosphereProfile.photoHeight(profile, width: view.bounds.width, top: view.safeAreaInsets.top) - 94 - grid.contentOffset.y
-        grid.topEdgeEffect.isHidden = atmosphere && identityTop > view.safeAreaInsets.top + 110
+        let edgeThreshold = view.safeAreaInsets.top + 110 + (topEdgeVisible ? 12 : 0)
+        let showEdge = !atmosphere || identityTop <= edgeThreshold
+        if topEdgeVisible != showEdge {
+            topEdgeVisible = showEdge
+            grid.topEdgeEffect.isHidden = !showEdge
+        }
         if atmosphere {
             (sectionToolbarHost as? ProfileScrollTitle)?.setScrollProgress(0)
             sectionIsland.isHidden = true
@@ -235,7 +232,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
             compact = nowCompact
             if usesToolbarDock { onDocked?(compact) }
             onCompact?(compact ? "@" + profile.handle : nil)
-            if navigationController?.presentingViewController != nil { navigationItem.title = compact ? "@" + profile.handle : "Профіль" }
+            if navigationController?.presentingViewController != nil { navigationItem.title = compact ? "@" + profile.handle : L("Профіль") }
         }
         let leading = max(view.safeAreaInsets.left, sectionInsets.leading)
         let trailing = max(view.safeAreaInsets.right, sectionInsets.trailing)
@@ -283,14 +280,10 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
             }
             layout.invalidateLayout()
         }
-        var bottomInset = view.safeAreaInsets.bottom
-        if atmosphere, let profile = visibleProfile {
-            let pin = sectionPinTop ?? view.safeAreaInsets.top
-            let pinOffset = max(0, heroHeight(for: profile) - 50 - pin)
-            let available = max(0, layout.collectionViewContentSize.height - view.bounds.height)
-            bottomInset += max(0, pinOffset - available)
-        }
-        if abs(grid.contentInset.bottom - bottomInset) > 0.25 { grid.contentInset.bottom = bottomInset }
+        // The atmosphere profile no longer has a pinned category island. Deriving
+        // padding from self-sizing content created a content-size/inset feedback loop.
+        let bottomInset = view.safeAreaInsets.bottom
+        if abs(grid.contentInset.bottom - bottomInset) > 0.5 { grid.contentInset.bottom = bottomInset }
         grid.verticalScrollIndicatorInsets = view.safeAreaInsets
         updateSectionPosition()
     }
@@ -315,7 +308,9 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         configureBannerMenu()
         let profile = profileID.flatMap { store.profile($0) } ?? (profileID == nil ? store.active : nil)
         let appearance = appearance(for: profile)
-        let changedAppearance = appearance != displayedAppearance
+        let previousAppearance = displayedAppearance
+        let changedAppearance = appearance != previousAppearance
+        let changedStart = appearance.bannerStart != previousAppearance?.bannerStart
         displayedAppearance = appearance
         let changedTheme = displayedTheme != appearance.theme
         displayedTheme = appearance.theme
@@ -334,10 +329,10 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         let changedText = visibleProfile?.name != profile?.name || visibleProfile?.bio != profile?.bio || visibleProfile?.handle != profile?.handle
         let resetScroll = visibleProfile?.id != profile?.id
         let changedBanner = visibleProfile?.bannerFile != profile?.bannerFile || visibleProfile?.portraitFile != profile?.portraitFile || visibleProfile?.bannerRemoteURL != profile?.bannerRemoteURL || visibleProfile?.portraitRemoteURL != profile?.portraitRemoteURL
-        let changedAvatar = visibleProfile?.avatar != profile?.avatar
+        let changedAvatar = visibleProfile?.avatar != profile?.avatar || visibleProfile?.avatarRevision != profile?.avatarRevision
         if resetScroll || changedAppearance || changedText || changedBanner || changedAvatar { cachedHeroHeight = nil }
         visibleProfile = profile
-        if resetScroll || changedBanner || changedAppearance || (changedAvatar && appearance.theme == "atmosphere") {
+        if resetScroll || changedBanner || changedTheme || changedStart || (changedAvatar && appearance.theme == "atmosphere") {
             backdrop.show(profile, start: appearance.bannerStart, theme: appearance.theme)
             backdrop.setPlaying(visible)
         }
@@ -345,7 +340,9 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
             selectedSection = atmosphere ? .overview : .posts
             onSectionChange?(selectedSection)
         }
-        if let profile { dashboard = ProfileDashboardRow.rows(profile: profile, store: store, own: !preview && store.active?.id == profile.id) }
+        let nextDashboard = profile.map { ProfileDashboardRow.rows(profile: $0, store: store, own: !preview && store.active?.id == $0.id) } ?? []
+        let changedDashboard = dashboard != nextDashboard
+        dashboard = nextDashboard
         updateBackdropPosition()
         backdrop.isHidden = profile == nil
         sectionIsland.select(selectedSection)
@@ -354,10 +351,10 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
             guestView?.removeFromSuperview()
             guestView = nil
             grid.isHidden = false
-            title = profileID == nil ? "Профіль" : "@\(profile.handle)"
+            title = profileID == nil ? L("Профіль") : "@\(profile.handle)"
             let newClips = posts(for: profile)
             let state: Bool? = store.active?.id != profile.id ? store.follows(profile) : nil
-            if resetScroll || changedBanner || changedAvatar || changedAppearance || changedText || state != followState || clips != newClips || (atmosphere && selectedSection == .overview) {
+            if resetScroll || changedBanner || changedAvatar || changedAppearance || changedText || state != followState || clips != newClips || (atmosphere && selectedSection == .overview && changedDashboard) {
                 clips = newClips
                 followState = state
                 cachedHeroHeight = nil
@@ -373,8 +370,8 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
             clips = []
             followState = nil
             if guestView == nil {
-                let action = textButton("Увійти або створити акаунт") { [weak self] in self?.onAccount?() }
-                let empty = EmptyStateView(title: "Твій профіль", message: "Створи акаунт, щоб додати фото, нікнейм і власні відео.",
+                let action = textButton(L("Увійти або створити акаунт")) { [weak self] in self?.onAccount?() }
+                let empty = EmptyStateView(title: L("Твій профіль"), message: L("Створи акаунт, щоб додати фото, нікнейм і власні відео."),
                                            symbol: "person.crop.circle", action: action)
                 empty.pin(to: view)
                 guestView = empty
@@ -523,7 +520,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         case .community:
             showChild(PeopleListController(store: store, profile: profile, followers: true))
         case .about:
-            let page = ActionListController("Про автора")
+            let page = ActionListController(L("Про автора"))
             page.rows = [StudioRow(title: profile.name, detail: profile.bio.isEmpty ? "@" + profile.handle : profile.bio, navigates: false, action: {})]
             showChild(page)
         case .statistics:
@@ -538,22 +535,22 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
 
     func profileEditMenu() -> UIMenu {
         UIMenu(children: [
-            UIAction(title: "Змінити фото", image: AppSymbol.image("photo")) { [weak self] _ in self?.chooseBanner() },
-            UIAction(title: "Редагувати імʼя", image: AppSymbol.image("person")) { [weak self] _ in self?.editIdentity(handle: false) },
-            UIAction(title: "Редагувати імʼя користувача", image: AppSymbol.image("at")) { [weak self] _ in self?.editIdentity(handle: true) }
+            UIAction(title: L("Змінити фото"), image: AppSymbol.image("photo")) { [weak self] _ in self?.chooseBanner() },
+            UIAction(title: L("Редагувати імʼя"), image: AppSymbol.image("person")) { [weak self] _ in self?.editIdentity(handle: false) },
+            UIAction(title: L("Редагувати імʼя користувача"), image: AppSymbol.image("at")) { [weak self] _ in self?.editIdentity(handle: true) }
         ])
     }
 
     private func editIdentity(handle: Bool) {
         guard let profile = store.active, !preview, profileID == nil || profileID == profile.id else { return }
-        let alert = UIAlertController(title: handle ? "Імʼя користувача" : "Імʼя", message: handle ? (store.isCloudEnabled ? "Унікальний @нікнейм: 3–30 латинських літер, цифри, крапка або _." : "Унікальний @нікнейм: 3–24 латинські літери, цифри або _.") : nil, preferredStyle: .alert)
+        let alert = UIAlertController(title: handle ? L("Імʼя користувача") : L("Імʼя"), message: handle ? (store.isCloudEnabled ? L("Унікальний @нікнейм: 3–30 латинських літер, цифри, крапка або _.") : L("Унікальний @нікнейм: 3–24 латинські літери, цифри або _.")) : nil, preferredStyle: .alert)
         alert.addTextField { field in
             field.autocapitalizationType = handle ? .none : .words
             field.autocorrectionType = handle ? .no : .default
             field.text = handle ? "@" + profile.handle : profile.name
         }
-        alert.addAction(UIAlertAction(title: "Скасувати", style: .cancel))
-        alert.addAction(UIAlertAction(title: "Зберегти", style: .default) { [weak self, weak alert] _ in
+        alert.addAction(UIAlertAction(title: L("Скасувати"), style: .cancel))
+        alert.addAction(UIAlertAction(title: L("Зберегти"), style: .default) { [weak self, weak alert] _ in
             guard let self, self.store.active?.id == profile.id, let value = alert?.textFields?.first?.text else { return }
             if let configuration = CloudConfiguration.current {
                 Task { [weak self] in
@@ -592,7 +589,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
     private func configureBannerMenu() {
         guard !preview else { return }
         if let profileID, store.active?.id != profileID {
-            navigationItem.rightBarButtonItem = UIBarButtonItem(image: AppSymbol.image("ellipsis"), menu: UIMenu(children: [UIAction(title: "Заблокувати", image: AppSymbol.image("person.slash"), attributes: .destructive) { [weak self] _ in
+            navigationItem.rightBarButtonItem = UIBarButtonItem(image: AppSymbol.image("ellipsis"), menu: UIMenu(children: [UIAction(title: L("Заблокувати"), image: AppSymbol.image("person.slash"), attributes: .destructive) { [weak self] _ in
                 self?.store.changeStudio { $0.preferences.blocked.insert(profileID) }; self?.navigationController?.popViewController(animated: true)
             }]))
             return
@@ -605,17 +602,17 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
             navigationItem.leftItemsSupplementBackButton = true
             return
         }
-        var actions = [UIAction(title: portrait ? "Вибрати фото профілю" : "Вибрати фото або відео", image: AppSymbol.image( "photo.on.rectangle")) { [weak self] _ in
+        var actions = [UIAction(title: portrait ? L("Вибрати фото профілю") : L("Вибрати фото або відео"), image: AppSymbol.image( "photo.on.rectangle")) { [weak self] _ in
             self?.chooseBanner()
         }]
         if !portrait, store.active?.bannerURL != nil {
-            actions.append(UIAction(title: "Прибрати банер", image: AppSymbol.image( "trash"), attributes: .destructive) { [weak self] _ in
+            actions.append(UIAction(title: L("Прибрати банер"), image: AppSymbol.image( "trash"), attributes: .destructive) { [weak self] _ in
                 self?.removeBanner()
             })
         }
         let button = UIBarButtonItem(title: nil, image: AppSymbol.image( "photo.on.rectangle"),
                                      primaryAction: nil, menu: UIMenu(children: actions))
-        button.accessibilityLabel = portrait ? "Змінити фото профілю" : "Змінити банер"
+        button.accessibilityLabel = portrait ? L("Змінити фото профілю") : L("Змінити банер")
         navigationItem.leftItemsSupplementBackButton = true
         navigationItem.leftBarButtonItem = button
     }
@@ -688,7 +685,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         if let format = provider.registeredTypeIdentifiers.first(where: { UTType($0)?.conforms(to: .movie) == true }) {
             provider.loadFileRepresentation(forTypeIdentifier: format) { [weak self] url, _ in
                 guard let url else {
-                    DispatchQueue.main.async { self?.showMessage("Не вдалося відкрити відео для банера.") }
+                    DispatchQueue.main.async { self?.showMessage(L("Не вдалося відкрити відео для банера.")) }
                     return
                 }
                 let suffix = UTType(format)?.preferredFilenameExtension ?? "mov"
@@ -697,7 +694,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
                 do {
                     try FileManager.default.copyItem(at: url, to: temporary)
                 } catch {
-                    DispatchQueue.main.async { self?.showMessage("Не вдалося відкрити відео для банера.") }
+                    DispatchQueue.main.async { self?.showMessage(L("Не вдалося відкрити відео для банера.")) }
                     return
                 }
                 Task { @MainActor [weak self] in
@@ -705,14 +702,14 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
                     let asset = AVURLAsset(url: temporary)
                     guard (try? await asset.load(.isPlayable)) == true,
                           let tracks = try? await asset.loadTracks(withMediaType: .video), !tracks.isEmpty else {
-                        self?.showMessage("Це відео не можна відтворити.")
+                        self?.showMessage(L("Це відео не можна відтворити."))
                         return
                     }
                     if destination == .banner { self?.saveBanner(temporary, suffix: suffix, owner: id) }
                     else {
                         guard let self, self.store.active?.id == id,
                               let poster = await VideoPoster.image(for: temporary, at: 0),
-                              let data = UIImage(cgImage: poster).jpegData(compressionQuality: 0.95) else { self?.showMessage("Не вдалося створити превʼю відео."); return }
+                              let data = UIImage(cgImage: poster).jpegData(compressionQuality: 0.95) else { self?.showMessage(L("Не вдалося створити превʼю відео.")); return }
                         if self.store.setAvatarVideo(temporary, suffix: suffix, poster: data, portrait: destination == .portrait, for: id) { self.refresh(); self.onChange?() }
                         else { self.showStorageErrorIfNeeded() }
                     }
@@ -723,7 +720,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
                 DispatchQueue.main.async {
                     guard let self, let owner = self.store.profile(id), self.store.active?.id == id,
                           let image = object as? UIImage, image.size.width > 0, image.size.height > 0 else {
-                        self?.showMessage("Не вдалося відкрити фотографію.")
+                        self?.showMessage(L("Не вдалося відкрити фотографію."))
                         return
                     }
                     let height = destination == .portrait
@@ -757,7 +754,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
                             do {
                                 try data.write(to: temporary, options: .atomic)
                                 self.saveBanner(temporary, suffix: "jpg", owner: id)
-                            } catch { self.showMessage("Не вдалося записати фото для банера.") }
+                            } catch { self.showMessage(L("Не вдалося записати фото для банера.")) }
                         }
                     }
                     let navigation = UINavigationController(rootViewController: crop)
@@ -869,6 +866,8 @@ private final class ProfileBackdrop: UIView {
     private var artworkTask: Task<Void, Never>?
     private var artworkRevision = UUID()
     private var portrait = false
+    private var renderedMediaKey: String?
+    private var renderedOwnerID: UUID?
 
     override init(frame: CGRect) {
         super.init(frame: frame)
@@ -904,27 +903,31 @@ private final class ProfileBackdrop: UIView {
         super.layoutSubviews()
         let stretch = max(0, -scrollOffset)
         let height = mediaHeight + stretch
-        artwork.frame = CGRect(x: 0, y: 0, width: bounds.width, height: height)
-        video.frame = artwork.frame
-        let backdropY = -max(0, scrollOffset)
-        blurredBackdrop.frame = artwork.frame
+        let y = -max(0, scrollOffset)
         CATransaction.begin(); CATransaction.setDisableActions(true)
-        blurMask.frame = CGRect(x: 0, y: backdropY - (portrait ? 3 : 0), width: bounds.width, height: height)
-        edgeMask.frame = CGRect(x: 0, y: backdropY, width: bounds.width, height: height)
+        artwork.frame = CGRect(x: 0, y: portrait ? y : 0, width: bounds.width, height: height)
+        video.frame = artwork.frame; blurredBackdrop.frame = artwork.frame
+        // The blur mask is local to its image. Applying the scroll offset again
+        // caused the blur boundary to slide across unrelated pixels of the photo.
+        blurMask.frame = CGRect(x: 0, y: portrait ? -3 : 0, width: bounds.width, height: height)
+        edgeMask.frame = CGRect(x: 0, y: y, width: bounds.width, height: height)
+        shade.frame = CGRect(x: 0, y: y, width: bounds.width, height: height)
         CATransaction.commit()
-        shade.frame = CGRect(x: 0, y: backdropY, width: bounds.width, height: height)
     }
 
     func show(_ profile: Profile?, start: Double = 0, theme: String = "minimal") {
-        artworkTask?.cancel(); artworkRevision = UUID(); let revision = artworkRevision
         let portrait = theme == "atmosphere"
-        self.portrait = portrait
-        layer.mask = portrait ? edgeMask : nil
         let url = portrait ? profile?.portraitURL : profile?.bannerURL
+        let key = "\(profile?.id.uuidString ?? "guest")|\(url?.absoluteString ?? "avatar")|\(profile?.avatarRevision?.uuidString ?? "")|\(profile?.avatar?.hashValue ?? 0)|\(theme)|\(start)"
+        guard key != renderedMediaKey else { return }
+        let changedOwner = renderedOwnerID != profile?.id
+        renderedMediaKey = key; renderedOwnerID = profile?.id
+        artworkTask?.cancel(); artworkRevision = UUID(); let revision = artworkRevision
+        self.portrait = portrait; layer.mask = portrait ? edgeMask : nil
         isVideo = url.flatMap { UTType(filenameExtension: $0.pathExtension) }?.conforms(to: .movie) == true
-        artwork.image = nil
-        blurredBackdrop.image = nil; blurredBackdrop.isHidden = !portrait
-        updateShade(color: portrait ? UIColor(white: 0.16, alpha: 1) : .systemBackground, portrait: portrait)
+        if changedOwner || profile == nil { artwork.image = nil; blurredBackdrop.image = nil }
+        blurredBackdrop.isHidden = !portrait
+        if changedOwner || artwork.image == nil { updateShade(color: portrait ? UIColor(white: 0.16, alpha: 1) : .systemBackground, portrait: portrait) }
         if !isVideo {
             let fallback = portrait ? profile?.avatar : nil
             artworkTask = Task { [weak self] in
@@ -1038,7 +1041,7 @@ final class ClipThumbnailCell: UICollectionViewCell {
         let count = clip.media?.count ?? 1
         albumCount.isHidden = !modern || count < 2; albumCount.text = " \(count) "
         representedID = clip.id
-        accessibilityLabel = (clip.isPhoto ? "Фото. " : "Відео. ") + (clip.caption.isEmpty ? "Публікація" : clip.caption)
+        accessibilityLabel = (clip.isPhoto ? L("Фото. ") : L("Відео. ")) + (clip.caption.isEmpty ? L("Публікація") : clip.caption)
         image.image = nil
         play.image = AppSymbol.image( clip.isPhoto ? "square.on.square" : "play.fill")
         guard let url = clip.coverURL else { return }

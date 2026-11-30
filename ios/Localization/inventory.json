@@ -1,0 +1,5698 @@
+{
+  "Профіль у Кадрі": [
+    {
+      "file": "AccountViews.swift",
+      "line": 18,
+      "canonical": false
+    }
+  ],
+  "Створи локальний профіль, щоб ставити лайки, коментувати й додавати відео.": [
+    {
+      "file": "AccountViews.swift",
+      "line": 19,
+      "canonical": false
+    }
+  ],
+  "Створити локальний акаунт": [
+    {
+      "file": "AccountViews.swift",
+      "line": 20,
+      "canonical": false
+    }
+  ],
+  "Продовжити як @%1$@": [
+    {
+      "file": "AccountViews.swift",
+      "line": 27,
+      "canonical": false
+    }
+  ],
+  "Не вдалося відкрити профіль.": [
+    {
+      "file": "AccountViews.swift",
+      "line": 33,
+      "canonical": false
+    }
+  ],
+  "Налаштування та відновлення": [
+    {
+      "file": "AccountViews.swift",
+      "line": 38,
+      "canonical": false
+    }
+  ],
+  "Дивитися без акаунта": [
+    {
+      "file": "AccountViews.swift",
+      "line": 43,
+      "canonical": false
+    },
+    {
+      "file": "CloudAccountController.swift",
+      "line": 50,
+      "canonical": false
+    }
+  ],
+  "Фото профілю": [
+    {
+      "file": "AccountViews.swift",
+      "line": 65,
+      "canonical": false
+    },
+    {
+      "file": "PhotoCropController.swift",
+      "line": 141,
+      "canonical": false
+    }
+  ],
+  "Вибрати фото": [
+    {
+      "file": "AccountViews.swift",
+      "line": 77,
+      "canonical": false
+    }
+  ],
+  "Далі": [
+    {
+      "file": "AccountViews.swift",
+      "line": 85,
+      "canonical": false
+    },
+    {
+      "file": "AccountViews.swift",
+      "line": 156,
+      "canonical": false
+    }
+  ],
+  "Пропустити фото": [
+    {
+      "file": "AccountViews.swift",
+      "line": 86,
+      "canonical": false
+    }
+  ],
+  "Не вдалося відкрити фото.": [
+    {
+      "file": "AccountViews.swift",
+      "line": 109,
+      "canonical": false
+    }
+  ],
+  "Нікнейм": [
+    {
+      "file": "AccountViews.swift",
+      "line": 143,
+      "canonical": false
+    }
+  ],
+  "За @нікнеймом інші зможуть знайти твій профіль.": [
+    {
+      "file": "AccountViews.swift",
+      "line": 144,
+      "canonical": false
+    }
+  ],
+  "@нікнейм": [
+    {
+      "file": "AccountViews.swift",
+      "line": 146,
+      "canonical": false
+    },
+    {
+      "file": "CloudAccountController.swift",
+      "line": 129,
+      "canonical": false
+    }
+  ],
+  "Твоє ім’я": [
+    {
+      "file": "AccountViews.swift",
+      "line": 188,
+      "canonical": false
+    },
+    {
+      "file": "CloudAccountController.swift",
+      "line": 128,
+      "canonical": false
+    }
+  ],
+  "Ім’я": [
+    {
+      "file": "AccountViews.swift",
+      "line": 195,
+      "canonical": false
+    }
+  ],
+  "Опис профілю": [
+    {
+      "file": "AccountViews.swift",
+      "line": 197,
+      "canonical": false
+    }
+  ],
+  "Завершити": [
+    {
+      "file": "AccountViews.swift",
+      "line": 198,
+      "canonical": false
+    }
+  ],
+  "Акцент застосунку": [
+    {
+      "file": "AppAccent.swift",
+      "line": 73,
+      "canonical": false
+    }
+  ],
+  "Колір фону профілю": [
+    {
+      "file": "AppAccent.swift",
+      "line": 79,
+      "canonical": false
+    }
+  ],
+  "Автоматично з фото або банера": [
+    {
+      "file": "AppAccent.swift",
+      "line": 79,
+      "canonical": false
+    }
+  ],
+  "Обрано": [
+    {
+      "file": "AppAccent.swift",
+      "line": 86,
+      "canonical": false
+    },
+    {
+      "file": "ProfileStyleController.swift",
+      "line": 65,
+      "canonical": false
+    }
+  ],
+  "Фіксований акцент": [
+    {
+      "file": "AppAccent.swift",
+      "line": 86,
+      "canonical": false
+    }
+  ],
+  "Публікації": [
+    {
+      "file": "AtmosphereProfile.swift",
+      "line": 38,
+      "canonical": false
+    },
+    {
+      "file": "LegacyProfileDesign.swift",
+      "line": 39,
+      "canonical": false
+    },
+    {
+      "file": "LibraryViews.swift",
+      "line": 102,
+      "canonical": false
+    },
+    {
+      "file": "ProfileSectionPicker.swift",
+      "line": 9,
+      "canonical": false
+    },
+    {
+      "file": "StatisticsController.swift",
+      "line": 68,
+      "canonical": false
+    },
+    {
+      "file": "StatisticsController.swift",
+      "line": 85,
+      "canonical": false
+    }
+  ],
+  "Підписники": [
+    {
+      "file": "AtmosphereProfile.swift",
+      "line": 38,
+      "canonical": false
+    },
+    {
+      "file": "LegacyProfileDesign.swift",
+      "line": 39,
+      "canonical": false
+    },
+    {
+      "file": "PeopleListController.swift",
+      "line": 10,
+      "canonical": false
+    },
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 16,
+      "canonical": false
+    },
+    {
+      "file": "StatisticsController.swift",
+      "line": 85,
+      "canonical": false
+    }
+  ],
+  "Підписки": [
+    {
+      "file": "AtmosphereProfile.swift",
+      "line": 38,
+      "canonical": false
+    },
+    {
+      "file": "LegacyProfileDesign.swift",
+      "line": 39,
+      "canonical": false
+    },
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 156,
+      "canonical": false
+    },
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 169,
+      "canonical": false
+    },
+    {
+      "file": "PeopleListController.swift",
+      "line": 10,
+      "canonical": false
+    },
+    {
+      "file": "UIKitViews.swift",
+      "line": 229,
+      "canonical": false
+    }
+  ],
+  "Стежу": [
+    {
+      "file": "AtmosphereProfile.swift",
+      "line": 63,
+      "canonical": false
+    },
+    {
+      "file": "LegacyProfileDesign.swift",
+      "line": 64,
+      "canonical": false
+    }
+  ],
+  "Стежити": [
+    {
+      "file": "AtmosphereProfile.swift",
+      "line": 63,
+      "canonical": false
+    },
+    {
+      "file": "LegacyProfileDesign.swift",
+      "line": 64,
+      "canonical": false
+    }
+  ],
+  "Написати": [
+    {
+      "file": "AtmosphereProfile.swift",
+      "line": 64,
+      "canonical": false
+    },
+    {
+      "file": "ChatViews.swift",
+      "line": 225,
+      "canonical": false
+    },
+    {
+      "file": "LegacyProfileDesign.swift",
+      "line": 65,
+      "canonical": false
+    }
+  ],
+  "Налаштування": [
+    {
+      "file": "AtmosphereProfile.swift",
+      "line": 66,
+      "canonical": false
+    },
+    {
+      "file": "KadrApp.swift",
+      "line": 362,
+      "canonical": false
+    },
+    {
+      "file": "LegacyProfileDesign.swift",
+      "line": 67,
+      "canonical": false
+    },
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 23,
+      "canonical": false
+    },
+    {
+      "file": "PublishController.swift",
+      "line": 127,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 9,
+      "canonical": false
+    }
+  ],
+  "Поділитися": [
+    {
+      "file": "AtmosphereProfile.swift",
+      "line": 67,
+      "canonical": false
+    },
+    {
+      "file": "LegacyProfileDesign.swift",
+      "line": 68,
+      "canonical": false
+    },
+    {
+      "file": "PostMenu.swift",
+      "line": 5,
+      "canonical": false
+    },
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 76,
+      "canonical": false
+    },
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 227,
+      "canonical": false
+    },
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 243,
+      "canonical": false
+    }
+  ],
+  "Ще": [
+    {
+      "file": "AtmosphereProfile.swift",
+      "line": 68,
+      "canonical": false
+    }
+  ],
+  "Вийти з акаунта": [
+    {
+      "file": "AtmosphereProfile.swift",
+      "line": 72,
+      "canonical": false
+    }
+  ],
+  "Про автора": [
+    {
+      "file": "AtmosphereProfile.swift",
+      "line": 76,
+      "canonical": false
+    },
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 26,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 517,
+      "canonical": false
+    }
+  ],
+  "Збережені повідомлення": [
+    {
+      "file": "ChatController.swift",
+      "line": 50,
+      "canonical": false
+    },
+    {
+      "file": "ChatController.swift",
+      "line": 328,
+      "canonical": false
+    },
+    {
+      "file": "InboxConversationCell.swift",
+      "line": 61,
+      "canonical": false
+    }
+  ],
+  "Назад до розмов": [
+    {
+      "file": "ChatController.swift",
+      "line": 58,
+      "canonical": false
+    }
+  ],
+  "Відкрити профіль @": [
+    {
+      "file": "ChatController.swift",
+      "line": 73,
+      "canonical": false
+    }
+  ],
+  "Про Збережене": [
+    {
+      "file": "ChatController.swift",
+      "line": 75,
+      "canonical": false
+    }
+  ],
+  "Повідомлення": [
+    {
+      "file": "ChatController.swift",
+      "line": 96,
+      "canonical": false
+    },
+    {
+      "file": "ChatController.swift",
+      "line": 232,
+      "canonical": false
+    },
+    {
+      "file": "ChatController.swift",
+      "line": 298,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 29,
+      "canonical": false
+    }
+  ],
+  "Текст повідомлення": [
+    {
+      "file": "ChatController.swift",
+      "line": 101,
+      "canonical": false
+    }
+  ],
+  "Надіслати повідомлення": [
+    {
+      "file": "ChatController.swift",
+      "line": 108,
+      "canonical": false
+    }
+  ],
+  "Додати вкладення": [
+    {
+      "file": "ChatController.swift",
+      "line": 114,
+      "canonical": false
+    }
+  ],
+  "Фотографія": [
+    {
+      "file": "ChatController.swift",
+      "line": 118,
+      "canonical": false
+    },
+    {
+      "file": "ChatController.swift",
+      "line": 321,
+      "canonical": false
+    }
+  ],
+  "Голосове повідомлення": [
+    {
+      "file": "ChatController.swift",
+      "line": 121,
+      "canonical": false
+    },
+    {
+      "file": "ChatController.swift",
+      "line": 126,
+      "canonical": false
+    },
+    {
+      "file": "MessageMedia.swift",
+      "line": 9,
+      "canonical": false
+    },
+    {
+      "file": "MessageMedia.swift",
+      "line": 12,
+      "canonical": false
+    }
+  ],
+  "Публікація": [
+    {
+      "file": "ChatController.swift",
+      "line": 129,
+      "canonical": false
+    },
+    {
+      "file": "ChatController.swift",
+      "line": 132,
+      "canonical": false
+    },
+    {
+      "file": "ChatViews.swift",
+      "line": 192,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 1038,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 168,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 175,
+      "canonical": false
+    },
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Надіслати публікацію": [
+    {
+      "file": "ChatController.swift",
+      "line": 130,
+      "canonical": false
+    }
+  ],
+  "Файл": [
+    {
+      "file": "ChatController.swift",
+      "line": 135,
+      "canonical": false
+    }
+  ],
+  "Шпалери з фото": [
+    {
+      "file": "ChatController.swift",
+      "line": 140,
+      "canonical": false
+    }
+  ],
+  "Прибрати шпалери": [
+    {
+      "file": "ChatController.swift",
+      "line": 144,
+      "canonical": false
+    }
+  ],
+  "Закріпити / відкріпити розмову": [
+    {
+      "file": "ChatController.swift",
+      "line": 145,
+      "canonical": false
+    }
+  ],
+  "Зберігай тут нотатки, посилання, фото та файли. Вони залишаться після перезапуску.": [
+    {
+      "file": "ChatController.swift",
+      "line": 201,
+      "canonical": false
+    }
+  ],
+  "Почни розмову з @": [
+    {
+      "file": "ChatController.swift",
+      "line": 201,
+      "canonical": false
+    }
+  ],
+  "Відповісти": [
+    {
+      "file": "ChatController.swift",
+      "line": 292,
+      "canonical": false
+    },
+    {
+      "file": "PostViews.swift",
+      "line": 181,
+      "canonical": false
+    }
+  ],
+  "Відповідь на: ": [
+    {
+      "file": "ChatController.swift",
+      "line": 293,
+      "canonical": false
+    }
+  ],
+  "Редагувати": [
+    {
+      "file": "ChatController.swift",
+      "line": 297,
+      "canonical": false
+    },
+    {
+      "file": "PostViews.swift",
+      "line": 193,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 175,
+      "canonical": false
+    }
+  ],
+  "Зберегти": [
+    {
+      "file": "ChatController.swift",
+      "line": 300,
+      "canonical": false
+    },
+    {
+      "file": "FeedView.swift",
+      "line": 26,
+      "canonical": false
+    },
+    {
+      "file": "FeedView.swift",
+      "line": 369,
+      "canonical": false
+    },
+    {
+      "file": "OverviewPostCell.swift",
+      "line": 84,
+      "canonical": false
+    },
+    {
+      "file": "PostMenu.swift",
+      "line": 25,
+      "canonical": false
+    },
+    {
+      "file": "PostViews.swift",
+      "line": 197,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 547,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 91,
+      "canonical": false
+    }
+  ],
+  "Скасувати": [
+    {
+      "file": "ChatController.swift",
+      "line": 301,
+      "canonical": false
+    },
+    {
+      "file": "EditorToolsController.swift",
+      "line": 48,
+      "canonical": false
+    },
+    {
+      "file": "PostMenu.swift",
+      "line": 26,
+      "canonical": false
+    },
+    {
+      "file": "PostViews.swift",
+      "line": 200,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 546,
+      "canonical": false
+    },
+    {
+      "file": "PublishController.swift",
+      "line": 227,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 187,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 90,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 97,
+      "canonical": false
+    }
+  ],
+  "Видалити": [
+    {
+      "file": "ChatController.swift",
+      "line": 303,
+      "canonical": false
+    },
+    {
+      "file": "LibraryViews.swift",
+      "line": 235,
+      "canonical": false
+    },
+    {
+      "file": "PostViews.swift",
+      "line": 204,
+      "canonical": false
+    },
+    {
+      "file": "PublishController.swift",
+      "line": 377,
+      "canonical": false
+    }
+  ],
+  "Твій особистий чат для нотаток, посилань і вкладень. Зараз він зберігається на цьому пристрої окремо для твого акаунта.": [
+    {
+      "file": "ChatController.swift",
+      "line": 328,
+      "canonical": false
+    }
+  ],
+  "Збережене Saved Messages Нотатки": [
+    {
+      "file": "ChatViews.swift",
+      "line": 23,
+      "canonical": false
+    }
+  ],
+  "Розмови": [
+    {
+      "file": "ChatViews.swift",
+      "line": 115,
+      "canonical": false
+    }
+  ],
+  "Усі": [
+    {
+      "file": "ChatViews.swift",
+      "line": 115,
+      "canonical": false
+    },
+    {
+      "file": "StudioLabels.swift",
+      "line": 16,
+      "canonical": false
+    }
+  ],
+  "Закріплені": [
+    {
+      "file": "ChatViews.swift",
+      "line": 115,
+      "canonical": false
+    }
+  ],
+  "З медіа": [
+    {
+      "file": "ChatViews.swift",
+      "line": 115,
+      "canonical": false
+    }
+  ],
+  "Твої повідомлення": [
+    {
+      "file": "ChatViews.swift",
+      "line": 126,
+      "canonical": false
+    },
+    {
+      "file": "ChatViews.swift",
+      "line": 141,
+      "canonical": false
+    }
+  ],
+  "Увійди, щоб почати розмову.": [
+    {
+      "file": "ChatViews.swift",
+      "line": 126,
+      "canonical": false
+    },
+    {
+      "file": "ChatViews.swift",
+      "line": 141,
+      "canonical": false
+    }
+  ],
+  "Увійти": [
+    {
+      "file": "ChatViews.swift",
+      "line": 126,
+      "canonical": false
+    },
+    {
+      "file": "ChatViews.swift",
+      "line": 142,
+      "canonical": false
+    },
+    {
+      "file": "CloudAccountController.swift",
+      "line": 78,
+      "canonical": false
+    }
+  ],
+  "Активності поки немає": [
+    {
+      "file": "ChatViews.swift",
+      "line": 128,
+      "canonical": false
+    }
+  ],
+  "Розмов не знайдено": [
+    {
+      "file": "ChatViews.swift",
+      "line": 128,
+      "canonical": false
+    }
+  ],
+  "Тут зʼявляться підписки, реакції та коментарі.": [
+    {
+      "file": "ChatViews.swift",
+      "line": 128,
+      "canonical": false
+    }
+  ],
+  "Спробуй інший запит, зміни фільтр або почни нову розмову.": [
+    {
+      "file": "ChatViews.swift",
+      "line": 128,
+      "canonical": false
+    }
+  ],
+  "Підписався на тебе": [
+    {
+      "file": "ChatViews.swift",
+      "line": 171,
+      "canonical": false
+    },
+    {
+      "file": "ChatViews.swift",
+      "line": 176,
+      "canonical": false
+    }
+  ],
+  "Уподобав публікацію": [
+    {
+      "file": "ChatViews.swift",
+      "line": 171,
+      "canonical": false
+    },
+    {
+      "file": "ChatViews.swift",
+      "line": 176,
+      "canonical": false
+    }
+  ],
+  "Залишив коментар": [
+    {
+      "file": "ChatViews.swift",
+      "line": 171,
+      "canonical": false
+    },
+    {
+      "file": "ChatViews.swift",
+      "line": 176,
+      "canonical": false
+    }
+  ],
+  "користувач": [
+    {
+      "file": "ChatViews.swift",
+      "line": 175,
+      "canonical": false
+    }
+  ],
+  "Чернетка: ": [
+    {
+      "file": "ChatViews.swift",
+      "line": 184,
+      "canonical": false
+    },
+    {
+      "file": "ChatViews.swift",
+      "line": 192,
+      "canonical": false
+    }
+  ],
+  "Вкладення": [
+    {
+      "file": "ChatViews.swift",
+      "line": 184,
+      "canonical": false
+    },
+    {
+      "file": "ChatViews.swift",
+      "line": 192,
+      "canonical": false
+    }
+  ],
+  "Нотатки, посилання, фото та файли": [
+    {
+      "file": "ChatViews.swift",
+      "line": 184,
+      "canonical": false
+    }
+  ],
+  "Відкріпити": [
+    {
+      "file": "ChatViews.swift",
+      "line": 209,
+      "canonical": false
+    }
+  ],
+  "Закріпити": [
+    {
+      "file": "ChatViews.swift",
+      "line": 209,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 158,
+      "canonical": false
+    }
+  ],
+  "Відкрити Збережене": [
+    {
+      "file": "ChatViews.swift",
+      "line": 220,
+      "canonical": false
+    }
+  ],
+  "Відкрити профіль": [
+    {
+      "file": "ChatViews.swift",
+      "line": 225,
+      "canonical": false
+    }
+  ],
+  "Твій Кадр": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Твоя історія починається тут": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 46,
+      "canonical": false
+    }
+  ],
+  "Увійди, щоб публікувати кадри, зберігати улюблене й спілкуватися. Без акаунта можна переглядати відкриті публікації.": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 47,
+      "canonical": false
+    }
+  ],
+  "Електронна пошта": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 48,
+      "canonical": false
+    }
+  ],
+  "Отримати лист для входу": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 49,
+      "canonical": false
+    }
+  ],
+  "Продовжити з Google": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 58,
+      "canonical": false
+    }
+  ],
+  "Вкажи свою електронну пошту.": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 69,
+      "canonical": false
+    }
+  ],
+  "Перевір пошту": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 75,
+      "canonical": false
+    }
+  ],
+  "Ми надіслали лист на %1$@. Введи код. Якщо лист містить кнопку входу, можна скопіювати її посилання й вставити сюди.": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 76,
+      "canonical": false
+    }
+  ],
+  "Код або посилання з листа": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 77,
+      "canonical": false
+    }
+  ],
+  "Інша пошта": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 79,
+      "canonical": false
+    }
+  ],
+  "Створи профіль": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 107,
+      "canonical": false
+    }
+  ],
+  "Як тебе знайти?": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 108,
+      "canonical": false
+    }
+  ],
+  "Нікнейм унікальний для всього Кадру. Літери a–z, цифри, крапка й підкреслення; від 3 до 30 символів.": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 109,
+      "canonical": false
+    }
+  ],
+  "Вибрати фото профілю": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 114,
+      "canonical": false
+    },
+    {
+      "file": "KadrApp.swift",
+      "line": 363,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 599,
+      "canonical": false
+    }
+  ],
+  "Торкнись силуету, щоб додати фото": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 126,
+      "canonical": false
+    }
+  ],
+  "Створити профіль": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 130,
+      "canonical": false
+    }
+  ],
+  "Перевір ім’я та нікнейм.": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 137,
+      "canonical": false
+    }
+  ],
+  "Сервер не підтвердив вхід.": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 183,
+      "canonical": false
+    },
+    {
+      "file": "CloudAuth.swift",
+      "line": 84,
+      "canonical": false
+    }
+  ],
+  "Apple не підтвердив вхід.": [
+    {
+      "file": "CloudAccountController.swift",
+      "line": 202,
+      "canonical": false
+    }
+  ],
+  "Це посилання не для входу.": [
+    {
+      "file": "CloudAuth.swift",
+      "line": 46,
+      "canonical": false
+    }
+  ],
+  "Не вдалося захистити сесію у В’язці ключів.": [
+    {
+      "file": "CloudAuth.swift",
+      "line": 75,
+      "canonical": false
+    }
+  ],
+  "Не вдалося зберегти сесію.": [
+    {
+      "file": "CloudAuth.swift",
+      "line": 76,
+      "canonical": false
+    }
+  ],
+  "Не вдалося увійти. Перевір пошту та код.": [
+    {
+      "file": "CloudAuth.swift",
+      "line": 100,
+      "canonical": false
+    }
+  ],
+  " · змінено": [
+    {
+      "file": "CloudMessageCell.swift",
+      "line": 62,
+      "canonical": false
+    }
+  ],
+  "▶ Голосове повідомлення": [
+    {
+      "file": "CloudMessageCell.swift",
+      "line": 65,
+      "canonical": false
+    }
+  ],
+  "↓ Відкрити файл": [
+    {
+      "file": "CloudMessageCell.swift",
+      "line": 65,
+      "canonical": false
+    }
+  ],
+  "▶ Переглянути публікацію": [
+    {
+      "file": "CloudMessageCell.swift",
+      "line": 65,
+      "canonical": false
+    }
+  ],
+  "Відповідь: ": [
+    {
+      "file": "CloudMessageCell.swift",
+      "line": 80,
+      "canonical": false
+    }
+  ],
+  "Синхронізація": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 8,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 22,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 94,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 134,
+      "canonical": false
+    }
+  ],
+  "Акаунт": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 17,
+      "canonical": false
+    }
+  ],
+  "Перегляд без входу": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 17,
+      "canonical": false
+    }
+  ],
+  "З’єднання": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 18,
+      "canonical": false
+    }
+  ],
+  "Сервер доступний": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 18,
+      "canonical": false
+    }
+  ],
+  "Немає з’єднання": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 18,
+      "canonical": false
+    }
+  ],
+  "Перевіряємо…": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 18,
+      "canonical": false
+    }
+  ],
+  "Медіафайли": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 19,
+      "canonical": false
+    }
+  ],
+  "Завантаження доступне": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 19,
+      "canonical": false
+    }
+  ],
+  "Сховище тимчасово недоступне": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 19,
+      "canonical": false
+    }
+  ],
+  "Остання синхронізація": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 20,
+      "canonical": false
+    }
+  ],
+  "Ще не завершена": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 20,
+      "canonical": false
+    }
+  ],
+  "Є незавершені зміни": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 23,
+      "canonical": false
+    }
+  ],
+  "Вони залишаються на пристрої до успішної синхронізації.": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 23,
+      "canonical": false
+    }
+  ],
+  "Не вдалося завершити": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 25,
+      "canonical": false
+    }
+  ],
+  "Повторити синхронізацію": [
+    {
+      "file": "CloudStatusController.swift",
+      "line": 26,
+      "canonical": false
+    }
+  ],
+  "Не вдалося зв’язатися із сервером.": [
+    {
+      "file": "CloudTransport.swift",
+      "line": 19,
+      "canonical": false
+    }
+  ],
+  "Файл порожній.": [
+    {
+      "file": "CloudTransport.swift",
+      "line": 42,
+      "canonical": false
+    }
+  ],
+  "Файл змінився під час завантаження.": [
+    {
+      "file": "CloudTransport.swift",
+      "line": 57,
+      "canonical": false
+    }
+  ],
+  "Інструменти публікації": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 12,
+      "canonical": false
+    }
+  ],
+  "Приховати кількість лайків": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 18,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 257,
+      "canonical": false
+    }
+  ],
+  "Формат альбому": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 22,
+      "canonical": false
+    }
+  ],
+  "Формат": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 23,
+      "canonical": false
+    }
+  ],
+  "Створити колаж": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Шаблон": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 25,
+      "canonical": false
+    }
+  ],
+  "Сітка": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 25,
+      "canonical": false
+    },
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Вертикальна стрічка": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 25,
+      "canonical": false
+    },
+    {
+      "file": "EditorToolsController.swift",
+      "line": 69,
+      "canonical": false
+    }
+  ],
+  "Мозаїка": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 25,
+      "canonical": false
+    },
+    {
+      "file": "EditorToolsController.swift",
+      "line": 69,
+      "canonical": false
+    },
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Відступи колажу": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 27,
+      "canonical": false
+    }
+  ],
+  "Відступ 0–32": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 28,
+      "canonical": false
+    }
+  ],
+  "Підпис фото %1$@": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 32,
+      "canonical": false
+    }
+  ],
+  "Підпис": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 33,
+      "canonical": false
+    }
+  ],
+  "Вибрати кадр обкладинки": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 36,
+      "canonical": false
+    }
+  ],
+  "%1$@ с": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 36,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 153,
+      "canonical": false
+    }
+  ],
+  "Кадр у секундах": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 37,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 262,
+      "canonical": false
+    }
+  ],
+  "Обрізати відео": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 40,
+      "canonical": false
+    }
+  ],
+  "Оригінал зберігається": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 40,
+      "canonical": false
+    }
+  ],
+  "Діапазон відео": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 41,
+      "canonical": false
+    }
+  ],
+  "Початок і кінець у секундах": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 41,
+      "canonical": false
+    }
+  ],
+  "Початок": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 42,
+      "canonical": false
+    }
+  ],
+  "Кінець": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 43,
+      "canonical": false
+    }
+  ],
+  "Застосувати": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 44,
+      "canonical": false
+    }
+  ],
+  "Перевір діапазон.": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 45,
+      "canonical": false
+    }
+  ],
+  "Для колажу потрібно щонайменше два фото.": [
+    {
+      "file": "EditorToolsController.swift",
+      "line": 60,
+      "canonical": false
+    }
+  ],
+  "Дані цієї зміни надто великі для синхронізації.": [
+    {
+      "file": "FeatureSync.swift",
+      "line": 167,
+      "canonical": false
+    }
+  ],
+  "Подобається": [
+    {
+      "file": "FeedView.swift",
+      "line": 24,
+      "canonical": false
+    },
+    {
+      "file": "FeedView.swift",
+      "line": 366,
+      "canonical": false
+    },
+    {
+      "file": "OverviewPostCell.swift",
+      "line": 77,
+      "canonical": false
+    },
+    {
+      "file": "PostViews.swift",
+      "line": 184,
+      "canonical": false
+    }
+  ],
+  "Коментарі": [
+    {
+      "file": "FeedView.swift",
+      "line": 25,
+      "canonical": false
+    },
+    {
+      "file": "FeedView.swift",
+      "line": 368,
+      "canonical": false
+    },
+    {
+      "file": "OverviewPostCell.swift",
+      "line": 82,
+      "canonical": false
+    },
+    {
+      "file": "PostViews.swift",
+      "line": 29,
+      "canonical": false
+    },
+    {
+      "file": "ProfileSectionPicker.swift",
+      "line": 12,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 253,
+      "canonical": false
+    },
+    {
+      "file": "StatisticsController.swift",
+      "line": 85,
+      "canonical": false
+    }
+  ],
+  "У підписках поки немає відео": [
+    {
+      "file": "FeedView.swift",
+      "line": 27,
+      "canonical": false
+    }
+  ],
+  "Підпишись на авторів, щоб бачити їхні публікації.": [
+    {
+      "file": "FeedView.swift",
+      "line": 28,
+      "canonical": false
+    }
+  ],
+  " · Очікує синхронізації": [
+    {
+      "file": "FeedView.swift",
+      "line": 310,
+      "canonical": false
+    }
+  ],
+  "Увімкнути звук": [
+    {
+      "file": "FeedView.swift",
+      "line": 324,
+      "canonical": false
+    },
+    {
+      "file": "OverviewPostCell.swift",
+      "line": 87,
+      "canonical": false
+    }
+  ],
+  "Вимкнути звук": [
+    {
+      "file": "FeedView.swift",
+      "line": 324,
+      "canonical": false
+    },
+    {
+      "file": "OverviewPostCell.swift",
+      "line": 87,
+      "canonical": false
+    }
+  ],
+  "Звук вимкнено": [
+    {
+      "file": "FeedView.swift",
+      "line": 325,
+      "canonical": false
+    }
+  ],
+  "Звук увімкнено": [
+    {
+      "file": "FeedView.swift",
+      "line": 325,
+      "canonical": false
+    }
+  ],
+  "Відкрити профіль @%1$@": [
+    {
+      "file": "FeedView.swift",
+      "line": 351,
+      "canonical": false
+    }
+  ],
+  "Автор демонстраційного відео": [
+    {
+      "file": "FeedView.swift",
+      "line": 351,
+      "canonical": false
+    }
+  ],
+  "Прибрати лайк": [
+    {
+      "file": "FeedView.swift",
+      "line": 366,
+      "canonical": false
+    }
+  ],
+  "Прибрати зі збереженого": [
+    {
+      "file": "FeedView.swift",
+      "line": 369,
+      "canonical": false
+    }
+  ],
+  "Призупинити": [
+    {
+      "file": "FeedView.swift",
+      "line": 533,
+      "canonical": false
+    },
+    {
+      "file": "FeedView.swift",
+      "line": 697,
+      "canonical": false
+    },
+    {
+      "file": "PostViews.swift",
+      "line": 219,
+      "canonical": false
+    }
+  ],
+  "Призупинити відео": [
+    {
+      "file": "FeedView.swift",
+      "line": 569,
+      "canonical": false
+    },
+    {
+      "file": "FeedView.swift",
+      "line": 643,
+      "canonical": false
+    },
+    {
+      "file": "PostViews.swift",
+      "line": 243,
+      "canonical": false
+    },
+    {
+      "file": "PostViews.swift",
+      "line": 270,
+      "canonical": false
+    }
+  ],
+  "Позиція відтворення": [
+    {
+      "file": "FeedView.swift",
+      "line": 591,
+      "canonical": false
+    }
+  ],
+  "%1$@ з %2$@ секунд": [
+    {
+      "file": "FeedView.swift",
+      "line": 600,
+      "canonical": false
+    }
+  ],
+  "Відтворити відео": [
+    {
+      "file": "FeedView.swift",
+      "line": 643,
+      "canonical": false
+    },
+    {
+      "file": "PostViews.swift",
+      "line": 270,
+      "canonical": false
+    }
+  ],
+  "Відтворити": [
+    {
+      "file": "FeedView.swift",
+      "line": 697,
+      "canonical": false
+    }
+  ],
+  ", закріплено": [
+    {
+      "file": "InboxConversationCell.swift",
+      "line": 56,
+      "canonical": false
+    }
+  ],
+  "Твій особистий чат": [
+    {
+      "file": "InboxConversationCell.swift",
+      "line": 61,
+      "canonical": false
+    }
+  ],
+  "Збережене, особистий чат, ": [
+    {
+      "file": "InboxConversationCell.swift",
+      "line": 65,
+      "canonical": false
+    }
+  ],
+  "ще": [
+    {
+      "file": "InlineCaptionView.swift",
+      "line": 19,
+      "canonical": false
+    }
+  ],
+  "Відкрити повний опис": [
+    {
+      "file": "InlineCaptionView.swift",
+      "line": 29,
+      "canonical": false
+    }
+  ],
+  "Стрічка": [
+    {
+      "file": "KadrApp.swift",
+      "line": 94,
+      "canonical": false
+    }
+  ],
+  "Профіль": [
+    {
+      "file": "KadrApp.swift",
+      "line": 96,
+      "canonical": false
+    },
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 14,
+      "canonical": false
+    },
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 208,
+      "canonical": false
+    },
+    {
+      "file": "ProfileSectionPicker.swift",
+      "line": 8,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 229,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 348,
+      "canonical": false
+    }
+  ],
+  "Додати": [
+    {
+      "file": "KadrApp.swift",
+      "line": 98,
+      "canonical": false
+    }
+  ],
+  "Вхідні": [
+    {
+      "file": "KadrApp.swift",
+      "line": 99,
+      "canonical": false
+    },
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 13,
+      "canonical": false
+    }
+  ],
+  "Вийти": [
+    {
+      "file": "KadrApp.swift",
+      "line": 344,
+      "canonical": false
+    },
+    {
+      "file": "KadrApp.swift",
+      "line": 348,
+      "canonical": false
+    }
+  ],
+  "Нова розмова": [
+    {
+      "file": "KadrApp.swift",
+      "line": 348,
+      "canonical": false
+    }
+  ],
+  "Редагувати профіль": [
+    {
+      "file": "KadrApp.swift",
+      "line": 348,
+      "canonical": false
+    }
+  ],
+  "Пошук": [
+    {
+      "file": "KadrApp.swift",
+      "line": 348,
+      "canonical": false
+    },
+    {
+      "file": "LibraryViews.swift",
+      "line": 98,
+      "canonical": false
+    }
+  ],
+  "Фільтр розмов": [
+    {
+      "file": "KadrApp.swift",
+      "line": 352,
+      "canonical": false
+    }
+  ],
+  "Безкінечний екран": [
+    {
+      "file": "KadrApp.swift",
+      "line": 355,
+      "canonical": false
+    },
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 103,
+      "canonical": false
+    }
+  ],
+  "QR-код профілю": [
+    {
+      "file": "KadrApp.swift",
+      "line": 359,
+      "canonical": false
+    }
+  ],
+  "Вибрати фото або відео": [
+    {
+      "file": "KadrApp.swift",
+      "line": 363,
+      "canonical": false
+    },
+    {
+      "file": "PhotoCropController.swift",
+      "line": 153,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 599,
+      "canonical": false
+    }
+  ],
+  "Прибрати банер": [
+    {
+      "file": "KadrApp.swift",
+      "line": 366,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 603,
+      "canonical": false
+    }
+  ],
+  "Змінити фото профілю": [
+    {
+      "file": "KadrApp.swift",
+      "line": 369,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 609,
+      "canonical": false
+    }
+  ],
+  "Змінити банер": [
+    {
+      "file": "KadrApp.swift",
+      "line": 369,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 609,
+      "canonical": false
+    }
+  ],
+  "Цей матеріал ще недоступний локально.": [
+    {
+      "file": "KadrApp.swift",
+      "line": 486,
+      "canonical": false
+    }
+  ],
+  "Фото @": [
+    {
+      "file": "LegacyProfileDesign.swift",
+      "line": 21,
+      "canonical": false
+    }
+  ],
+  "ПРОСТІР АВТОРА": [
+    {
+      "file": "LegacyProfileDesign.swift",
+      "line": 30,
+      "canonical": false
+    }
+  ],
+  "Увійти або створити акаунт": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 52,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 367,
+      "canonical": false
+    }
+  ],
+  "Збережені відео": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 53,
+      "canonical": false
+    }
+  ],
+  "Немає збережених відео": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 53,
+      "canonical": false
+    }
+  ],
+  "Увійди, щоб зберігати відео на цьому пристрої.": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 54,
+      "canonical": false
+    }
+  ],
+  "Натисни закладку під відео, щоб додати його сюди.": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 55,
+      "canonical": false
+    }
+  ],
+  "Люди, публікації та #теги": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 100,
+      "canonical": false
+    }
+  ],
+  "Усе": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 102,
+      "canonical": false
+    },
+    {
+      "file": "PostMenu.swift",
+      "line": 29,
+      "canonical": false
+    }
+  ],
+  "Люди": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 102,
+      "canonical": false
+    }
+  ],
+  "Очистити історію": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 113,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 241,
+      "canonical": false
+    }
+  ],
+  "Нічого не знайдено": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 148,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 45,
+      "canonical": false
+    }
+  ],
+  "Спробуй інше імʼя, опис або #тег.": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 149,
+      "canonical": false
+    }
+  ],
+  "Автори": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 175,
+      "canonical": false
+    }
+  ],
+  "Фото та відео": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 175,
+      "canonical": false
+    }
+  ],
+  "Недавні запити": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 175,
+      "canonical": false
+    }
+  ],
+  "Теми у кадрах": [
+    {
+      "file": "LibraryViews.swift",
+      "line": 175,
+      "canonical": false
+    }
+  ],
+  "Не вдалося відкрити локальні дані.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 126,
+      "canonical": false
+    }
+  ],
+  "Нікнейм має містити 3–24 латинські літери, цифри або _.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 265,
+      "canonical": false
+    }
+  ],
+  "Цей @нікнейм уже зайнято. Зміни хоча б один символ.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 268,
+      "canonical": false
+    }
+  ],
+  "Введи імʼя.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 277,
+      "canonical": false
+    }
+  ],
+  "Не вдалося зберегти профіль.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 282,
+      "canonical": false
+    },
+    {
+      "file": "LocalStore.swift",
+      "line": 297,
+      "canonical": false
+    }
+  ],
+  "Спочатку увійди в акаунт.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 286,
+      "canonical": false
+    },
+    {
+      "file": "SocialRepository.swift",
+      "line": 29,
+      "canonical": false
+    }
+  ],
+  "Імʼя має містити від 1 до 200 символів.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 290,
+      "canonical": false
+    }
+  ],
+  "Не вдалося зберегти фото профілю.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 341,
+      "canonical": false
+    }
+  ],
+  "Не вдалося зберегти відеоаватарку.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 362,
+      "canonical": false
+    }
+  ],
+  "Не вдалося зберегти банер.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 386,
+      "canonical": false
+    }
+  ],
+  "Вибери одне відео або альбом фотографій.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 437,
+      "canonical": false
+    }
+  ],
+  "Не вдалося зберегти публікацію. Перевір вільне місце.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 469,
+      "canonical": false
+    }
+  ],
+  "Дочекайся завершення відновлення копії.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 532,
+      "canonical": false
+    }
+  ],
+  "Локальні дані недоступні для запису.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 533,
+      "canonical": false
+    }
+  ],
+  "Не вдалося зберегти локальні дані. Звільни місце та спробуй ще раз.": [
+    {
+      "file": "LocalStore.swift",
+      "line": 541,
+      "canonical": false
+    }
+  ],
+  "Почати запис": [
+    {
+      "file": "MessageMedia.swift",
+      "line": 14,
+      "canonical": false
+    }
+  ],
+  "Зупинити запис": [
+    {
+      "file": "MessageMedia.swift",
+      "line": 15,
+      "canonical": false
+    }
+  ],
+  "Записано. Можна прослухати перед надсиланням.": [
+    {
+      "file": "MessageMedia.swift",
+      "line": 16,
+      "canonical": false
+    }
+  ],
+  "Прослухати": [
+    {
+      "file": "MessageMedia.swift",
+      "line": 18,
+      "canonical": false
+    }
+  ],
+  "Надіслати": [
+    {
+      "file": "MessageMedia.swift",
+      "line": 22,
+      "canonical": false
+    }
+  ],
+  "Дозволь доступ до мікрофона в налаштуваннях iOS.": [
+    {
+      "file": "MessageMedia.swift",
+      "line": 32,
+      "canonical": false
+    }
+  ],
+  "Запис… До 3 хвилин": [
+    {
+      "file": "MessageMedia.swift",
+      "line": 39,
+      "canonical": false
+    }
+  ],
+  "Збережене": [
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 12,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 286,
+      "canonical": false
+    }
+  ],
+  "Увімкнено": [
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 104,
+      "canonical": false
+    }
+  ],
+  "Вимкнено": [
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 104,
+      "canonical": false
+    }
+  ],
+  "Для тебе": [
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 156,
+      "canonical": false
+    },
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 169,
+      "canonical": false
+    },
+    {
+      "file": "UIKitViews.swift",
+      "line": 229,
+      "canonical": false
+    }
+  ],
+  "Огляд": [
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 156,
+      "canonical": false
+    },
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 169,
+      "canonical": false
+    },
+    {
+      "file": "UIKitViews.swift",
+      "line": 229,
+      "canonical": false
+    }
+  ],
+  "Чати": [
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 169,
+      "canonical": false
+    }
+  ],
+  "Активність": [
+    {
+      "file": "NavigationToolbar.swift",
+      "line": 169,
+      "canonical": false
+    }
+  ],
+  "Опис публікації": [
+    {
+      "file": "OverviewPostCell.swift",
+      "line": 105,
+      "canonical": false
+    },
+    {
+      "file": "PublishController.swift",
+      "line": 52,
+      "canonical": false
+    }
+  ],
+  "Без опису": [
+    {
+      "file": "OverviewPostCell.swift",
+      "line": 111,
+      "canonical": false
+    }
+  ],
+  "Що тобі цікаво?": [
+    {
+      "file": "PeopleListController.swift",
+      "line": 32,
+      "canonical": false
+    }
+  ],
+  "Готово": [
+    {
+      "file": "PeopleListController.swift",
+      "line": 36,
+      "canonical": false
+    }
+  ],
+  "подорожі": [
+    {
+      "file": "PeopleListController.swift",
+      "line": 37,
+      "canonical": true
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 267,
+      "canonical": true
+    }
+  ],
+  "музика": [
+    {
+      "file": "PeopleListController.swift",
+      "line": 37,
+      "canonical": true
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 267,
+      "canonical": true
+    }
+  ],
+  "спорт": [
+    {
+      "file": "PeopleListController.swift",
+      "line": 37,
+      "canonical": true
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 267,
+      "canonical": true
+    }
+  ],
+  "кіно": [
+    {
+      "file": "PeopleListController.swift",
+      "line": 37,
+      "canonical": true
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 267,
+      "canonical": true
+    }
+  ],
+  "мистецтво": [
+    {
+      "file": "PeopleListController.swift",
+      "line": 37,
+      "canonical": true
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 267,
+      "canonical": true
+    }
+  ],
+  "технології": [
+    {
+      "file": "PeopleListController.swift",
+      "line": 37,
+      "canonical": true
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 267,
+      "canonical": true
+    }
+  ],
+  "природа": [
+    {
+      "file": "PeopleListController.swift",
+      "line": 37,
+      "canonical": true
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 267,
+      "canonical": true
+    }
+  ],
+  "їжа": [
+    {
+      "file": "PeopleListController.swift",
+      "line": 37,
+      "canonical": true
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 267,
+      "canonical": true
+    }
+  ],
+  "ігри": [
+    {
+      "file": "PeopleListController.swift",
+      "line": 37,
+      "canonical": true
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 267,
+      "canonical": true
+    }
+  ],
+  "гумор": [
+    {
+      "file": "PeopleListController.swift",
+      "line": 37,
+      "canonical": true
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 267,
+      "canonical": true
+    }
+  ],
+  "Фотографії": [
+    {
+      "file": "PhotoAlbumController.swift",
+      "line": 112,
+      "canonical": false
+    }
+  ],
+  "Фото %1$@ із %2$@": [
+    {
+      "file": "PhotoAlbumController.swift",
+      "line": 113,
+      "canonical": false
+    }
+  ],
+  "Фотографія %1$@": [
+    {
+      "file": "PhotoAlbumController.swift",
+      "line": 181,
+      "canonical": false
+    }
+  ],
+  "Вибери ділянку фото": [
+    {
+      "file": "PhotoCropController.swift",
+      "line": 26,
+      "canonical": false
+    }
+  ],
+  "Перетягуй фото й змінюй масштаб двома пальцями.": [
+    {
+      "file": "PhotoCropController.swift",
+      "line": 46,
+      "canonical": false
+    }
+  ],
+  "До колекції": [
+    {
+      "file": "PostMenu.swift",
+      "line": 7,
+      "canonical": false
+    },
+    {
+      "file": "PostMenu.swift",
+      "line": 9,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 175,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 179,
+      "canonical": false
+    }
+  ],
+  "Нова колекція": [
+    {
+      "file": "PostMenu.swift",
+      "line": 13,
+      "canonical": false
+    }
+  ],
+  "Назва": [
+    {
+      "file": "PostMenu.swift",
+      "line": 14,
+      "canonical": false
+    }
+  ],
+  "Приватна нотатка": [
+    {
+      "file": "PostMenu.swift",
+      "line": 21,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 175,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 180,
+      "canonical": false
+    }
+  ],
+  "Нотатка": [
+    {
+      "file": "PostMenu.swift",
+      "line": 23,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 180,
+      "canonical": false
+    }
+  ],
+  "Видно тільки тобі": [
+    {
+      "file": "PostMenu.swift",
+      "line": 23,
+      "canonical": false
+    }
+  ],
+  "Попередня публікація": [
+    {
+      "file": "PostMenu.swift",
+      "line": 28,
+      "canonical": false
+    }
+  ],
+  "Тип публікацій": [
+    {
+      "file": "PostMenu.swift",
+      "line": 29,
+      "canonical": false
+    }
+  ],
+  "Відео": [
+    {
+      "file": "PostMenu.swift",
+      "line": 29,
+      "canonical": false
+    },
+    {
+      "file": "PublishController.swift",
+      "line": 448,
+      "canonical": false
+    },
+    {
+      "file": "StatisticsController.swift",
+      "line": 217,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 168,
+      "canonical": false
+    }
+  ],
+  "Фото": [
+    {
+      "file": "PostMenu.swift",
+      "line": 29,
+      "canonical": false
+    },
+    {
+      "file": "StatisticsController.swift",
+      "line": 218,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 168,
+      "canonical": false
+    }
+  ],
+  "Швидкість": [
+    {
+      "file": "PostMenu.swift",
+      "line": 32,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 27,
+      "canonical": false
+    }
+  ],
+  "Не цікаво": [
+    {
+      "file": "PostMenu.swift",
+      "line": 35,
+      "canonical": false
+    }
+  ],
+  "Більше такого": [
+    {
+      "file": "PostMenu.swift",
+      "line": 36,
+      "canonical": false
+    }
+  ],
+  "Приховати автора": [
+    {
+      "file": "PostMenu.swift",
+      "line": 41,
+      "canonical": false
+    }
+  ],
+  "Заблокувати автора": [
+    {
+      "file": "PostMenu.swift",
+      "line": 42,
+      "canonical": false
+    }
+  ],
+  "Редагувати публікацію": [
+    {
+      "file": "PostMenu.swift",
+      "line": 45,
+      "canonical": false
+    }
+  ],
+  "Надіслати коментар": [
+    {
+      "file": "PostViews.swift",
+      "line": 12,
+      "canonical": false
+    }
+  ],
+  "Порядок": [
+    {
+      "file": "PostViews.swift",
+      "line": 33,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 293,
+      "canonical": false
+    }
+  ],
+  "Нові": [
+    {
+      "file": "PostViews.swift",
+      "line": 34,
+      "canonical": false
+    }
+  ],
+  "Популярні": [
+    {
+      "file": "PostViews.swift",
+      "line": 35,
+      "canonical": false
+    }
+  ],
+  "Від автора": [
+    {
+      "file": "PostViews.swift",
+      "line": 36,
+      "canonical": false
+    }
+  ],
+  "Увійти, щоб коментувати": [
+    {
+      "file": "PostViews.swift",
+      "line": 45,
+      "canonical": false
+    }
+  ],
+  "Написати коментар": [
+    {
+      "file": "PostViews.swift",
+      "line": 48,
+      "canonical": false
+    },
+    {
+      "file": "PostViews.swift",
+      "line": 109,
+      "canonical": false
+    }
+  ],
+  "Не вдалося зберегти коментар.": [
+    {
+      "file": "PostViews.swift",
+      "line": 103,
+      "canonical": false
+    }
+  ],
+  "Коментарів ще немає": [
+    {
+      "file": "PostViews.swift",
+      "line": 138,
+      "canonical": false
+    }
+  ],
+  " · Автор": [
+    {
+      "file": "PostViews.swift",
+      "line": 162,
+      "canonical": false
+    }
+  ],
+  "Увійти, щоб взаємодіяти": [
+    {
+      "file": "PostViews.swift",
+      "line": 180,
+      "canonical": false
+    }
+  ],
+  "Відповідь @": [
+    {
+      "file": "PostViews.swift",
+      "line": 182,
+      "canonical": false
+    }
+  ],
+  "Закріпити / відкріпити": [
+    {
+      "file": "PostViews.swift",
+      "line": 188,
+      "canonical": false
+    }
+  ],
+  "Коментар": [
+    {
+      "file": "PostViews.swift",
+      "line": 195,
+      "canonical": false
+    }
+  ],
+  "Усі публікації": [
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 14,
+      "canonical": false
+    }
+  ],
+  "Фото, відео та фотоісторії": [
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 14,
+      "canonical": false
+    }
+  ],
+  "Статистика": [
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 15,
+      "canonical": false
+    },
+    {
+      "file": "StatisticsController.swift",
+      "line": 34,
+      "canonical": false
+    }
+  ],
+  "%1$@ уподобань": [
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 15,
+      "canonical": false
+    }
+  ],
+  "%1$@ підписок": [
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 16,
+      "canonical": false
+    }
+  ],
+  "Твоя бібліотека": [
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 20,
+      "canonical": false
+    }
+  ],
+  "%1$@ збережених · %2$@ чернеток": [
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 20,
+      "canonical": false
+    }
+  ],
+  "Уподобання": [
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 21,
+      "canonical": false
+    },
+    {
+      "file": "ProfileSectionPicker.swift",
+      "line": 11,
+      "canonical": false
+    },
+    {
+      "file": "StatisticsController.swift",
+      "line": 85,
+      "canonical": false
+    }
+  ],
+  "Кадри, які тобі сподобались": [
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 21,
+      "canonical": false
+    }
+  ],
+  "Твої коментарі": [
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 22,
+      "canonical": false
+    }
+  ],
+  "Повернися до обговорень": [
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 22,
+      "canonical": false
+    }
+  ],
+  "Оформлення, бібліотека, приватність і застосунок": [
+    {
+      "file": "ProfileDashboard.swift",
+      "line": 23,
+      "canonical": false
+    }
+  ],
+  "Тут поки немає кадрів": [
+    {
+      "file": "ProfileMediaController.swift",
+      "line": 42,
+      "canonical": false
+    }
+  ],
+  "QR-код": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 53,
+      "canonical": false
+    }
+  ],
+  "QR-код профілю @%1$@": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 62,
+      "canonical": false
+    }
+  ],
+  "Фон": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 74,
+      "canonical": false
+    }
+  ],
+  "Код": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 75,
+      "canonical": false
+    }
+  ],
+  "Палітра": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 147,
+      "canonical": false
+    }
+  ],
+  "Перший колір": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 174,
+      "canonical": false
+    },
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 208,
+      "canonical": false
+    }
+  ],
+  "Другий колір": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 175,
+      "canonical": false
+    },
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 208,
+      "canonical": false
+    }
+  ],
+  "Візерунок фону": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 179,
+      "canonical": false
+    }
+  ],
+  "Візерунок": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 181,
+      "canonical": false
+    },
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 185,
+      "canonical": false
+    }
+  ],
+  "Фон QR-коду": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 182,
+      "canonical": false
+    }
+  ],
+  "Заокруглені маркери QR-коду": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 195,
+      "canonical": false
+    }
+  ],
+  "Заокруглені маркери": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 200,
+      "canonical": false
+    }
+  ],
+  "Код залишається контрастним на білому тлі. Колір та візерунки змінюють фон навколо нього.": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 202,
+      "canonical": false
+    }
+  ],
+  "Вигляд коду": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 203,
+      "canonical": false
+    }
+  ],
+  "Не вдалося створити QR-код. Спробуй ще раз.": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 223,
+      "canonical": false
+    }
+  ],
+  "Надіслати QR-код": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 229,
+      "canonical": false
+    }
+  ],
+  "Зображення з твоїм оформленням": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 229,
+      "canonical": false
+    }
+  ],
+  "Скопіювати посилання": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 237,
+      "canonical": false
+    }
+  ],
+  "Посилання скопійовано": [
+    {
+      "file": "ProfileQRCode.swift",
+      "line": 240,
+      "canonical": false
+    }
+  ],
+  "Сканувати QR-код": [
+    {
+      "file": "ProfileScannerController.swift",
+      "line": 11,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 70,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 131,
+      "canonical": false
+    }
+  ],
+  "Дозволь доступ до камери в налаштуваннях iOS.": [
+    {
+      "file": "ProfileScannerController.swift",
+      "line": 14,
+      "canonical": false
+    }
+  ],
+  "Збережені": [
+    {
+      "file": "ProfileSectionPicker.swift",
+      "line": 10,
+      "canonical": false
+    }
+  ],
+  "Стиль профілю": [
+    {
+      "file": "ProfileStyleController.swift",
+      "line": 10,
+      "canonical": false
+    }
+  ],
+  "Справжній вигляд твого профілю. Обери стиль — він застосовується одразу.": [
+    {
+      "file": "ProfileStyleController.swift",
+      "line": 12,
+      "canonical": false
+    }
+  ],
+  "Увійди, щоб налаштувати оформлення.": [
+    {
+      "file": "ProfileStyleController.swift",
+      "line": 13,
+      "canonical": false
+    }
+  ],
+  "Обрати": [
+    {
+      "file": "ProfileStyleController.swift",
+      "line": 65,
+      "canonical": false
+    }
+  ],
+  "Обрано: ": [
+    {
+      "file": "ProfileStyleController.swift",
+      "line": 68,
+      "canonical": false
+    }
+  ],
+  "Обрати: ": [
+    {
+      "file": "ProfileStyleController.swift",
+      "line": 68,
+      "canonical": false
+    }
+  ],
+  "Твій профіль": [
+    {
+      "file": "ProfileView.swift",
+      "line": 368,
+      "canonical": false
+    }
+  ],
+  "Створи акаунт, щоб додати фото, нікнейм і власні відео.": [
+    {
+      "file": "ProfileView.swift",
+      "line": 368,
+      "canonical": false
+    }
+  ],
+  "Змінити фото": [
+    {
+      "file": "ProfileView.swift",
+      "line": 532,
+      "canonical": false
+    }
+  ],
+  "Редагувати імʼя": [
+    {
+      "file": "ProfileView.swift",
+      "line": 533,
+      "canonical": false
+    }
+  ],
+  "Редагувати імʼя користувача": [
+    {
+      "file": "ProfileView.swift",
+      "line": 534,
+      "canonical": false
+    }
+  ],
+  "Імʼя користувача": [
+    {
+      "file": "ProfileView.swift",
+      "line": 540,
+      "canonical": false
+    }
+  ],
+  "Імʼя": [
+    {
+      "file": "ProfileView.swift",
+      "line": 540,
+      "canonical": false
+    }
+  ],
+  "Унікальний @нікнейм: 3–30 латинських літер, цифри, крапка або _.": [
+    {
+      "file": "ProfileView.swift",
+      "line": 540,
+      "canonical": false
+    }
+  ],
+  "Унікальний @нікнейм: 3–24 латинські літери, цифри або _.": [
+    {
+      "file": "ProfileView.swift",
+      "line": 540,
+      "canonical": false
+    }
+  ],
+  "Заблокувати": [
+    {
+      "file": "ProfileView.swift",
+      "line": 586,
+      "canonical": false
+    }
+  ],
+  "Не вдалося відкрити відео для банера.": [
+    {
+      "file": "ProfileView.swift",
+      "line": 682,
+      "canonical": false
+    },
+    {
+      "file": "ProfileView.swift",
+      "line": 691,
+      "canonical": false
+    }
+  ],
+  "Це відео не можна відтворити.": [
+    {
+      "file": "ProfileView.swift",
+      "line": 699,
+      "canonical": false
+    }
+  ],
+  "Не вдалося створити превʼю відео.": [
+    {
+      "file": "ProfileView.swift",
+      "line": 706,
+      "canonical": false
+    }
+  ],
+  "Не вдалося відкрити фотографію.": [
+    {
+      "file": "ProfileView.swift",
+      "line": 717,
+      "canonical": false
+    }
+  ],
+  "Не вдалося записати фото для банера.": [
+    {
+      "file": "ProfileView.swift",
+      "line": 751,
+      "canonical": false
+    }
+  ],
+  "Фото. ": [
+    {
+      "file": "ProfileView.swift",
+      "line": 1038,
+      "canonical": false
+    },
+    {
+      "file": "SearchMediaPairCell.swift",
+      "line": 35,
+      "canonical": false
+    }
+  ],
+  "Відео. ": [
+    {
+      "file": "ProfileView.swift",
+      "line": 1038,
+      "canonical": false
+    },
+    {
+      "file": "SearchMediaPairCell.swift",
+      "line": 35,
+      "canonical": false
+    }
+  ],
+  "Нова публікація": [
+    {
+      "file": "PublishController.swift",
+      "line": 39,
+      "canonical": false
+    },
+    {
+      "file": "PublishController.swift",
+      "line": 213,
+      "canonical": false
+    }
+  ],
+  "#подорожі #натхнення": [
+    {
+      "file": "PublishController.swift",
+      "line": 53,
+      "canonical": false
+    }
+  ],
+  "Додати місце": [
+    {
+      "file": "PublishController.swift",
+      "line": 54,
+      "canonical": false
+    }
+  ],
+  "Закрити публікацію": [
+    {
+      "file": "PublishController.swift",
+      "line": 64,
+      "canonical": false
+    }
+  ],
+  "Чернетки": [
+    {
+      "file": "PublishController.swift",
+      "line": 66,
+      "canonical": false
+    },
+    {
+      "file": "PublishController.swift",
+      "line": 212,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 82,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 138,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 249,
+      "canonical": false
+    }
+  ],
+  "Змінити порядок або видалити медіа": [
+    {
+      "file": "PublishController.swift",
+      "line": 70,
+      "canonical": false
+    }
+  ],
+  "Створи свою історію": [
+    {
+      "file": "PublishController.swift",
+      "line": 124,
+      "canonical": false
+    }
+  ],
+  "Медіа · %1$@": [
+    {
+      "file": "PublishController.swift",
+      "line": 125,
+      "canonical": false
+    }
+  ],
+  "Про публікацію": [
+    {
+      "file": "PublishController.swift",
+      "line": 126,
+      "canonical": false
+    }
+  ],
+  "Натисни, щоб переглянути. Змахни рядок ліворуч для вибору обкладинки або видалення. «Редагувати» змінює порядок фото.": [
+    {
+      "file": "PublishController.swift",
+      "line": 133,
+      "canonical": false
+    }
+  ],
+  "Публікації та чернетки поки зберігаються на цьому iPhone.": [
+    {
+      "file": "PublishController.swift",
+      "line": 135,
+      "canonical": false
+    }
+  ],
+  "Завантаження…": [
+    {
+      "file": "PublishController.swift",
+      "line": 154,
+      "canonical": false
+    }
+  ],
+  "Додати фотографії": [
+    {
+      "file": "PublishController.swift",
+      "line": 154,
+      "canonical": false
+    }
+  ],
+  "Вибрати відео": [
+    {
+      "file": "PublishController.swift",
+      "line": 154,
+      "canonical": false
+    }
+  ],
+  "Додай опис своєї публікації": [
+    {
+      "file": "PublishController.swift",
+      "line": 162,
+      "canonical": false
+    }
+  ],
+  "Інструменти, підписи та оформлення": [
+    {
+      "file": "PublishController.swift",
+      "line": 166,
+      "canonical": false
+    }
+  ],
+  "Дозволити коментарі": [
+    {
+      "file": "PublishController.swift",
+      "line": 169,
+      "canonical": false
+    }
+  ],
+  "Бачу тільки я": [
+    {
+      "file": "PublishController.swift",
+      "line": 169,
+      "canonical": false
+    }
+  ],
+  "Опублікувати": [
+    {
+      "file": "PublishController.swift",
+      "line": 173,
+      "canonical": false
+    }
+  ],
+  "Зберегти чернетку": [
+    {
+      "file": "PublishController.swift",
+      "line": 173,
+      "canonical": false
+    },
+    {
+      "file": "PublishController.swift",
+      "line": 424,
+      "canonical": false
+    }
+  ],
+  "Чернетка · ": [
+    {
+      "file": "PublishController.swift",
+      "line": 220,
+      "canonical": false
+    }
+  ],
+  "Обрати фотографії": [
+    {
+      "file": "PublishController.swift",
+      "line": 241,
+      "canonical": false
+    }
+  ],
+  "Переглянути": [
+    {
+      "file": "PublishController.swift",
+      "line": 241,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 175,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 178,
+      "canonical": false
+    }
+  ],
+  "Не вдалося імпортувати файлів: %1$@. Решту додано.": [
+    {
+      "file": "PublishController.swift",
+      "line": 314,
+      "canonical": false
+    }
+  ],
+  "Перегляд": [
+    {
+      "file": "PublishController.swift",
+      "line": 342,
+      "canonical": false
+    }
+  ],
+  "Обкладинка": [
+    {
+      "file": "PublishController.swift",
+      "line": 381,
+      "canonical": false
+    },
+    {
+      "file": "PublishController.swift",
+      "line": 449,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 259,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 216,
+      "canonical": false
+    }
+  ],
+  "Опис може містити до 2200 символів.": [
+    {
+      "file": "PublishController.swift",
+      "line": 402,
+      "canonical": false
+    }
+  ],
+  "Не вдалося зберегти публікацію.": [
+    {
+      "file": "PublishController.swift",
+      "line": 408,
+      "canonical": false
+    }
+  ],
+  "Зберегти публікацію?": [
+    {
+      "file": "PublishController.swift",
+      "line": 423,
+      "canonical": false
+    }
+  ],
+  "Закрити редактор": [
+    {
+      "file": "PublishController.swift",
+      "line": 425,
+      "canonical": false
+    }
+  ],
+  "Продовжити": [
+    {
+      "file": "PublishController.swift",
+      "line": 426,
+      "canonical": false
+    },
+    {
+      "file": "Updates.swift",
+      "line": 70,
+      "canonical": false
+    }
+  ],
+  "Фото %1$@": [
+    {
+      "file": "PublishController.swift",
+      "line": 448,
+      "canonical": false
+    }
+  ],
+  "Сутінки": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 16,
+      "canonical": false
+    }
+  ],
+  "Океан": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 16,
+      "canonical": false
+    }
+  ],
+  "Аврора": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 17,
+      "canonical": false
+    }
+  ],
+  "Персик": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 17,
+      "canonical": false
+    }
+  ],
+  "Сапфір": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 18,
+      "canonical": false
+    }
+  ],
+  "Лаванда": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 18,
+      "canonical": false
+    }
+  ],
+  "Манго": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 19,
+      "canonical": false
+    }
+  ],
+  "М’ята": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 19,
+      "canonical": false
+    }
+  ],
+  "Графіт": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 20,
+      "canonical": false
+    }
+  ],
+  "Рубін": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 20,
+      "canonical": false
+    }
+  ],
+  "Світанок": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 21,
+      "canonical": false
+    }
+  ],
+  "Північ": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 21,
+      "canonical": false
+    }
+  ],
+  "Чистий": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Орбіти": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Хвилі": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Крапки": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Діагоналі": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Кільця": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Сузір’я": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Промені": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Пелюстки": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Контури": [
+    {
+      "file": "QRBackgrounds.swift",
+      "line": 24,
+      "canonical": false
+    }
+  ],
+  "Знайти функцію або налаштування": [
+    {
+      "file": "SettingsController.swift",
+      "line": 15,
+      "canonical": false
+    }
+  ],
+  "Акаунт, з’єднання та завантаження": [
+    {
+      "file": "SettingsController.swift",
+      "line": 22,
+      "canonical": false
+    }
+  ],
+  "Оновлення": [
+    {
+      "file": "SettingsController.swift",
+      "line": 22,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 95,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 141,
+      "canonical": false
+    },
+    {
+      "file": "Updates.swift",
+      "line": 23,
+      "canonical": false
+    }
+  ],
+  "Тактильні відгуки": [
+    {
+      "file": "SettingsController.swift",
+      "line": 22,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 95,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 141,
+      "canonical": false
+    }
+  ],
+  "Автоматичний звук": [
+    {
+      "file": "SettingsController.swift",
+      "line": 24,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 91,
+      "canonical": false
+    }
+  ],
+  "Швидкість відео": [
+    {
+      "file": "SettingsController.swift",
+      "line": 26,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 91,
+      "canonical": false
+    }
+  ],
+  "Хто може починати чат": [
+    {
+      "file": "SettingsController.swift",
+      "line": 28,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 93,
+      "canonical": false
+    }
+  ],
+  "Заблоковані користувачі": [
+    {
+      "file": "SettingsController.swift",
+      "line": 30,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 93,
+      "canonical": false
+    }
+  ],
+  "Заблоковані": [
+    {
+      "file": "SettingsController.swift",
+      "line": 31,
+      "canonical": false
+    }
+  ],
+  "Розблокувати @%1$@": [
+    {
+      "file": "SettingsController.swift",
+      "line": 35,
+      "canonical": false
+    }
+  ],
+  "Фільтр слів у коментарях": [
+    {
+      "file": "SettingsController.swift",
+      "line": 38,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 93,
+      "canonical": false
+    }
+  ],
+  "Слова через кому": [
+    {
+      "file": "SettingsController.swift",
+      "line": 39,
+      "canonical": false
+    }
+  ],
+  "Кеш": [
+    {
+      "file": "SettingsController.swift",
+      "line": 42,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 94,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 134,
+      "canonical": false
+    }
+  ],
+  "Резервна копія": [
+    {
+      "file": "SettingsController.swift",
+      "line": 44,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 94,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 135,
+      "canonical": false
+    }
+  ],
+  "Відновити резервну копію": [
+    {
+      "file": "SettingsController.swift",
+      "line": 45,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 94,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 135,
+      "canonical": false
+    }
+  ],
+  "Серверний акаунт відновлюється через вхід. Архіви локального прототипу доступні лише в локальному режимі.": [
+    {
+      "file": "SettingsController.swift",
+      "line": 47,
+      "canonical": false
+    }
+  ],
+  "Мова застосунку": [
+    {
+      "file": "SettingsController.swift",
+      "line": 49,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 95,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 141,
+      "canonical": false
+    }
+  ],
+  "Доступність": [
+    {
+      "file": "SettingsController.swift",
+      "line": 51,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 95,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 141,
+      "canonical": false
+    }
+  ],
+  "Розмір тексту, VoiceOver, зменшення руху й прозорості — системні налаштування iOS": [
+    {
+      "file": "SettingsController.swift",
+      "line": 51,
+      "canonical": false
+    }
+  ],
+  "Профіль і оформлення": [
+    {
+      "file": "SettingsController.swift",
+      "line": 66,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 127,
+      "canonical": false
+    }
+  ],
+  "Стиль, акцент, посилання та QR-код": [
+    {
+      "file": "SettingsController.swift",
+      "line": 66,
+      "canonical": false
+    }
+  ],
+  "Мій QR-код": [
+    {
+      "file": "SettingsController.swift",
+      "line": 69,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 131,
+      "canonical": false
+    }
+  ],
+  "Градієнти, візерунки та поширення": [
+    {
+      "file": "SettingsController.swift",
+      "line": 69,
+      "canonical": false
+    }
+  ],
+  "Попередній перегляд профілю": [
+    {
+      "file": "SettingsController.swift",
+      "line": 71,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 131,
+      "canonical": false
+    }
+  ],
+  "Публікації та аналітика": [
+    {
+      "file": "SettingsController.swift",
+      "line": 76,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 137,
+      "canonical": false
+    }
+  ],
+  "Публікації, чернетки й статистика": [
+    {
+      "file": "SettingsController.swift",
+      "line": 76,
+      "canonical": false
+    }
+  ],
+  "Мої публікації": [
+    {
+      "file": "SettingsController.swift",
+      "line": 79,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 80,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 138,
+      "canonical": false
+    }
+  ],
+  "Редагування, обкладинки та приватні нотатки": [
+    {
+      "file": "SettingsController.swift",
+      "line": 79,
+      "canonical": false
+    }
+  ],
+  "Моя статистика": [
+    {
+      "file": "SettingsController.swift",
+      "line": 83,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 139,
+      "canonical": false
+    }
+  ],
+  "Дані на цьому пристрої": [
+    {
+      "file": "SettingsController.swift",
+      "line": 83,
+      "canonical": false
+    }
+  ],
+  "Бібліотека": [
+    {
+      "file": "SettingsController.swift",
+      "line": 85,
+      "canonical": false
+    }
+  ],
+  "Збережене, колекції та історія переглядів": [
+    {
+      "file": "SettingsController.swift",
+      "line": 85,
+      "canonical": false
+    }
+  ],
+  "Колекції та збережене": [
+    {
+      "file": "SettingsController.swift",
+      "line": 86,
+      "canonical": false
+    }
+  ],
+  "Історія переглядів": [
+    {
+      "file": "SettingsController.swift",
+      "line": 87,
+      "canonical": false
+    }
+  ],
+  "Продовжити перегляд": [
+    {
+      "file": "SettingsController.swift",
+      "line": 88,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 237,
+      "canonical": false
+    }
+  ],
+  "Стрічка й відтворення": [
+    {
+      "file": "SettingsController.swift",
+      "line": 90,
+      "canonical": false
+    }
+  ],
+  "Інтереси, звук і швидкість відео": [
+    {
+      "file": "SettingsController.swift",
+      "line": 90,
+      "canonical": false
+    }
+  ],
+  "Мої інтереси": [
+    {
+      "file": "SettingsController.swift",
+      "line": 91,
+      "canonical": false
+    }
+  ],
+  "Приватність і спілкування": [
+    {
+      "file": "SettingsController.swift",
+      "line": 93,
+      "canonical": false
+    }
+  ],
+  "Повідомлення, блокування та фільтр слів": [
+    {
+      "file": "SettingsController.swift",
+      "line": 93,
+      "canonical": false
+    }
+  ],
+  "Дані й синхронізація": [
+    {
+      "file": "SettingsController.swift",
+      "line": 94,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 133,
+      "canonical": false
+    }
+  ],
+  "З’єднання, кеш і локальні резервні копії": [
+    {
+      "file": "SettingsController.swift",
+      "line": 94,
+      "canonical": false
+    }
+  ],
+  "Застосунок": [
+    {
+      "file": "SettingsController.swift",
+      "line": 95,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 141,
+      "canonical": false
+    }
+  ],
+  "Тактильні відгуки, доступність та оновлення": [
+    {
+      "file": "SettingsController.swift",
+      "line": 95,
+      "canonical": false
+    }
+  ],
+  "Твій простір": [
+    {
+      "file": "SettingsController.swift",
+      "line": 113,
+      "canonical": false
+    }
+  ],
+  "Твої вподобання": [
+    {
+      "file": "SettingsController.swift",
+      "line": 114,
+      "canonical": false
+    }
+  ],
+  "Робота застосунку": [
+    {
+      "file": "SettingsController.swift",
+      "line": 115,
+      "canonical": false
+    }
+  ],
+  "Пошук знаходить функції в усіх категоріях.": [
+    {
+      "file": "SettingsController.swift",
+      "line": 115,
+      "canonical": false
+    }
+  ],
+  "Вигляд": [
+    {
+      "file": "SettingsController.swift",
+      "line": 128,
+      "canonical": false
+    }
+  ],
+  "Стиль": [
+    {
+      "file": "SettingsController.swift",
+      "line": 128,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 142,
+      "canonical": false
+    }
+  ],
+  "Акцент": [
+    {
+      "file": "SettingsController.swift",
+      "line": 128,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 144,
+      "canonical": false
+    }
+  ],
+  "Про тебе": [
+    {
+      "file": "SettingsController.swift",
+      "line": 129,
+      "canonical": false
+    }
+  ],
+  "Знайомство з автором": [
+    {
+      "file": "SettingsController.swift",
+      "line": 129,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 146,
+      "canonical": false
+    }
+  ],
+  "Посилання": [
+    {
+      "file": "SettingsController.swift",
+      "line": 129,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 148,
+      "canonical": false
+    }
+  ],
+  "Вміст профілю": [
+    {
+      "file": "SettingsController.swift",
+      "line": 130,
+      "canonical": false
+    }
+  ],
+  "Кадр початку відеобанера": [
+    {
+      "file": "SettingsController.swift",
+      "line": 130,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 153,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 164,
+      "canonical": false
+    }
+  ],
+  "Закріплені публікації": [
+    {
+      "file": "SettingsController.swift",
+      "line": 130,
+      "canonical": false
+    },
+    {
+      "file": "StudioUI.swift",
+      "line": 157,
+      "canonical": false
+    }
+  ],
+  "Поділитися профілем": [
+    {
+      "file": "SettingsController.swift",
+      "line": 131,
+      "canonical": false
+    }
+  ],
+  "Підключення та пам’ять": [
+    {
+      "file": "SettingsController.swift",
+      "line": 134,
+      "canonical": false
+    }
+  ],
+  "Локальні дані": [
+    {
+      "file": "SettingsController.swift",
+      "line": 135,
+      "canonical": false
+    }
+  ],
+  "Копії локального режиму залишаються доступними. Серверний акаунт відновлюється через вхід і синхронізацію.": [
+    {
+      "file": "SettingsController.swift",
+      "line": 135,
+      "canonical": false
+    }
+  ],
+  "Твої матеріали": [
+    {
+      "file": "SettingsController.swift",
+      "line": 138,
+      "canonical": false
+    }
+  ],
+  "Аналітика": [
+    {
+      "file": "SettingsController.swift",
+      "line": 139,
+      "canonical": false
+    }
+  ],
+  "Статистика на цьому пристрої збережена окремо від серверної аналітики.": [
+    {
+      "file": "SettingsController.swift",
+      "line": 139,
+      "canonical": false
+    }
+  ],
+  "Взаємодія": [
+    {
+      "file": "SettingsController.swift",
+      "line": 141,
+      "canonical": false
+    }
+  ],
+  "Про Kadr": [
+    {
+      "file": "SettingsController.swift",
+      "line": 141,
+      "canonical": false
+    }
+  ],
+  "Цей профіль ще недоступний локально.": [
+    {
+      "file": "SettingsController.swift",
+      "line": 153,
+      "canonical": false
+    }
+  ],
+  "Для серверного акаунта використовуй синхронізацію. Експорт спільного кешу кількох акаунтів вимкнений.": [
+    {
+      "file": "SettingsController.swift",
+      "line": 167,
+      "canonical": false
+    }
+  ],
+  "Відновити локальні дані?": [
+    {
+      "file": "SettingsController.swift",
+      "line": 186,
+      "canonical": false
+    }
+  ],
+  "Поточні профілі й публікації будуть замінені даними з копії.": [
+    {
+      "file": "SettingsController.swift",
+      "line": 186,
+      "canonical": false
+    }
+  ],
+  "Відновити": [
+    {
+      "file": "SettingsController.swift",
+      "line": 188,
+      "canonical": false
+    }
+  ],
+  "Редагування публікації": [
+    {
+      "file": "SettingsController.swift",
+      "line": 245,
+      "canonical": false
+    }
+  ],
+  "Опис": [
+    {
+      "file": "SettingsController.swift",
+      "line": 251,
+      "canonical": false
+    },
+    {
+      "file": "SettingsController.swift",
+      "line": 252,
+      "canonical": false
+    }
+  ],
+  "Приватна публікація": [
+    {
+      "file": "SettingsController.swift",
+      "line": 255,
+      "canonical": false
+    }
+  ],
+  "Доступна тільки тобі": [
+    {
+      "file": "SettingsController.swift",
+      "line": 255,
+      "canonical": false
+    }
+  ],
+  "Номер фото": [
+    {
+      "file": "SettingsController.swift",
+      "line": 261,
+      "canonical": false
+    }
+  ],
+  "Підпишись на користувача, щоб почати чат.": [
+    {
+      "file": "SocialRepository.swift",
+      "line": 30,
+      "canonical": false
+    }
+  ],
+  "Не вдалося завантажити дані. Спробуй ще раз.": [
+    {
+      "file": "SocialRepository.swift",
+      "line": 31,
+      "canonical": false
+    }
+  ],
+  "Повідомлення має містити від 1 до 4000 символів.": [
+    {
+      "file": "SocialRepository.swift",
+      "line": 32,
+      "canonical": false
+    }
+  ],
+  "7 днів": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 51,
+      "canonical": false
+    }
+  ],
+  "30 днів": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 51,
+      "canonical": false
+    }
+  ],
+  "90 днів": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 51,
+      "canonical": false
+    }
+  ],
+  "Період статистики": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 52,
+      "canonical": false
+    }
+  ],
+  "Перегляди": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 68,
+      "canonical": false
+    }
+  ],
+  "Показник графіка": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 69,
+      "canonical": false
+    }
+  ],
+  "Торкнися графіка, щоб побачити день і точне значення.": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 78,
+      "canonical": false
+    }
+  ],
+  "Активних днів": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 82,
+      "canonical": false
+    }
+  ],
+  "Максимум за день": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 82,
+      "canonical": false
+    }
+  ],
+  "Профіль зараз": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 84,
+      "canonical": false
+    }
+  ],
+  "Формати публікацій": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 101,
+      "canonical": false
+    },
+    {
+      "file": "StatisticsController.swift",
+      "line": 225,
+      "canonical": false
+    }
+  ],
+  "Перегляди — різні матеріали, які ти дивився протягом дня. Повторні паузи не збільшують лічильник. Один матеріал у різні дні враховується щодня. Публікації згруповані за датою створення; без дати вони є тільки в загальному лічильнику. Профіль зараз показує наявні дані, а не приріст за період. Насиченість фону залежить від переглядів і публікацій за обрані дні.": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 111,
+      "canonical": false
+    }
+  ],
+  "Як читати статистику": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 111,
+      "canonical": false
+    }
+  ],
+  "Публікацій за період": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 132,
+      "canonical": false
+    }
+  ],
+  "Переглянуто за період": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 132,
+      "canonical": false
+    }
+  ],
+  "Публікації за днями": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 135,
+      "canonical": false
+    }
+  ],
+  "Переглянуті матеріали за днями": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 135,
+      "canonical": false
+    }
+  ],
+  "Відео · %1$@": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 145,
+      "canonical": false
+    }
+  ],
+  "Фото · %1$@": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 145,
+      "canonical": false
+    }
+  ],
+  "Поточні дані, завантажені на цей пристрій. Повна серверна аналітика охоплення ще не підключена.": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 146,
+      "canonical": false
+    }
+  ],
+  "Статистика цього пристрою.": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 146,
+      "canonical": false
+    }
+  ],
+  " Перегляди рахуються окремо для кожного дня; власні чернетки не входять до публікацій.": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 147,
+      "canonical": false
+    }
+  ],
+  " Старі записи містять лише останній перегляд матеріалу, тому давні дні можуть бути неповними.": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 148,
+      "canonical": false
+    }
+  ],
+  "День": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 177,
+      "canonical": false
+    }
+  ],
+  "Кількість": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 177,
+      "canonical": false
+    }
+  ],
+  "Обраний день": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 184,
+      "canonical": false
+    }
+  ],
+  "Поки немає даних за цей період": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 202,
+      "canonical": false
+    }
+  ],
+  "Відео: %1$@, фото: %2$@": [
+    {
+      "file": "StatisticsController.swift",
+      "line": 226,
+      "canonical": false
+    }
+  ],
+  "Поки без активності": [
+    {
+      "file": "StatisticsData.swift",
+      "line": 38,
+      "canonical": false
+    }
+  ],
+  "Є активність після тихого періоду": [
+    {
+      "file": "StatisticsData.swift",
+      "line": 38,
+      "canonical": false
+    }
+  ],
+  "На рівні попереднього періоду": [
+    {
+      "file": "StatisticsData.swift",
+      "line": 41,
+      "canonical": false
+    }
+  ],
+  "%1$@ до попереднього періоду": [
+    {
+      "file": "StatisticsData.swift",
+      "line": 41,
+      "canonical": false
+    }
+  ],
+  "Спокійний початок": [
+    {
+      "file": "StatisticsData.swift",
+      "line": 45,
+      "canonical": false
+    }
+  ],
+  "Поступово набираєш ритм": [
+    {
+      "file": "StatisticsData.swift",
+      "line": 46,
+      "canonical": false
+    }
+  ],
+  "Активний період": [
+    {
+      "file": "StatisticsData.swift",
+      "line": 47,
+      "canonical": false
+    }
+  ],
+  "Наповнено енергією": [
+    {
+      "file": "StatisticsData.swift",
+      "line": 48,
+      "canonical": false
+    }
+  ],
+  "Атмосфера": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 6,
+      "canonical": false
+    }
+  ],
+  "Мінімалізм": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 7,
+      "canonical": false
+    }
+  ],
+  "Кінематографічний": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 8,
+      "canonical": false
+    }
+  ],
+  "Яскравий": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 9,
+      "canonical": false
+    }
+  ],
+  "Персиковий": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 10,
+      "canonical": false
+    }
+  ],
+  "Мʼятний": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 11,
+      "canonical": false
+    }
+  ],
+  "Фіолетовий": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 12,
+      "canonical": false
+    }
+  ],
+  "Синій": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 13,
+      "canonical": false
+    }
+  ],
+  "Рожевий": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 14,
+      "canonical": false
+    }
+  ],
+  "Після підписки": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 15,
+      "canonical": false
+    }
+  ],
+  "Ніхто": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 17,
+      "canonical": false
+    }
+  ],
+  "Повне зображення": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 18,
+      "canonical": false
+    }
+  ],
+  "Квадрат": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 19,
+      "canonical": false
+    }
+  ],
+  "Портрет": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 20,
+      "canonical": false
+    }
+  ],
+  "За датою": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 21,
+      "canonical": false
+    }
+  ],
+  "За автором": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 22,
+      "canonical": false
+    }
+  ],
+  "За типом медіа": [
+    {
+      "file": "StudioLabels.swift",
+      "line": 23,
+      "canonical": false
+    }
+  ],
+  "Текст знайомства": [
+    {
+      "file": "StudioUI.swift",
+      "line": 147,
+      "canonical": false
+    }
+  ],
+  "HTTPS-посилання, через пробіл": [
+    {
+      "file": "StudioUI.swift",
+      "line": 149,
+      "canonical": false
+    }
+  ],
+  "Початок у секундах": [
+    {
+      "file": "StudioUI.swift",
+      "line": 154,
+      "canonical": false
+    }
+  ],
+  "До трьох": [
+    {
+      "file": "StudioUI.swift",
+      "line": 157,
+      "canonical": false
+    }
+  ],
+  "Назва першої колекції": [
+    {
+      "file": "StudioUI.swift",
+      "line": 189,
+      "canonical": false
+    }
+  ],
+  "Колекція": [
+    {
+      "file": "StudioUI.swift",
+      "line": 195,
+      "canonical": false
+    }
+  ],
+  "Колекції": [
+    {
+      "file": "StudioUI.swift",
+      "line": 201,
+      "canonical": false
+    }
+  ],
+  "Усе збережене": [
+    {
+      "file": "StudioUI.swift",
+      "line": 204,
+      "canonical": false
+    }
+  ],
+  "Створити колекцію": [
+    {
+      "file": "StudioUI.swift",
+      "line": 205,
+      "canonical": false
+    }
+  ],
+  "Назва колекції": [
+    {
+      "file": "StudioUI.swift",
+      "line": 206,
+      "canonical": false
+    }
+  ],
+  "%1$@ публікацій": [
+    {
+      "file": "StudioUI.swift",
+      "line": 207,
+      "canonical": false
+    }
+  ],
+  "Обкладинка колекції": [
+    {
+      "file": "StudioUI.swift",
+      "line": 214,
+      "canonical": false
+    }
+  ],
+  "Перемістити всі до іншої колекції": [
+    {
+      "file": "StudioUI.swift",
+      "line": 219,
+      "canonical": false
+    }
+  ],
+  "Перемістити": [
+    {
+      "file": "StudioUI.swift",
+      "line": 222,
+      "canonical": false
+    }
+  ],
+  "Історія": [
+    {
+      "file": "StudioUI.swift",
+      "line": 237,
+      "canonical": false
+    }
+  ],
+  "%1$@ / %2$@ с": [
+    {
+      "file": "StudioUI.swift",
+      "line": 243,
+      "canonical": false
+    }
+  ],
+  "Інтереси": [
+    {
+      "file": "StudioUI.swift",
+      "line": 266,
+      "canonical": false
+    }
+  ],
+  "Кадр": [
+    {
+      "file": "UIKitViews.swift",
+      "line": 44,
+      "canonical": false
+    }
+  ],
+  "Гаразд": [
+    {
+      "file": "UIKitViews.swift",
+      "line": 46,
+      "canonical": false
+    }
+  ],
+  "Оновлення Кадру": [
+    {
+      "file": "Updates.swift",
+      "line": 18,
+      "canonical": false
+    }
+  ],
+  "Встановлена нова версія застосунку.": [
+    {
+      "file": "Updates.swift",
+      "line": 18,
+      "canonical": false
+    }
+  ],
+  "Що нового · ": [
+    {
+      "file": "Updates.swift",
+      "line": 69,
+      "canonical": false
+    }
+  ],
+  "Налаштування → Оновлення": [
+    {
+      "file": "Updates.swift",
+      "line": 71,
+      "canonical": false
+    }
+  ],
+  "Мови інтерфейсу та стабільний профіль": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Англійська стала базовою мовою, інтерфейс автоматично використовує мову iPhone.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Додані локальні переклади, регіональні формати та підтримка мов справа наліво.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Стабілізовано прокрутку профілю, фото, блюр і колір фону.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Мова пристрою": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Тексти інтерфейсу, помилки, підказки, доступність і журнал оновлень винесені до мовних ресурсів. Мова вибирається системою; якщо відповідного перекладу немає, використовується англійська. Власні повідомлення, імена та публікації залишаються оригінальними.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Регіональні формати": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Дати та числа використовують системну локаль. Числові поля розуміють локальний десятковий роздільник. Вставлені значення в перекладах перевіряються окремо від тексту.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Прокрутка без стрибків": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Прибрано примусове повернення профілю та нестабільний розрахунок нижнього відступу. Фото, розмиття й градієнт рухаються узгоджено; зміна сторонніх налаштувань не перезавантажує зображення і не скидає його колір.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Нова іконка, QR-фони та чат Збережене": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Новий знак без літер: м’яка рамка кадру та символ відтворення.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Синьо-бірюзовий фон і багатошарова іконка Icon Composer.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "12 палітр і 12 візерунків для фону QR-коду.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Особистий чат Збережене для тексту, посилань, фото та файлів.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Іконка застосунку": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "До iOS-проєкту підключена нова основна іконка AppIcon. Векторні шари рамки та символу відтворення розділені; матеріал скла, світлові відблиски й глибину обробляє система.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Палітра й простота": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Стриманий синьо-бірюзовий фон, світлий центральний знак і м’які кути. Іконка не містить літери K, написів або декоративних дрібних деталей.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Більше QR-фонів": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Додані нові відтінки та візерунки: сітка, діагоналі, кільця, сузір’я, промені, пелюстки, мозаїка й контури. Вибір палітри зручно розташований сіткою у вікні фону, візерунки — в окремому меню. Для екрана й збереженого зображення використовується одна геометрія візерунків.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Збережене у Вхідних": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Особистий чат завжди доступний угорі списку розмов після входу. Підтримує текст, посилання, фото, голосові повідомлення, файли, публікації, пошук, редагування та видалення повідомлень. Дані й чернетки ізольовані між акаунтами та зберігаються після перезапуску.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Підготовка до серверного зберігання": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Для Збереженого виділений окремий інтерфейс сховища зі стабільними UUID повідомлень і власником акаунта. Зараз використовується локальна реалізація. Повідомлення, вкладення, чернетки й видалення цього чату виключені зі звичайної синхронізації чатів до підключення його серверного сховища.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Статистика в кольорі та системні перемикачі": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Новий екран статистики з інтерактивними графіками та періодами 7/30/90 днів.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Динамічний градієнт реагує на активність, а нижня кольорова шкала плавно заповнюється.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Системні перемикачі замість текстових дій увімкнення та вимкнення.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Статистика з реальних даних": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Денні графіки переглянутих матеріалів і публікацій, порівняння з попереднім періодом, вибір дня з точним значенням, активні дні та максимум за день. Дні без активності показані нулями; відсотковий приріст не вигадується за відсутності попередніх даних.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Профіль і формати": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Окремо показані поточні публікації, вподобання, підписники та коментарі. Кільцева діаграма показує співвідношення фото й відео. Дані інших профілів не включають приватну історію переглядів.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Живий фон": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Спокійні кольори при нульовій активності й насиченіші зі зростанням переглядів та публікацій. Нижній градієнтний шар плавно піднімається; за нуля він прихований. Анімації враховують системне зменшення руху.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Точніший підрахунок": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Повторні паузи одного матеріалу не збільшують денний лічильник. Старі записи історії залишаються, а неповні історичні дані позначені. Повна серверна аналітика охоплення ще не підключена; показники профілю використовують завантажені на пристрій дані.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Перемикачі за призначенням": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Тактильні відгуки, автоматичний звук, коментарі публікації, приватність публікації та приховування лайків мають справжні системні UISwitch. Зміна стану зберігається без перезавантаження всього списку під час анімації.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Великий QR-код і повноекранний фон": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Великий QR-код знову посередині екрана.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Градієнт і візерунок займають увесь екран.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Три дії в нижньому скляному табі; налаштування відкриваються у вікнах.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Код у центрі": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Замість невеликої картки в довгій формі — великий контрастний QR-код із м’якими кутами. Ім’я й нікнейм розташовані під ним, фон заповнює весь екран.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Компактне керування": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "У нижньому табі залишилися Фон, Код і Поділитися. Палітри, власні кольори градієнта й візерунки відкриваються в системному вікні. Зміна фону відображається без повторного генерування QR-коду.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Оформлення й поширення": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Збережені налаштування акаунта продовжують працювати. З вікна поширення можна надіслати зображення QR-коду або скопіювати посилання профілю.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Налаштування без хаосу та твій QR-код": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Усі функції Студії зібрані в семи зрозумілих категоріях Налаштувань.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Пошук знаходить конкретні функції в усіх категоріях.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Новий QR-код із м’якими кутами, градієнтами, візерунками та експортом зображення.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Один центр керування": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Замість окремої Студії — Налаштування: профіль і оформлення, публікації та аналітика, бібліотека, стрічка й відтворення, приватність і спілкування, дані й синхронізація, застосунок. Усередині категорій пункти розділені за призначенням.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Усі можливості збережено": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Чернетки, редагування публікацій, закріплення, колекції та їх обкладинки, приватні нотатки, історія, продовження перегляду, локальна статистика, інтереси, акцент, блокування, фільтри слів і локальні резервні копії залишаються доступними.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "QR-код з характером": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Окремий екран із градієнтною карткою, чотирма палітрами, власними кольорами градієнта й чотирма візерунками, налаштуванням маркерів та поширенням зображення. Оформлення власного коду зберігається для акаунта; навколо QR-коду залишається світле поле для сканування.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Закріплена навігація й новий перегляд фото": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Перемикач чатів і кнопки закріплені у верхній панелі без кнопки пошуку.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Системна кнопка назад і жест повернення в публікації.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Миттєвий індикатор фото крапками й блюр навколо неповноекранних медіа.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Чати без рухомих острівців": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Кнопки фільтра та нової розмови, а також перемикач Чати / Активність перенесені у спільну навігаційну панель. Вони залишаються зверху під час прокрутки. Перемикач стрічки й чатів використовує один компонент із плавним переходом.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Повноцінне повернення": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Редактор публікації використовує стандартну кнопку Назад замість її заміни. Повернення жестом обробляє системна навігація, незавершені зміни зберігаються в чернетці.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Фото без затримки індикатора": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Замість числового лічильника використовується системний індикатор із більшою активною крапкою. Він оновлюється за фактичним положенням фото під час гортання, без очікування завершення анімації.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Розмитий фон": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Фотографії будь-якої орієнтації отримують розмитий фон зі свого вмісту. Для відео у режимі вписування вільні ділянки не закриваються чорним шаром.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Рівні острівці й системні переходи": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Один компактний перемикач розмов без накладання скла.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Зменшені верхні відступи списку чатів.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Публікація відкривається системним переходом зі спільною навігаційною панеллю.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Список чатів": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Прибрано додатковий скляний фон навколо системного перемикача та зайвий верхній відступ. Фільтр, категорії й нова розмова розміщені в одному ряду з однаковою висотою.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Редактор відкривається як окремий екран у поточній навігації. iOS координує перехід екрана та кнопок верхньої панелі, зокрема при поверненні. Чернетки зі Студії відкриваються так само.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Чистий акаунт і нові розмови": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Тестові відео більше не додаються до серверної стрічки.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Оновлені реєстрація, обрізання аватара та скляні поля.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Окремі екрани переписки й публікації, нові бульбашки та шпалери чатів.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Почни з чистого акаунта": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Виправлено додавання демовідео після реєстрації. Стрічка серверного акаунта використовує реальні публікації, а тестові матеріали залишаються лише в окремому локальному режимі.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Реєстрація": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Фото відкривається у повноекранному редакторі з доступними кнопками скасування та підтвердження. Нові поля використовують системні UITextField у Liquid Glass; до вибору фото видно силует.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Нові розмови": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Скляні картки розмов і перемикач у стилі профілю. Переписка має окремий екран, профіль за аватаром, окремі кнопки вкладень і відправки, нові бульбашки, анімації появи й збереження позиції читання. Шпалери з фото зберігаються для цієї розмови на цьому пристрої.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Медіа та публікації": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Публікація відкривається окремим повноекранним екраном з компактними верхніми кнопками. У чаті можна додавати фото та підтримувані медіафайли. Підтримуються фото, відео й аудіо; інші типи документів поки недоступні.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Початок хмарного Кадру": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Хмарні акаунти з унікальними нікнеймами.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Серверна синхронізація профілів, реакцій, підписок і чатів.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Новий екран стану синхронізації та потоковий медіатранспорт.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Хмарний акаунт": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Вхід через пошту з кодом або посиланням із листа. Сесія захищена у В’язці ключів. Нікнейм один для всього Кадру: для нового нікнейму треба змінити хоча б один символ; регістр літер не створює окремий нік.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Справжня синхронізація": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Профілі, публікації, реакції, підписки, коментарі, приватне збережене та повідомлення мають серверну основу. Незавершені зміни зберігаються локально, а чернетки не публікуються автоматично. Старі тестові акаунти не переносяться без підтвердження особи.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Живі повідомлення": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Realtime оновлює розмови, реакції та активність, поки застосунок відкритий. Після обриву з’єднання виконується повторне підключення. Системні push-сповіщення у фоні ще не налаштовані.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Медіа": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Оригінали передаються частинами без перекодування; завершені частини повторно не надсилаються. Віддалені відео використовують потокові посилання з підтримкою перемотування. Доступність завантаження залежить від активації серверного сховища.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Стан підключення": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "У Студії та Налаштуваннях з’явилася Синхронізація: стан сервера й сховища, остання успішна синхронізація, незавершені зміни та повторна спроба. Доступність провайдерів входу залежить від налаштувань сервера; Google та Apple підключаються окремо.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Твій колір і твій профіль": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Відеоаватарки без обмеження тривалості.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Акцент застосунку: власний колір або колір фону профілю.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Новий вибір стилів, оновлені класичні профілі й швидші списки.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Відеоаватарки": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Обирай фото або відео. Оригінальне відео зберігається без перекодування й обмеження тривалості та відтворюється без звуку по колу. Для списків використовується прев’ю. Підтримані локальне зберігання, резервні копії та передавання через наявний інтерфейс синхронізації. Сервер ще не підключений.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Акцент у всьому застосунку": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "У Налаштуваннях → Акцент застосунку обирай фіксований колір або автоматичний відтінок фону фото/банера профілю. Зміна застосовується до активних елементів, табу й акцентних іконок без перезапуску.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Окремий екран стилів": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Замість короткого меню — великі картки реальних профілів з оригінальним компонуванням кожного стилю й фоном із фото. Можна відкрити повний попередній перегляд і застосувати стиль.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Три класичні профілі": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Мінімалізм — компактна горизонтальна ідентичність і стримана статистика. Кінематографічний — велика обкладинка, центральна композиція та виразна типографіка. Яскравий — асиметрична ідентичність, кольорові картки й акцентні дії. Дизайн Атмосфери збережено.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Продуктивність і виправлення": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Результати сортування й фільтрації чатів кешуються до зміни даних або запиту. Відеоаватарки створюють плеєр лише при появі на екрані й зупиняються у фоні. Збережено системні жести й переходи. На сторінках налаштувань використовується м’який крайовий ефект Soft.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Історія оновлень": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Після встановлення кожної нової збірки коротке повідомлення з’являється один раз. Кнопка в ньому відкриває Налаштування → Оновлення з повним описом. Історія також доступна зі Студії. Інформація входить у ту саму збірку, що й зміни.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Більше фото та нові розмови": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Профіль та повідомлення": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Збільшено фото профілю, заголовок залишено видимим. Узгоджено стиль іконок. Перероблено вхідні: скляний перемикач, меню фільтрів і рівні рядки розмов.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Профіль, пошук і вхідні": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Пошук та медіатека": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Додано фільтри авторів і публікацій, прев’ю медіа, теги та історію пошуку. Категорії Атмосфери перенесено в окремі пункти профілю. У повідомленнях з’явилися чернетки, закріплення та контекстні дії.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Запис голосових повідомлень перед надсиланням.": [
+    {
+      "file": "InfoPlist"
+    }
+  ],
+  "Сканування QR-кодів профілів.": [
+    {
+      "file": "InfoPlist"
+    }
+  ],
+  "Твій особистий чат для нотаток, посилань і файлів. Повідомлення зберігаються на сервері й синхронізуються між твоїми пристроями.": [
+    {
+      "file": "ChatController.swift"
+    }
+  ],
+  "Серверна переписка": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Чат Збережене синхронізується з сервером. Файли завантажуються до відправки повного повідомлення; повторна спроба не створює дубліката. Редагування, видалення й реакції синхронізуються між учасниками.": [
+    {
+      "file": "Updates.json"
+    }
+  ],
+  "Серверне Збережене та цілісне надсилання вкладень.": [
+    {
+      "file": "Updates.json"
+    }
+  ]
+}

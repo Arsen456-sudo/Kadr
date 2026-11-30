@@ -9,7 +9,7 @@ final class CommentsController: UIViewController, UITableViewDataSource, UITable
     private let clip: Clip
     private let table = UITableView()
     private let field = UITextField()
-    private let send = GlyphButton(symbol: "arrow.up", label: "Надіслати коментар")
+    private let send = GlyphButton(symbol: "arrow.up", label: L("Надіслати коментар"))
     private var comments: [Comment] = []
     private var replyTo: UUID?
     private var sort = "new"
@@ -26,14 +26,14 @@ final class CommentsController: UIViewController, UITableViewDataSource, UITable
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "Коментарі"
+        title = L("Коментарі")
         view.backgroundColor = .systemBackground
         table.dataSource = self
         table.delegate = self
-        navigationItem.rightBarButtonItem = UIBarButtonItem(title: "Порядок", menu: UIMenu(children: [
-            UIAction(title: "Нові") { [weak self] _ in self?.sort = "new"; self?.refreshComments() },
-            UIAction(title: "Популярні") { [weak self] _ in self?.sort = "popular"; self?.refreshComments() },
-            UIAction(title: "Від автора") { [weak self] _ in self?.sort = "author"; self?.refreshComments() }
+        navigationItem.rightBarButtonItem = UIBarButtonItem(title: L("Порядок"), menu: UIMenu(children: [
+            UIAction(title: L("Нові")) { [weak self] _ in self?.sort = "new"; self?.refreshComments() },
+            UIAction(title: L("Популярні")) { [weak self] _ in self?.sort = "popular"; self?.refreshComments() },
+            UIAction(title: L("Від автора")) { [weak self] _ in self?.sort = "author"; self?.refreshComments() }
         ]))
         table.rowHeight = UITableView.automaticDimension; table.estimatedRowHeight = 80
         table.keyboardDismissMode = .interactive
@@ -42,10 +42,10 @@ final class CommentsController: UIViewController, UITableViewDataSource, UITable
 
         let composer: UIView
         if store.active == nil {
-            composer = textButton("Увійти, щоб коментувати", prominent: true) { [weak self] in self?.onAccount?() }
+            composer = textButton(L("Увійти, щоб коментувати"), prominent: true) { [weak self] in self?.onAccount?() }
         } else {
             field.borderStyle = .none
-            field.placeholder = "Написати коментар"
+            field.placeholder = L("Написати коментар")
             field.returnKeyType = .send
             field.delegate = self
             field.font = .preferredFont(forTextStyle: .body)
@@ -100,13 +100,13 @@ final class CommentsController: UIViewController, UITableViewDataSource, UITable
     private func sendComment() {
         guard send.isEnabled else { return }
         guard store.addComment(draft, to: clip, parentID: replyTo) else {
-            showMessage(store.errorMessage ?? "Не вдалося зберегти коментар.")
+            showMessage(store.errorMessage ?? L("Не вдалося зберегти коментар."))
             store.errorMessage = nil
             return
         }
         field.text = nil
         replyTo = nil
-        field.placeholder = "Написати коментар"
+        field.placeholder = L("Написати коментар")
         updateSendButton()
         refreshComments()
         table.scrollToRow(at: IndexPath(row: comments.count - 1, section: 0), at: .bottom,
@@ -135,7 +135,7 @@ final class CommentsController: UIViewController, UITableViewDataSource, UITable
         comments = ordered
         if comments.isEmpty {
             var empty = UIContentUnavailableConfiguration.empty()
-            empty.text = "Коментарів ще немає"
+            empty.text = L("Коментарів ще немає")
             empty.image = AppSymbol.image( "bubble")
             contentUnavailableConfiguration = nil
             table.backgroundView = UIContentUnavailableView(configuration: empty)
@@ -159,7 +159,7 @@ final class CommentsController: UIViewController, UITableViewDataSource, UITable
         let cell = tableView.dequeueReusableCell(withIdentifier: "comment") ??
             UITableViewCell(style: .default, reuseIdentifier: "comment")
         var configuration = cell.defaultContentConfiguration()
-        configuration.text = profile.map { "@\($0.handle)" + ($0.id == clip.authorID ? " · Автор" : "") }
+        configuration.text = profile.map { "@\($0.handle)" + ($0.id == clip.authorID ? L(" · Автор") : "") }
         if comment.pinned == true { configuration.text = "📌 " + (configuration.text ?? "") }
         configuration.secondaryText = comment.text + ((comment.likes?.isEmpty == false) ? "  ♥ \(comment.likes?.count ?? 0)" : "")
         cell.indentationLevel = comment.parentID == nil ? 0 : 1
@@ -177,31 +177,31 @@ final class CommentsController: UIViewController, UITableViewDataSource, UITable
         let comment = comments[indexPath.row]
         return UIContextMenuConfiguration(identifier: nil, previewProvider: nil) { [weak self] _ in
             guard let self else { return nil }
-            guard self.store.active != nil else { return UIMenu(children: [UIAction(title: "Увійти, щоб взаємодіяти") { [weak self] _ in self?.onAccount?() }]) }
-            var actions = [UIAction(title: "Відповісти", image: AppSymbol.image("arrowshape.turn.up.left")) { [weak self] _ in
-                self?.replyTo = comment.id; self?.field.placeholder = "Відповідь @" + (self?.store.profile(comment.authorID)?.handle ?? "")
+            guard self.store.active != nil else { return UIMenu(children: [UIAction(title: L("Увійти, щоб взаємодіяти")) { [weak self] _ in self?.onAccount?() }]) }
+            var actions = [UIAction(title: L("Відповісти"), image: AppSymbol.image("arrowshape.turn.up.left")) { [weak self] _ in
+                self?.replyTo = comment.id; self?.field.placeholder = L("Відповідь @") + (self?.store.profile(comment.authorID)?.handle ?? "")
                 self?.field.becomeFirstResponder()
-            }, UIAction(title: "Подобається", image: AppSymbol.image("heart")) { [weak self] _ in
+            }, UIAction(title: L("Подобається"), image: AppSymbol.image("heart")) { [weak self] _ in
                 guard let self else { return }; self.store.toggleCommentLike(comment, clip: self.clip); self.refreshComments()
             }]
             if self.clip.authorID == self.store.active?.id {
-                actions.append(UIAction(title: "Закріпити / відкріпити", image: AppSymbol.image("pin")) { [weak self] _ in
+                actions.append(UIAction(title: L("Закріпити / відкріпити"), image: AppSymbol.image("pin")) { [weak self] _ in
                     guard let self else { return }; self.store.pinComment(comment, clip: self.clip); self.refreshComments()
                 })
             }
             if comment.authorID == self.store.active?.id {
-                actions.append(UIAction(title: "Редагувати", image: AppSymbol.image("pencil")) { [weak self] _ in
+                actions.append(UIAction(title: L("Редагувати"), image: AppSymbol.image("pencil")) { [weak self] _ in
                     guard let self else { return }
-                    let alert = UIAlertController(title: "Коментар", message: nil, preferredStyle: .alert)
+                    let alert = UIAlertController(title: L("Коментар"), message: nil, preferredStyle: .alert)
                     alert.addTextField { $0.text = comment.text }
-                    alert.addAction(UIAlertAction(title: "Зберегти", style: .default) { [weak self] _ in
+                    alert.addAction(UIAlertAction(title: L("Зберегти"), style: .default) { [weak self] _ in
                         guard let self else { return }; self.store.updateComment(comment, clip: self.clip, text: alert.textFields?.first?.text ?? ""); self.refreshComments()
                     })
-                    alert.addAction(UIAlertAction(title: "Скасувати", style: .cancel)); self.present(alert, animated: true)
+                    alert.addAction(UIAlertAction(title: L("Скасувати"), style: .cancel)); self.present(alert, animated: true)
                 })
             }
             if comment.authorID == self.store.active?.id || self.clip.authorID == self.store.active?.id {
-                actions.append(UIAction(title: "Видалити", image: AppSymbol.image("trash"), attributes: .destructive) { [weak self] _ in
+                actions.append(UIAction(title: L("Видалити"), image: AppSymbol.image("trash"), attributes: .destructive) { [weak self] _ in
                     guard let self else { return }; self.store.deleteComment(comment, clip: self.clip); self.refreshComments()
                 })
             }
@@ -216,7 +216,7 @@ final class ClipPreviewController: UIViewController {
     private let store: LocalStore?
     private let video = VideoSurface(frame: .zero)
     private var paused = false
-    private let playbackButton = makePlaybackButton(symbol: "pause.fill", label: "Призупинити")
+    private let playbackButton = makePlaybackButton(symbol: "pause.fill", label: L("Призупинити"))
     private let tapArea = UIButton(type: .custom)
 
     init(clip: Clip, store: LocalStore? = nil) {
@@ -240,7 +240,7 @@ final class ClipPreviewController: UIViewController {
         if let watch = store?.studio.watches[clip.id], !watch.completed { video.seek(to: watch.seconds) }
         video.preferredRate = store?.studio.preferences.playbackRate ?? 1
         tapArea.accessibilityIdentifier = "video.playbackArea"
-        tapArea.accessibilityLabel = "Призупинити відео"
+        tapArea.accessibilityLabel = L("Призупинити відео")
         tapArea.pin(to: view)
         tapArea.addAction(UIAction { [weak self] _ in
             guard let self else { return }
@@ -267,7 +267,7 @@ final class ClipPreviewController: UIViewController {
     private func setPaused(_ value: Bool) {
         paused = value
         playbackButton.isSelected = value
-        tapArea.accessibilityLabel = value ? "Відтворити відео" : "Призупинити відео"
+        tapArea.accessibilityLabel = value ? L("Відтворити відео") : L("Призупинити відео")
         video.setPlaying(!value)
         playbackButton.showForInteraction()
     }

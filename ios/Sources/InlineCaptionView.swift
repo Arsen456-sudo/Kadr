@@ -16,7 +16,7 @@ final class InlineCaptionView: UIStackView {
         label.lineBreakMode = .byTruncatingTail
         label.setContentHuggingPriority(.defaultHigh, for: .horizontal)
         label.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
-        more.configuration?.title = "ще"
+        more.configuration?.title = L("ще")
         more.configuration?.contentInsets = .zero
         more.configuration?.baseForegroundColor = .secondaryLabel
         more.configuration?.titleTextAttributesTransformer = UIConfigurationTextAttributesTransformer { attributes in
@@ -26,7 +26,7 @@ final class InlineCaptionView: UIStackView {
         }
         more.setContentHuggingPriority(.required, for: .horizontal)
         more.setContentCompressionResistancePriority(.required, for: .horizontal)
-        more.accessibilityLabel = "Відкрити повний опис"
+        more.accessibilityLabel = L("Відкрити повний опис")
         more.addAction(UIAction { [weak self] _ in self?.onMore?() }, for: .primaryActionTriggered)
         let spacer = UIView()
         spacer.setContentHuggingPriority(UILayoutPriority(1), for: .horizontal)

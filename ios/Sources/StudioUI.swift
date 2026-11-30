@@ -42,7 +42,7 @@ class ActionListController: UITableViewController {
         if let reloadRows { rows = reloadRows() }
         tableView.reloadData()
         if let sections, sections.allSatisfy({ $0.rows.isEmpty }) {
-            var empty = UIContentUnavailableConfiguration.search(); empty.text = "Нічого не знайдено"
+            var empty = UIContentUnavailableConfiguration.search(); empty.text = L("Нічого не знайдено")
             contentUnavailableConfiguration = empty
         } else { contentUnavailableConfiguration = nil }
     }
@@ -87,14 +87,14 @@ class ActionListController: UITableViewController {
     func prompt(_ title: String, value: String = "", completion: @escaping (String) -> Void) {
         let alert = UIAlertController(title: title, message: nil, preferredStyle: .alert)
         alert.addTextField { $0.text = value }
-        alert.addAction(UIAlertAction(title: "Скасувати", style: .cancel))
-        alert.addAction(UIAlertAction(title: "Зберегти", style: .default) { _ in completion(alert.textFields?.first?.text ?? "") })
+        alert.addAction(UIAlertAction(title: L("Скасувати"), style: .cancel))
+        alert.addAction(UIAlertAction(title: L("Зберегти"), style: .default) { _ in completion(alert.textFields?.first?.text ?? "") })
         (navigationController?.topViewController ?? self).present(alert, animated: true)
     }
     func options(_ title: String, values: [String], select: @escaping (String) -> Void) {
         let alert = UIAlertController(title: title, message: nil, preferredStyle: .actionSheet)
         for value in values { alert.addAction(UIAlertAction(title: value, style: .default) { _ in select(value) }) }
-        alert.addAction(UIAlertAction(title: "Скасувати", style: .cancel))
+        alert.addAction(UIAlertAction(title: L("Скасувати"), style: .cancel))
         let presenter = navigationController?.topViewController ?? self
         alert.popoverPresentationController?.sourceView = presenter.view
         alert.popoverPresentationController?.sourceRect = CGRect(x: presenter.view.bounds.midX, y: presenter.view.bounds.midY, width: 1, height: 1)
@@ -139,45 +139,45 @@ private final class StudioActionCell: UITableViewCell {
 extension SettingsController {
     func appearanceRows(from page: ActionListController) -> [StudioRow] {
             let appearance = self.store.studio.appearance
-            return [StudioRow(title: "Стиль", detail: StudioLabels.title(appearance.theme), icon: "rectangle.3.group", action: {
+            return [StudioRow(title: L("Стиль"), detail: StudioLabels.title(appearance.theme), icon: "rectangle.3.group", action: {
                 page.push(ProfileStyleController(store: self.store))
-            }), StudioRow(title: "Акцент", detail: StudioLabels.title(appearance.accent), icon: "paintpalette", action: {
+            }), StudioRow(title: L("Акцент"), detail: StudioLabels.title(appearance.accent), icon: "paintpalette", action: {
                 page.push(AccentSettingsController(store: self.store))
-            }), StudioRow(title: "Знайомство з автором", detail: appearance.introduction, icon: "person.text.rectangle", action: {
-                page.prompt("Текст знайомства", value: appearance.introduction) { value in self.store.changeStudio { $0.appearance.introduction = value }; page.reload() }
-            }), StudioRow(title: "Посилання", detail: "\(appearance.links.count)", icon: "link", action: {
-                page.prompt("HTTPS-посилання, через пробіл", value: appearance.links.joined(separator: " ")) { value in
+            }), StudioRow(title: L("Знайомство з автором"), detail: appearance.introduction, icon: "person.text.rectangle", action: {
+                page.prompt(L("Текст знайомства"), value: appearance.introduction) { value in self.store.changeStudio { $0.appearance.introduction = value }; page.reload() }
+            }), StudioRow(title: L("Посилання"), detail: "\(appearance.links.count)", icon: "link", action: {
+                page.prompt(L("HTTPS-посилання, через пробіл"), value: appearance.links.joined(separator: " ")) { value in
                     let links = value.split(separator: " ").map(String.init).filter { URL(string: $0)?.scheme == "https" }
                     self.store.changeStudio { $0.appearance.links = Array(links.prefix(8)) }; page.reload()
                 }
-            }), StudioRow(title: "Кадр початку відеобанера", detail: "\(Int(appearance.bannerStart)) с", icon: "film", action: {
-                page.prompt("Початок у секундах", value: String(appearance.bannerStart)) { value in
-                    if let time = Double(value), time.isFinite, time >= 0 { self.store.changeStudio { $0.appearance.bannerStart = time } }; page.reload()
+            }), StudioRow(title: L("Кадр початку відеобанера"), detail: L("%1$@ с", Int(appearance.bannerStart)), icon: "film", action: {
+                page.prompt(L("Початок у секундах"), value: String(appearance.bannerStart)) { value in
+                    if let time = L10n.decimal(value), time.isFinite, time >= 0 { self.store.changeStudio { $0.appearance.bannerStart = time } }; page.reload()
                 }
-            }), StudioRow(title: "Закріплені публікації", detail: "До трьох", icon: "pin", action: {
-                self.postList("Закріпити", clips: self.store.allClips.filter { $0.authorID == self.store.active?.id }) { clip in
+            }), StudioRow(title: L("Закріплені публікації"), detail: L("До трьох"), icon: "pin", action: {
+                self.postList(L("Закріпити"), clips: self.store.allClips.filter { $0.authorID == self.store.active?.id }) { clip in
                     self.store.changeStudio { account in
                         if account.appearance.pinnedPosts.contains(clip.id) { account.appearance.pinnedPosts.removeAll { $0 == clip.id } }
                         else if account.appearance.pinnedPosts.count < 3 { account.appearance.pinnedPosts.append(clip.id) }
                     }
                 }
-            })].filter { appearance.theme != "atmosphere" || $0.title != "Кадр початку відеобанера" }
+            })].filter { appearance.theme != "atmosphere" || $0.title != L("Кадр початку відеобанера") }
     }
     func postList(_ title: String, clips: [Clip], select: ((Clip) -> Void)? = nil) {
         let page = ActionListController(title)
-        page.rows = clips.map { clip in StudioRow(title: clip.caption.isEmpty ? "Публікація" : clip.caption, detail: clip.isPhoto ? "Фото" : "Відео", icon: clip.isPhoto ? "photo" : "play.rectangle", action: { [weak self, weak page] in
+        page.rows = clips.map { clip in StudioRow(title: clip.caption.isEmpty ? L("Публікація") : clip.caption, detail: clip.isPhoto ? L("Фото") : L("Відео"), icon: clip.isPhoto ? "photo" : "play.rectangle", action: { [weak self, weak page] in
             if let select { page?.navigationController?.popViewController(animated: false); select(clip) }
             else { self?.postActions(clip, from: page) }
         }) }
         push(page)
     }
     private func postActions(_ clip: Clip, from page: ActionListController?) {
-        page?.options("Публікація", values: ["Переглянути", "До колекції", "Приватна нотатка", "Редагувати"]) { [weak self, weak page] value in
+        page?.options(L("Публікація"), values: [L("Переглянути"), L("До колекції"), L("Приватна нотатка"), L("Редагувати")]) { [weak self, weak page] value in
             guard let self, let page else { return }
             switch value {
-            case "Переглянути": page.push(ClipPreviewController(clip: clip, store: self.store))
-            case "До колекції": self.chooseCollection(clip, from: page)
-            case "Приватна нотатка": page.prompt("Нотатка", value: self.store.studio.notes[clip.id] ?? "") { value in self.store.changeStudio { $0.notes[clip.id] = value } }
+            case L("Переглянути"): page.push(ClipPreviewController(clip: clip, store: self.store))
+            case L("До колекції"): self.chooseCollection(clip, from: page)
+            case L("Приватна нотатка"): page.prompt(L("Нотатка"), value: self.store.studio.notes[clip.id] ?? "") { value in self.store.changeStudio { $0.notes[clip.id] = value } }
             default:
                 guard let me = self.store.active?.id, clip.authorID == me else { return }
                 page.push(PostEditController(store: self.store, clip: clip))
@@ -186,40 +186,40 @@ extension SettingsController {
     }
     func chooseCollection(_ clip: Clip, from page: ActionListController) {
         let collections = store.studio.collections
-        if collections.isEmpty { page.prompt("Назва першої колекції") { [weak self] title in
+        if collections.isEmpty { page.prompt(L("Назва першої колекції")) { [weak self] title in
             guard let self, !title.isEmpty else { return }
             let collection = SavedCollection(title: title, posts: [clip.id], cover: clip.id)
             self.store.changeStudio { $0.collections.append(collection) }
             if !self.store.bookmarked(clip) { self.store.toggleReaction(clip, bookmark: true) }
         }; return }
-        page.options("Колекція", values: collections.map(\.title)) { [weak self] title in
+        page.options(L("Колекція"), values: collections.map(\.title)) { [weak self] title in
             guard let self, let collection = collections.first(where: { $0.title == title }) else { return }
             self.store.addToCollection(clip, collectionID: collection.id)
         }
     }
     func collections() {
-        let page = ActionListController("Колекції")
+        let page = ActionListController(L("Колекції"))
         page.reloadRows = { [weak self, weak page] in
             guard let self, let page else { return [] }
-            return [StudioRow(title: "Усе збережене", icon: "bookmark", action: { self.savedBrowser() }),
-                    StudioRow(title: "Створити колекцію", icon: "plus", action: {
-                        page.prompt("Назва колекції") { title in guard !title.isEmpty else { return }; self.store.changeStudio { $0.collections.append(SavedCollection(title: title)) }; page.reload() }
-                    })] + self.store.studio.collections.map { collection in StudioRow(title: collection.title, detail: "\(collection.posts.count) публікацій", icon: "rectangle.stack", thumbnail: self.store.allClips.first { $0.id == collection.cover }?.coverURL, videoThumbnail: self.store.allClips.first { $0.id == collection.cover }?.isPhoto == false, action: { self.collection(collection.id) }) }
+            return [StudioRow(title: L("Усе збережене"), icon: "bookmark", action: { self.savedBrowser() }),
+                    StudioRow(title: L("Створити колекцію"), icon: "plus", action: {
+                        page.prompt(L("Назва колекції")) { title in guard !title.isEmpty else { return }; self.store.changeStudio { $0.collections.append(SavedCollection(title: title)) }; page.reload() }
+                    })] + self.store.studio.collections.map { collection in StudioRow(title: collection.title, detail: L("%1$@ публікацій", collection.posts.count), icon: "rectangle.stack", thumbnail: self.store.allClips.first { $0.id == collection.cover }?.coverURL, videoThumbnail: self.store.allClips.first { $0.id == collection.cover }?.isPhoto == false, action: { self.collection(collection.id) }) }
         }
         push(page)
     }
     private func collection(_ id: UUID) {
         guard let collection = store.studio.collections.first(where: { $0.id == id }) else { return }
         let page = ActionListController(collection.title)
-        page.rows = [StudioRow(title: "Обкладинка колекції", icon: "photo", action: { [weak self] in
+        page.rows = [StudioRow(title: L("Обкладинка колекції"), icon: "photo", action: { [weak self] in
             guard let self else { return }
-            self.postList("Обкладинка", clips: self.store.allClips.filter { collection.posts.contains($0.id) }) { clip in
+            self.postList(L("Обкладинка"), clips: self.store.allClips.filter { collection.posts.contains($0.id) }) { clip in
                 self.store.changeStudio { account in if let index = account.collections.firstIndex(where: { $0.id == id }) { account.collections[index].cover = clip.id } }
             }
-        }), StudioRow(title: "Перемістити всі до іншої колекції", icon: "folder", action: { [weak self, weak page] in
+        }), StudioRow(title: L("Перемістити всі до іншої колекції"), icon: "folder", action: { [weak self, weak page] in
             guard let self, let page else { return }
             let others = self.store.studio.collections.filter { $0.id != id }
-            page.options("Перемістити", values: others.map(\.title)) { title in
+            page.options(L("Перемістити"), values: others.map(\.title)) { title in
                 guard let target = others.first(where: { $0.title == title }) else { return }
                 self.store.changeStudio { account in
                     if let dest = account.collections.firstIndex(where: { $0.id == target.id }), let source = account.collections.firstIndex(where: { $0.id == id }) {
@@ -234,19 +234,19 @@ extension SettingsController {
     }
     private func savedBrowser() { push(SavedBrowserController(store: store)) }
     func history(_ unfinished: Bool) {
-        let page = ActionListController(unfinished ? "Продовжити перегляд" : "Історія")
+        let page = ActionListController(unfinished ? L("Продовжити перегляд") : L("Історія"))
         page.reloadRows = { [weak self, weak page] in
             guard let self else { return [] }
             let records = self.store.studio.watches.values.filter { !unfinished || !$0.completed }.sorted { $0.updatedAt > $1.updatedAt }
-            return [StudioRow(title: "Очистити історію", icon: "trash", action: { self.store.changeStudio { $0.watches = [:] }; page?.reload() })] + records.compactMap { record in
+            return [StudioRow(title: L("Очистити історію"), icon: "trash", action: { self.store.changeStudio { $0.watches = [:] }; page?.reload() })] + records.compactMap { record in
                 guard let clip = self.store.allClips.first(where: { $0.id == record.postID }) else { return nil }
-                return StudioRow(title: clip.caption, detail: "\(Int(record.seconds)) / \(Int(record.duration)) с", icon: "play", action: { page?.push(ClipPreviewController(clip: clip, store: self.store)) })
+                return StudioRow(title: clip.caption, detail: L("%1$@ / %2$@ с", Int(record.seconds), Int(record.duration)), icon: "play", action: { page?.push(ClipPreviewController(clip: clip, store: self.store)) })
             }
         }
         push(page)
     }
     func drafts() {
-        postList("Чернетки", clips: store.drafts) { [weak self] clip in
+        postList(L("Чернетки"), clips: store.drafts) { [weak self] clip in
             guard let self else { return }
             let editor = PublishController(store: self.store, draft: clip)
             editor.onClose = { [weak editor] in editor?.navigationController?.popViewController(animated: true) }
@@ -263,11 +263,11 @@ extension SettingsController {
         push(ProfileQRController(profile: me, store: store))
     }
     func interests() {
-        let page = ActionListController("Інтереси")
+        let page = ActionListController(L("Інтереси"))
         let tags = ["подорожі", "музика", "спорт", "кіно", "мистецтво", "технології", "природа", "їжа", "ігри", "гумор"]
         page.reloadRows = { [weak self, weak page] in
             guard let self else { return [] }
-            return tags.map { tag in StudioRow(title: (self.store.studio.appearance.interests.contains(tag) ? "✓ " : "") + tag, icon: "number", action: {
+            return tags.map { tag in StudioRow(title: (self.store.studio.appearance.interests.contains(tag) ? "✓ " : "") + L(tag), icon: "number", action: {
                 self.store.changeStudio { account in
                     if account.appearance.interests.contains(tag) { account.appearance.interests.removeAll { $0 == tag } }
                     else { account.appearance.interests.append(tag); account.preferences.preferredTags.insert(tag) }
@@ -283,14 +283,14 @@ final class SavedBrowserController: ActionListController, UISearchResultsUpdatin
     private let store: LocalStore
     private var term = ""
     private var sort = "date"
-    init(store: LocalStore) { self.store = store; super.init("Збережене") }
+    init(store: LocalStore) { self.store = store; super.init(L("Збережене")) }
     required init?(coder: NSCoder) { fatalError("Use init(store:)") }
     override func viewDidLoad() {
         super.viewDidLoad()
         let search = UISearchController(); search.searchResultsUpdater = self; search.obscuresBackgroundDuringPresentation = false
         navigationItem.searchController = search
         navigationItem.rightBarButtonItem = UIBarButtonItem(image: AppSymbol.image("arrow.up.arrow.down"), primaryAction: UIAction { [weak self] _ in
-            self?.options("Порядок", values: ["date", "author", "media"].map(StudioLabels.title)) { value in self?.sort = StudioLabels.key(value, among: ["date", "author", "media"]); self?.reload() }
+            self?.options(L("Порядок"), values: ["date", "author", "media"].map(StudioLabels.title)) { value in self?.sort = StudioLabels.key(value, among: ["date", "author", "media"]); self?.reload() }
         })
         reloadRows = { [weak self] in
             guard let self else { return [] }

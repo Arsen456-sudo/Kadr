@@ -1,7 +1,7 @@
 import UIKit
 
-struct ProfileDashboardRow {
-    enum Destination { case statistics, community, library, settings, appearance, about, posts, liked, comments }
+struct ProfileDashboardRow: Equatable {
+    enum Destination: Equatable { case statistics, community, library, settings, appearance, about, posts, liked, comments }
     let title: String
     let detail: String
     let symbol: String
@@ -11,19 +11,19 @@ struct ProfileDashboardRow {
     @MainActor static func rows(profile: Profile, store: LocalStore, own: Bool) -> [ProfileDashboardRow] {
         let posts = store.allClips.filter { $0.authorID == profile.id && (own || !$0.settings.onlyMe) }
         var rows = [
-            ProfileDashboardRow(title: "Усі публікації", detail: "Фото, відео та фотоісторії", symbol: "square.grid.2x2", destination: .posts, value: "\(posts.count)"),
-            ProfileDashboardRow(title: "Статистика", detail: "\(posts.reduce(0) { $0 + store.likes($1) }) уподобань", symbol: "chart.bar.xaxis", destination: .statistics, value: "\(posts.count)"),
-            ProfileDashboardRow(title: "Підписники", detail: "\(store.people(followedBy: profile.id).count) підписок", symbol: "person.2", destination: .community, value: "\(store.people(followersOf: profile.id).count)")
+            ProfileDashboardRow(title: L("Усі публікації"), detail: L("Фото, відео та фотоісторії"), symbol: "square.grid.2x2", destination: .posts, value: posts.count.formatted()),
+            ProfileDashboardRow(title: L("Статистика"), detail: L("%1$@ уподобань", posts.reduce(0) { $0 + store.likes($1) }), symbol: "chart.bar.xaxis", destination: .statistics, value: posts.count.formatted()),
+            ProfileDashboardRow(title: L("Підписники"), detail: L("%1$@ підписок", store.people(followedBy: profile.id).count), symbol: "person.2", destination: .community, value: store.people(followersOf: profile.id).count.formatted())
         ]
         if own {
             rows += [
-                ProfileDashboardRow(title: "Твоя бібліотека", detail: "\(store.feed(.saved).count) збережених · \(store.drafts.count) чернеток", symbol: "square.stack", destination: .library),
-                ProfileDashboardRow(title: "Уподобання", detail: "Кадри, які тобі сподобались", symbol: "heart", destination: .liked),
-                ProfileDashboardRow(title: "Твої коментарі", detail: "Повернися до обговорень", symbol: "bubble.left.and.bubble.right", destination: .comments),
-                ProfileDashboardRow(title: "Налаштування", detail: "Оформлення, бібліотека, приватність і застосунок", symbol: "gearshape", destination: .settings)
+                ProfileDashboardRow(title: L("Твоя бібліотека"), detail: L("%1$@ збережених · %2$@ чернеток", store.feed(.saved).count, store.drafts.count), symbol: "square.stack", destination: .library),
+                ProfileDashboardRow(title: L("Уподобання"), detail: L("Кадри, які тобі сподобались"), symbol: "heart", destination: .liked),
+                ProfileDashboardRow(title: L("Твої коментарі"), detail: L("Повернися до обговорень"), symbol: "bubble.left.and.bubble.right", destination: .comments),
+                ProfileDashboardRow(title: L("Налаштування"), detail: L("Оформлення, бібліотека, приватність і застосунок"), symbol: "gearshape", destination: .settings)
             ]
         } else {
-            rows.append(ProfileDashboardRow(title: "Про автора", detail: profile.bio.isEmpty ? "@" + profile.handle : profile.bio, symbol: "person.text.rectangle", destination: .about))
+            rows.append(ProfileDashboardRow(title: L("Про автора"), detail: profile.bio.isEmpty ? "@" + profile.handle : profile.bio, symbol: "person.text.rectangle", destination: .about))
         }
         return rows
     }

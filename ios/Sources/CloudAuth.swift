@@ -43,7 +43,7 @@ actor CloudAuth {
         if let url = URLComponents(string: code), url.host == CloudConfiguration.current?.supabaseURL.host,
            let token = url.queryItems?.first(where: { $0.name == "token_hash" || $0.name == "token" })?.value {
             let type = url.queryItems?.first(where: { $0.name == "type" })?.value ?? "email"
-            guard ["email", "magiclink", "signup"].contains(type) else { throw CloudFailure.message("Це посилання не для входу.") }
+            guard ["email", "magiclink", "signup"].contains(type) else { throw CloudFailure.message(L("Це посилання не для входу.")) }
             body = ["token_hash": token, "type": type]
         }
         let next = try await authenticate("verify", body: body)
@@ -72,8 +72,8 @@ actor CloudAuth {
         let result = SecItemUpdate(query as CFDictionary, [kSecValueData as String: data] as CFDictionary)
         if result == errSecItemNotFound {
             var insert = query; insert[kSecValueData as String] = data; insert[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
-            guard SecItemAdd(insert as CFDictionary, nil) == errSecSuccess else { throw CloudFailure.message("Не вдалося захистити сесію у В’язці ключів.") }
-        } else if result != errSecSuccess { throw CloudFailure.message("Не вдалося зберегти сесію.") }
+            guard SecItemAdd(insert as CFDictionary, nil) == errSecSuccess else { throw CloudFailure.message(L("Не вдалося захистити сесію у В’язці ключів.")) }
+        } else if result != errSecSuccess { throw CloudFailure.message(L("Не вдалося зберегти сесію.")) }
         if session?.userID != value.userID { sessionGeneration = UUID(); refreshTask?.cancel(); refreshTask = nil }
         session = value
         Task { @MainActor in NotificationCenter.default.post(name: .kadrCloudSessionChanged, object: nil) }
@@ -81,7 +81,7 @@ actor CloudAuth {
     private func authenticate(_ path: String, body: [String: String]) async throws -> CloudSession {
         let data = try await auth(path, body: body)
         guard let value = try JSONSerialization.jsonObject(with: data) as? [String: Any], let access = value["access_token"] as? String,
-              let refresh = value["refresh_token"] as? String, let user = value["user"] as? [String: Any], let rawID = user["id"] as? String, let id = UUID(uuidString: rawID) else { throw CloudFailure.message("Сервер не підтвердив вхід.") }
+              let refresh = value["refresh_token"] as? String, let user = value["user"] as? [String: Any], let rawID = user["id"] as? String, let id = UUID(uuidString: rawID) else { throw CloudFailure.message(L("Сервер не підтвердив вхід.")) }
         return CloudSession(accessToken: access, refreshToken: refresh, expiresAt: Date(timeIntervalSinceNow: value["expires_in"] as? Double ?? 3600), userID: id)
     }
     private func auth(_ path: String, body: [String: Any], bearer: String? = nil) async throws -> Data {
@@ -97,7 +97,7 @@ actor CloudAuth {
         guard let response = response as? HTTPURLResponse, (200..<300).contains(response.statusCode) else {
             if path == "token?grant_type=refresh_token", let response = response as? HTTPURLResponse, [400,401].contains(response.statusCode) { clearSession() }
             let value = try? JSONSerialization.jsonObject(with: data) as? [String: Any]
-            throw CloudFailure.message(value?["msg"] as? String ?? value?["error_description"] as? String ?? "Не вдалося увійти. Перевір пошту та код.")
+            throw CloudFailure.message(value?["msg"] as? String ?? value?["error_description"] as? String ?? L("Не вдалося увійти. Перевір пошту та код."))
         }
         return data
     }

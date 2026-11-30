@@ -9,43 +9,43 @@ final class EditorToolsController: ActionListController {
     private let media: [(URL, MediaKind)]
     var onChange: ((PostExtras) -> Void)?
     var onCollage: ((URL) -> Void)?
-    init(media: [(URL, MediaKind)], extras: PostExtras) { self.media = media; self.extras = extras; super.init("Інструменти публікації") }
+    init(media: [(URL, MediaKind)], extras: PostExtras) { self.media = media; self.extras = extras; super.init(L("Інструменти публікації")) }
     required init?(coder: NSCoder) { fatalError("Use init(media:extras:)") }
     override func viewDidLoad() {
         super.viewDidLoad()
         reloadRows = { [weak self] in
             guard let self else { return [] }
-            var rows = [StudioRow(title: "Приховати кількість лайків", icon: "heart.slash", switchValue: self.extras.hideLikes, onSwitch: { [weak self] value in
+            var rows = [StudioRow(title: L("Приховати кількість лайків"), icon: "heart.slash", switchValue: self.extras.hideLikes, onSwitch: { [weak self] value in
                 guard let self else { return }; self.extras.hideLikes = value; self.onChange?(self.extras)
             }, action: {})]
             if self.media.first?.1 == .photo {
-                rows += [StudioRow(title: "Формат альбому", detail: StudioLabels.title(self.extras.albumLayout), icon: "aspectratio", action: {
-                    self.options("Формат", values: ["fit", "square", "portrait"].map(StudioLabels.title)) { value in self.extras.albumLayout = StudioLabels.key(value, among: ["fit", "square", "portrait"]); self.changed() }
-                }), StudioRow(title: "Створити колаж", icon: "square.grid.2x2", action: {
-                    self.options("Шаблон", values: ["Сітка", "Вертикальна стрічка", "Мозаїка"]) { template in self.collage(template) }
+                rows += [StudioRow(title: L("Формат альбому"), detail: StudioLabels.title(self.extras.albumLayout), icon: "aspectratio", action: {
+                    self.options(L("Формат"), values: ["fit", "square", "portrait"].map(StudioLabels.title)) { value in self.extras.albumLayout = StudioLabels.key(value, among: ["fit", "square", "portrait"]); self.changed() }
+                }), StudioRow(title: L("Створити колаж"), icon: "square.grid.2x2", action: {
+                    self.options(L("Шаблон"), values: [L("Сітка"), L("Вертикальна стрічка"), L("Мозаїка")]) { template in self.collage(template) }
                 })]
-                rows.append(StudioRow(title: "Відступи колажу", detail: "\(Int(self.extras.collageGap ?? 3))", icon: "arrow.left.and.right", action: {
-                    self.prompt("Відступ 0–32", value: String(self.extras.collageGap ?? 3)) { text in
-                        if let value = Double(text), value.isFinite { self.extras.collageGap = min(32, max(0, value)); self.changed() }
+                rows.append(StudioRow(title: L("Відступи колажу"), detail: "\(Int(self.extras.collageGap ?? 3))", icon: "arrow.left.and.right", action: {
+                    self.prompt(L("Відступ 0–32"), value: String(self.extras.collageGap ?? 3)) { text in
+                        if let value = L10n.decimal(text), value.isFinite { self.extras.collageGap = min(32, max(0, value)); self.changed() }
                     }
                 }))
-                rows += self.media.indices.map { index in StudioRow(title: "Підпис фото \(index + 1)", detail: self.extras.photoCaptions[String(index)] ?? "", icon: "text.below.photo", action: {
-                    self.prompt("Підпис", value: self.extras.photoCaptions[String(index)] ?? "") { text in self.extras.photoCaptions[String(index)] = text; self.changed() }
+                rows += self.media.indices.map { index in StudioRow(title: L("Підпис фото %1$@", index + 1), detail: self.extras.photoCaptions[String(index)] ?? "", icon: "text.below.photo", action: {
+                    self.prompt(L("Підпис"), value: self.extras.photoCaptions[String(index)] ?? "") { text in self.extras.photoCaptions[String(index)] = text; self.changed() }
                 }) }
             } else {
-                rows += [StudioRow(title: "Вибрати кадр обкладинки", detail: "\(self.extras.coverTime) с", icon: "photo", action: {
-                    self.prompt("Кадр у секундах", value: String(self.extras.coverTime)) { value in
-                        if let time = Double(value), time.isFinite, time >= 0 { self.extras.coverTime = time; self.changed() }
+                rows += [StudioRow(title: L("Вибрати кадр обкладинки"), detail: L("%1$@ с", self.extras.coverTime), icon: "photo", action: {
+                    self.prompt(L("Кадр у секундах"), value: String(self.extras.coverTime)) { value in
+                        if let time = L10n.decimal(value), time.isFinite, time >= 0 { self.extras.coverTime = time; self.changed() }
                     }
-                }), StudioRow(title: "Обрізати відео", detail: "Оригінал зберігається", icon: "crop.rotate", action: {
-                    let alert = UIAlertController(title: "Діапазон відео", message: "Початок і кінець у секундах", preferredStyle: .alert)
-                    alert.addTextField { $0.placeholder = "Початок"; $0.keyboardType = .decimalPad; $0.text = String(self.extras.trimStart) }
-                    alert.addTextField { $0.placeholder = "Кінець"; $0.keyboardType = .decimalPad; $0.text = self.extras.trimEnd.map { String($0) } }
-                    alert.addAction(UIAlertAction(title: "Застосувати", style: .default) { _ in
-                        guard let start = Double(alert.textFields?[0].text ?? ""), let end = Double(alert.textFields?[1].text ?? ""), start.isFinite, end.isFinite, start >= 0, end > start else { self.showMessage("Перевір діапазон."); return }
+                }), StudioRow(title: L("Обрізати відео"), detail: L("Оригінал зберігається"), icon: "crop.rotate", action: {
+                    let alert = UIAlertController(title: L("Діапазон відео"), message: L("Початок і кінець у секундах"), preferredStyle: .alert)
+                    alert.addTextField { $0.placeholder = L("Початок"); $0.keyboardType = .decimalPad; $0.text = String(self.extras.trimStart) }
+                    alert.addTextField { $0.placeholder = L("Кінець"); $0.keyboardType = .decimalPad; $0.text = self.extras.trimEnd.map { String($0) } }
+                    alert.addAction(UIAlertAction(title: L("Застосувати"), style: .default) { _ in
+                        guard let start = Double(alert.textFields?[0].text ?? ""), let end = Double(alert.textFields?[1].text ?? ""), start.isFinite, end.isFinite, start >= 0, end > start else { self.showMessage(L("Перевір діапазон.")); return }
                         self.extras.trimStart = start; self.extras.trimEnd = end; self.changed()
                     })
-                    alert.addAction(UIAlertAction(title: "Скасувати", style: .cancel)); self.present(alert, animated: true)
+                    alert.addAction(UIAlertAction(title: L("Скасувати"), style: .cancel)); self.present(alert, animated: true)
                 })]
             }
             return rows
@@ -57,7 +57,7 @@ final class EditorToolsController: ActionListController {
     }
     private func changed() { onChange?(extras); reload() }
     private func collage(_ template: String) {
-        guard media.count >= 2 else { showMessage("Для колажу потрібно щонайменше два фото."); return }
+        guard media.count >= 2 else { showMessage(L("Для колажу потрібно щонайменше два фото.")); return }
         guard collageTask == nil else { return }
         let urls = media.map { $0.0 }, gap = extras.collageGap ?? 3
         tableView.isUserInteractionEnabled = false
@@ -66,7 +66,7 @@ final class EditorToolsController: ActionListController {
             defer { self.collageTask = nil; self.tableView.isUserInteractionEnabled = true }
             do {
                 let worker = Task.detached(priority: .userInitiated) { () throws -> URL in
-                    let columns = template == "Вертикальна стрічка" ? 1 : template == "Мозаїка" ? 3 : 2
+                    let columns = template == L("Вертикальна стрічка") ? 1 : template == L("Мозаїка") ? 3 : 2
                     let rows = Int(ceil(Double(urls.count) / Double(columns)))
                     let side = min(512, max(1, 4096 / max(columns, rows)))
                     let width = columns * side, height = rows * side
