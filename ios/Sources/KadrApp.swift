@@ -78,15 +78,23 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     private var nativeLeading: UIBarButtonItem?
     private var nativeTrailing: UIBarButtonItem?
     private var syncTask: Task<Void, Never>?
+    private var syncRetry: Task<Void, Never>?
+    private var syncFailures = 0
+    private let connectivity = ConnectionWatcher()
     private var syncRequested = false
     private var cloudBootstrap: Task<Void, Never>?
     private let realtime = CloudRealtime()
-    var sceneActive = false { didSet { AppFeatures.shared.setActive(sceneActive); updatePlayback(); if sceneActive { synchronizeIfConfigured(); realtime.start() } else { realtime.stop() } } }
+    var sceneActive = false { didSet { AppFeatures.shared.setActive(sceneActive); updatePlayback(); if sceneActive { synchronizeIfConfigured(); realtime.start() } else { realtime.stop(); syncRetry?.cancel(); syncRetry = nil } } }
 
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = .black
         delegate = self
+        connectivity.onReconnect = { [weak self] in
+            guard let self, self.sceneActive else { return }
+            self.realtime.reconnect(); self.services.sync?.cancel(); self.syncTask?.cancel(); self.synchronizeIfConfigured()
+            Task { await AppFeatures.shared.refresh() }
+        }
         configureCloudConnection()
         AppFeatures.shared.setActive(true)
         NotificationCenter.default.addObserver(self, selector: #selector(featuresChanged), name: .kadrFeaturesDidChange, object: nil)
@@ -388,6 +396,10 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     private func configureCloudConnection() {
         guard let configuration = CloudConfiguration.current else { return }
         store.isCloudEnabled = true
+        realtime.onMessagesChanged = { [weak self] in
+            guard let self else { return }
+            NotificationCenter.default.post(name: .kadrMessagesDidChange, object: self.store)
+        }
         realtime.onChange = { [weak self] in
             guard let self else { return }
             self.synchronizeIfConfigured()
@@ -428,6 +440,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     }
 
     @objc private func synchronizeIfConfigured() {
+        syncRetry?.cancel(); syncRetry = nil
         guard let engine = services.sync else { return }
         syncRequested = true
         guard syncTask == nil else { return }
@@ -436,11 +449,12 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
             guard let self else { return }
             defer {
                 self.syncTask = nil
-                if self.syncRequested { self.synchronizeIfConfigured() }
+                if self.syncRequested && self.syncRetry == nil { self.synchronizeIfConfigured() }
             }
             do {
                 try await Task.sleep(for: .milliseconds(600))
                 try await engine.synchronize()
+                self.syncFailures = 0
                 self.store.cloudLastError = nil; self.store.cloudLastSync = Date()
                 self.refresh(animated: false)
                 if self.store.isCloudEnabled {
@@ -449,7 +463,16 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
                 }
             } catch {
                 if !(error is CancellationError), !Task.isCancelled {
-                    self.store.cloudLastError = error.localizedDescription
+                    let failure = KadrFailure.wrap(error, operation: "sync.exchange")
+                    self.store.cloudLastError = failure.report
+                    if failure.retryable && self.sceneActive {
+                        self.syncFailures = min(5, self.syncFailures + 1)
+                        let seconds = min(30, 1 << self.syncFailures)
+                        self.syncRetry = Task { [weak self] in
+                            do { try await Task.sleep(for: .milliseconds(seconds * 1000 + Int.random(in: 0...250))) } catch { return }
+                            guard let self, self.sceneActive else { return }; self.synchronizeIfConfigured()
+                        }
+                    } else { self.syncRequested = false }
                     self.refresh(animated: false)
                     NotificationCenter.default.post(name: .kadrCloudDidChange, object: self.store)
                 }
@@ -615,7 +638,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
             }
             if scheduled { return }
         }
-        syncTask?.cancel()
+        services.sync?.cancel(); syncTask?.cancel()
         let enabled = AppFeatureSnapshot.inboxEnabled
         appliedInboxEnabled = enabled
         let previous = selectedViewController

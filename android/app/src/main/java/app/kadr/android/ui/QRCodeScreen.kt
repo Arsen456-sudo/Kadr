@@ -102,7 +102,7 @@ internal object QRArtwork {
     var menu by remember{mutableStateOf<String?>(null)}
     val code by produceState<Bitmap?>(null,profile.handle,style.roundedEyes){value=withContext(Dispatchers.Default){QRArtwork.code(profile.handle,style.roundedEyes)}}
     fun update(value:QRStyle){style=value;if(own)vm.act{changeStudio{it.copy(qrAppearance=value)}}}
-    fun resolve(raw:String?) {val handle=ProfileLinks.handle(raw);if(handle==null){vm.notice.value=L("Це не QR-код профілю Кадру");return};scope.launch{try{val person=vm.resolveProfile(handle);if(person!=null)openProfile(person.id)else vm.notice.value=L("Нічого не знайдено")}catch(failure:Exception){if(failure is CancellationException)throw failure;vm.notice.value=failure.localizedMessage}}}
+    fun resolve(raw:String?) {val handle=ProfileLinks.handle(raw);if(handle==null){vm.notice.value=L("Це не QR-код профілю Кадру");return};scope.launch{try{val person=vm.resolveProfile(handle);if(person!=null)openProfile(person.id)else vm.notice.value=L("Нічого не знайдено")}catch(failure:Exception){if(failure is CancellationException)throw failure;vm.reportFailure(failure)}}}
     val fromPhoto=rememberLauncherForActivityResult(ActivityResultContracts.GetContent()){uri->uri?.let{scope.launch{try{val result=withContext(Dispatchers.Default){
         val bounds=android.graphics.BitmapFactory.Options().apply{inJustDecodeBounds=true};context.contentResolver.openInputStream(it)?.use{input->android.graphics.BitmapFactory.decodeStream(input,null,bounds)}
         var sample=1;while(max(bounds.outWidth,bounds.outHeight)/sample>2048)sample*=2
@@ -110,7 +110,7 @@ internal object QRArtwork {
         val pixels=IntArray(bitmap.width*bitmap.height);bitmap.getPixels(pixels,0,bitmap.width,0,0,bitmap.width,bitmap.height)
         try{MultiFormatReader().decode(BinaryBitmap(HybridBinarizer(RGBLuminanceSource(bitmap.width,bitmap.height,pixels))),mapOf(DecodeHintType.POSSIBLE_FORMATS to listOf(BarcodeFormat.QR_CODE),DecodeHintType.TRY_HARDER to true)).text}finally{bitmap.recycle()}
     };resolve(result)}catch(failure:Exception){if(failure is CancellationException)throw failure;vm.notice.value=L("Не вдалося прочитати QR-код")}}}}
-    fun scan(){val options=GmsBarcodeScannerOptions.Builder().setBarcodeFormats(Barcode.FORMAT_QR_CODE).enableAutoZoom().build();GmsBarcodeScanning.getClient(context,options).startScan().addOnSuccessListener{resolve(it.rawValue)}.addOnFailureListener{vm.notice.value=it.localizedMessage;menu="code"}}
+    fun scan(){val options=GmsBarcodeScannerOptions.Builder().setBarcodeFormats(Barcode.FORMAT_QR_CODE).enableAutoZoom().build();GmsBarcodeScanning.getClient(context,options).startScan().addOnSuccessListener{resolve(it.rawValue)}.addOnFailureListener{vm.reportFailure(it);menu="code"}}
     fun share(){val qr=code ?: return;scope.launch{try {
         val file=withContext(Dispatchers.Default){val image=Bitmap.createBitmap(1080,1920,Bitmap.Config.ARGB_8888);val canvas=NativeCanvas(image);QRArtwork.background(canvas,1080f,1920f,style)
             val paint=Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG);canvas.drawBitmap(qr,null,RectF(120f,490f,960f,1330f),paint)
@@ -118,7 +118,7 @@ internal object QRArtwork {
             File(File(context.cacheDir,"exports").apply{mkdirs()},"kadr-qr-${newId()}.png").also{target->target.outputStream().use{image.compress(Bitmap.CompressFormat.PNG,100,it)};image.recycle()}}
         val uri=androidx.core.content.FileProvider.getUriForFile(context,context.packageName+".files",file)
         context.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("image/png").putExtra(Intent.EXTRA_STREAM,uri).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION),L("Поділитися")))
-    }catch(failure:Exception){if(failure is CancellationException)throw failure;vm.notice.value=failure.localizedMessage}}}
+    }catch(failure:Exception){if(failure is CancellationException)throw failure;vm.reportFailure(failure)}}}
     Box(Modifier.fillMaxSize()) {
         Canvas(Modifier.matchParentSize()){drawIntoCanvas{QRArtwork.background(it.nativeCanvas,size.width,size.height,style)}}
         Column(Modifier.fillMaxSize().padding(horizontal=28.dp).padding(top=96.dp,bottom=140.dp),horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.Center){

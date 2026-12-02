@@ -178,7 +178,7 @@ final class SettingsController: ActionListController, UISearchResultsUpdating, U
                 try await Task.detached(priority: .utility) { try FileManager.default.copyItem(at: LocalStore.directory, to: folder) }.value
                 guard presenter.view.window != nil else { return }
                 presenter.present(UIDocumentPickerViewController(forExporting: [folder], asCopy: true), animated: true)
-            } catch { self.settingsPresenter.showMessage(error.localizedDescription) }
+            } catch { self.settingsPresenter.showFailure(error) }
         }
     }
     func documentPicker(_ controller: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) {
@@ -192,7 +192,7 @@ final class SettingsController: ActionListController, UISearchResultsUpdating, U
                 let accessed = source.startAccessingSecurityScopedResource(); defer { if accessed { source.stopAccessingSecurityScopedResource() } }
                 let spinner = UIActivityIndicatorView(style: .medium); spinner.startAnimating(); self.navigationItem.rightBarButtonItem = UIBarButtonItem(customView: spinner)
                 defer { self.navigationItem.rightBarButtonItem = nil }
-                do { try await self.store.restoreBackup(source); self.refreshSettings(); self.onRestore?() } catch { self.settingsPresenter.showMessage(error.localizedDescription) }
+                do { try await self.store.restoreBackup(source); self.refreshSettings(); self.onRestore?() } catch { self.settingsPresenter.showFailure(error) }
             }
         })
         settingsPresenter.present(confirmation, animated: true)

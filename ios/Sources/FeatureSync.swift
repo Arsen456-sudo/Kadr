@@ -97,6 +97,11 @@ final class FeatureSyncEngine {
             if store.isCloudEnabled { capturedRevision = store.localRevision; try await pullRemote(owner: nil) }
             return
         }
+        let normalized = Self.canonicalFingerprints(store.state.cloudFingerprints ?? [:])
+        if normalized != (store.state.cloudFingerprints ?? [:]) {
+            let previous = store.isApplyingRemote; store.isApplyingRemote = true
+            store.updateState { $0.cloudFingerprints = normalized }; store.isApplyingRemote = previous
+        }
         try await store.flush()
         let snapshot = store.state
         capturedRevision = store.localRevision
@@ -156,10 +161,10 @@ final class FeatureSyncEngine {
         guard store.active?.id == owner else { return }
         if store.isCloudEnabled { rememberAcknowledged(records) }
         try await pullRemote(owner: owner)
-        let cutoff = snapshot.studio?.outbox.filter { $0.owner == owner }.map(\.createdAt).max() ?? .distantPast
+        let acknowledgedMutationIDs = Set((snapshot.studio?.outbox ?? []).filter { $0.owner == owner }.map(\.id))
         store.isApplyingRemote = true
         store.updateState { state in
-            state.studio?.outbox.removeAll { $0.owner == owner && $0.createdAt <= cutoff && (AppFeatureSnapshot.inboxEnabled || !["message", "messageReaction"].contains($0.resource)) }
+            state.studio?.outbox.removeAll { $0.owner == owner && acknowledgedMutationIDs.contains($0.id) && (AppFeatureSnapshot.inboxEnabled || !["message", "messageReaction"].contains($0.resource)) }
             if self.store.localRevision == self.capturedRevision && !hasDeferredMessages && !(state.studio?.outbox.contains { $0.owner == owner } ?? false) { state.cloudDirtyOwners?.remove(owner) }
         }
         store.isApplyingRemote = false
@@ -186,7 +191,70 @@ final class FeatureSyncEngine {
             state.cloudFingerprints = values
         }
     }
-    nonisolated private static func key(_ record: ResourceRecord) -> String { record.owner.uuidString + ":" + record.resource + ":" + record.entityID }
+    nonisolated static func resourceKey(owner: UUID, resource: String, entityID: String) -> String {
+        let textIdentity = ["post", "privatePost", "draft", "reaction", "commentPin"].contains(resource)
+        let entity = textIdentity ? entityID : (UUID(uuidString: entityID)?.uuidString.lowercased() ?? entityID)
+        return owner.uuidString.lowercased() + ":" + resource + ":" + entity
+    }
+    nonisolated private static func key(_ record: ResourceRecord) -> String { resourceKey(owner: record.owner, resource: record.resource, entityID: record.entityID) }
+    nonisolated private static func canonicalFingerprints(_ values: [String: String]) -> [String: String] {
+        var result: [String: String] = [:]
+        for (key, value) in values.sorted(by: { $0.key < $1.key }) {
+            let parts = key.split(separator: ":", maxSplits: 2).map(String.init)
+            guard parts.count == 3, let owner = UUID(uuidString: parts[0]) else { result[key] = value; continue }
+            let normalized = resourceKey(owner: owner, resource: parts[1], entityID: parts[2])
+            if result[normalized] == nil || normalized == key { result[normalized] = value }
+        }
+        return result
+    }
+    struct ChatChanges {
+        var messages = Set<UUID>(); var reactions = Set<UUID>(); var deleted = Set<UUID>()
+    }
+    static func chatChanges(store: LocalStore, peer: UUID) -> ChatChanges {
+        guard let owner = store.active?.id else { return ChatChanges() }
+        let state = store.state, encoder = JSONEncoder()
+        let known = canonicalFingerprints(state.cloudFingerprints ?? [:])
+        var changes = ChatChanges()
+        for message in store.messages(with: peer) {
+            if message.senderID == owner {
+                var value = message; value.reactions = nil; value.attachmentRemoteURL = nil
+                if let data = try? encoder.encode(value) {
+                    let baseline = known[resourceKey(owner: owner, resource: "message", entityID: message.id.uuidString)]
+                    if let baseline, baseline != fingerprint(data) { changes.messages.insert(message.id) }
+                }
+            }
+            let value = MessageReactionResource(messageID: message.id, emoji: message.reactions?[owner.uuidString] ?? "")
+            if let data = try? encoder.encode(value), let baseline = known[resourceKey(owner: owner, resource: "messageReaction", entityID: message.id.uuidString)], baseline != fingerprint(data) { changes.reactions.insert(message.id) }
+        }
+        for mutation in state.studio?.outbox ?? [] where mutation.owner == owner {
+            guard let id = UUID(uuidString: mutation.entityID) else { continue }
+            if mutation.resource == "message" {
+                changes.messages.insert(id)
+                if let value = (try? JSONSerialization.jsonObject(with: mutation.payload)) as? [String: Any], value["deleted"] as? Bool == true { changes.deleted.insert(id) }
+            }
+            if mutation.resource == "messageReaction" { changes.reactions.insert(id) }
+        }
+        return changes
+    }
+    static func acknowledgeChat(_ messages: [ChatMessage], store: LocalStore, preserving pending: ChatChanges = ChatChanges()) {
+        guard let owner = store.active?.id else { return }
+        var records: [ResourceRecord] = []; let encoder = JSONEncoder()
+        for message in messages {
+            if message.senderID == owner && !pending.messages.contains(message.id) {
+                var value = message; value.reactions = nil; value.attachmentRemoteURL = nil
+                if let data = try? encoder.encode(value) { records.append(ResourceRecord(owner: owner, resource: "message", entityID: message.id.uuidString, payload: data)) }
+            }
+            if !pending.reactions.contains(message.id), let data = try? encoder.encode(MessageReactionResource(messageID: message.id, emoji: message.reactions?[owner.uuidString] ?? "")) { records.append(ResourceRecord(owner: owner, resource: "messageReaction", entityID: message.id.uuidString, payload: data)) }
+        }
+        let previous = store.isApplyingRemote; store.isApplyingRemote = true
+        store.updateState { state in
+            var values = canonicalFingerprints(state.cloudFingerprints ?? [:])
+            for record in records { values[key(record)] = fingerprint(record.payload) }
+            state.cloudFingerprints = values
+            state.confirmedMessageIDs = (state.confirmedMessageIDs ?? []).union(messages.map(\.id))
+        }
+        store.isApplyingRemote = previous
+    }
     nonisolated private static func fingerprint(_ data: Data) -> String {
         let sets: Set<String> = ["ids", "blocked", "hiddenPosts", "hiddenAuthors", "preferredTags", "pinnedChats", "interests"]
         let ids: Set<String> = ["id", "authorID", "senderID", "recipientID", "parentID", "avatarRevision"]
@@ -282,14 +350,20 @@ final class FeatureSyncEngine {
         for mutation in state.studio?.outbox ?? [] where mutation.owner == owner && mutation.resource != "preferences" {
             result.append(ResourceRecord(owner: owner, resource: mutation.resource, entityID: mutation.entityID, payload: mutation.payload))
         }
-        return result
+        var latest: [String: ResourceRecord] = [:]
+        for record in result { latest[key(record)] = record }
+        let priority = ["profile":0, "appearance":1, "preferences":1, "following":2, "post":3, "draft":3, "comment":4, "message":5]
+        return latest.values.sorted {
+            let left = priority[$0.resource] ?? 6, right = priority[$1.resource] ?? 6
+            return left == right ? key($0) < key($1) : left < right
+        }
     }
     private func apply(_ record: ResourceRecord, owner: UUID?) {
         guard !store.isRestoringBackup else { return }
         if record.owner == owner, store.localRevision != capturedRevision { return }
         if record.owner == owner {
             let kind = record.resource == "privatePost" ? "post" : record.resource
-            let key = record.owner.uuidString + ":" + kind + ":" + record.entityID
+            let key = Self.resourceKey(owner: record.owner, resource: kind, entityID: record.entityID)
             if protectedResources.contains(key) { return }
         }
         store.isApplyingRemote = true; defer { store.isApplyingRemote = false }

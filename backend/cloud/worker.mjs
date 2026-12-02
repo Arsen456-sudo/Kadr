@@ -1,3 +1,4 @@
+import { errorResponse } from './failures.mjs';
 // No privileged Supabase key: every database request runs as its real caller.
 const CHUNK_BYTES = 8 * 1024 * 1024;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
@@ -37,7 +38,8 @@ async function database(env, token, path, method = 'GET', body) {
   if (!response.ok) {
     if (value?.code === '23505') throw new APIError(409, 'Цей нікнейм або ідентифікатор уже зайнятий. Зміни хоча б один символ.');
     if ([401, 403].includes(response.status) || value?.code === '42501') throw new APIError(403, 'Недостатньо прав для цієї дії.');
-    if (response.status >= 500) throw new APIError(503, 'Сервер тимчасово недоступний.');
+    if (response.status === 429) throw new APIError(429, 'Request rate limited.');
+    if (response.status >= 500 || ['40001', '40P01'].includes(value?.code)) throw new APIError(503, 'Сервер тимчасово недоступний.');
     throw new APIError(400, value?.message?.slice(0, 240) || 'Не вдалося виконати дію.');
   }
   return value;
@@ -265,17 +267,9 @@ async function route(request, env) {
     }
     if (method === 'POST') {
       const body = await bodyJSON(request, 50000); const id = uuid(body.id);
-      const existing = await database(env, user.token, restPath('messages', { select: 'data,owner,recipient', id: `eq.${id}`, limit: 1 }));
-      if (existing.length) {
-        const row = existing[0];
-        if (row.owner !== user.id || row.recipient !== peer || row.data.text !== body.text || (row.data.attachmentFile ?? null) !== (body.attachmentFile ?? null)) throw new APIError(409, 'Message identity conflict');
-        return json(await decorate(env, user.token, url.origin, row.data, 'message', row.owner));
-      }
-      const value = { ...body, id, senderID: user.id, recipientID: peer, createdAt: swiftNow() };
-      await rpc(env, user.token, 'apply_sync_batch', { items: [{ owner: user.id, resource: 'message', entityID: id, payload: value }] });
-      const stored = await database(env, user.token, restPath('messages', { select: 'data', id: `eq.${id}`, limit: 1 }));
-      if (!stored.length) throw new APIError(503, 'Message acknowledgement unavailable');
-      return json(await decorate(env, user.token, url.origin, stored[0].data, 'message', user.id), 201);
+      const result = await rpc(env, user.token, 'send_chat_message', { peer, message: { ...body, id } });
+      if (!result?.message) throw new APIError(503, 'Message acknowledgement unavailable');
+      return json(await decorate(env, user.token, url.origin, result.message, 'message', user.id), result.created ? 201 : 200);
     }
   }
   if (path === '/conversations' && method === 'GET') {
@@ -291,15 +285,17 @@ async function route(request, env) {
 }
 export default {
   async fetch(request, env) {
+    const suppliedID = request.headers.get("X-Kadr-Request-ID");
+    const requestId = suppliedID && UUID.test(suppliedID) ? suppliedID.toLowerCase() : crypto.randomUUID();
     try {
       if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: { Allow: 'GET, HEAD, POST, PUT, DELETE, OPTIONS' } });
       const response = await route(request, env);
       response.headers.set('X-Content-Type-Options', 'nosniff');
+      response.headers.set('X-Kadr-Request-ID', requestId);
       return response;
     } catch (error) {
-      if (error instanceof APIError) return json({ error: error.message, code: error.code }, error.status);
-      console.error('request_failed', { name: error?.name, method: request.method, route: new URL(request.url).pathname.split('/')[1] });
-      return json({ error: 'Сервер тимчасово недоступний. Спробуй ще раз.' }, 503);
+      if (!(error instanceof APIError)) console.error('request_failed', { requestId, name: error?.name, method: request.method, route: new URL(request.url).pathname.split('/')[1] });
+      return errorResponse(error, requestId);
     }
   }
 };

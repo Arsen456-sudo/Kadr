@@ -78,7 +78,7 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
                 self.content.addArrangedSubview(textButton(L("Увійти"), prominent: true) { [weak self] in self?.verify(email: address) })
                 self.content.addArrangedSubview(textButton(L("Інша пошта")) { [weak self] in self?.signInForm() })
                 self.code.becomeFirstResponder()
-            } catch { self.showMessage(error.localizedDescription) }
+            } catch { self.showFailure(error) }
         }
     }
     private func verify(email: String) {
@@ -87,7 +87,7 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
         task = Task { [weak self] in
             guard let self else { return }; defer { self.task = nil }
             do { try await CloudAuth.shared.verifyCode(email: email, code: value); await self.finishSignIn() }
-            catch { self.showMessage(error.localizedDescription) }
+            catch { self.showFailure(error) }
         }
     }
     private func finishSignIn() async {
@@ -101,7 +101,7 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
             let profile = try JSONDecoder().decode(Profile.self, from: data)
             guard profile.id == (await CloudAuth.shared.userID) else { throw SocialError.unavailable }
             onAuthenticated?(profile)
-        } catch { showMessage(error.localizedDescription) }
+        } catch { showFailure(error) }
     }
     private func onboarding() {
         clearForm(); title = L("Створи профіль")
@@ -144,7 +144,7 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
                 let data = try await transport.data("profiles", method: "POST", object: value)
                 let profile = try JSONDecoder().decode(Profile.self, from: data)
                 self.onAuthenticated?(profile)
-            } catch { self.showMessage(error.localizedDescription) }
+            } catch { self.showFailure(error) }
         }
     }
     func picker(_ picker: PHPickerViewController, didFinishPicking results: [PHPickerResult]) {
@@ -179,9 +179,9 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
             Task { @MainActor in
                 guard let self else { return }
                 defer { self.webSession = nil; self.verifier = nil }
-                if let error { if (error as? ASWebAuthenticationSessionError)?.code != .canceledLogin { self.showMessage(error.localizedDescription) }; return }
+                if let error { if (error as? ASWebAuthenticationSessionError)?.code != .canceledLogin { self.showFailure(error) }; return }
                 guard let callback, let value = URLComponents(url: callback, resolvingAgainstBaseURL: false), let code = value.queryItems?.first(where: { $0.name == "code" })?.value else { self.showMessage(L("Сервер не підтвердив вхід.")); return }
-                do { try await CloudAuth.shared.exchangeCode(code, verifier: verifier); await self.finishSignIn() } catch { self.showMessage(error.localizedDescription) }
+                do { try await CloudAuth.shared.exchangeCode(code, verifier: verifier); await self.finishSignIn() } catch { self.showFailure(error) }
             }
         }
         webSession?.presentationContextProvider = self; webSession?.start()
@@ -204,12 +204,12 @@ final class CloudAccountController: FormController, ASWebAuthenticationPresentat
         if let name = credential.fullName { displayName.text = PersonNameComponentsFormatter.localizedString(from: name, style: .default) }
         task = Task { [weak self] in
             guard let self else { return }; defer { self.task = nil }
-            do { try await CloudAuth.shared.signInWithApple(idToken: token, nonce: nonce); await self.finishSignIn() } catch { self.showMessage(error.localizedDescription) }
+            do { try await CloudAuth.shared.signInWithApple(idToken: token, nonce: nonce); await self.finishSignIn() } catch { self.showFailure(error) }
         }
     }
     func authorizationController(controller: ASAuthorizationController, didCompleteWithError error: Error) {
         appleNonce = nil
-        if (error as? ASAuthorizationError)?.code != .canceled { showMessage(error.localizedDescription) }
+        if (error as? ASAuthorizationError)?.code != .canceled { showFailure(error) }
     }
     deinit { task?.cancel(); webSession?.cancel() }
 }

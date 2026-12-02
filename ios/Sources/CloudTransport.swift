@@ -7,7 +7,7 @@ struct CloudTransport: FeatureSyncTransport, Sendable {
     func request(_ path: String, method: String = "GET", body: Data? = nil) async throws -> URLRequest {
         var request = URLRequest(url: baseURL.appending(path: path))
         request.setValue("ios", forHTTPHeaderField: "X-Kadr-Platform")
-        request.httpMethod = method; request.httpBody = body; request.timeoutInterval = 90
+        request.httpMethod = method; request.httpBody = body; request.timeoutInterval = path.hasPrefix("assets/") ? 90 : 20
         let bearer = try await token()
         if !bearer.isEmpty { request.setValue("Bearer " + bearer, forHTTPHeaderField: "Authorization") }
         if body != nil { request.setValue("application/json", forHTTPHeaderField: "Content-Type") }
@@ -16,25 +16,24 @@ struct CloudTransport: FeatureSyncTransport, Sendable {
     func validate(_ data: Data, _ response: URLResponse) throws {
         guard let response = response as? HTTPURLResponse else { throw SocialError.unavailable }
         guard (200..<300).contains(response.statusCode) else {
-            let value = try? JSONSerialization.jsonObject(with: data) as? [String: Any]
-            throw CloudFailure.message(value?["error"] as? String ?? L("Не вдалося зв’язатися із сервером."))
+            throw KadrFailure.http(response.statusCode, data: data, requestID: response.value(forHTTPHeaderField: "X-Kadr-Request-ID"), operation: "cloud.request")
         }
     }
     func data(_ path: String, method: String = "GET", object: [String: Any]? = nil) async throws -> Data {
         let body = try object.map { try JSONSerialization.data(withJSONObject: $0) }
-        let (data, response) = try await URLSession.shared.data(for: request(path, method: method, body: body))
+        let (data, response) = try await CloudHTTP.data(for: request(path, method: method, body: body))
         try validate(data, response); return data
     }
     func push(_ records: [ResourceRecord]) async throws {
         let body = try JSONEncoder().encode(records)
-        let (data, response) = try await URLSession.shared.data(for: request("sync", method: "POST", body: body))
+        let (data, response) = try await CloudHTTP.data(for: request("sync", method: "POST", body: body))
         try validate(data, response)
     }
     func pull(after cursor: Int) async throws -> SyncPage {
         var request = try await request("sync")
         var url = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)!
         url.queryItems = [URLQueryItem(name: "after", value: String(cursor))]; request.url = url.url
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await CloudHTTP.data(for: request)
         try validate(data, response); return try JSONDecoder().decode(SyncPage.self, from: data)
     }
     func upload(file: URL) async throws {

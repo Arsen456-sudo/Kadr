@@ -93,11 +93,13 @@ actor CloudAuth {
         request.setValue(configuration.publishableKey, forHTTPHeaderField: "apikey"); request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         if let bearer { request.setValue("Bearer " + bearer, forHTTPHeaderField: "Authorization") }
         request.httpBody = try JSONSerialization.data(withJSONObject: body)
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await CloudHTTP.data(for: request)
         guard let response = response as? HTTPURLResponse, (200..<300).contains(response.statusCode) else {
             if path == "token?grant_type=refresh_token", let response = response as? HTTPURLResponse, [400,401].contains(response.statusCode) { clearSession() }
-            let value = try? JSONSerialization.jsonObject(with: data) as? [String: Any]
-            throw CloudFailure.message(value?["msg"] as? String ?? value?["error_description"] as? String ?? L("Не вдалося увійти. Перевір пошту та код."))
+            if let response = response as? HTTPURLResponse {
+                throw KadrFailure.http(response.statusCode, data: data, requestID: response.value(forHTTPHeaderField: "X-Kadr-Request-ID"), operation: "auth.session")
+            }
+            throw KadrFailure(code: "KDR-4002", source: "PROTOCOL", operation: "auth.session")
         }
         return data
     }

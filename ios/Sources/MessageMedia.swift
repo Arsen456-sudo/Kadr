@@ -17,7 +17,7 @@ final class VoiceRecorderController: FormController {
         })
         content.addArrangedSubview(textButton(L("Прослухати"), symbol: "play.fill") { [weak self] in
             guard let self else { return }; self.recorder?.stop()
-            do { self.player = try AVAudioPlayer(contentsOf: self.file); self.player?.play() } catch { self.showMessage(error.localizedDescription) }
+            do { self.player = try AVAudioPlayer(contentsOf: self.file); self.player?.play() } catch { self.showFailure(error) }
         })
         content.addArrangedSubview(textButton(L("Надіслати"), symbol: "paperplane", prominent: true) { [weak self] in
             guard let self else { return }; self.recorder?.stop(); self.player?.stop()
@@ -37,7 +37,7 @@ final class VoiceRecorderController: FormController {
                     self.recorder = try AVAudioRecorder(url: self.file, settings: [AVFormatIDKey: kAudioFormatMPEG4AAC, AVSampleRateKey: 44100, AVNumberOfChannelsKey: 1, AVEncoderAudioQualityKey: AVAudioQuality.high.rawValue])
                     self.recorder?.record(forDuration: 180)
                     self.status.text = L("Запис… До 3 хвилин")
-                } catch { self.showMessage(error.localizedDescription) }
+                } catch { self.showFailure(error) }
             }
         }
     }

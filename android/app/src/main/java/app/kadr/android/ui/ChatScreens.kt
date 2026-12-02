@@ -35,6 +35,7 @@ import app.kadr.android.KadrViewModel
 import app.kadr.android.data.*
 import coil3.compose.AsyncImage
 import kotlinx.coroutines.*
+import kotlinx.coroutines.flow.*
 import java.io.File
 
 @Composable fun InboxScreen(vm:KadrViewModel,state:AppState,account:()->Unit,chat:(String)->Unit,search:()->Unit) {
@@ -42,7 +43,7 @@ import java.io.File
     var filter by rememberSaveable{mutableIntStateOf(0)}
     val owner=state.activeID
     val recent=remember(state.messages,owner) { state.messages.filter{it.senderID==owner || it.recipientID==owner}.groupBy{if(it.senderID==owner)it.recipientID else it.senderID} }
-    LaunchedEffect(owner){if(owner!=null)try{vm.refreshConversations()}catch(failure:Exception){if(failure is CancellationException)throw failure;vm.notice.value=failure.localizedMessage}}
+    LaunchedEffect(owner){if(owner!=null)vm.messageRevision.map{it}.conflate().collect{try{vm.refreshConversations()}catch(failure:Exception){if(failure is CancellationException)throw failure;vm.reportFailure(failure,"chat.list")}}}
     val top=WindowInsets.statusBars.asPaddingValues().calculateTopPadding()+78.dp
     Box(Modifier.fillMaxSize()) {
         LazyColumn(Modifier.fillMaxSize(),contentPadding=PaddingValues(start=16.dp,end=16.dp,top=top,bottom=108.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {
@@ -97,26 +98,33 @@ import java.io.File
     var wallpaper by remember(wallpaperKey){mutableStateOf(prefs.getString(wallpaperKey,null))}
     val messages=remember(state.messages,owner,peer,query.text.toString()){state.messages.filter{(it.senderID==owner&&it.recipientID==peer)||(it.senderID==peer&&it.recipientID==owner)}.filter{query.text.isEmpty()||it.text.contains(query.text,true)}.sortedBy{it.createdAt}}
     val list=rememberLazyListState()
-    LaunchedEffect(peer,owner){if(owner!=null)try{vm.loadMessages(peer)}catch(failure:Exception){if(failure is CancellationException)throw failure;if(messages.isEmpty())vm.notice.value=failure.localizedMessage}}
+    LaunchedEffect(peer,owner){
+        if(owner!=null)vm.messageRevision.map{it}.conflate().collect{
+            try{vm.loadMessages(peer)}catch(failure:Exception){if(failure is CancellationException)throw failure;if(messages.isEmpty())vm.reportFailure(failure,"chat.fetch")}
+        }
+    }
+    LaunchedEffect(peer,owner,"fallback") {
+        while(isActive){delay(15000);if(owner!=null)try{vm.loadMessages(peer)}catch(failure:Exception){if(failure is CancellationException)throw failure}}
+    }
     LaunchedEffect(messages.lastOrNull()?.id){if(messages.isNotEmpty() && (list.layoutInfo.visibleItemsInfo.lastOrNull()?.index ?: Int.MAX_VALUE)>=messages.lastIndex-2)list.animateScrollToItem(messages.lastIndex)}
     DisposableEffect(peer,owner){onDispose{if(vm.repository.ready.value && vm.state.value.activeID==owner)vm.repository.changeStudio{it.copy(chatDrafts=it.chatDrafts+(peer to field.text.toString()))}}}
     fun send(uri:Uri?=null,kind:String?=null,label:String?=null) {
         if(sending)return
         val text=label ?: field.text.toString().trim();if(text.isBlank()||text.length>4000)return
         val key="$text|$uri|$kind|${reply?.id}";val id=if(key==retryKey)retryID ?: newId() else newId();retryID=id;retryKey=key;sending=true
-        scope.launch{try{vm.sendMessage(peer,text,id,uri,kind,reply?.id);field.setTextAndPlaceCursorAtEnd("");reply=null;retryID=null}catch(failure:Exception){if(failure is CancellationException)throw failure;vm.notice.value=failure.localizedMessage}finally{sending=false}}
+        scope.launch{try{vm.sendMessage(peer,text,id,uri,kind,reply?.id);field.setTextAndPlaceCursorAtEnd("");reply=null;retryID=null}catch(failure:Exception){if(failure is CancellationException)throw failure;vm.reportFailure(failure)}finally{sending=false}}
     }
     val photo=rememberLauncherForActivityResult(ActivityResultContracts.GetContent()){uri->uri?.let{send(it,"photo",L("Фотографія"))}}
     val files=rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()){uri->uri?.let{send(it,"file",it.lastPathSegment?.substringAfterLast('/') ?: L("Файл"))}}
     val wallPicker=rememberLauncherForActivityResult(ActivityResultContracts.GetContent()){uri->uri?.let{scope.launch{
         val name="chat-wallpaper-${newId()}.jpg";val target=File(vm.repository.mediaDirectory,name)
         try{withContext(Dispatchers.IO){context.contentResolver.openInputStream(it)?.use{input->target.outputStream().use{output->input.copyTo(output)}} ?: error(L("Файл недоступний"))};prefs.edit().putString(wallpaperKey,name).apply();wallpaper=name}
-        catch(failure:Exception){if(failure is CancellationException)throw failure;vm.notice.value=failure.localizedMessage}
+        catch(failure:Exception){if(failure is CancellationException)throw failure;vm.reportFailure(failure)}
     }}}
     fun open(message:Message){if(message.attachmentFile==null)return;scope.launch{try{
         val uri=vm.attachmentUri(message);val mime=android.webkit.MimeTypeMap.getSingleton().getMimeTypeFromExtension(File(message.attachmentFile).extension) ?: "application/octet-stream"
         context.startActivity(Intent(Intent.ACTION_VIEW).setDataAndType(uri,mime).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION))
-    }catch(failure:Exception){if(failure is CancellationException)throw failure;vm.notice.value=failure.localizedMessage}}}
+    }catch(failure:Exception){if(failure is CancellationException)throw failure;vm.reportFailure(failure)}}}
     Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
         wallpaper?.let{AsyncImage(File(vm.repository.mediaDirectory,it),null,Modifier.fillMaxSize(),contentScale=ContentScale.Crop);Box(Modifier.fillMaxSize().background(Color.Black.copy(alpha=.22f)))}
         Column(Modifier.fillMaxSize().statusBarsPadding().imePadding()) {

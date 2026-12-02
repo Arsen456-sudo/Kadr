@@ -15,9 +15,18 @@ class KadrViewModel(application:Application):AndroidViewModel(application) {
     val busy=MutableStateFlow(false)
     val authBusy=MutableStateFlow(false)
     val notice=MutableStateFlow<String?>(null)
+    val failure=MutableStateFlow<AppFailure?>(null)
+    fun reportFailure(error:Throwable,operation:String="app.operation") {
+        if(error !is CancellationException)failure.value=AppFailure.wrap(error,operation)
+    }
     val authStep=MutableStateFlow("email")
     val authError=MutableStateFlow<String?>(null)
     val lastSync=MutableStateFlow<Long?>(null)
+    val lastSyncFailure=MutableStateFlow<AppFailure?>(null)
+    private var syncRetryJob:Job?=null
+    private var syncFailures=0
+    private lateinit var connectivity:ConnectionWatcher
+    val messageRevision=MutableStateFlow(0L)
     val inboxEnabled=RemoteFeatures.inboxEnabled
     private var featureJob:Job?=null
     val mediaRevision=MutableStateFlow(0)
@@ -28,9 +37,12 @@ class KadrViewModel(application:Application):AndroidViewModel(application) {
     private var syncJob:Job?=null
     private var syncAgain=false
     private var foreground=false
-    private val realtime=CloudRealtime(viewModelScope,{auth.accessToken()},changed={sync()},featureChanged={viewModelScope.launch{refreshFeatures()}})
+    private val realtime=CloudRealtime(viewModelScope,{auth.accessToken()},changed={sync()},featureChanged={viewModelScope.launch{refreshFeatures()}},messageChanged={messageRevision.value++})
     init {
         RemoteFeatures.restore(application)
+        connectivity=ConnectionWatcher(application) { viewModelScope.launch {
+            if(foreground){syncRetryJob?.cancel();refreshFeatures();realtime.reconnect();syncJob?.cancelAndJoin();sync()}
+        }}
         viewModelScope.launch { inboxEnabled.drop(1).collect{syncJob?.cancelAndJoin();sync()} }
         viewModelScope.launch {
             repository.ready.filter { it }.first();auth.restore();bindAPI()
@@ -38,7 +50,7 @@ class KadrViewModel(application:Application):AndroidViewModel(application) {
                 val owner=auth.session?.userID
                 if(owner==null)repository.bindCloud(null)
                 else try { repository.bindCloud(repository.state.value.profiles.firstOrNull{it.id==owner});repository.bindCloud(remote.me());authStep.value="done" }
-                catch(failure:HttpFailure){if(failure.status==404){repository.bindCloud(null);authStep.value="profile"}else notice.value=failure.message}
+                catch(failure:HttpFailure){if(failure.status==404){repository.bindCloud(null);authStep.value="profile"}else reportFailure(failure)}
                 catch(failure:Exception){if(failure is CancellationException)throw failure}
                 sync();if(foreground)realtime.start()
             }
@@ -60,19 +72,28 @@ class KadrViewModel(application:Application):AndroidViewModel(application) {
     }
     fun setForeground(active:Boolean) {
         if(active && featureJob?.isActive!=true)featureJob=viewModelScope.launch{while(isActive){refreshFeatures();delay(15000)}}
-        if(!active){featureJob?.cancel();featureJob=null}
+        if(!active){featureJob?.cancel();featureJob=null;syncRetryJob?.cancel();syncRetryJob=null}
         foreground=active;if(active && state.value.cloudMode){realtime.start();if(repository.ready.value)sync()}else realtime.stop() }
     fun act(operation:suspend LocalRepository.()->Unit) {
-        viewModelScope.launch { try{repository.operation()}catch(failure:Exception){if(failure is CancellationException)throw failure;notice.value=failure.localizedMessage ?: L("Не вдалося виконати дію.")} }
+        viewModelScope.launch { try{repository.operation()}catch(failure:Exception){if(failure is CancellationException)throw failure;reportFailure(failure)} }
     }
-    fun sync() {
+    fun sync(userInitiated:Boolean=false) {
+        syncRetryJob?.cancel();syncRetryJob=null
         if(!repository.ready.value || !state.value.cloudMode)return
         if(changingFollow){syncAgain=true;return}
         syncAgain=true;if(syncJob!=null)return
         syncJob=viewModelScope.launch {
             busy.value=true
-            try { do { syncAgain=false;delay(350);remote.synchronize(repository);lastSync.value=System.currentTimeMillis() }while(syncAgain) }
-            catch(failure:Exception){if(failure is CancellationException)throw failure;notice.value=failure.localizedMessage}
+            try { do { syncAgain=false;delay(350);remote.synchronize(repository);lastSync.value=System.currentTimeMillis();lastSyncFailure.value=null;syncFailures=0 }while(syncAgain) }
+            catch(error:Exception){
+                if(error is CancellationException)throw error
+                val problem=AppFailure.wrap(error,"sync.exchange");lastSyncFailure.value=problem
+                if(!problem.retryable || userInitiated)reportFailure(problem)
+                if(problem.retryable && foreground) {
+                    syncFailures=(syncFailures+1).coerceAtMost(5)
+                    syncRetryJob=viewModelScope.launch{delay((1000L shl syncFailures).coerceAtMost(30000)+kotlin.random.Random.nextLong(0,251));sync()}
+                }
+            }
             finally{busy.value=false;syncJob=null}
         }
     }
@@ -101,7 +122,7 @@ class KadrViewModel(application:Application):AndroidViewModel(application) {
     private fun authAction(operation:suspend ()->Unit) {
         if(authBusy.value)return
         viewModelScope.launch { authBusy.value=true;authError.value=null
-            try{operation()}catch(failure:Exception){if(failure is CancellationException)throw failure;authError.value=failure.localizedMessage}
+            try{operation()}catch(failure:Exception){if(failure is CancellationException)throw failure;authError.value=AppFailure.wrap(failure,"auth.session").code;reportFailure(failure,"auth.session")}
             finally{authBusy.value=false}
         }
     }
@@ -115,13 +136,13 @@ class KadrViewModel(application:Application):AndroidViewModel(application) {
     suspend fun loadMessages(peer:String) {
         if(!inboxEnabled.value)return
         if(!state.value.cloudMode)return
-        val owner=repository.requireAccount();val rows=remote.messages(peer);check(owner==state.value.activeID);repository.acceptMessages(rows)
+        val owner=repository.requireAccount();val rows=remote.messages(peer);check(owner==state.value.activeID);repository.acceptMessageWindow(peer,rows)
     }
     suspend fun refreshConversations() {
         if(!inboxEnabled.value)return
         if(!state.value.cloudMode || state.value.activeID==null)return
         val owner=repository.requireAccount();val rows=remote.conversations();check(owner==state.value.activeID)
-        repository.acceptProfiles(rows.map{it.profile});repository.acceptMessages(rows.map{it.lastMessage})
+        repository.acceptProfiles(rows.map{it.profile});repository.acceptConversationSummaries(rows.map{it.lastMessage})
     }
     fun toggleFollow(peer:String) {
         if(changingFollow || peer in followingBusy.value)return
@@ -134,7 +155,7 @@ class KadrViewModel(application:Application):AndroidViewModel(application) {
                 if(state.value.cloudMode)remote.follow(peer,following)
                 check(owner==state.value.activeID)
                 repository.confirmFollowing(peer,following)
-            }catch(failure:Exception){if(failure is CancellationException)throw failure;notice.value=failure.localizedMessage}
+            }catch(failure:Exception){if(failure is CancellationException)throw failure;reportFailure(failure)}
             finally{changingFollow=false;followingBusy.value=followingBusy.value-peer;sync()}
         }
     }
@@ -182,5 +203,5 @@ class KadrViewModel(application:Application):AndroidViewModel(application) {
     // Compatibility with previously saved local development screens.
     fun connect(url:String,token:String){notice.value=L("Використовуй вхід через електронну пошту.")}
     fun disconnect()=useLocalMode()
-    override fun onCleared(){realtime.stop();super.onCleared()}
+    override fun onCleared(){connectivity.close();syncRetryJob?.cancel();realtime.stop();super.onCleared()}
 }

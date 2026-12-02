@@ -41,7 +41,19 @@ extension UIViewController {
         child.didMove(toParent: self)
     }
 
+    func showFailure(_ error: Error, operation: String = "app.operation") {
+        if error is CancellationError { return }
+        showDiagnostic(KadrFailure.wrap(error, operation: operation).report)
+    }
+    func showDiagnostic(_ report: String) {
+        guard !(presentedViewController is UIAlertController) else { return }
+        let alert = UIAlertController(title: "Kadr Error", message: report, preferredStyle: .alert)
+        alert.addAction(UIAlertAction(title: L("Copy"), style: .default) { _ in UIPasteboard.general.string = report })
+        alert.addAction(UIAlertAction(title: L("Гаразд"), style: .cancel))
+        present(alert, animated: true)
+    }
     func showMessage(_ message: String, title: String = L("Кадр")) {
+        if message.hasPrefix("KDR-") { showDiagnostic(message); return }
         let alert = UIAlertController(title: title, message: message, preferredStyle: .alert)
         alert.addAction(UIAlertAction(title: L("Гаразд"), style: .default))
         present(alert, animated: true)

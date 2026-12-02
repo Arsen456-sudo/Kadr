@@ -173,12 +173,25 @@ extension LocalStore {
             guard let index = state.messages?.firstIndex(where: { $0.id == message.id }) else { return }
             state.messages?[index].text = text
             state.messages?[index].edited = true
+            if let owner = state.activeID, var value = state.messages?[index] {
+                value.reactions = nil; value.attachmentRemoteURL = nil
+                if let payload = try? JSONEncoder().encode(value) {
+                    var studio = state.studio ?? StudioState()
+                    studio.outbox.removeAll { $0.owner == owner && $0.resource == "message" && $0.entityID == message.id.uuidString }
+                    studio.outbox.append(SyncMutation(owner: owner, resource: "message", entityID: message.id.uuidString, payload: payload))
+                    state.studio = studio
+                }
+            }
         }
         NotificationCenter.default.post(name: .kadrMessagesDidChange, object: self)
     }
     func deleteMessage(_ message: ChatMessage) {
         guard message.senderID == active?.id else { return }
-        updateState { $0.messages?.removeAll { $0.id == message.id } }
+        updateState { state in
+            state.messages?.removeAll { $0.id == message.id }
+            let owner = state.activeID
+            state.studio?.outbox.removeAll { $0.owner == owner && ["message", "messageReaction"].contains($0.resource) && $0.entityID == message.id.uuidString }
+        }
         NotificationCenter.default.post(name: .kadrMessagesDidChange, object: self)
     }
     func reactToMessage(_ message: ChatMessage, emoji: String) {
@@ -188,6 +201,11 @@ extension LocalStore {
             var reactions = state.messages?[index].reactions ?? [:]
             reactions[me.uuidString] = reactions[me.uuidString] == emoji ? nil : emoji
             state.messages?[index].reactions = reactions
+            if let payload = try? JSONEncoder().encode(MessageReactionResource(messageID: message.id, emoji: reactions[me.uuidString] ?? "")) {
+                var studio = state.studio ?? StudioState()
+                studio.outbox.removeAll { $0.owner == me && $0.resource == "messageReaction" && $0.entityID == message.id.uuidString }
+                studio.outbox.append(SyncMutation(owner: me, resource: "messageReaction", entityID: message.id.uuidString, payload: payload)); state.studio = studio
+            }
         }
         NotificationCenter.default.post(name: .kadrMessagesDidChange, object: self)
     }

@@ -488,7 +488,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
                     try await self.repository.setFollowing(following, profileID: profile.id)
                     self.refresh()
                     self.onChange?()
-                } catch { self.showMessage(error.localizedDescription) }
+                } catch { self.showFailure(error) }
             }
         }
         return view
@@ -571,7 +571,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
                         guard var local = self.store.active, local.id == confirmed.id else { return }
                         local.handle = confirmed.handle; local.name = confirmed.name
                         self.store.acceptCloudProfile(local); self.refresh(); self.onChange?()
-                    } catch { self.showMessage(error.localizedDescription) }
+                    } catch { self.showFailure(error) }
                 }
                 return
             }

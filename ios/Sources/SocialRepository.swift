@@ -88,7 +88,7 @@ final class RemoteSocialRepository: SocialRepository {
     private let baseURL: URL
     private let token: () async throws -> String
     private let session: URLSession
-    init(baseURL: URL, session: URLSession = .shared, token: @escaping () async throws -> String) {
+    init(baseURL: URL, session: URLSession = CloudHTTP.session, token: @escaping () async throws -> String) {
         self.baseURL = baseURL
         self.session = session
         self.token = token
@@ -106,11 +106,10 @@ final class RemoteSocialRepository: SocialRepository {
         let bearer = try await token()
         if !bearer.isEmpty { request.setValue("Bearer \(bearer)", forHTTPHeaderField: "Authorization") }
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
-        let (data, response) = try await session.data(for: request)
+        let (data, response) = try await CloudHTTP.data(for: request, session: session)
         guard let response = response as? HTTPURLResponse else { throw SocialError.unavailable }
         guard (200..<300).contains(response.statusCode) else {
-            let message = (try? JSONDecoder().decode(Failure.self, from: data))?.error ?? SocialError.unavailable.localizedDescription
-            throw NSError(domain: "Kadr.API", code: response.statusCode, userInfo: [NSLocalizedDescriptionKey: message])
+            throw KadrFailure.http(response.statusCode, data: data, requestID: response.value(forHTTPHeaderField: "X-Kadr-Request-ID"), operation: KadrFailure.operation(request.url, method: method))
         }
         let decoder = JSONDecoder()
         decoder.dateDecodingStrategy = .custom { decoder in
@@ -123,7 +122,8 @@ final class RemoteSocialRepository: SocialRepository {
             guard let date = formatter.date(from: text) else { throw DecodingError.dataCorruptedError(in: value, debugDescription: "Invalid date") }
             return date
         }
-        return try decoder.decode(T.self, from: data)
+        do { return try decoder.decode(T.self, from: data) }
+        catch { throw KadrFailure.wrap(error, operation: KadrFailure.operation(request.url, method: method)) }
     }
     func send(message: ChatMessage) async throws -> ChatMessage {
         try await request("conversations/\(message.recipientID.uuidString)/messages", method: "POST", body: JSONEncoder().encode(message))
@@ -143,5 +143,16 @@ final class RemoteSocialRepository: SocialRepository {
         struct Body: Encodable { let id: UUID; let text: String }
         return try await request("conversations/\(profileID.uuidString)/messages", method: "POST",
                                  body: JSONEncoder().encode(Body(id: id, text: text)))
+    }
+}
+
+extension SocialError: KadrFailureProviding {
+    var kadrFailure: KadrFailure {
+        switch self {
+        case .accountRequired: return KadrFailure(code: "KDR-2001", source: "AUTH")
+        case .followRequired: return KadrFailure(code: "KDR-2002", source: "AUTH")
+        case .invalidMessage: return KadrFailure(code: "KDR-6002", source: "CLIENT")
+        case .unavailable: return KadrFailure(code: "KDR-9000", source: "CLIENT")
+        }
     }
 }

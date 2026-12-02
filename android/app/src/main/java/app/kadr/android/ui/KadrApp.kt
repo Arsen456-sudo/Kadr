@@ -44,6 +44,7 @@ import kotlinx.coroutines.launch
 @Composable fun KadrApp(vm: KadrViewModel, initialHandle: String?, linkRevision: Long = 0) {
     val state by vm.state.collectAsStateWithLifecycle()
     val inboxEnabled by vm.inboxEnabled.collectAsStateWithLifecycle()
+    val diagnostic by vm.failure.collectAsStateWithLifecycle()
     val ready by vm.repository.ready.collectAsStateWithLifecycle()
     var tab by rememberSaveable { mutableIntStateOf(0) }
     val displayedTab=if(tab==2 && !inboxEnabled)0 else tab
@@ -76,14 +77,17 @@ import kotlinx.coroutines.launch
         }
         val error by vm.repository.error.collectAsStateWithLifecycle()
         val notice by vm.notice.collectAsStateWithLifecycle()
-        LaunchedEffect(error, notice) {
-            (notice ?: error)?.let { notices.showSnackbar(it); vm.notice.value = null; vm.repository.error.value = null }
+        LaunchedEffect(notice) {
+            notice?.let { notices.showSnackbar(it); vm.notice.value = null }
+        }
+        LaunchedEffect(error) {
+            if(error!=null){vm.reportFailure(AppFailure("KDR-5001","STORAGE","storage.persist"));vm.repository.error.value=null}
         }
         LaunchedEffect(ready, initialHandle, linkRevision) {
             if(ready && initialHandle!=null)try {
                 val profile=vm.resolveProfile(initialHandle)
                 if(profile!=null)open("profile:${profile.id}")else vm.notice.value=L("Нічого не знайдено")
-            }catch(failure:Exception){if(failure is kotlinx.coroutines.CancellationException)throw failure;vm.notice.value=failure.localizedMessage}
+            }catch(failure:Exception){if(failure is kotlinx.coroutines.CancellationException)throw failure;vm.reportFailure(failure)}
         }
         LaunchedEffect(inboxEnabled) {
             if(!inboxEnabled) {
@@ -152,6 +156,7 @@ import kotlinx.coroutines.launch
             }
         } }
         menuPost?.let { post -> PostActionsSheet(vm, state, post, { menuPost = null }, ::open, { auth = true }) }
+        diagnostic?.let{FailureDialog(it){vm.failure.value=null}}
     }
 }
 

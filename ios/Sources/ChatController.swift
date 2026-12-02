@@ -31,6 +31,9 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     private let send = UIButton(configuration: .glass())
     private var rows: [ChatMessage] = []
     private var loadTask: Task<Void, Never>?
+    private var loadAgain = false
+    private var chatVisible = false
+    private var refreshTask: Task<Void, Never>?
     private var sendTask: Task<Void, Never>?
     private var retryID: UUID?
     private var retryText: String?
@@ -153,7 +156,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
             guard let self else { return }; let recorder = VoiceRecorderController()
             recorder.onSend = { [weak self, weak recorder] url in
                 let retained = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).appendingPathExtension("m4a")
-                do { try FileManager.default.copyItem(at: url, to: retained) } catch { self?.showMessage(error.localizedDescription); return }
+                do { try FileManager.default.copyItem(at: url, to: retained) } catch { self?.showFailure(error); return }
                 self?.attachment = retained; self?.attachmentKind = "audio"; self?.field.text = L("Голосове повідомлення")
                 self?.sendMessage(); recorder?.navigationController?.popViewController(animated: true)
             }; self.navigationController?.pushViewController(recorder, animated: true)
@@ -198,7 +201,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
             group.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor, constant: -16),
             group.bottomAnchor.constraint(equalTo: view.keyboardLayoutGuide.topAnchor, constant: -8)
         ])
-        NotificationCenter.default.addObserver(self, selector: #selector(loadMessages), name: .kadrMessagesDidChange, object: store)
+        NotificationCenter.default.addObserver(self, selector: #selector(messagesChanged(_:)), name: .kadrMessagesDidChange, object: store)
         NotificationCenter.default.addObserver(self, selector: #selector(permissionsChanged), name: .kadrLocalDidChange, object: store)
         NotificationCenter.default.addObserver(self, selector: #selector(permissionsChanged), name: .kadrFeaturesDidChange, object: nil)
         updateSend()
@@ -232,17 +235,43 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     }
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
-        updateSend(); loadMessages()
+        chatVisible = true
+        updateSend()
+        let cached = store.messages(with: peer.id); if !cached.isEmpty { applyMessages(cached) }; loadMessages()
+        refreshTask?.cancel()
+        refreshTask = Task { [weak self] in
+            while !Task.isCancelled {
+                do { try await Task.sleep(for: .seconds(15)) } catch { return }
+                guard let self else { return }
+                if self.view.window?.windowScene?.activationState == .foregroundActive { self.loadMessages() }
+            }
+        }
     }
-    @objc private func loadMessages() {
-        loadTask?.cancel()
+    @objc private func messagesChanged(_ notification: Notification) {
+        guard chatVisible else { return }
+        applyMessages(store.messages(with: peer.id))
+        if notification.userInfo?["cacheOnly"] as? Bool != true { loadMessages() }
+    }
+    private func loadMessages() {
+        guard chatVisible else { return }
+        if loadTask != nil { loadAgain = true; return }
         guard accountID != nil, accountID == store.active?.id else { field.isEnabled = false; send.isEnabled = false; return }
         loadTask = Task { [weak self] in
             guard let self else { return }
+            defer {
+                self.loadTask = nil
+                if self.loadAgain && self.chatVisible { self.loadAgain = false; self.loadMessages() }
+            }
             do {
-                try await Task.sleep(for: .milliseconds(120))
                 let messages = try await self.repository.messages(with: self.peer.id)
                 guard !Task.isCancelled, self.store.active?.id == self.accountID else { return }
+                self.applyMessages(messages)
+            } catch {
+                if !Task.isCancelled, !self.hasLoaded { self.showFailure(error) }
+            }
+        }
+    }
+    private func applyMessages(_ messages: [ChatMessage]) {
                 let previousRows = self.rows
                 let oldIDs = Set(previousRows.map(\.id))
                 let nearBottom = self.table.contentSize.height + self.table.adjustedContentInset.bottom - self.table.contentOffset.y - self.table.bounds.height < 140
@@ -275,10 +304,6 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                     let empty = makeLabel(.body, text: self.isSaved ? L("Зберігай тут нотатки, посилання, фото та файли. Вони залишаться після перезапуску.") : L("Почни розмову з @") + self.peer.handle, color: .secondaryLabel)
                     empty.textAlignment = .center; empty.numberOfLines = 0; self.table.backgroundView = empty
                 } else { self.table.backgroundView = nil }
-            } catch {
-                if !Task.isCancelled, !self.hasLoaded { self.showMessage(error.localizedDescription) }
-            }
-        }
     }
     private func updateSend() {
         let text = (field.text ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
@@ -313,8 +338,8 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                 self.store.changeStudio { $0.chatDrafts[self.peer.id.uuidString] = nil }
                 self.retryID = nil
                 self.retryText = nil
-                self.loadMessages()
-            } catch { if !Task.isCancelled { self.showMessage(error.localizedDescription) } }
+                self.applyMessages(self.store.messages(with: self.peer.id))
+            } catch { if !Task.isCancelled { self.showFailure(error) } }
         }
     }
     func textFieldShouldReturn(_ textField: UITextField) -> Bool { sendMessage(); return false }
@@ -337,6 +362,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     }
     override func viewWillDisappear(_ animated: Bool) {
         super.viewWillDisappear(animated)
+        chatVisible = false; refreshTask?.cancel(); refreshTask = nil; loadAgain = false; loadTask?.cancel()
         if accountID == store.active?.id { store.changeStudio { $0.chatDrafts[peer.id.uuidString] = field.text } }
         audioPlayer?.stop()
         if isMovingFromParent || navigationController?.isBeingDismissed == true { loadTask?.cancel(); mediaOpenTask?.cancel() }
@@ -356,7 +382,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                     }
                     guard self.store.active?.id == self.accountID else { return }
                     self.audioPlayer = try AVAudioPlayer(contentsOf: local); self.audioPlayer?.play()
-                } catch { self.showMessage(error.localizedDescription) }
+                } catch { self.showFailure(error) }
             }
         }
         if let file = message.attachmentFile, message.attachmentKind == "photo" {
@@ -395,7 +421,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                     let suffix = UTType(type)?.preferredFilenameExtension ?? (url.pathExtension.isEmpty ? "jpg" : url.pathExtension)
                     let retained = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).appendingPathExtension(suffix)
                     do { try FileManager.default.copyItem(at: url, to: retained) }
-                    catch { Task { @MainActor [weak self] in self?.showMessage(error.localizedDescription) }; return }
+                    catch { Task { @MainActor [weak self] in self?.showFailure(error) }; return }
                     Task { @MainActor [weak self] in
                         guard let self, self.canCompose else { try? FileManager.default.removeItem(at: retained); return }
                         self.clearAttachment(); self.attachment = retained; self.attachmentKind = "photo"
@@ -457,7 +483,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                 self.wallpaper.image = await PhotoLoader.image(url, maxPixel: 2000)
                 self.table.reloadData()
                 self.deleteWallpaperFile(old)
-            } catch { self.showMessage(error.localizedDescription) }
+            } catch { self.showFailure(error) }
         }
     }
     private func removeWallpaper() {
@@ -482,7 +508,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                 try await Task.detached(priority: .utility) { try FileManager.default.copyItem(at: url, to: retained) }.value
                 guard !Task.isCancelled, self.store.active?.id == self.accountID else { try? FileManager.default.removeItem(at: retained); return }
                 self.attachment = retained; self.attachmentKind = "file"; self.field.text = url.lastPathComponent; self.sendMessage()
-            } catch { self.showMessage(error.localizedDescription) }
+            } catch { self.showFailure(error) }
         }
     }
     private func openFile(_ message: ChatMessage) {
@@ -499,10 +525,10 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                 self.previewFile = url
                 let preview = QLPreviewController(); preview.dataSource = self
                 self.navigationController?.pushViewController(preview, animated: true)
-            } catch { self.showMessage(error.localizedDescription) }
+            } catch { self.showFailure(error) }
         }
     }
     func numberOfPreviewItems(in controller: QLPreviewController) -> Int { previewFile == nil ? 0 : 1 }
     func previewController(_ controller: QLPreviewController, previewItemAt index: Int) -> QLPreviewItem { previewFile! as NSURL }
-    deinit { attachmentTask?.cancel(); loadTask?.cancel(); sendTask?.cancel(); avatarTask?.cancel(); wallpaperTask?.cancel(); mediaOpenTask?.cancel() }
+    deinit { refreshTask?.cancel(); attachmentTask?.cancel(); loadTask?.cancel(); sendTask?.cancel(); avatarTask?.cancel(); wallpaperTask?.cancel(); mediaOpenTask?.cancel() }
 }

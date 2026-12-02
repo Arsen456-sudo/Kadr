@@ -20,7 +20,7 @@ import kotlinx.serialization.Serializable
 @Serializable data class UpdateSection(val title:String,val detail:String)
 @Serializable data class UpdateEntry(val version:String,val title:String,val summary:List<String>,val sections:List<UpdateSection>)
 object AndroidUpdates {
-    const val VERSION="0.1.12"
+    const val VERSION="0.1.13"
     private var cached:List<UpdateEntry>?=null
     fun entries(context:Context):List<UpdateEntry> = cached ?: runCatching{context.assets.open("Updates.json").bufferedReader(Charsets.UTF_8).use{Codec.decodeFromString<List<UpdateEntry>>(it.readText())}}.getOrDefault(emptyList()).also{cached=it}
 }

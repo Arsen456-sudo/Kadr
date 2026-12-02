@@ -196,7 +196,7 @@ final class PublishController: UITableViewController, PHPickerViewControllerDele
                         try FileManager.default.moveItem(at: url, to: target); self.importedFiles.insert(target.lastPathComponent)
                         self.extras.photoCaptions = Dictionary(uniqueKeysWithValues: self.extras.photoCaptions.compactMap { key, value in Int(key).map { (String($0 + 1), value) } })
                         self.media.insert((target, .photo), at: 0); self.options.coverIndex = 0; self.reloadEditor()
-                    } catch { self.showMessage(error.localizedDescription) }
+                    } catch { self.showFailure(error) }
                 }
                 navigationController?.pushViewController(tools, animated: true)
             }

@@ -16,6 +16,17 @@ async function request(path,{method='GET',body,existing=[],reactions=[],onRPC,au
   if(url.pathname==='/rest/v1/app_features'){const platform=url.searchParams.get('platform').replace('eq.','');return json([{inbox_enabled:features[platform],updated_at:'2026-12-02T00:00:00Z'}]);}
   if(url.pathname==='/rest/v1/rpc/pull_sync')return json({records:syncRecords,cursor:42});
   assert.equal(options.headers.Authorization,`Bearer ${token}`,'Database requests must retain caller scope');
+  if(url.pathname==='/rest/v1/rpc/send_chat_message'){
+   const value=JSON.parse(options.body);const body=value.message;const row=current.find(r=>r.data.id===body.id);
+   if(row){
+    const same=row.owner===owner && row.recipient===value.peer && ['text','attachmentFile','attachmentKind','replyTo','postID'].every(k=>(row.data[k]??null)===(body[k]??null));
+    if(!same)return new Response(JSON.stringify({code:'23505'}),{status:409});
+    return json({message:row.data,created:false});
+   }
+   const message={...body,id:body.id,senderID:owner,recipientID:value.peer,createdAt:Date.now()/1000-978307200};
+   onRPC?.({items:[{owner,resource:'message',entityID:message.id,payload:message}]});
+   current=[{data:message,owner,recipient:value.peer}];return json({message,created:true});
+  }
   if(url.pathname==='/rest/v1/messages')return json(current);
   if(url.pathname==='/rest/v1/message_reactions')return json(reactions);
   if(url.pathname==='/rest/v1/rpc/apply_sync_batch'){const value=JSON.parse(options.body);onRPC?.(value);const message=value.items[0].payload;current=[{data:message,owner:message.senderID,recipient:message.recipientID}];return json(null);}
@@ -82,4 +93,15 @@ test('Public sync continues while message data is hidden and its cursor still ad
  const syncRecords=[{owner,resource:'message',entityID:id,payload:{id,text:'Private'}},{owner,resource:'following',entityID:owner,payload:{ids:[]}}];
  const response=await request('/sync?after=0',{features:{ios:false,android:true},syncRecords});
  assert.equal(response.status,200);const page=await response.json();assert.equal(page.cursor,42);assert.deepEqual(page.records.map(x=>x.resource),['following']);
+});
+
+test('Error reports use stable codes and matching sanitized correlation IDs',async()=>{
+ const response=await request(`/conversations/${peer}/messages`,{features:{ios:false,android:true}});
+ const body=await response.json();assert.equal(body.diagnosticCode,'KDR-7001');assert.equal(body.retryable,false);assert.equal(body.protocolVersion,2);
+ assert.equal(body.requestId,response.headers.get('X-Kadr-Request-ID'));assert.match(body.requestId,/^[0-9a-f-]{36}$/);
+ assert.equal(body.source,'SERVER');assert.equal(body.stack,undefined);
+});
+test('Permission failures are terminal rather than silently retried',async()=>{
+ const response=await request(`/conversations/${peer}/messages`,{authorized:false});const body=await response.json();
+ assert.equal(body.diagnosticCode,'KDR-2001');assert.equal(body.source,'AUTH');assert.equal(body.retryable,false);
 });

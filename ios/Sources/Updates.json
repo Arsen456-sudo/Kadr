@@ -1,5 +1,27 @@
 [
   {
+    "title": "Reliable messaging and diagnostics",
+    "summary": [
+      "Messages use atomic server acknowledgements and safer retries.",
+      "Connection recovery and coded error reports are improved."
+    ],
+    "sections": [
+      {
+        "title": "Chat synchronization",
+        "detail": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+      },
+      {
+        "title": "Safer delivery",
+        "detail": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+      },
+      {
+        "title": "Connection and error reports",
+        "detail": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+      }
+    ],
+    "version": "0.7.11"
+  },
+  {
     "version": "0.7.10",
     "title": "Live availability of Inbox",
     "summary": [

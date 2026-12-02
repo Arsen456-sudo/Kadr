@@ -94,6 +94,7 @@ final class LocalStore {
         var studio: StudioState? = nil
         var activity: [ActivityEntry]? = nil
         var messages: [ChatMessage]? = nil
+        var confirmedMessageIDs: Set<UUID>? = nil
         var profiles: [Profile] = []
         var activeID: UUID?
         var clips: [Clip] = []

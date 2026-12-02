@@ -48,7 +48,7 @@ final class CloudStatusController: ActionListController {
                 try await engine.synchronize(); self.store.cloudLastSync = Date(); self.store.cloudLastError = nil
                 NotificationCenter.default.post(name: .kadrCloudDidChange, object: self.store)
                 NotificationCenter.default.post(name: .kadrMessagesDidChange, object: self.store)
-            } catch { self.store.cloudLastError = error.localizedDescription; self.showMessage(error.localizedDescription) }
+            } catch { self.store.cloudLastError = error.localizedDescription; self.showFailure(error) }
             self.reload()
         }
     }

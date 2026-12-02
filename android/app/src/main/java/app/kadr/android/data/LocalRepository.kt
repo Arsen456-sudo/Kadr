@@ -65,7 +65,37 @@ class LocalRepository(val context: Context, private val scope: CoroutineScope) {
         val owner = requireAccount()
         val safe = messages.filter { it.senderID == owner || it.recipientID == owner }
         val ids = safe.map { it.id }.toSet()
-        commit(state.value.copy(messages = state.value.messages.filterNot { it.id in ids } + safe))
+        commit(state.value.copy(messages = state.value.messages.filterNot { it.id in ids } + safe, confirmedMessageIDs = state.value.confirmedMessageIDs + ids))
+    }
+    fun acceptMessageWindow(peer:String,messages:List<Message>) {
+        val owner=requireAccount();val current=state.value
+        val safe=messages.filter{(it.senderID==owner&&it.recipientID==peer)||(it.senderID==peer&&it.recipientID==owner)}
+        val ids=safe.map{it.id}.toSet();val oldest=safe.minOfOrNull{it.createdAt} ?: Double.NEGATIVE_INFINITY
+        val pending=current.outbox.filter{it.owner==owner&&it.resource in setOf("message","messageReaction")}
+        val edits=pending.filter{it.resource=="message"}.map{it.entityID}.toSet()
+        val reactions=pending.filter{it.resource=="messageReaction"}.map{it.entityID}.toSet()
+        val deleted=pending.filter{it.resource=="message"}.filter{
+            runCatching{Codec.parseToJsonElement(Base64.decode(it.payload,Base64.DEFAULT).decodeToString()).jsonObject["deleted"]?.jsonPrimitive?.booleanOrNull==true}.getOrDefault(false)
+        }.map{it.entityID}.toSet()
+        val existing=current.messages.associateBy{it.id}
+        val merged=safe.filter{it.id !in deleted}.map{remote->
+            val local=existing[remote.id]
+            if(local!=null && remote.id in edits)local
+            else if(local!=null && remote.id in reactions)remote.copy(reactions=remote.reactions.toMutableMap().apply{local.reactions[owner]?.let{put(owner,it)} ?: remove(owner)})
+            else remote
+        }
+        val kept=current.messages.filterNot{message->
+            val belongs=(message.senderID==owner&&message.recipientID==peer)||(message.senderID==peer&&message.recipientID==owner)
+            belongs && message.id in current.confirmedMessageIDs && message.id !in ids && message.id !in edits && (safe.size<100||message.createdAt>=oldest)
+        }
+        val replaced=merged.map{it.id}.toSet()
+        commit(current.copy(messages=kept.filterNot{it.id in replaced}+merged,confirmedMessageIDs=current.confirmedMessageIDs+ids))
+    }
+    fun acceptConversationSummaries(messages:List<Message>) {
+        val current=state.value
+        val pending=current.outbox.filter{it.owner==current.activeID&&it.resource=="message"}.map{it.entityID}.toSet()
+        val existing=current.messages.associateBy{it.id}
+        acceptMessages(messages.filter{it.id !in pending}.map{message->existing[message.id]?.let{local->message.copy(reactions=if(message.reactions.isEmpty())local.reactions else message.reactions)} ?: message})
     }
     suspend fun prepareMessage(peer: String, text: String, id: String, attachment: Uri?, kind: String?, reply: String? = null, post: String? = null): Message {
         check(RemoteFeatures.inboxEnabled.value){L("Не вдалося виконати дію.")}
@@ -263,6 +293,28 @@ class LocalRepository(val context: Context, private val scope: CoroutineScope) {
                 ((post.id + (me ?: "guest")).hashCode().toLong().and(0x7fffffff) % 97).toInt()
         }
     }
+    private fun repairPostReferences(value:AppState):AppState {
+        val identities=value.posts.associate{WireIds.canonical(it.id) to it.id}
+        fun resolve(id:String)=identities[WireIds.canonical(id)] ?: id
+        fun changed(id:String)=resolve(id)!=id
+        val needed=value.serverPostIDs.any(::changed)||value.likes.keys.any(::changed)||value.bookmarks.keys.any(::changed)||value.comments.keys.any(::changed)||value.messages.any{it.postID?.let(::changed)==true}||value.studios.values.any{account->
+            account.appearance.pinnedPosts.any(::changed)||account.preferences.hiddenPosts.any(::changed)||account.notes.keys.any(::changed)||account.watches.keys.any(::changed)||account.collections.any{it.posts.any(::changed)||it.cover?.let(::changed)==true}||account.dailyWatchedPosts?.values?.any{it.any(::changed)}==true
+        }
+        if(!needed)return value
+        fun sets(values:Map<String,Set<String>>)=values.entries.groupBy{resolve(it.key)}.mapValues{(_,entries)->entries.flatMap{it.value}.toSet()}
+        return value.copy(
+            serverPostIDs=value.serverPostIDs.map(::resolve).toSet(),likes=sets(value.likes),bookmarks=sets(value.bookmarks),
+            comments=value.comments.entries.groupBy{resolve(it.key)}.mapValues{(_,entries)->entries.flatMap{it.value}.distinctBy{it.id}},
+            messages=value.messages.map{it.copy(postID=it.postID?.let(::resolve))},
+            studios=value.studios.mapValues{(_,account)->account.copy(
+                appearance=account.appearance.copy(pinnedPosts=account.appearance.pinnedPosts.map(::resolve).distinct()),
+                preferences=account.preferences.copy(hiddenPosts=account.preferences.hiddenPosts.map(::resolve).toSet()),
+                collections=account.collections.map{it.copy(posts=it.posts.map(::resolve).distinct(),cover=it.cover?.let(::resolve))},
+                notes=account.notes.mapKeys{resolve(it.key)},watches=account.watches.mapKeys{resolve(it.key)}.mapValues{(_,watch)->watch.copy(postID=resolve(watch.postID))},
+                dailyWatchedPosts=account.dailyWatchedPosts?.mapValues{(_,ids)->ids.map(::resolve).toSet()}
+            )}
+        )
+    }
     fun importRemote(records: List<ResourceRecord>, cursor: Int, owner: String?) {
         if (state.value.activeID != owner) return
         var next = state.value
@@ -270,10 +322,10 @@ class LocalRepository(val context: Context, private val scope: CoroutineScope) {
             if (next.outbox.any { it.owner.equals(record.owner, true) && it.resource == record.resource && it.entityID.equals(record.entityID, true) }) continue
             val payload = WireIds.normalize(Codec.parseToJsonElement(Base64.decode(record.payload, Base64.DEFAULT).decodeToString())).jsonObject
             val deleted = payload["deleted"]?.jsonPrimitive?.booleanOrNull == true
-            val key = WireIds.canonical(record.entityID)
+            val key = if(record.resource in setOf("post","privatePost","draft","reaction","commentPin"))record.entityID else WireIds.canonical(record.entityID)
             when (record.resource) {
                 "profile" -> if (!deleted) { val value = Codec.decodeFromJsonElement<Profile>(payload); next = next.copy(profiles = next.profiles.filterNot { it.id.equals(value.id, true) } + value, serverProfileIDs = next.serverProfileIDs + value.id) }
-                "post", "privatePost", "draft" -> { next = next.copy(posts = next.posts.filterNot { it.id == key && it.isDraft == (record.resource == "draft") }); if (!deleted) next = next.copy(posts = next.posts.filterNot { it.id == key } + Codec.decodeFromJsonElement<Post>(payload).copy(isDraft = record.resource == "draft"), serverPostIDs = next.serverPostIDs + key) else next = next.copy(serverPostIDs = next.serverPostIDs - key) }
+                "post", "privatePost", "draft" -> { next = next.copy(posts = next.posts.filterNot { WireIds.canonical(it.id) == WireIds.canonical(key) && it.isDraft == (record.resource == "draft") }); if (!deleted) next = next.copy(posts = next.posts.filterNot { WireIds.canonical(it.id) == WireIds.canonical(key) } + Codec.decodeFromJsonElement<Post>(payload).copy(isDraft = record.resource == "draft"), serverPostIDs = next.serverPostIDs + key) else next = next.copy(serverPostIDs = next.serverPostIDs - key) }
                 "appearance" -> if (!deleted) { val studio = next.studios[record.owner] ?: Studio(); next = next.copy(studios = next.studios + (record.owner to studio.copy(appearance = Codec.decodeFromJsonElement(payload)))) }
                 "comment" -> { val values = next.comments.mapValues { (_, list) -> list.filterNot { it.id == key } }; next = next.copy(comments = values); if (!deleted) { val post = payload.getValue("postID").jsonPrimitive.content; next = next.copy(comments = next.comments + (post to (next.comments[post].orEmpty() + Codec.decodeFromJsonElement<Comment>(payload.getValue("comment"))))) } }
                 "reaction" -> if (!deleted) {
@@ -298,7 +350,7 @@ class LocalRepository(val context: Context, private val scope: CoroutineScope) {
                 "preferences" -> if (!deleted && record.owner == owner) next = next.copy(studios = next.studios + (owner to Codec.decodeFromJsonElement<Studio>(payload)))
             }
         }
-        commit(next.copy(cursors = next.cursors + ((owner ?: "guest") to cursor)))
+        commit(repairPostReferences(next).copy(cursors = next.cursors + ((owner ?: "guest") to cursor)))
     }
     fun acknowledge(sent: List<ResourceRecord>) { val set = sent.toSet(); commit(state.value.copy(outbox = state.value.outbox.filterNot { it in set })) }
     suspend fun export(): ByteArray = withContext(Dispatchers.IO) { Codec.encodeToString(state.value.copy(outbox = emptyList())).toByteArray() }

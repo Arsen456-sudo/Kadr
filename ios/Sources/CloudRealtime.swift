@@ -8,6 +8,8 @@ import Foundation
     private var sequence = 1
     private var joinReference = ""
     var onChange: (() -> Void)?
+    var onMessagesChanged: (() -> Void)?
+    private var lastReceived = Date()
     func start() {
         guard loop == nil, let configuration = CloudConfiguration.current else { return }
         loop = Task { [weak self] in
@@ -19,7 +21,7 @@ import Foundation
                     try Task.checkCancellation()
                     var url = URLComponents(url: configuration.supabaseURL.appending(path: "realtime/v1/websocket"), resolvingAgainstBaseURL: false)!
                     url.scheme = "wss"; url.queryItems = [URLQueryItem(name: "apikey", value: configuration.publishableKey), URLQueryItem(name: "vsn", value: "1.0.0")]
-                    let socket = URLSession.shared.webSocketTask(with: url.url!); self.socket = socket; socket.resume()
+                    let socket = URLSession.shared.webSocketTask(with: url.url!); self.socket = socket; self.lastReceived = Date(); socket.resume()
                     let tables = ["profiles", "posts", "messages", "message_reactions", "post_likes", "comments", "follows", "activities", "app_features"]
                     var payload: [String: Any] = ["config": ["private": false, "broadcast": ["ack": false, "self": false], "presence": ["enabled": false], "postgres_changes": tables.map { ["event": "*", "schema": "public", "table": $0] }]]
                     if !bearer.isEmpty { payload["access_token"] = bearer }
@@ -31,6 +33,7 @@ import Foundation
                             do {
                                 try await Task.sleep(for: .seconds(20))
                                 guard let self, let socket else { return }
+                                if Date().timeIntervalSince(self.lastReceived) > 65 { throw URLError(.networkConnectionLost) }
                                 let next = try await CloudAuth.shared.accessToken()
                                 if next != currentToken { try await self.send(socket, topic: "realtime:kadr", event: "access_token", payload: ["access_token": next], join: true); currentToken = next }
                                 try await self.send(socket, topic: "phoenix", event: "heartbeat", payload: [:], join: false)
@@ -39,9 +42,10 @@ import Foundation
                             } catch { socket?.cancel(with: .goingAway, reason: nil); return }
                         }
                     }
-                    self.onChange?(); delay = 1
+                    self.onChange?(); self.onMessagesChanged?()
                     while !Task.isCancelled {
                         let message = try await socket.receive()
+                        self.lastReceived = Date()
                         let data: Data
                         switch message { case .string(let text): data = Data(text.utf8); case .data(let value): data = value; @unknown default: continue }
                         guard let value = try? JSONSerialization.jsonObject(with: data) as? [String: Any], let event = value["event"] as? String else { continue }
@@ -49,8 +53,10 @@ import Foundation
                             let payload = value["payload"] as? [String: Any]
                             let change = payload?["data"] as? [String: Any]
                             if (change?["table"] ?? payload?["table"]) as? String == "app_features" { await AppFeatures.shared.refresh() }
+                            else if ["messages", "message_reactions"].contains((change?["table"] ?? payload?["table"]) as? String ?? "") { self.onMessagesChanged?() }
                             else { self.onChange?() }
                         }
+                        if event == "phx_reply", value["topic"] as? String == "realtime:kadr", (value["payload"] as? [String: Any])?["status"] as? String == "ok" { delay = 1 }
                         if ["phx_error", "phx_close"].contains(event) { throw SocialError.unavailable }
                         if event == "phx_reply", let payload = value["payload"] as? [String: Any], payload["status"] as? String == "error" { throw SocialError.unavailable }
                     }
@@ -58,7 +64,7 @@ import Foundation
                     guard !Task.isCancelled else { return }
                     self.heartbeat?.cancel(); self.socket?.cancel(with: .goingAway, reason: nil)
                     self.onChange?()
-                    try? await Task.sleep(for: .seconds(delay)); delay = min(delay * 2, 30)
+                    try? await Task.sleep(for: .milliseconds(Int(delay) * 1000 + Int.random(in: 0...250))); delay = min(delay * 2, 30)
                 }
             }
         }
@@ -71,6 +77,7 @@ import Foundation
         let data = try JSONSerialization.data(withJSONObject: message)
         try await socket.send(.string(String(decoding: data, as: UTF8.self)))
     }
+    func reconnect() { stop(); start() }
     func stop() { loop?.cancel(); heartbeat?.cancel(); socket?.cancel(with: .goingAway, reason: nil); loop = nil; heartbeat = nil; socket = nil }
     deinit { loop?.cancel(); heartbeat?.cancel(); socket?.cancel(with: .goingAway, reason: nil) }
 }

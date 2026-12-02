@@ -18,12 +18,12 @@ object CloudConfig {
     const val AUTH="https://hbjoppiriajyzvogcskk.supabase.co"
     const val KEY="sb_publishable_DQ4cu7BY_lEA_Wmy82u6pA_ORG2JBbK"
 }
-class HttpFailure(val status:Int,message:String):java.io.IOException(message)
+class HttpFailure(val status:Int,val failure:AppFailure):java.io.IOException(failure.code)
 object KadrHttp {
-    private val client=okhttp3.OkHttpClient.Builder().connectTimeout(15,java.util.concurrent.TimeUnit.SECONDS).readTimeout(90,java.util.concurrent.TimeUnit.SECONDS).build()
+    private val client=okhttp3.OkHttpClient.Builder().connectTimeout(10,java.util.concurrent.TimeUnit.SECONDS).readTimeout(25,java.util.concurrent.TimeUnit.SECONDS).writeTimeout(90,java.util.concurrent.TimeUnit.SECONDS).retryOnConnectionFailure(false).build()
     private fun requestObject(url:String,method:String,body:ByteArray?,bearer:String,key:String?,mime:String):okhttp3.Request {
         val content=if(body!=null || method in listOf("POST","PUT","PATCH")) (body ?: ByteArray(0)).toRequestBody(mime.toMediaType()) else null
-        return okhttp3.Request.Builder().url(url).method(method,content).apply {
+        return okhttp3.Request.Builder().url(url).method(method,content).header("X-Kadr-Request-ID",java.util.UUID.randomUUID().toString()).apply {
             if(bearer.isNotBlank())header("Authorization","Bearer $bearer")
             key?.let{header("apikey",it)}
             if(java.net.URI(url).host==java.net.URI(CloudConfig.API).host){header("X-Kadr-Platform","android");header("User-Agent","Kadr-Android")}
@@ -41,12 +41,27 @@ object KadrHttp {
     }
     private fun validate(response:okhttp3.Response) {
         if(response.isSuccessful)return
-        val value=runCatching{Codec.parseToJsonElement(response.body?.string().orEmpty()).jsonObject}.getOrNull()
-        val message=listOf("error_description","msg","message","error").firstNotNullOfOrNull{(value?.get(it) as? JsonPrimitive)?.contentOrNull} ?: "HTTP ${response.code}"
-        throw HttpFailure(response.code,L(message))
+        val body=response.body?.string().orEmpty()
+        throw HttpFailure(response.code,AppFailure.http(response.code,body,response.header("X-Kadr-Request-ID"),AppFailure.operation(response.request.url.toString(),response.request.method)))
     }
-    suspend fun request(url:String,method:String="GET",body:ByteArray?=null,bearer:String="",key:String?=null,mime:String="application/json"):ByteArray=
-        execute(requestObject(url,method,body,bearer,key,mime)){response->validate(response);response.body?.bytes() ?: ByteArray(0)}
+    suspend fun request(url:String,method:String="GET",body:ByteArray?=null,bearer:String="",key:String?=null,mime:String="application/json"):ByteArray {
+        val request=requestObject(url,method,body,bearer,key,mime)
+        val path=java.net.URI(url).path
+        val retry=method in setOf("GET","HEAD") || (method=="POST" && path.startsWith("/conversations/") && path.endsWith("/messages"))
+        val attempts=if(retry)3 else 1
+        for(attempt in 0 until attempts) {
+            try{return execute(request){response->validate(response);response.body?.bytes() ?: ByteArray(0)}}
+            catch(error:Exception) {
+                if(error is kotlinx.coroutines.CancellationException)throw error
+                val failure=AppFailure.wrap(error,AppFailure.operation(url,method))
+                val transient=error is java.net.SocketTimeoutException || error is java.net.SocketException || (error is HttpFailure && failure.retryable)
+                if(!transient || attempt+1==attempts)throw if(error is HttpFailure)error else failure.copy(requestID=request.header("X-Kadr-Request-ID"))
+                kotlinx.coroutines.delay((200L shl attempt)+kotlin.random.Random.nextLong(0,101))
+            }
+        }
+        error("Unreachable retry state")
+    }
+
     suspend fun download(url:String,bearer:String,target:java.io.File) {
         execute(requestObject(url,"GET",null,bearer,null,"application/octet-stream")){response->
             validate(response);val atomic=android.util.AtomicFile(target);var output:java.io.FileOutputStream?=null

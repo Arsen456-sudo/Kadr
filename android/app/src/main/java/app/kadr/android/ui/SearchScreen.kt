@@ -43,7 +43,7 @@ import java.util.Locale
     LaunchedEffect(typed) { delay(120); query = typed }
     val term = query.trim().removePrefix("@").removePrefix("#").lowercase(Locale.ROOT)
     LaunchedEffect(term,state.cloudMode) {
-        if(state.cloudMode)try{delay(180);vm.searchUsers(term)}catch(failure:Exception){if(failure is kotlinx.coroutines.CancellationException)throw failure;vm.notice.value=failure.localizedMessage}
+        if(state.cloudMode)try{delay(180);vm.searchUsers(term)}catch(failure:Exception){if(failure is kotlinx.coroutines.CancellationException)throw failure;vm.reportFailure(failure)}
     }
     val preferences = state.studio.preferences
     val visiblePosts = remember(state.posts, state.activeID, preferences) {

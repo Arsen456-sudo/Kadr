@@ -247408,6 +247408,3466 @@
           }
         }
       }
+    },
+    "Copy": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Копіювати"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Copy"
+          }
+        }
+      }
+    },
+    "Reliable messaging and diagnostics": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Надійні повідомлення та діагностика"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reliable messaging and diagnostics"
+          }
+        }
+      }
+    },
+    "Messages use atomic server acknowledgements and safer retries.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Атомарні підтвердження повідомлень та безпечніші повторні спроби."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages use atomic server acknowledgements and safer retries."
+          }
+        }
+      }
+    },
+    "Connection recovery and coded error reports are improved.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поліпшено відновлення з’єднання та звіти з кодами помилок."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection recovery and coded error reports are improved."
+          }
+        }
+      }
+    },
+    "Chat synchronization": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat synchronization"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Синхронізація чатів"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat synchronization"
+          }
+        }
+      }
+    },
+    "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Події оновлюють чати напряму. Збережена історія з’являється одразу. Незавершені зміни зберігаються, підтверджені видалення узгоджуються."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled."
+          }
+        }
+      }
+    },
+    "Safer delivery": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safer delivery"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Безпечніша доставка"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Safer delivery"
+          }
+        }
+      }
+    },
+    "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Одна атомарна операція бази даних відправляє повідомлення. Повтор його ID повертає початкове підтвердження без дублікатів. Лише тимчасові помилки мають обмежені повторні спроби."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries."
+          }
+        }
+      }
+    },
+    "Connection and error reports": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection and error reports"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "З’єднання та звіти про помилки"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Connection and error reports"
+          }
+        }
+      }
+    },
+    "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відновлення з’єднання, контроль активності та поступові повтори синхронізації поліпшують відновлення. Звіти для копіювання містять сталі коди без тексту повідомлень і токенів."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens."
+          }
+        }
+      }
     }
   },
   "version": "1.0"

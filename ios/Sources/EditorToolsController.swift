@@ -98,7 +98,7 @@ final class EditorToolsController: ActionListController {
                 self.renderTask = nil
                 guard !Task.isCancelled else { try? FileManager.default.removeItem(at: url); return }
                 self.onCollage?(url); self.navigationController?.popViewController(animated: true)
-            } catch { if !Task.isCancelled { self.showMessage(error.localizedDescription) } }
+            } catch { if !Task.isCancelled { self.showFailure(error) } }
         }
     }
 }

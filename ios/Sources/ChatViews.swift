@@ -160,7 +160,7 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
             } catch {
                 if !Task.isCancelled, self.store.active?.id == accountID {
                     self.rows = self.store.conversations(); self.reloadInbox()
-                    if !self.showSavedChat { self.showMessage(error.localizedDescription) }
+                    if !self.showSavedChat { self.showFailure(error) }
                 }
             }
         }

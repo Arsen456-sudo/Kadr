@@ -151,7 +151,7 @@ final class SearchController: UITableViewController, UISearchResultsUpdating, UI
                 } else { self.contentUnavailableConfiguration = nil }
                 self.tableView.reloadData()
             } catch is CancellationError { }
-            catch { self.showMessage(error.localizedDescription) }
+            catch { self.showFailure(error) }
         }
     }
 

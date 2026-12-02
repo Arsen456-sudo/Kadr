@@ -5814,5 +5814,15 @@
       "file": "Updates.json",
       "version": "0.7.10"
     }
-  ]
+  ],
+  "Copy": [],
+  "Reliable messaging and diagnostics": [],
+  "Messages use atomic server acknowledgements and safer retries.": [],
+  "Connection recovery and coded error reports are improved.": [],
+  "Chat synchronization": [],
+  "Incoming events refresh chats directly. Cached history appears immediately. Pending edits are preserved and confirmed deletions are reconciled.": [],
+  "Safer delivery": [],
+  "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries.": [],
+  "Connection and error reports": [],
+  "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens.": []
 }

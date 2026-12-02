@@ -80,13 +80,15 @@ final class AppServices: SocialRepository {
             throw error
         }
         guard owner == store.active?.id else { throw CancellationError() }
-        let hasPendingChanges = owner.map { store.state.cloudDirtyOwners?.contains($0) == true } ?? false
+        let changes = FeatureSyncEngine.chatChanges(store: store, peer: profileID)
+        let serverIDs = Set(messages.map(\.id))
+        let oldest = messages.map(\.createdAt).min() ?? .distantPast
         let pending = Dictionary(store.messages(with: profileID).map { ($0.id, $0) }, uniquingKeysWith: { _, next in next })
-        let merged = messages.map { message -> ChatMessage in
+        let merged = messages.filter { !changes.deleted.contains($0.id) }.map { message -> ChatMessage in
             var value = message
             if let local = pending[message.id] {
-                if hasPendingChanges, message.senderID == owner { value = local; value.attachmentRemoteURL = message.attachmentRemoteURL ?? local.attachmentRemoteURL }
-                if hasPendingChanges, let owner {
+                if changes.messages.contains(message.id), message.senderID == owner { value = local; value.attachmentRemoteURL = message.attachmentRemoteURL ?? local.attachmentRemoteURL }
+                if changes.reactions.contains(message.id), let owner {
                     var reactions = message.reactions ?? [:]
                     reactions[owner.uuidString] = local.reactions?[owner.uuidString]
                     value.reactions = reactions
@@ -103,14 +105,19 @@ final class AppServices: SocialRepository {
         let previous = store.isApplyingRemote; store.isApplyingRemote = true
         store.updateState { state in
             var cache = state.messages ?? []
+            cache.removeAll { message in
+                let peerMessage = (message.senderID == owner && message.recipientID == profileID) || (message.senderID == profileID && message.recipientID == owner)
+                return peerMessage && (state.confirmedMessageIDs?.contains(message.id) == true) && !serverIDs.contains(message.id) && !changes.messages.contains(message.id) && (messages.count < 100 || message.createdAt >= oldest)
+            }
             for message in merged {
                 if let index = cache.firstIndex(where: { $0.id == message.id }) {
-                    if message.senderID != owner || !hasPendingChanges { cache[index] = message }
+                    cache[index] = message
                 } else { cache.append(message) }
             }
             state.messages = cache
         }
         store.isApplyingRemote = previous
+        FeatureSyncEngine.acknowledgeChat(merged, store: store, preserving: changes)
         return store.messages(with: profileID)
     }
     func send(message: ChatMessage) async throws -> ChatMessage {
@@ -125,8 +132,9 @@ final class AppServices: SocialRepository {
         }
         store.isApplyingRemote = previous
         guard saved else { throw SocialError.unavailable }
+        FeatureSyncEngine.acknowledgeChat([result], store: store)
+        NotificationCenter.default.post(name: .kadrMessagesDidChange, object: store, userInfo: ["cacheOnly": true])
         try await store.flush()
-        NotificationCenter.default.post(name: .kadrMessagesDidChange, object: store)
         return result
     }
     func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage {
