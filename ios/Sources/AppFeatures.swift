@@ -4,13 +4,12 @@ import Foundation
 @MainActor
 final class AppFeatures {
     static let shared = AppFeatures()
-    private static let cacheKey = "kadr.features.ios.inbox"
-    private(set) var inboxEnabled: Bool
+    private var publishedInboxEnabled: Bool
     private var loop: Task<Void, Never>?
     private var refreshing = false
 
     private init() {
-        inboxEnabled = UserDefaults.standard.object(forKey: Self.cacheKey) as? Bool ?? true
+        publishedInboxEnabled = AppFeatureSnapshot.inboxEnabled
     }
     func setActive(_ active: Bool) {
         if !active { loop?.cancel(); loop = nil; return }
@@ -36,9 +35,9 @@ final class AppFeatures {
             struct Configuration: Decodable { let platform: String; let inboxEnabled: Bool }
             let value = try JSONDecoder().decode(Configuration.self, from: data)
             guard value.platform == "ios" else { return }
-            UserDefaults.standard.set(value.inboxEnabled, forKey: Self.cacheKey)
-            if inboxEnabled != value.inboxEnabled {
-                inboxEnabled = value.inboxEnabled
+            UserDefaults.standard.set(value.inboxEnabled, forKey: AppFeatureSnapshot.inboxCacheKey)
+            if publishedInboxEnabled != value.inboxEnabled {
+                publishedInboxEnabled = value.inboxEnabled
                 NotificationCenter.default.post(name: .kadrFeaturesDidChange, object: self)
             }
         } catch { /* Retain the last known configuration when offline. */ }

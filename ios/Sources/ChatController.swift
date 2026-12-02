@@ -26,7 +26,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     private let composerEdge = UIScrollEdgeElementContainerInteraction()
     private var attachmentTask: Task<Void, Never>?
     private var canCompose: Bool {
-        AppFeatures.shared.inboxEnabled && accountID != nil && accountID == store.active?.id && (isSaved || !store.studio.preferences.blocked.contains(peer.id))
+        AppFeatureSnapshot.inboxEnabled && accountID != nil && accountID == store.active?.id && (isSaved || !store.studio.preferences.blocked.contains(peer.id))
     }
     private let send = UIButton(configuration: .glass())
     private var rows: [ChatMessage] = []

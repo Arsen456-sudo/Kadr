@@ -50,7 +50,7 @@ final class VoiceRecorderController: FormController {
 
 extension LocalStore {
     func validateMessageRecipient(_ peer: UUID) throws {
-        guard AppFeatures.shared.inboxEnabled else { throw SocialError.unavailable }
+        guard AppFeatureSnapshot.inboxEnabled else { throw SocialError.unavailable }
         guard let owner = active?.id else { throw SocialError.accountRequired }
         guard peer == owner || (!studio.preferences.blocked.contains(peer) &&
             !(state.studio?.accounts[peer.uuidString]?.preferences.blocked.contains(owner) ?? false)) else { throw SocialError.unavailable }

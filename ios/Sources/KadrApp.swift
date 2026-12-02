@@ -66,7 +66,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     private weak var observedScroll: UIScrollView?
     private var observedImmersive = false
     private let addTab = UIViewController()
-    private var appliedInboxEnabled = AppFeatures.shared.inboxEnabled
+    private var appliedInboxEnabled = AppFeatureSnapshot.inboxEnabled
     private lazy var services = store.services
     private var social: any SocialRepository { services.social }
     private lazy var inbox = InboxController(store: store, repository: social)
@@ -101,7 +101,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         addTab.tabBarItem = UITabBarItem(title: L("Додати"), image: AppSymbol.image( "plus.circle.fill"), selectedImage: nil)
         inbox.tabBarItem = UITabBarItem(title: L("Вхідні"), image: AppSymbol.image( "tray"),
                                          selectedImage: AppSymbol.image( "tray.fill"))
-        setViewControllers(AppFeatures.shared.inboxEnabled ? [feed, addTab, inbox, profile] : [feed, addTab, profile], animated: false)
+        setViewControllers(AppFeatureSnapshot.inboxEnabled ? [feed, addTab, inbox, profile] : [feed, addTab, profile], animated: false)
         selectedScreen = feed
         configureActions()
         configureChrome()
@@ -608,7 +608,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     }
 
     @objc private func featuresChanged() {
-        guard appliedInboxEnabled != AppFeatures.shared.inboxEnabled else { return }
+        guard appliedInboxEnabled != AppFeatureSnapshot.inboxEnabled else { return }
         if let transition = navigationController?.transitionCoordinator {
             let scheduled = transition.animate(alongsideTransition: nil) { [weak self] _ in
                 DispatchQueue.main.async { self?.featuresChanged() }
@@ -616,7 +616,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
             if scheduled { return }
         }
         syncTask?.cancel()
-        let enabled = AppFeatures.shared.inboxEnabled
+        let enabled = AppFeatureSnapshot.inboxEnabled
         appliedInboxEnabled = enabled
         let previous = selectedViewController
         if !enabled, previous === inbox { selectedViewController = feed; selectedScreen = feed }
@@ -639,7 +639,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     }
 
     private func openChat(_ peer: Profile) {
-        guard AppFeatures.shared.inboxEnabled else { return }
+        guard AppFeatureSnapshot.inboxEnabled else { return }
         guard store.active != nil else { openAccount(); return }
         let chat = ChatController(store: store, repository: social, peer: peer)
         chat.hidesBottomBarWhenPushed = true

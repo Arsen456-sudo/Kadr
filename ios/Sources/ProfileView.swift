@@ -86,7 +86,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         return section
     }
     private let backdrop = ProfileBackdrop()
-    private var displayedInboxEnabled = AppFeatures.shared.inboxEnabled
+    private var displayedInboxEnabled = AppFeatureSnapshot.inboxEnabled
     private var cachedHeroHeight: CGFloat?
     private lazy var grid = UICollectionView(frame: .zero, collectionViewLayout: layout)
     private var visibleProfile: Profile?
@@ -308,8 +308,8 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
     @objc private func featuresChanged() { refresh() }
     func refresh() {
         guard isViewLoaded else { return }
-        let changedFeatures = displayedInboxEnabled != AppFeatures.shared.inboxEnabled
-        displayedInboxEnabled = AppFeatures.shared.inboxEnabled
+        let changedFeatures = displayedInboxEnabled != AppFeatureSnapshot.inboxEnabled
+        displayedInboxEnabled = AppFeatureSnapshot.inboxEnabled
         configureBannerMenu()
         let profile = profileID.flatMap { store.profile($0) } ?? (profileID == nil ? store.active : nil)
         let appearance = appearance(for: profile)
@@ -469,7 +469,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         }, onSettings: { [weak self] in
             guard let self else { return }; self.showChild(SettingsController(store: self.store))
         }, onAvatar: { [weak self] in self?.openAvatar() }, onMessage: { [weak self] in
-            guard let self, AppFeatures.shared.inboxEnabled else { return }
+            guard let self, AppFeatureSnapshot.inboxEnabled else { return }
             if let onMessage = self.onMessage { onMessage(); return }
             guard self.store.active != nil else { self.onAccount?(); return }
             let chat = ChatController(store: self.store, repository: self.repository, peer: profile)
