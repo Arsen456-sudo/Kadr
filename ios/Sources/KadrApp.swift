@@ -606,7 +606,13 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
 
     private func openChat(_ peer: Profile) {
         guard store.active != nil else { openAccount(); return }
-        showFullScreen(ChatController(store: store, repository: social, peer: peer))
+        let chat = ChatController(store: store, repository: social, peer: peer)
+        chat.hidesBottomBarWhenPushed = true
+        if let navigationController {
+            feed.playbackEnabled = false
+            navigationItem.backButtonDisplayMode = .minimal
+            navigationController.pushViewController(chat, animated: !UIAccessibility.isReduceMotionEnabled)
+        } else { showFullScreen(chat) }
     }
 
     private func openClip(_ clip: Clip, from presenter: UIViewController? = nil) {

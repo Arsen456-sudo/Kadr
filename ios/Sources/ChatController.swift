@@ -19,6 +19,15 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     private var sharedPost: String?
     private var visibleRows: [ChatMessage] { rows.filter { query.isEmpty || $0.text.localizedCaseInsensitiveContains(query) } }
     private let field = UITextField()
+    private let attachmentPreview = UIImageView()
+    private let previewRow = UIView()
+    private let removeAttachment = UIButton(configuration: .glass())
+    private var composerGroup: UIVisualEffectView?
+    private let composerEdge = UIScrollEdgeElementContainerInteraction()
+    private var attachmentTask: Task<Void, Never>?
+    private var canCompose: Bool {
+        accountID != nil && accountID == store.active?.id && (isSaved || !store.studio.preferences.blocked.contains(peer.id))
+    }
     private let send = UIButton(configuration: .glass())
     private var rows: [ChatMessage] = []
     private var loadTask: Task<Void, Never>?
@@ -56,6 +65,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
             else { self.navigationController?.popViewController(animated: true) }
         })
         navigationItem.leftBarButtonItem?.accessibilityLabel = L("Назад до розмов")
+        if navigationController?.viewControllers.first !== self { navigationItem.leftBarButtonItem = nil }
         view.backgroundColor = .systemBackground
         wallpaper.contentMode = .scaleAspectFill; wallpaper.clipsToBounds = true
         wallpaper.pin(to: view)
@@ -64,17 +74,20 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         restoreWallpaper()
         table.dataSource = self
         table.delegate = self
-        let search = UISearchController(); search.searchResultsUpdater = self; search.obscuresBackgroundDuringPresentation = false
-        navigationItem.searchController = search
+        navigationItem.searchController = nil
+        navigationItem.hidesSearchBarWhenScrolling = true
         avatarButton.configuration?.image = peer.avatar.flatMap { UIImage(data: $0)?.preparingThumbnail(of: CGSize(width: 30, height: 30)) }?.withRenderingMode(.alwaysOriginal) ?? AppSymbol.image("person.fill")
         avatarButton.configuration?.cornerStyle = .capsule
         avatarButton.configuration?.contentInsets = .init(top: 7, leading: 7, bottom: 7, trailing: 7)
+        avatarButton.layer.cornerRadius = 22; avatarButton.clipsToBounds = true
         avatarButton.imageView?.layer.cornerRadius = 15; avatarButton.imageView?.clipsToBounds = true
         avatarButton.accessibilityLabel = L("Відкрити профіль @") + peer.handle
         NSLayoutConstraint.activate([avatarButton.widthAnchor.constraint(equalToConstant: 44), avatarButton.heightAnchor.constraint(equalToConstant: 44)])
         if isSaved { avatarButton.configuration?.image = AppSymbol.image("bookmark.fill"); avatarButton.accessibilityLabel = L("Про Збережене") }
         avatarButton.addAction(UIAction { [weak self] _ in self?.openProfile() }, for: .primaryActionTriggered)
-        navigationItem.rightBarButtonItem = UIBarButtonItem(customView: avatarButton)
+        let avatarItem = UIBarButtonItem(customView: avatarButton)
+        avatarItem.hidesSharedBackground = true
+        navigationItem.rightBarButtonItem = avatarItem
         if !isSaved, peer.avatar == nil, let url = peer.avatarRemoteURL {
             avatarTask = Task { [weak self] in
                 let image = await PhotoLoader.image(url, maxPixel: 100)
@@ -89,6 +102,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         table.topEdgeEffect.style = .soft; table.bottomEdgeEffect.style = .soft
         setContentScrollView(table, for: .all)
         table.keyboardDismissMode = .interactive
+        table.contentInsetAdjustmentBehavior = .never
         table.allowsSelection = true
         table.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(table)
@@ -101,8 +115,30 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         field.accessibilityLabel = L("Текст повідомлення")
         field.addAction(UIAction { [weak self] _ in self?.updateSend() }, for: .editingChanged)
         let island = glassIsland()
-        field.pin(to: island.contentView, insets: .init(top: 0, leading: 16, bottom: 0, trailing: 16))
-        island.heightAnchor.constraint(equalToConstant: 48).isActive = true
+        island.cornerConfiguration = .capsule(maximumRadius: 26)
+        attachmentPreview.contentMode = .scaleAspectFill; attachmentPreview.clipsToBounds = true
+        attachmentPreview.layer.cornerRadius = 16; attachmentPreview.layer.cornerCurve = .continuous
+        attachmentPreview.translatesAutoresizingMaskIntoConstraints = false
+        previewRow.addSubview(attachmentPreview)
+        removeAttachment.configuration?.image = AppSymbol.image("xmark", withConfiguration: UIImage.SymbolConfiguration(pointSize: 10, weight: .semibold))
+        removeAttachment.accessibilityLabel = L("Скасувати")
+        removeAttachment.configuration?.cornerStyle = .capsule
+        removeAttachment.translatesAutoresizingMaskIntoConstraints = false
+        previewRow.addSubview(removeAttachment)
+        removeAttachment.addAction(UIAction { [weak self] _ in self?.clearAttachment() }, for: .primaryActionTriggered)
+        let previewHeight = previewRow.heightAnchor.constraint(equalToConstant: 84); previewHeight.priority = .init(999)
+        NSLayoutConstraint.activate([
+            previewHeight,
+            attachmentPreview.leadingAnchor.constraint(equalTo: previewRow.leadingAnchor), attachmentPreview.topAnchor.constraint(equalTo: previewRow.topAnchor),
+            attachmentPreview.widthAnchor.constraint(equalToConstant: 84), attachmentPreview.heightAnchor.constraint(equalToConstant: 84),
+            removeAttachment.trailingAnchor.constraint(equalTo: attachmentPreview.trailingAnchor, constant: -4), removeAttachment.topAnchor.constraint(equalTo: attachmentPreview.topAnchor, constant: 4),
+            removeAttachment.widthAnchor.constraint(equalToConstant: 24), removeAttachment.heightAnchor.constraint(equalToConstant: 24),
+            field.heightAnchor.constraint(greaterThanOrEqualToConstant: 24), island.heightAnchor.constraint(greaterThanOrEqualToConstant: 48)
+        ])
+        previewRow.isHidden = true
+        let input = UIStackView(arrangedSubviews: [previewRow, field]); input.axis = .vertical; input.spacing = 8
+        input.pin(to: island.contentView, insets: .init(top: 12, leading: 12, bottom: 12, trailing: 12))
+        field.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
         send.configuration?.image = AppSymbol.image("arrow.up", withConfiguration: UIImage.SymbolConfiguration(pointSize: 20, weight: .semibold))
         send.configuration?.cornerStyle = .capsule
         send.accessibilityLabel = L("Надіслати повідомлення")
@@ -149,9 +185,11 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         }])
         attach.showsMenuAsPrimaryAction = true
         let composer = UIStackView(arrangedSubviews: [attach, island, send])
-        composer.spacing = 10; composer.alignment = .center
+        composer.spacing = 10; composer.alignment = .bottom
         composer.translatesAutoresizingMaskIntoConstraints = false
-        let group = glassGroup(spacing: 10); view.addSubview(group)
+        let group = glassGroup(spacing: 10); composerGroup = group; view.addSubview(group)
+        composerEdge.scrollView = table; composerEdge.edge = .bottom; group.addInteraction(composerEdge)
+        table.bottomEdgeEffect.style = .soft; table.bottomEdgeEffect.isHidden = false
         group.contentView.addSubview(composer)
         NSLayoutConstraint.activate([
             composer.leadingAnchor.constraint(equalTo: group.contentView.leadingAnchor), composer.trailingAnchor.constraint(equalTo: group.contentView.trailingAnchor),
@@ -160,17 +198,45 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         NSLayoutConstraint.activate([
             table.topAnchor.constraint(equalTo: view.topAnchor),
             table.leadingAnchor.constraint(equalTo: view.leadingAnchor), table.trailingAnchor.constraint(equalTo: view.trailingAnchor),
-            table.bottomAnchor.constraint(equalTo: group.topAnchor, constant: -8),
+            table.bottomAnchor.constraint(equalTo: view.bottomAnchor),
             group.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor, constant: 16),
             group.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor, constant: -16),
             group.bottomAnchor.constraint(equalTo: view.keyboardLayoutGuide.topAnchor, constant: -8)
         ])
         NotificationCenter.default.addObserver(self, selector: #selector(loadMessages), name: .kadrMessagesDidChange, object: store)
+        NotificationCenter.default.addObserver(self, selector: #selector(permissionsChanged), name: .kadrLocalDidChange, object: store)
         updateSend()
+    }
+    override func viewDidLayoutSubviews() {
+        super.viewDidLayoutSubviews()
+        guard let group = composerGroup else { return }
+        let bar = navigationController?.navigationBar
+        let top = (bar.map { $0.convert($0.bounds, to: view).maxY } ?? view.safeAreaInsets.top) + 12
+        let bottom = max(12, view.bounds.maxY - group.frame.minY + 12)
+        let nearBottom = table.contentSize.height + table.contentInset.bottom - table.contentOffset.y - table.bounds.height < 100
+        if abs(table.contentInset.bottom - bottom) > 0.5 || abs(table.contentInset.top - top) > 0.5 {
+            table.contentInset = .init(top: top, left: 0, bottom: bottom, right: 0)
+            table.verticalScrollIndicatorInsets = .init(top: top, left: 0, bottom: bottom, right: 0)
+            if !hasLoaded { table.contentOffset.y = -top }
+            else if nearBottom { table.contentOffset.y = max(-top, table.contentSize.height + bottom - table.bounds.height) }
+        }
+    }
+    @objc private func permissionsChanged() {
+        if !canCompose { sendTask?.cancel() }
+        updateSend()
+    }
+    private func clearAttachment() {
+        attachmentTask?.cancel(); attachmentTask = nil
+        if let source = attachment, source.deletingLastPathComponent().standardizedFileURL == FileManager.default.temporaryDirectory.standardizedFileURL { try? FileManager.default.removeItem(at: source) }
+        attachment = nil; attachmentKind = nil; attachmentPreview.image = nil; previewRow.isHidden = true
+        updateSend(); animateComposerLayout()
+    }
+    private func animateComposerLayout() {
+        UIView.animate(withDuration: UIAccessibility.isReduceMotionEnabled ? 0 : 0.25, delay: 0, options: [.beginFromCurrentState, .allowUserInteraction]) { self.view.layoutIfNeeded() }
     }
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
-        loadMessages()
+        updateSend(); loadMessages()
     }
     @objc private func loadMessages() {
         loadTask?.cancel()
@@ -181,15 +247,27 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                 try await Task.sleep(for: .milliseconds(120))
                 let messages = try await self.repository.messages(with: self.peer.id)
                 guard !Task.isCancelled, self.store.active?.id == self.accountID else { return }
-                let oldIDs = Set(self.rows.map(\.id))
-                let nearBottom = self.table.contentSize.height - self.table.contentOffset.y - self.table.bounds.height < 140
+                let previousRows = self.rows
+                let oldIDs = Set(previousRows.map(\.id))
+                let nearBottom = self.table.contentSize.height + self.table.adjustedContentInset.bottom - self.table.contentOffset.y - self.table.bounds.height < 140
                 let anchor = self.table.indexPathsForVisibleRows?.first
                 let anchorID = anchor.flatMap { self.visibleRows.indices.contains($0.row) ? self.visibleRows[$0.row].id : nil }
                 let anchorDelta = anchor.map { self.table.rectForRow(at: $0).minY - self.table.contentOffset.y } ?? 0
                 let first = !self.hasLoaded
                 if !first { self.animatedIDs.formUnion(messages.map(\.id).filter { !oldIDs.contains($0) }) }
                 self.rows = messages; self.hasLoaded = true
-                UIView.performWithoutAnimation { self.table.reloadData(); self.table.layoutIfNeeded() }
+                let appending = !first && self.query.isEmpty && !previousRows.isEmpty && messages.count >= previousRows.count && Array(messages.prefix(previousRows.count).map(\.id)) == previousRows.map(\.id)
+                UIView.performWithoutAnimation {
+                    if appending {
+                        let added = (previousRows.count..<messages.count).map { IndexPath(row: $0, section: 0) }
+                        let changed = previousRows.indices.filter { previousRows[$0].text != messages[$0].text || previousRows[$0].reactions != messages[$0].reactions || previousRows[$0].edited != messages[$0].edited }.map { IndexPath(row: $0, section: 0) }
+                        self.table.performBatchUpdates {
+                            if !added.isEmpty { self.table.insertRows(at: added, with: .none) }
+                            if !changed.isEmpty { self.table.reloadRows(at: changed, with: .none) }
+                        }
+                    } else { self.table.reloadData() }
+                    self.table.layoutIfNeeded()
+                }
                 if !first, !nearBottom, let anchorID, let index = self.visibleRows.firstIndex(where: { $0.id == anchorID }) {
                     let offset = self.table.rectForRow(at: IndexPath(row: index, section: 0)).minY - anchorDelta
                     self.table.setContentOffset(CGPoint(x: 0, y: offset), animated: false)
@@ -208,11 +286,14 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     }
     private func updateSend() {
         let text = (field.text ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
-        send.isEnabled = sendTask == nil && !text.isEmpty && text.count <= 4000 && accountID == store.active?.id && (isSaved || !store.studio.preferences.blocked.contains(peer.id))
+        field.isEnabled = canCompose && sendTask == nil
+        removeAttachment.isEnabled = sendTask == nil
+        send.isEnabled = canCompose && sendTask == nil && (!text.isEmpty || attachment != nil) && text.count <= 4000
     }
     private func sendMessage() {
-        guard sendTask == nil, accountID != nil, accountID == store.active?.id else { return }
-        let text = (field.text ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+        guard canCompose, sendTask == nil else { return }
+        var text = (field.text ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+        if text.isEmpty, attachment != nil { text = attachmentKind == "photo" ? L("Фотографія") : L("Вкладення") }
         guard !text.isEmpty, text.count <= 4000 else { return }
         let retryKey = [text, attachment?.absoluteString ?? "", attachmentKind ?? "", replyTo?.uuidString ?? "", sharedPost ?? ""].joined(separator: "\n")
         let id = retryText == retryKey ? (retryID ?? UUID()) : UUID()
@@ -230,14 +311,14 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                 _ = try await self.repository.send(message: message)
                 guard self.store.active?.id == self.accountID else { throw CancellationError() }
                 try await self.store.flush()
-                self.attachment = nil; self.attachmentKind = nil; self.sharedPost = nil; self.replyTo = nil
+                self.clearAttachment(); self.sharedPost = nil; self.replyTo = nil
                 self.field.placeholder = L("Повідомлення")
                 self.field.text = ""
                 self.store.changeStudio { $0.chatDrafts[self.peer.id.uuidString] = nil }
                 self.retryID = nil
                 self.retryText = nil
                 self.loadMessages()
-            } catch { self.showMessage(error.localizedDescription) }
+            } catch { if !Task.isCancelled { self.showMessage(error.localizedDescription) } }
         }
     }
     func textFieldShouldReturn(_ textField: UITextField) -> Bool { sendMessage(); return false }
@@ -311,17 +392,33 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         let isWallpaper = pickingWallpaper; pickingWallpaper = false
         picker.dismiss(animated: true) { [weak self] in
             guard let provider = results.first?.itemProvider else { return }
+            if !isWallpaper {
+                let type = provider.registeredTypeIdentifiers.first { UTType($0)?.conforms(to: .image) == true } ?? UTType.image.identifier
+                provider.loadFileRepresentation(forTypeIdentifier: type) { [weak self] url, error in
+                    guard let url else { Task { @MainActor [weak self] in self?.showMessage(error?.localizedDescription ?? L("Не вдалося відкрити фото.")) }; return }
+                    let suffix = UTType(type)?.preferredFilenameExtension ?? (url.pathExtension.isEmpty ? "jpg" : url.pathExtension)
+                    let retained = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).appendingPathExtension(suffix)
+                    do { try FileManager.default.copyItem(at: url, to: retained) }
+                    catch { Task { @MainActor [weak self] in self?.showMessage(error.localizedDescription) }; return }
+                    Task { @MainActor [weak self] in
+                        guard let self, self.canCompose else { try? FileManager.default.removeItem(at: retained); return }
+                        self.clearAttachment(); self.attachment = retained; self.attachmentKind = "photo"
+                        self.attachmentTask = Task { [weak self] in
+                            let image = await PhotoLoader.image(retained, maxPixel: 240)
+                            guard !Task.isCancelled, let self, self.attachment == retained else { return }
+                            self.attachmentPreview.image = image; self.previewRow.isHidden = false
+                            self.updateSend(); self.animateComposerLayout()
+                        }
+                        self.updateSend()
+                    }
+                }
+                return
+            }
             provider.loadObject(ofClass: UIImage.self) { [weak self] object, _ in
                 guard let image = object as? UIImage else { return }
                 Task { @MainActor [weak self] in
                     guard let self, self.store.active?.id == self.accountID else { return }
-                    if isWallpaper { self.saveWallpaper(image); return }
-                    guard let data = image.jpegData(compressionQuality: 0.95) else { return }
-                    let url = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString).appendingPathExtension("jpg")
-                    do {
-                        try await Task.detached(priority: .utility) { try data.write(to: url, options: .atomic) }.value
-                        self.attachment = url; self.attachmentKind = "photo"; self.field.text = L("Фотографія"); self.sendMessage()
-                    } catch { self.showMessage(error.localizedDescription) }
+                    self.saveWallpaper(image)
                 }
             }
         }
@@ -411,5 +508,5 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     }
     func numberOfPreviewItems(in controller: QLPreviewController) -> Int { previewFile == nil ? 0 : 1 }
     func previewController(_ controller: QLPreviewController, previewItemAt index: Int) -> QLPreviewItem { previewFile! as NSURL }
-    deinit { loadTask?.cancel(); sendTask?.cancel(); avatarTask?.cancel(); wallpaperTask?.cancel(); mediaOpenTask?.cancel() }
+    deinit { attachmentTask?.cancel(); loadTask?.cancel(); sendTask?.cancel(); avatarTask?.cancel(); wallpaperTask?.cancel(); mediaOpenTask?.cancel() }
 }

@@ -1,7 +1,7 @@
 import UIKit
 
 class LibraryController: UIViewController, UITableViewDataSource, UITableViewDelegate {
-    let tableView = UITableView(frame: .zero, style: .insetGrouped)
+    var tableView = UITableView(frame: .zero, style: .insetGrouped)
     private var emptyView: EmptyStateView?
 
     override func viewDidLoad() {

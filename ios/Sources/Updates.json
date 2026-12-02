@@ -1,5 +1,33 @@
 [
   {
+    "version": "0.7.9",
+    "title": "A clearer, smoother chat",
+    "summary": [
+      "Blocking and unblocking now update the available actions.",
+      "Chat opens as a separate screen with native navigation.",
+      "Messages have compact rounded bubbles, tails and smoother arrival animations.",
+      "Photos appear as a preview in the composer before sending."
+    ],
+    "sections": [
+      {
+        "title": "Blocking and message safety",
+        "detail": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+      },
+      {
+        "title": "Conversation list and navigation",
+        "detail": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+      },
+      {
+        "title": "Bubbles and scrolling",
+        "detail": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+      },
+      {
+        "title": "Photos before sending",
+        "detail": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+      }
+    ]
+  },
+  {
     "version": "0.7.8",
     "title": "Мови інтерфейсу та стабільний профіль",
     "summary": [

@@ -49,8 +49,14 @@ final class VoiceRecorderController: FormController {
 }
 
 extension LocalStore {
+    func validateMessageRecipient(_ peer: UUID) throws {
+        guard let owner = active?.id else { throw SocialError.accountRequired }
+        guard peer == owner || (!studio.preferences.blocked.contains(peer) &&
+            !(state.studio?.accounts[peer.uuidString]?.preferences.blocked.contains(owner) ?? false)) else { throw SocialError.unavailable }
+    }
     func prepareMessage(_ text: String, to peer: UUID, id: UUID, source: URL?, kind: String?, reply: UUID?, postID: String?) async throws -> ChatMessage {
         guard let owner = active?.id else { throw SocialError.accountRequired }
+        try validateMessageRecipient(peer)
         let text = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !text.isEmpty, text.count <= 4000 else { throw SocialError.invalidMessage }
         var file: String?
@@ -66,6 +72,7 @@ extension LocalStore {
             file = name
         }
         guard active?.id == owner else { throw CancellationError() }
+        try validateMessageRecipient(peer)
         return ChatMessage(id: id, senderID: owner, recipientID: peer, text: text, createdAt: Date(), replyTo: reply,
                            attachmentFile: file, attachmentKind: kind, postID: postID)
     }

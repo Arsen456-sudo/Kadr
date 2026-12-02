@@ -77,6 +77,7 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
         tableView.backgroundView = empty
     }
     override func viewDidLoad() {
+        tableView = UITableView(frame: .zero, style: .plain)
         super.viewDidLoad()
         NotificationCenter.default.addObserver(self, selector: #selector(refresh), name: .kadrMessagesDidChange, object: store)
         // Header controls are hosted once in the shared navigation bar.
@@ -84,6 +85,8 @@ final class InboxController: LibraryController, UISearchResultsUpdating {
         tableView.tableHeaderView = nil
         updateFilterMenu()
         tableView.backgroundColor = .systemBackground
+        tableView.separatorStyle = .singleLine
+        tableView.separatorInset = .init(top: 0, left: 86, bottom: 0, right: 16)
         tableView.rowHeight = UITableView.automaticDimension; tableView.estimatedRowHeight = 88
         tableView.keyboardDismissMode = .onDrag; tableView.topEdgeEffect.style = .soft
         tableView.separatorStyle = .none

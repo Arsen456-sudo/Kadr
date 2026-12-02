@@ -8,18 +8,15 @@ final class InboxConversationCell: UITableViewCell {
     private let handle = makeLabel(.caption1, color: .secondaryLabel)
     private let preview = makeLabel(.subheadline, color: .secondaryLabel)
     private let pin = UIImageView(image: AppSymbol.image("pin"))
-    private let tile = UIVisualEffectView(effect: UIGlassEffect())
+    private let tile = UIView()
     private var avatarTask: Task<Void, Never>?
     private var representedID: UUID?
 
     override init(style: UITableViewCell.CellStyle, reuseIdentifier: String?) {
         super.init(style: style, reuseIdentifier: reuseIdentifier)
         backgroundColor = .clear; backgroundConfiguration = .clear()
-        tile.layer.cornerRadius = 28; tile.layer.cornerCurve = .continuous
-        tile.clipsToBounds = true
-        tile.layer.borderWidth = 0.5
-        tile.layer.borderColor = UIColor.separator.withAlphaComponent(0.18).cgColor
-        tile.pin(to: contentView, insets: .init(top: 4, leading: 0, bottom: 4, trailing: 0))
+        tile.backgroundColor = .clear
+        tile.pin(to: contentView)
         avatar.contentMode = .scaleAspectFill; avatar.clipsToBounds = true; avatar.layer.cornerRadius = 28
         avatar.tintColor = .label
         avatar.backgroundColor = .tertiarySystemFill
@@ -32,7 +29,7 @@ final class InboxConversationCell: UITableViewCell {
         let title = UIStackView(arrangedSubviews: [name, pin, time]); title.alignment = .center; title.spacing = 8
         let labels = UIStackView(arrangedSubviews: [title, handle, preview]); labels.axis = .vertical; labels.spacing = 5
         let row = UIStackView(arrangedSubviews: [avatar, labels]); row.spacing = 14; row.alignment = .center
-        row.pin(to: tile.contentView, insets: .init(top: 16, leading: 16, bottom: 16, trailing: 16))
+        row.pin(to: tile, insets: .init(top: 12, leading: 16, bottom: 12, trailing: 16))
         tile.isUserInteractionEnabled = false
         isAccessibilityElement = true; accessibilityTraits = .button
     }

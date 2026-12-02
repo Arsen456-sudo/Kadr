@@ -5694,5 +5694,83 @@
     {
       "file": "Updates.json"
     }
+  ],
+  "A clearer, smoother chat": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
+  ],
+  "Blocking and unblocking now update the available actions.": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
+  ],
+  "Chat opens as a separate screen with native navigation.": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
+  ],
+  "Messages have compact rounded bubbles, tails and smoother arrival animations.": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
+  ],
+  "Photos appear as a preview in the composer before sending.": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
+  ],
+  "Blocking and message safety": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
+  ],
+  "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending.": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
+  ],
+  "Conversation list and navigation": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
+  ],
+  "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed.": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
+  ],
+  "Bubbles and scrolling": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
+  ],
+  "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect.": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
+  ],
+  "Photos before sending": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
+  ],
+  "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending.": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.9"
+    }
   ]
 }

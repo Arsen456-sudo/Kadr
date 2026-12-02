@@ -39,7 +39,13 @@ extension UIViewController {
         })
         if let author = clip.authorID, author != store.active?.id {
             actions.append(UIAction(title: L("Приховати автора"), image: AppSymbol.image("eye.slash")) { _ in store.changeStudio { $0.preferences.hiddenAuthors.insert(author) }; onChange?() })
-            actions.append(UIAction(title: L("Заблокувати автора"), image: AppSymbol.image("person.slash"), attributes: .destructive) { _ in store.changeStudio { $0.preferences.blocked.insert(author) }; onChange?() })
+            let blocked = store.studio.preferences.blocked.contains(author)
+            actions.append(UIAction(title: blocked ? L("Розблокувати @%1$@", store.profile(author)?.handle ?? "") : L("Заблокувати автора"), image: AppSymbol.image(blocked ? "person.crop.circle.badge.checkmark" : "person.slash"), attributes: blocked ? [] : .destructive) { _ in
+                store.changeStudio { account in
+                    if account.preferences.blocked.contains(author) { account.preferences.blocked.remove(author) }
+                    else { account.preferences.blocked.insert(author) }
+                }; onChange?()
+            })
         }
         if let me = store.active?.id, me == clip.authorID {
             actions.append(UIAction(title: L("Редагувати публікацію"), image: AppSymbol.image("pencil")) { [weak self] _ in

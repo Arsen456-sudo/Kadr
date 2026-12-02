@@ -30,6 +30,7 @@ final class AppServices: SocialRepository {
         return try await backend.messages(with: profileID)
     }
     func send(message: ChatMessage) async throws -> ChatMessage {
+        try store.validateMessageRecipient(message.recipientID)
         let owner = store.active?.id
         guard owner == message.senderID else { throw SocialError.accountRequired }
         if store.isCloudEnabled, let file = message.attachmentFile, let configuration = CloudConfiguration.current {
@@ -40,9 +41,11 @@ final class AppServices: SocialRepository {
             try await transport.upload(file: LocalStore.directory.appendingPathComponent(file))
         }
         guard owner == store.active?.id else { throw CancellationError() }
+        try store.validateMessageRecipient(message.recipientID)
         return try await backend.send(message: message)
     }
     func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage {
+        try store.validateMessageRecipient(profileID)
         if !store.isCloudEnabled, profileID == store.active?.id { return try await savedMessages.send(text: text, ownerID: profileID, id: id) }
         return try await backend.send(text: text, to: profileID, id: id)
     }
@@ -110,6 +113,7 @@ final class AppServices: SocialRepository {
         return store.messages(with: profileID)
     }
     func send(message: ChatMessage) async throws -> ChatMessage {
+        try store.validateMessageRecipient(message.recipientID)
         let owner = store.active?.id
         let result = try await remote.send(message: message)
         guard owner == store.active?.id, result.senderID == owner else { throw CancellationError() }
@@ -125,6 +129,7 @@ final class AppServices: SocialRepository {
         return result
     }
     func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage {
+        try store.validateMessageRecipient(profileID)
         guard let owner = store.active?.id else { throw SocialError.accountRequired }
         return try await send(message: ChatMessage(id: id, senderID: owner, recipientID: profileID, text: text, createdAt: Date()))
     }
@@ -132,18 +137,21 @@ final class AppServices: SocialRepository {
 
 @MainActor
 private final class SyncedSocialRepository: SocialRepository {
+    private let store: LocalStore
     private let local: LocalSocialRepository
     private let engine: FeatureSyncEngine
-    init(store: LocalStore, engine: FeatureSyncEngine) { local = LocalSocialRepository(store: store); self.engine = engine }
+    init(store: LocalStore, engine: FeatureSyncEngine) { self.store = store; local = LocalSocialRepository(store: store); self.engine = engine }
     func search(handle: String) async throws -> [Profile] { try await engine.synchronize(); return try await local.search(handle: handle) }
     func setFollowing(_ following: Bool, profileID: UUID) async throws { try await local.setFollowing(following, profileID: profileID); try await engine.synchronize() }
     func conversations() async throws -> [ConversationSummary] { try await engine.synchronize(); return try await local.conversations() }
     func messages(with profileID: UUID) async throws -> [ChatMessage] { try await engine.synchronize(); return try await local.messages(with: profileID) }
     func send(message: ChatMessage) async throws -> ChatMessage {
+        try store.validateMessageRecipient(message.recipientID)
         let result = try await local.send(message: message)
         try await engine.synchronize(); return result
     }
     func send(text: String, to profileID: UUID, id: UUID) async throws -> ChatMessage {
+        try store.validateMessageRecipient(profileID)
         let message = try await local.send(text: text, to: profileID, id: id)
         try await engine.synchronize(); return message
     }

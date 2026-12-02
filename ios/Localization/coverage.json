@@ -159,5 +159,13 @@
     "zh-Hant": 667,
     "zh-Hant-HK": 667,
     "zh-HK": 667
+  },
+  "releaseNotes079": {
+    "strings": 13,
+    "reviewed": [
+      "en",
+      "uk"
+    ],
+    "otherLocales": "English fallback pending review"
   }
 }

@@ -240468,6 +240468,4517 @@
           }
         }
       }
+    },
+    "A clearer, smoother chat": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зручніша та плавніша переписка"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A clearer, smoother chat"
+          }
+        }
+      }
+    },
+    "Blocking and unblocking now update the available actions.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Блокування й розблокування одразу змінюють доступні дії."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and unblocking now update the available actions."
+          }
+        }
+      }
+    },
+    "Chat opens as a separate screen with native navigation.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чат відкривається окремим екраном із системною навігацією."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat opens as a separate screen with native navigation."
+          }
+        }
+      }
+    },
+    "Messages have compact rounded bubbles, tails and smoother arrival animations.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повідомлення отримали компактні заокруглені бульбашки та плавнішу появу."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Messages have compact rounded bubbles, tails and smoother arrival animations."
+          }
+        }
+      }
+    },
+    "Photos appear as a preview in the composer before sending.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перед надсиланням фото з’являється як прев’ю в полі введення."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos appear as a preview in the composer before sending."
+          }
+        }
+      }
+    },
+    "Blocking and message safety": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocking and message safety"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocking and message safety"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocking and message safety"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blocking and message safety"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Блокування та безпечне надсилання"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Blocking and message safety"
+          }
+        }
+      }
+    },
+    "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Після блокування в меню профілю доступне розблокування. Клавіатура, кнопка надсилання та вкладення використовують спільну перевірку адресата. Перевірка повторюється перед завантаженням і надсиланням."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Unblock is available in the profile menu after blocking. The keyboard, send button and attachment paths share the same recipient checks. The app checks again before uploading and sending."
+          }
+        }
+      }
+    },
+    "Conversation list and navigation": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Список розмов і навігація"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation list and navigation"
+          }
+        }
+      }
+    },
+    "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розмови відображаються звичайними рядками з роздільниками. Чати відкриваються в навігаційному стеку із системним жестом назад і переходами панелі. Аватарка має одне кругле скло; поле пошуку в чаті прибрано."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Conversation rows use ordinary surfaces and separators. Chats push onto the navigation stack with the system back gesture and toolbar transitions. The avatar has one circular glass background, and the chat search field has been removed."
+          }
+        }
+      }
+    },
+    "Bubbles and scrolling": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Бульбашки та прокрутка"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubbles and scrolling"
+          }
+        }
+      }
+    },
+    "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вихідні повідомлення використовують вибраний акцент, компактний час і плавний хвостик. Нові повідомлення додаються без перезавантаження всієї таблиці. Вміст прокручується під плаваючим полем із системним м’яким затемненням."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outgoing bubbles use the selected accent, compact timestamps and a curved tail. New messages insert without reloading the entire table. Messages scroll beneath the floating composer with a native soft edge effect."
+          }
+        }
+      }
+    },
+    "Photos before sending": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos before sending"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos before sending"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos before sending"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos before sending"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фото перед надсиланням"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Photos before sending"
+          }
+        }
+      }
+    },
+    "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вибране фото зберігається в оригінальному файлі та відображається заокругленим квадратом у розширеному полі введення. Перед надсиланням можна додати підпис або прибрати фото."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picking a photo preserves the original file and shows a rounded square preview inside the expanded composer. You can add a caption or remove the photo before sending."
+          }
+        }
+      }
     }
   },
   "version": "1.0"

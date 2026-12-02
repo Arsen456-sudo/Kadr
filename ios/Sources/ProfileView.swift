@@ -468,9 +468,9 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
             if let onMessage = self.onMessage { onMessage(); return }
             guard self.store.active != nil else { self.onAccount?(); return }
             let chat = ChatController(store: self.store, repository: self.repository, peer: profile)
-            let navigation = UINavigationController(rootViewController: chat)
-            navigation.modalPresentationStyle = .fullScreen
-            self.present(navigation, animated: true)
+            chat.hidesBottomBarWhenPushed = true
+            self.navigationItem.backButtonDisplayMode = .minimal
+            self.navigationController?.pushViewController(chat, animated: !UIAccessibility.isReduceMotionEnabled)
         }) { [weak self] in
             guard let self else { return }
             guard self.store.active != nil else { self.onAccount?(); return }
@@ -589,8 +589,15 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
     private func configureBannerMenu() {
         guard !preview else { return }
         if let profileID, store.active?.id != profileID {
-            navigationItem.rightBarButtonItem = UIBarButtonItem(image: AppSymbol.image("ellipsis"), menu: UIMenu(children: [UIAction(title: L("Заблокувати"), image: AppSymbol.image("person.slash"), attributes: .destructive) { [weak self] _ in
-                self?.store.changeStudio { $0.preferences.blocked.insert(profileID) }; self?.navigationController?.popViewController(animated: true)
+            let blocked = store.studio.preferences.blocked.contains(profileID)
+            let handle = store.profile(profileID)?.handle ?? ""
+            navigationItem.rightBarButtonItem = UIBarButtonItem(image: AppSymbol.image("ellipsis"), menu: UIMenu(children: [UIAction(title: blocked ? L("Розблокувати @%1$@", handle) : L("Заблокувати"), image: AppSymbol.image(blocked ? "person.crop.circle.badge.checkmark" : "person.slash"), attributes: blocked ? [] : .destructive) { [weak self] _ in
+                guard let self else { return }
+                self.store.changeStudio { account in
+                    if account.preferences.blocked.contains(profileID) { account.preferences.blocked.remove(profileID) }
+                    else { account.preferences.blocked.insert(profileID) }
+                }
+                self.refresh(); self.onChange?()
             }]))
             return
         }
