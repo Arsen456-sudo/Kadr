@@ -39,3 +39,14 @@ Saved Messages now uses the participant-only `messages` table with sender and re
 `npm test` verifies complete sends, retry identity, self messages, reaction refresh and anonymous denial. `supabase/tests/server_messages.sql` checks sender/recipient visibility, private Saved Messages, outsider denial, follow gating, editing and deletion with rolled-back fixtures. Run this SQL only with an administrative test connection; it ends with ROLLBACK and must not be changed to COMMIT. The hosted check completed successfully and left zero test users or messages.
 
 The security advisor has no new database policy findings. Its existing Auth warning concerns leaked-password protection, which is separate from the current email-code flow: https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection . No account security settings were changed by this update.
+
+
+## Live Inbox availability by platform
+
+Open https://supabase.com/dashboard/project/hbjoppiriajyzvogcskk/editor and select the public `app_features` table. Change `inbox_enabled` on the `ios` or `android` row: `true` enables Inbox; `false` hides it only on that platform. Do not delete or rename these rows. Only database/dashboard administrators may update them; app users have SELECT permission only.
+
+Supported clients: iOS 0.7.10 and Android 0.1.12 onward. Earlier binaries need one update before their UI can react. Changes arrive through Supabase Realtime, with a 15-second foreground refresh and an immediate refresh on resume. Offline clients retain the last known value until they reconnect. Existing messages, text drafts and unsent sync mutations are retained.
+
+Disabling removes Inbox from navigation, hides Message actions, redistributes the remaining navigation/profile buttons and closes open chat routes. Sending and message sync are also gated. The API returns `503` / `inbox_disabled` for conversation requests or message mutations from a disabled platform. Public feed sync still advances its cursor while excluding message records. The API exposes public, uncached `GET /features?platform=ios` and `GET /features?platform=android`.
+
+Native clients identify themselves with `X-Kadr-Platform`. This is an availability control, not a user authorization mechanism: callers must still pass the existing session, participant, follow and block checks. Legacy clients without a platform header retain their previous API behavior. No client-facing configuration write API, administrative key or service-role credential is shipped.

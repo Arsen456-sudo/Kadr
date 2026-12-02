@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"卡德爾的個人資料"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"創建本地個人資料,以贊、評論和上傳視頻。"</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"創建本地帳戶"</string>
+    <string name="kadr_d5baefbf5017d9b5">"繼續@%1$s"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"無法打開配置文件。"</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"設置&amp;恢復"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"無賬戶觀看"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"個人資料照片"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"選擇照片"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"下一步"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"跳過照片"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"無法打開文件"</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"用戶名"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"@username 使其他人能夠找到您的個人資料。"</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"用戶名"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"你的名字"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"姓名"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"簡介描述"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"完成"</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"APP口音"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"匹配配置文件背景"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"自動從照片或橫幅"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"選定"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"固定音"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"貼文"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"追隨者"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"追蹤中"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"後續"</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"跟隨"</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"信息"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"設定"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"份額"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"更多"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"登錄 註冊 帳戶"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"關於作者"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"已儲存的訊息"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"回到頂部"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"打開個人資料 @"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"關於保存"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"信息"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"消息文本"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"發送一條消息"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"添加附件"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"照片"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"語音消息"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"職位"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"發送郵件"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"文件"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"照片壁紙"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"移除壁紙"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"固定/取消固定對話"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"保持筆記,鏈接,照片和文件在這裏。 重新啓動應用程序後,它們仍可使用。"</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"開始與 @ 聊天"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"答覆"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"回覆: 收藏 "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"編輯"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"儲存"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"取消"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"刪除"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"您的個人聊天記事本,鏈接和附件。 目前,它存儲在此設備上,每個帳戶分別存儲。"</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"已保存的消息"</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"談話"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"所有人"</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"固定"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"與媒體"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"您的消息"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"登錄以開始對話。"</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"登入"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"尚無活動"</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"沒有找到對話"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"新的追隨者,反應和評論將出現在這裏。"</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"嘗試其他查詢,更改過濾器或開始新的聊天。"</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"開始跟隨你"</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"喜歡你的帖子"</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"留下評論"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"用戶"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"草案： "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"附件"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"筆記、鏈接、照片和文件"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"解綁"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"針"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"打開已保存的消息"</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"開放個人資料"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"你的卡德爾"</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"您的故事從這裏開始。"</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"登錄以發佈、保存收藏夾和聊天。 無需帳戶即可查看開放的帖子。"</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"電子郵件"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"獲取登錄信息"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"繼續與Google"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"輸入您的電子郵件地址。"</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"查收郵件"</string>
+    <string name="kadr_4cc82a41bb0687c5">"我們已經向 %1$s 發送了電子郵件。 輸入代碼。 如果電子郵件中有登錄按鈕,您可以複製鏈接並粘貼到此處。"</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"代碼或鏈接從郵件"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"使用另一個電子郵件"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"創建個人資料"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"人們如何找到你?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"您的用戶名是唯一的 Kadr. 使用3-30個字符:a-z,數字,句號或下劃線。"</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"選擇個人資料照片"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"觸摸剪影以添加照片"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"創建個人資料"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"請輸入用戶名和密碼"</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"服務器無法確認登錄。"</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"蘋果尚未確認登錄。"</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"這不是登錄鏈接。"</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"無法在鑰匙串中保護會話。"</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"無法保存會話。"</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"無法登錄 檢查您的郵件和代碼。"</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" · 編輯"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"語音消息"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"↓ 打開文件"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"▶ 查看帖子"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"答覆： "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"同步"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"帳戶"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"無需登錄即可查看"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"連接"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"服務器可用"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"沒有連接"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"驗證..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"媒體文件"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"可用的上傳"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"暫時不可用"</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"上次同步"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"尚未完成"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"已有待更改"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"它們會保留在設備上,直到同步成功。"</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"無法完成"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"重複同步"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"無法找到該頁面"</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"文件是空的。"</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"文件在上傳過程中更改。"</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"出版工具"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"隱藏如計數"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"專輯格式"</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"格式"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"創建拼貼畫"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"模板"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"格子"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"垂直進給"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"馬賽克"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"拼貼間距"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"間距：0-32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"照片說明 %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"標題"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"選擇封面框架"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s 二"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"幀時間(秒)"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"剪切視頻"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"原文保留"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"視頻範圍"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"開始和結束在幾秒鐘"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"起始"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"結束"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"申請"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"檢查範圍。"</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"拼貼需要至少兩張照片。"</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"此更改的數據太大,無法同步。"</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"讚"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"留言"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"沒有視頻在這裏"</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"關注創作者以查看他們的帖子。"</string>
+    <string name="kadr_de57206c51381643" formatted="false">" 等待同步"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"打開音頻"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"默音"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"音效"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"音頻啓用"</string>
+    <string name="kadr_bf2b07380ccaa58f">"開放@%1$s配置文件"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"演示視頻作者"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"刪除喜歡"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"從收藏中刪除"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"休息"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"暫停視頻"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"播放位置"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s 2004年1月1日至2005年6月30日期間收到的來文 %2$s 二"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"播放視頻"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"玩"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", 固定"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"您的私人聊天"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"保存的消息,私人聊天, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"更多"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"打開完整描述"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"動態"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"個人資料"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"加"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"收件匣"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"登出"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"新對話"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"編輯個人資料"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"搜尋"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"對話過濾器"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"全屏模式"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"二維碼"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"選擇照片或視頻"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"刪除橫幅"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"更改個人資料圖片"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"更改旗幟"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"當地尚無此種材料。"</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"照片@"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"作者空間"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"登錄 或 創建帳戶"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"保存的視頻"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"沒有保存的視頻"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"請登錄以保存視頻到此設備。"</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"點擊視頻下方的書籤,將其添加到此處。"</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"人物、帖子和 #標籤"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"所有"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"人"</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"清除歷史記錄"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"沒有找到"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"請嘗試使用不同的名稱、描述或 #tag。"</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"作者"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"照片和視頻"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"最近搜索"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"卡德爾的主題"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"無法打開本地數據。"</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"用戶名必須包含3-24個拉丁字母,數字或 _ 。"</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"此 @username 已被使用。 至少更改一個字符。"</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"輸入您的姓名。"</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"無法保存配置文件。"</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"首先登錄。"</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"名稱必須包含1至200個字符。"</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"無法保存資料圖片。"</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"無法保存視頻頭像。"</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"無法保存文件"</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"選擇單個視頻或相冊。"</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"無法保存帖子。 檢查您的可用存儲空間。"</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"請等待備份恢復完成。"</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"本地數據不可寫入。"</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"無法保存本地數據。 請重試,再次嘗試。"</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"開始錄製"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"停止錄製"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"記錄在案。 您可以在發送之前聽。"</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"聽着"</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"傳送"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"在 iOS 設置中允許麥克風訪問。"</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"錄製時間:最長3分鐘"</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"已儲存"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"上"</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"關閉"</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"為你推薦"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"探索"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"聊天"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"活動"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"職位說明"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"無描述"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"您感興趣的是什麼?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"完成"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"旅費"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"音樂"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"體育"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"電影"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"藝術"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"技術"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"自然"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"食物"</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"遊戲"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"幽默"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"照片"</string>
+    <string name="kadr_27cd4734c9c724e6">"照片 %1$s 的 %2$s"</string>
+    <string name="kadr_6ab2caf995be372d">"照片 %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"選擇照片區域"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"用兩根手指拖動照片並縮放。"</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"到收藏"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"新收藏"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"姓名"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"私人信件"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"注"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"只有你能看到。"</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"上一篇:"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"員額類型"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"錄像"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"照片"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"速度"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"不感興趣"</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"像這樣的"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"隱藏作者"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"塊作者"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"編輯帖子"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"提交評論"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"秩序"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"新增"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"流行"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"來自作者"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"登錄 註冊"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"寫一篇評論"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"無法保存評論。"</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"沒有評論:"</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" 作者"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"登錄 註冊"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"回覆@"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"固定/取消固定"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"評論"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"所有職位"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"照片,視頻和照片故事"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"統計"</string>
+    <string name="kadr_014d9d168aa977b9">"喜歡：%1$s"</string>
+    <string name="kadr_ac209022ef93f490">"下列： %1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"您的圖書館"</string>
+    <string name="kadr_36d49bba5583a553">"保存： %1$s 草案： %2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"喜歡"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"你喜歡的帖子"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"您的評論"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"返回上一頁"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"設計、庫、隱私和應用"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"沒有帖子"</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"二維碼"</string>
+    <string name="kadr_dffcff971a1d72f9">"二維碼:%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"背景"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"代碼"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"調色板"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"第一色"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"第二色"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"背景模式"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"模式"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"二維碼背景"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"二維碼標記"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"圓形標記"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"代碼在白色背景上保持對比。 顏色和圖案改變周圍的背景。"</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"代碼視圖"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"無法生成QR碼。 再試一次"</string>
+    <string name="kadr_73081346de28c243" formatted="false">"發送QR碼"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"您的設計圖片"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"複製鏈接"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"鏈接複製"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"掃描二維碼"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"在 iOS 設置中允許相機訪問。"</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"已儲存"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"配置文件樣式"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"您的個人資料的真實外觀。 選擇一個樣式,它將立即適用。"</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"登錄以配置佈局。"</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"選擇"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"選定： "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"選擇： "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"您的個人資料"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"創建一個帳戶,添加照片,用戶名和自己的視頻。"</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"更改照片"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"編輯名稱"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"編輯用戶名"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"用戶名"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"姓名"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"唯一 @username:3-30 個拉丁字母、數字、點或 _ 。"</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"唯一 @username:3-24 個拉丁字母、數字或 _ 。"</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"塊"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"無法打開視頻文件"</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"此視頻無法播放。"</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"無法創建視頻預覽。"</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"無法打開文件"</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"無法保存圖片"</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"照片 "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"影片 "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"新員額"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"旅行 #靈感"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"添加位置"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"關閉郵件"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"草案"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"重新排序或刪除媒體"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"創建您的故事"</string>
+    <string name="kadr_53c815f3db34302b">"媒體 %1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"關於郵局"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"輕按 以預覽。 向左輕掃一行以選取封面或刪除它。 輕按\"編輯\"以重新排列照片。"</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"帖子和草稿現在存儲在這個iPhone上。"</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"我們的工作人員..."</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"添加照片"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"選擇視頻"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"添加您的帖子的描述"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"工具、標題和外觀"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"允許評論"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"只有我"</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"出版"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"保存草案"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"草案 "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"選擇照片"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"查看"</string>
+    <string name="kadr_94496cfd4edf3476">"無法導入這些文件:%1$s 。 剩下的文件被添加。"</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"預覽"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"封面"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"描述最多可達2200個字符。"</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"無法找到該頁面"</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"保存帖子?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"關閉編輯器"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"繼續"</string>
+    <string name="kadr_68b7be5b27055e64">"照片 %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"暮光之城"</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"海洋"</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"奧羅拉"</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"桃子"</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"藍寶石"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"薰衣草"</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"芒果"</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"薄荷"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"石墨"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"紅寶石"</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"黎明"</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"午夜"</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"無"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"軌道"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"波浪"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"點"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"對角線"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"環"</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"星座"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"雷斯"</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"花瓣"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"輪廓"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"查找功能或設置"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"帳戶、連接和上傳"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"更新"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"觸覺反饋"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"自動音效"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"播放速度"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"誰可以開始聊天"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"被封禁的用戶"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"被阻止"</string>
+    <string name="kadr_97ae3286724d659a">"解除封鎖@%1$s"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"評論詞過濾器"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"逗號分隔詞"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"緩存"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"備份"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"恢復備份"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"服務器帳戶通過登錄恢復。 本地 Prototype 存檔僅在本地模式下可用。"</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"應用程序語言"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"無障礙"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"文本大小、VoiceOver、減少運動、透明度 - iOS 系統設置"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"簡介和外觀"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"樣式、口音、鏈接和二維碼"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"二維碼"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"漸變、圖案和共享"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"個人資料預覽"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"帖子和分析"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"職位、草案和統計"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"我的帖子"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"編輯、封面和私人筆記"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"我的統計數據"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"此設備上的數據"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"圖書館"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"已保存、收藏和查看歷史記錄"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"收藏和保存"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"查看歷史記錄"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"繼續觀看"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"進料和播放"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"興趣,音頻和視頻速度"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"我的興趣"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"隱私&amp;通信"</string>
+    <string name="kadr_0388132352634024" formatted="false">"消息、阻止和單詞過濾器"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"數據和同步"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"連接、緩存和本地備份"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"應用程序"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"觸覺反饋、無障礙和更新"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"您的空間"</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"你的喜好"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"應用程序行爲"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"搜索功能可在所有類別中找到函數。"</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"外表"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"風格"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"口音"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"關於您"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"與作者見面"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"鏈接"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"概況內容"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"視頻橫幅開始框架"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"固定的帖子"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"分享個人資料"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"連接和存儲"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"地方數據"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"本地模式副本仍然可用。 服務器帳戶通過登錄和同步恢復。"</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"您的內容"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"分析"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"此設備上的統計數據與服務器端分析分開存儲。"</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"互動"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"卡德爾介紹"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"此配置文件尚未在本地可用。"</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"使用同步服務器帳戶。 禁用導出多個帳戶的共享緩存。"</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"還原本地數據?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"當前的配置文件和帖子將被備份替換。"</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"恢復"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"編輯帖子"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"說明"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"私人郵件"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"只能供您使用"</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"照片數量"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"關注此用戶開始聊天。"</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"無法加載模塊:Ajax 再試一次"</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"消息必須包含1至4000個字符。"</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7天"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30天"</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90天"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"統計期間"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"意見"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"圖表度量"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"觸摸圖表以查看日期和確切值。"</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"活動日"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"每天最高數額"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"立即註冊"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"帖子格式"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"瀏覽量計算每天觀看的不同帖子。 再次暫停不會增加計數。 不同日期的相同帖子每天計算一次。 員額按創建日期分組；未註明日期的員額僅在總數中顯示。 概況總數顯示當前數據而不是增長。 背景強度跟隨選定期間的觀看次數和帖子。"</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"如何閱讀統計數據"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"每期員額"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"此時期的觀點"</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"按日期分類"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"按天數查看的項目"</string>
+    <string name="kadr_f3ae3454e3c8579b">"視頻 %1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"照片 %1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"下載到此設備的當前數據。 尚未連接全服務器端覆蓋分析。"</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"此設備的統計數據。"</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" 觀看次數每天分別計算。 您的草稿將被排除在已發佈的帖子之外。"</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" 舊的記錄只包含每個帖子最近的視圖,所以早期的日期可能不完整。"</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"日期"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"數量"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"選定日期"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"沒有這一時期的數據"</string>
+    <string name="kadr_010ec971a3396e06">"視頻：%1$s ，照片：%2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"尚無活動"</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"靜止期後有活動"</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"與上一期間相同"</string>
+    <string name="kadr_1eea7bd378d88ea7">"%1$s 與上一期間相比"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"軟起動"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"你慢慢地學會了節奏"</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"活躍期"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"充滿能量"</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"大氣層"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"極簡主義"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"電影"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"布賴特"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"桃子"</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"薄荷"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"紫色"</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"藍色"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"粉紅色"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"我關注的人"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"沒有人"</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"全圖"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"方形"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"肖像"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"按日期"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"按作者分類"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"按媒體類型"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"歡迎文字"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"HTTPS 鏈接,用空格分隔"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"幾秒鐘內啓動"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"最多三個"</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"第一個收藏品名稱"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"收集"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"收藏品"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"所有保存"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"新收藏"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"集合名稱"</string>
+    <string name="kadr_60b85cc257c3f5fc">"職位：%1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"收藏封面"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"移動所有到其他集合"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"移動"</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"歷史"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s 2004年1月1日至2005年6月30日期間收到的來文 %2$s 二"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"利息"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Kadr"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"好的"</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"卡德爾更新"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"安裝了新的應用程序版本。"</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"什麼是新的 · "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"設置 → 更新"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"界面語言和穩定配置文件"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"英語是基礎語言。 界面自動遵循 iPhone 語言。"</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"捆綁翻譯、區域格式和對右向左語言的支持。"</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"穩定的配置文件滾動,照片,模糊,背景顏色。"</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"設備語言"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"界面文本、錯誤、提示、輔助功能標籤和更新說明使用捆綁語言資源。 系統會選擇語言,英語作爲備用語言。 您的信息,名稱和帖子保持在其原始語言。"</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"區域格式"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"日期和數字遵循系統區域設置。 數字字段接受本地小數分隔符。 翻譯中的格式參數與文本分開檢查。"</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"平滑的配置文件滾動"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"刪除了強制滾動重置和不穩定的底部間距。 照片、模糊和漸變一起移動。 無關的設置更改不再重新加載圖像或重置其顏色。"</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"新圖標,QR背景和保存的消息"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"一個新的標誌沒有字母:一個軟框架和一個遊戲符號。"</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"藍色和青綠色背景,帶有層疊的 Icon Composer 圖標。"</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"12調色板和12模式爲您的QR碼背景。"</string>
+    <string name="kadr_14412c788af470db" formatted="false">"個人保存消息聊天文本,鏈接,照片和文件。"</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"應用程序圖標"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"iOS 應用使用新的 AppIcon。 幀和播放符號是獨立的矢量層。 該系統可渲染玻璃材料、反射和深度。"</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"調色板和簡單"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"一個沉默的藍色和青綠色背景,一個輕的中心符號和柔軟的角落。 圖標沒有字母 K、文本或小裝飾細節。"</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"更多 QR 背景"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"新的顏色和圖案包括網格、對角線、環、星座、光線、花瓣、馬賽克和輪廓。 調色板在背景頁中使用網格。 模式有一個單獨的菜單。 實時屏幕和導出的圖像使用相同的圖案几何。"</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"收件箱中的已保存消息"</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"登錄後,已保存的消息會保留在對話頂部。 它支持文本,鏈接,照片,語音消息,文件,共享帖子,搜索,編輯和刪除。 每個帳戶都有獨立的數據和草稿,在應用程序重新啓動後仍可保留。"</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"爲服務器存儲做好準備"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"已保存的消息具有自己的存儲界面,具有穩定的消息 UUID 和帳戶所有權。 目前存儲是本地的。 其消息、附件、草稿和刪除保持在常規聊天同步之外,直到連接專用服務器存儲。"</string>
+    <string name="kadr_d352236519023da3" formatted="false">"豐富多彩的統計數據和原生開關"</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"新的統計屏幕,交互式圖表和7/30/90天期間。"</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"動態漸變對活動做出反應,而下色彩範圍則平穩填充。"</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"系統切換而不是文本開啓和關閉。"</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"從實際數據統計"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"每日圖表顯示查看的帖子和新帖子,與前一時期的比較,確切的每日值,活動天數和每日最高值。 不活動天數顯示爲零。 當缺少以前的數據時,不會發現增長百分比。"</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"簡介和格式"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"當前帖子、喜歡、關注者和評論分別顯示。 環形圖顯示照片與視頻的比例。 其他個人資料從不包含您的私人查看歷史記錄。"</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"動態壁紙"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"顏色在沒有活動時保持平靜,並隨着查看次數和帖子增加而變得更豐富。 較低的梯度逐漸上升,並保持在零處隱藏。 動畫遵循減少運動。"</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"更精確的計算"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"在同一站點上重複停留不會增加每日計數。 舊的歷史記錄保留,不完整的歷史數據標記。 尚未連接全服務器端覆蓋分析。 配置文件總數使用下載到設備的數據。"</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"按用途分類的開關"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"觸覺反饋、自動聲音、評論、帖子隱私和隱藏喜歡使用本機 UISwitch 控件。 更改保存後,不會在動畫期間重新加載整個列表。"</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"二維碼和QR碼"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"屏幕中間有大型的二維碼。"</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"漸變和圖案填充整個屏幕。"</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"底部玻璃欄中的三個操作;自定義在表單中打開。"</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"中心代碼"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"一個大型的高對比度的QR碼,帶有柔軟的角度,取代了小卡片。 您的姓名和用戶名位於其下方,背景填充屏幕。"</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"緊湊型控制器"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"底部欄包含背景、代碼和共享。 調色板、自定義漸變顏色和圖案在原生表單中打開。 背景更改不會重新生成二維碼。"</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"外觀和共享"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"您保存的帳戶設置將繼續工作。 使用共享表格發送二維碼圖像或複製您的個人資料鏈接。"</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"組織設置和您的二維碼"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"所有 Studio 功能都分爲七個明確定義的設置類別。"</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"搜索功能可在所有類別中找到特定函數。"</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"新的QR碼帶有柔軟的角度,梯度,圖案和圖像導出。"</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"單一控制中心"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"設置 取代了單獨的 Studio。 七個類別組織了配置文件的外觀、帖子和分析、庫、源和播放、隱私和通信、數據和同步以及應用程序偏好。 相關功能在每個類別內分組。"</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"保存所有功能"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"草稿,後編輯,固定,收藏和封面,私人筆記,歷史記錄,繼續觀看,本地統計數據,興趣,口音,阻止,字詞過濾器和本地備份仍然可用。"</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"二維碼的使用"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"一個獨立的QR屏幕,帶有漸變卡、四個調色板、自定義顏色、四種圖案、標記選項和圖像共享。 您的代碼外觀將按帳戶保存。 代碼周圍的輕微靜音區域保持掃描可靠性。"</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"固定導航和新的照片視圖"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"聊天切換器和按鈕停靠在頂部窗格中,但沒有搜索按鈕。"</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"系統返回按鈕和手勢返回到發佈。"</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"即時照片頁面點和模糊的背景周圍的適配媒體。"</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"沒有浮動島嶼的聊天"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"過濾器、新的對話按鈕和聊天/活動切換器共享導航欄。 滾動時,它們會保持在頂部。 Feed 和聊天切換器使用一個組件,並且平穩過渡。"</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"返回導航"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"文章編輯器使用標準的 Back 按鈕。 系統導航處理返回手勢,未完成的更改保存爲草稿。"</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"照片無指示器延遲"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"帶有較大活躍點的原生頁面指示器取代了數字計數器。 它會立即跟隨當前照片位置,而不需要等待滾動動畫結束。"</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"模糊背景"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"任何方向的照片都會使用其內容的模糊版本作爲背景。 調整的視頻不再有黑色條形圖覆蓋未使用空間。"</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"對齊島嶼和系統過渡"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"一個緊湊的交談切換器,沒有重疊玻璃。"</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"減少了聊天列表中的頂部間距。"</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"帖子編輯器將以本機過渡和共享導航欄打開。"</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"聊天列表"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"刪除了原生切換器周圍的額外玻璃背景,並減少了頂部間距。 過濾器、類別和新的對話按鈕現在共享一行和高度。"</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"編輯器將作爲當前導航堆棧中的單獨屏幕打開。 iOS 協調屏幕和工具欄按鈕過渡,包括返回手勢。 Studio 草稿也以同樣的方式打開。"</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"清除帳戶和新對話"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"測試視頻不再添加到在線源。"</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"更新註冊,頭像剪裁和玻璃領域。"</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"獨立的聊天和發佈屏幕,新的聊天氣泡和壁紙。"</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"從空白帳戶開始"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"固定演示視頻出現在註冊後。 在線賬戶使用真實的帖子;測試內容仍然在一個單獨的本地模式。"</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"註冊 登錄"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"照片將在帶有\"取消\"和\"完成\"按鈕的全屏裁剪編輯器中打開。 新的輸入字段使用 Liquid Glass 中的本機 UITextField 控件。 在您選取照片之前,會出現可見的剪影。"</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"新對話"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"玻璃對話卡和一個配置文件風格的切換器。 每個聊天都有一個單獨的屏幕,通過頭像訪問個人資料,單獨的附件和發送按鈕,新的動畫氣泡和保留閱讀位置。 照片壁紙存儲在此設備上的每個聊天。"</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"媒體和帖子"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"帖子編輯器打開爲一個單獨的全屏幕頁面,並且有緊湊的頂部按鈕。 聊天支持照片、視頻和音頻附件。 其他文件類型尚不提供。"</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"在線上賭博"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"雲帳戶具有唯一的用戶名。"</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"配置文件,反應,關注和聊天的服務器同步。"</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"新的同步狀態屏幕和流媒體。"</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"雲端帳戶"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"通過電子郵件使用代碼或鏈接登錄。 密鑰鏈保護會話。 用戶名在 Kadr 中是唯一的:新用戶名必須至少有一個字符不同。 大小寫不會創建單獨的用戶名。"</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"真同步"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"個人資料,帖子,反應,關注,評論,私人書籤和消息有服務器集成。 待處理更改存儲在本地。 草稿從不會自動發佈。 舊的測試帳戶不會在沒有身份驗證的情況下轉移。"</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"即時消息"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"應用打開時實時更新對話、反應和活動。 它在連接丟失後重新連接。 後臺推送通知尚未配置。"</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"媒體"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"原始文件上傳在塊沒有轉碼。 完成的塊不會再次上傳。 遠程視頻使用流媒體鏈接尋求支持。 上傳可用性取決於服務器存儲激活。"</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"連接狀態"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"Studio 和設置 中提供同步功能。 它顯示服務器和存儲狀態、上次成功同步、待處理更改和重試操作。 登錄提供程序的可用性取決於服務器配置。 谷歌和蘋果需要單獨設置。"</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"您的顏色和您的檔案"</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"視頻頭像無持續時間限制。"</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"應用程序重點:自定義顏色或配置文件背景顏色。"</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"新的樣式選擇,更新經典配置文件和更快的列表。"</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"影像化身"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"選擇照片或視頻。 原始視頻存儲不經過轉碼或持續時間限制,並且會靜默循環。 列表使用靜態預覽。 支持本地存儲、備份和通過現有同步接口進行傳輸。 服務器未連接。"</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"整個應用程序中的口音"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"在設置 → 應用程序重點,從您的個人資料照片或橫幅選擇固定顏色或陰影。 活動控件、標籤欄和重點圖標不需要重新啓動即可更新。"</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"一個完整的風格選擇器"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"全屏取代了簡短的菜單,大卡片顯示每個配置文件樣式及其照片背景。 打開完整預覽並應用樣式。"</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"三種經典配置文件"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"極簡主義有一個緊湊的橫向身份和剋制統計。 Cinematic 使用大封面、中心佈局和大膽的印刷。 Bright有一個不對稱的身份,彩色卡和口音行動。 保留了大氣設計。"</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"性能和錯誤修復"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"聊天排序和過濾在數據或查詢更改之前會緩存。 視頻頭像僅在可見時創建播放器,並在後臺暫停。 原生手勢和過渡保留。 設置屏幕使用軟滾動邊緣效果。"</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"更新歷史"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"每次安裝新構建後,都會出現一次簡短的更新消息。 它的按鈕打開設置 → 更新 並顯示完整的註釋。 Studio 中也提供歷史記錄。 註釋與相應的構建捆綁在一起。"</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"更多照片和新對話"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"個人資料和消息"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"更大的個人資料照片、可見標題和一致的圖標。 收件箱現在有一個玻璃切換器,過濾菜單和均勻對齊的對話行。"</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"個人資料、搜索和收件箱"</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"搜索和媒體庫"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"搜索現在具有創作者和帖子過濾器,媒體預覽,標籤和最近的搜索。 大氣層類別移動到單獨的配置文件頁面。 消息現在支持草稿、固定和上下文操作。"</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"發送語音消息之前錄製。"</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"掃描配置文件QR碼。"</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"您的個人聊天記事本,鏈接和文件。 消息存儲在服務器上,並在您的設備之間同步。"</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"服務器消息傳遞"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"已保存的消息與服務器同步。 文件在發送完整郵件之前上傳。 重試不會創建重複。 編輯、刪除和反應在參與者之間同步。"</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"雲保存的消息和完整的附件交付。"</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"The operation failed."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"Use email login."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"Could not read saved data. File saved unchanged."</string>
+    <string name="kadr_05be0b161b4085f9">"Failed to save changes: %1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"Local data is not yet ready or read-only."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"File not available"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"Log in or create an account to perform this action."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"Photo not supported."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"Account changed."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"The author has disabled comments."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"Comment must contain 1-500 characters."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"Only the post author can pin comments."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"Message must contain 1-4000 characters."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"Follow this user first."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"Messages for this user are not available."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"Select a photo or video."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"Add a photo or video."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"Too many files in the backup."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"Invalid path in the backup."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"Not enough space to restore the backup."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"Invalid backup data."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"A media file is missing from the backup."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"The account changed while restoring the backup."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"Username: 3–30 Latin letters, digits, dots or underscores."</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"This @username is taken. Change at least one character."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"Enter a name between 1 and 80 characters."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"User"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"Start a new conversation"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"Find a user, follow them and tap Message."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"Open File"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"Edit post"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"New post"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"Share your view"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"Photos, videos or entire stories - the originals are kept without compression."</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"Adding originals..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"Add Photo or Video"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"✓ Cover"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"Make Cover"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"Move Up"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"Remove"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"Photo caption"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"Post description"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"#Tags"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"Location"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"Album"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"Collage"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"Non-destructive cropping"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"Start, seconds"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"End seconds (optional)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"Cover frame, seconds"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"Only I can see it."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"Hide like count"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"The draft is automatically saved on this device."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"Invalid video start"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"Invalid video end"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"Invalid cover time"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"Check the video range."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"Save Changes"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"Studio"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"Design"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"A place for your ideas"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"Profile Design"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"Create"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"返回"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"Create a profile to post, save and chat."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"Create Account"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"Your Kadr profile"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"The local account on this device. Google/ Apple login will be available after server connection."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"Unique @username"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"About Me"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"Photo Selected"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"Log in to local account"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"Author"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"Open Author Profile"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"Close"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"Find your next post"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"Find Author"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"People, photos, videos and #tags"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"Search by name or @username"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"What are we looking for?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"Name or @username"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"Clear Search"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"Clear"</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"Remove search"</string>
+    <string name="kadr_6f96c0f58708d2f4">"Authors · %1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"No authors here yet"</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"No authors found"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"Profiles will appear here after they are created."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"Try another name or @nickname."</string>
+    <string name="kadr_606c0471eaac7ba4">"Posts · %1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"No posts found"</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"Try another description or #tag."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"Photo story"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"Video post"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"Name, username and bio"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"Photo and Video Avatars"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"Four different layouts"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"Photo color or hue"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"Description, Links and Interests"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"Unfinished Publications"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"Favorite Posts"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"Collections and Covers"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"Viewing history"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"Continue where you left off"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"Topics you are interested in"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"Playback"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"Sound, speed and feed layout"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"Access Control"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"Hidden Words and Phrases"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"Server, Storage and Connection Status"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"Media and Temporary Files"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"Export and restore local mode"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"Button Interaction"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"Android System Settings"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"What\'s new in Kadr"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"Try another query"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"Choose a photo or video. Video is saved without transcoding and duration limits."</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"Unblock"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"Server Account"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"Local Mode"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"Pending changes: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"Cache cleared"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"Clear Cache"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"Local data and media originals"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"Text size, motion, contrast and screen reader"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"Restore backup?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"Backup unavailable"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"Original not loaded yet"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"Comments · %1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"Start a conversation"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"The first comment may inspire the author."</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" · author"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"Pinned by the author"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"Like the comment"</string>
+    <string name="kadr_cd29c666aab21950">"Reply: %1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"Cancel Reply"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"Write a comment…"</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"Author disabled comments"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"Edit Comment"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"Old records contain only the last view of the material, so old days may be incomplete."</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"Allow microphone access in Android settings."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"Kadr across Android and iPhone"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"Email sign-in, shared profiles and server messaging."</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"New settings, profiles, QR codes and statistics."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"Interface languages, video avatars and accent selection."</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"Single Server"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"Sign in with an email code, keep your session secure, choose a unique username, find people and open profiles using QR codes. Posts, reactions, follows, comments and messages use the same server as iPhone."</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"A separate chat screen, personal Saved Messages, replies, reactions, editing, deletion, attachments, voice messages and local wallpapers. Original files are uploaded before a message is created."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"Profiles and Settings"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"Four styles with large previews. Atmosphere combines a large photo, gradual blur and a background drawn from the image. Studio features now live in seven searchable Settings categories."</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"QR Code and Statistics"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"Full-screen gradients, 12 palettes, 12 patterns, rounded QR codes, image export and scanning with a camera or photo. Statistics use real local data, interactive charts and 7, 30 and 90-day periods."</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"Language and layout"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"Device language, English by default, fixed or automatic accent from profile photo. Video avatars are saved without transcoding and duration limitation."</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"Invalid identifier."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"Invalid filename."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"The request is too large."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"Empty request."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"Invalid JSON."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"This nickname or identifier is already in use. Change at least one character."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"You do not have sufficient permissions for this operation."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"Server temporarily unavailable."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"Invalid session."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"Your session has expired. Sign in again."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"This action requires a full account."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"Storage is still being configured."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"File not found."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"Upload not found."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"Start an upload first."</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"Invalid part."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"Part size does not match."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"Not all parts have been uploaded yet."</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"File size check failed."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"Route not found."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"Media store is not yet enabled. Try again later."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"Invalid file size."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"Unsupported media type."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"Invalid cursor."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"Maximum 50 changes per request."</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"Cannot change someone else\'s account."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"Invalid sync data."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"Log in to your account."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"Create profile."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"You cannot follow yourself."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"Server temporarily unavailable. Try again."</string>
+</resources>

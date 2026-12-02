@@ -15,15 +15,10 @@ import java.io.File
 
 /** A small cached-in-composition bitmap gives Android 8–11 the same gradual portrait blur. */
 @Composable internal fun PortraitBlur(file: File?, bytes: ByteArray?, modifier: Modifier = Modifier) {
-    val bitmap by produceState<Bitmap?>(null, file?.path, bytes) {
+    val bitmap by produceState<Bitmap?>(null, file?.path, file?.lastModified(), file?.length(), bytes) {
         value = withContext(Dispatchers.Default) {
             runCatching {
-                val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-                if (file != null) BitmapFactory.decodeFile(file.path, bounds) else if (bytes != null) BitmapFactory.decodeByteArray(bytes, 0, bytes.size, bounds)
-                if (bounds.outWidth <= 0) return@runCatching null
-                val options = BitmapFactory.Options().apply { inSampleSize = (maxOf(bounds.outWidth, bounds.outHeight) / 320).coerceAtLeast(1) }
-                val source = if (file != null) BitmapFactory.decodeFile(file.path, options) else BitmapFactory.decodeByteArray(bytes!!, 0, bytes.size, options)
-                source ?: return@runCatching null
+                val source = ProfileBitmap.decode(file,bytes,320) ?: return@runCatching null
                 val width = source.width; val height = source.height
                 var pixels = IntArray(width * height); source.getPixels(pixels, 0, width, 0, 0, width, height); source.recycle()
                 val radius = 7
@@ -52,7 +47,7 @@ import java.io.File
     }
     bitmap?.let { image ->
         Image(image.asImageBitmap(), null, modifier.fillMaxSize().graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }.drawWithCache {
-            val mask = Brush.verticalGradient(0f to Color.Transparent, .45f to Color.Transparent, .88f to Color.Black, 1f to Color.Black)
+            val mask = Brush.verticalGradient(0f to Color.Transparent, .55f to Color.Transparent, .65f to Color.Black.copy(alpha = .25f), .78f to Color.Black, 1f to Color.Black)
             onDrawWithContent { drawContent(); drawRect(mask, blendMode = BlendMode.DstIn) }
         }, contentScale = ContentScale.Crop)
     }

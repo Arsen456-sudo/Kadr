@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"Profilja a Kadar oldalán"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"Hozzon létre helyi profilt a videók kedveléséhez, kommenteléséhez és feltöltéséhez."</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"Helyi fiók létrehozása"</string>
+    <string name="kadr_d5baefbf5017d9b5">"Folytatás @%1$s néven"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"Nem sikerült megnyitni a profilt."</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"Beállítások &amp; visszaállítás"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"Nézd meg fiók nélkül"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"Profil fotó -"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"Válasszon fényképet"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"Következő"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"Skip Photo 2.0"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"Nem sikerült megnyitni a fényképet."</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"Felhasználónév"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"A @felhasználónév segítségével mások megtalálhatják a profilját."</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"@username"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"Az Ön neve *"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"Név"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"Profil leírása »"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"Befejezés"</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"App Accent alkalmazás"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"Match profil háttér"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"Automatikus fotó vagy banner"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"Kiválasztott"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"Fixed Accent (fix akcentus)"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"Bejegyzések"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"Követők"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"Követések"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"Következő"</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"Kövess"</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"Üzenet"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"Beállítások"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"Részvény"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"Több"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"Kijelentkezés a fiókból"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"A szerzőről"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"Mentett üzenetek"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"Vissza a beszélgetésekhez"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"Profil megnyitása @"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"A Saved-ről"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"Üzenet"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"Az üzenet szövege"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"Üzenet küldése"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"Melléklet hozzáadása"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"Fénykép"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"Hang üzenet küldése"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"Posta"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"Hozzászólás küldése"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"Fájl"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"Fotó háttérképek 1600x900"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"Háttérkép eltávolítása"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"Beszélgetés kitűzése / eltávolítása"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"Tartsa jegyzeteket, hivatkozásokat, fényképeket és fájlokat itt. Az alkalmazás újraindítása után is elérhetők maradnak."</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"Csevegés indítása a következővel: @"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"Válasz"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"Válasz erre: "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"Szerkesztés"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"Mentés"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"Mégse"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"Törlés"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"A személyes chat jegyzetek, linkek és mellékletek. Jelenleg ezen az eszközön tárolja, minden fiók számára külön-külön."</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"Mentett üzenetek Jegyzetek"</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"Beszélgetések"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"Mindenki."</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"Rögzített"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"Médiával együtt"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"Az Ön üzenetei"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"Jelentkezzen be a beszélgetés megkezdéséhez."</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"Bejelentkezés"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"Nincs aktivitás"</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"Nincsenek beszélgetések"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"Itt jelennek meg az új követők, reakciók és hozzászólások."</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"Próbáljon ki egy másik keresést, módosítsa a szűrőt vagy kezdjen új csevegést."</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"Elkezdett követni téged"</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"Tetszett a bejegyzésed"</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"Hozzászólás írása"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"felhasználó"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"Tervezet: "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"Mellékletek"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"Jegyzetek, linkek, fényképek és fájlok"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"Kihúzás"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"Tű"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"Mentett üzenetek megnyitása"</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"Profil megnyitása"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"Az Ön Kadr"</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"A történet itt kezdődik."</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"Jelentkezz be a közzétételhez, kedvencek mentéséhez és csevegéshez. A nyitott bejegyzések megtekintéséhez nincs szükség fiókra."</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"E-mail cím"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"Bejelentkezési e-mail"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"Folytatás Google-lal"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"Írja be az e-mail címét."</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"Ellenőrizze a levelet"</string>
+    <string name="kadr_4cc82a41bb0687c5">"E-mailt küldtünk a(z) %1$s címre. Írja be a kódot. Ha az e-mailben van bejelentkezési gomb, akkor másolja a hivatkozást, és illessze be ide."</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"Kód vagy link a leveledből"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"Egy másik e-mail cím használata"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"Profil létrehozása"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"Hogyan találnak meg az emberek téged?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"A felhasználóneve egyedi a Kadr-on belül. 3–30 karaktert használjon: a–z, számjegyek, pontok vagy aláhúzás."</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"Profilkép kiválasztása"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"Érintse meg a sziluettet a fénykép hozzáadásához"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"Profil létrehozása"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"Ellenőrizze a nevet és a felhasználónevet."</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"A szerver nem tudta megerősíteni a bejelentkezést."</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"Az Apple nem erősítette meg a bejelentkezést."</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"Ez nem egy bejelentkezési link."</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"Nem sikerült biztonságossá tenni a munkamenetet a kulcskarikán."</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"Nem sikerült a munkamenet mentése."</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"Nem tud bejelentkezni. Ellenőrizze a leveleit és a kódot."</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" · szerkesztve"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"▶ Hangüzenet"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"↓ Fájl megnyitása"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"▶ Hozzászólás megtekintése"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"Válasz: "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"Szinkronizálás"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"Számla"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"Megtekintés bejelentkezés nélkül"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"Kapcsolat"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"A szerver elérhető"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"Nincs kapcsolat"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"A játék folytatódik..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"Média fájlok"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"Elérhető feltöltések száma"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"A webhely átmenetileg nem elérhető."</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"Utolsó szinkronizálás"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"Még nem fejeződött be"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"Függőben lévő változtatásai vannak"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"A sikeres szinkronizálásig a készüléken maradnak."</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"Nem sikerült befejezni"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"Ismételt szinkronizálás"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"Nem sikerült kapcsolódni a szerverhez."</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"A fájl üres."</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"A fájl feltöltés közben megváltozott."</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"Kiadói eszközök és szolgáltatások"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"Elrejtés, mint számláló"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"Album formátum: CD"</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"Formátum"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"Hozzon létre kollázst"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"Sablon"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"Rács"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"Függőleges adagolású nyomtató"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"Mozaik"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"Kollázs térköz"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"Térköz: 0–32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"A fénykép felirata: %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"Felirat"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"Válassza ki a Cover Frame"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s másodperc"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"Képkocka idő másodpercben"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"Videó vágása"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"Az eredeti megmarad"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"Video Range 1080p"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"Kezdés és befejezés másodpercek alatt"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"Kezdés"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"Vége"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"Alkalmazás"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"Ellenőrizze a tartományt."</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"A kollázshoz legalább két fénykép szükséges."</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"A változáshoz tartozó adatok túl nagyok a szinkronizáláshoz."</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"Tetszik"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"Hozzászólások"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"Nincs videó a kategóriában."</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"Kövesd az alkotókat, hogy megtekinthesd a bejegyzéseiket."</string>
+    <string name="kadr_de57206c51381643" formatted="false">" · Várakozás a szinkronizálásra"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"Hang bekapcsolása"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"Hang elnémítása"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"Hang elnémítva"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"Hang engedélyezve"</string>
+    <string name="kadr_bf2b07380ccaa58f">"@%1$s profil megnyitása"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"Demo videó szerző"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"Like eltávolítása"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"Eltávolítás a kedvencek közül"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"Szünet"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"Videó szüneteltetése"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"Lejátszási pozíció"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s - Igen. %2$s másodperc"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"Videó lejátszása »"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"Játék"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", rögzített"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"Privát chat"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"Mentett üzenetek, Privát chat, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"több"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"Teljes leírás megnyitása"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"Hírfolyam"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"Profil"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"Hozzáadás"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"Beérkezett üzenetek"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"Kijelentkezés"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"Új beszélgetés indítása"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"Profil szerkesztése"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"Keresés"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"A beszélgetés szűrője"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"Teljes képernyős mód"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"Profil QR kód"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"Fénykép vagy videó kiválasztása"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"Banner eltávolítása"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"Profilkép módosítása"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"Banner megváltoztatása"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"Ez az anyag még nem érhető el helyben."</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"Fénykép @"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"Szerzői tér"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"Jelentkezz be vagy regisztrálj!"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"A mentett videók"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"Nincs mentett videó"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"Kérjük, jelentkezzen be, hogy mentse a videót erre az eszközre."</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"Kattints a videó alatti könyvjelzőre, hogy hozzáadd ide."</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"Emberek, bejegyzések és #címkék"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"Minden"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"Emberek"</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"Az előzmények törlése"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"Semmi sem található"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"Próbáljon ki egy másik nevet, leírást vagy #tag-et."</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"Szerzők"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"Fotó és videó"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"Legutóbbi keresések"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"Témák itt: Kadr"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"Nem sikerült megnyitni a helyi adatokat."</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"A felhasználónévnek 3-24 latin betűből, számokból vagy _ karakterből kell állnia."</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"Ez a @felhasználónév már használatban van. Legalább egy karaktert módosítson."</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"Írja be a nevét."</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"Nem sikerült elmenteni a profilt."</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"Először jelentkezzen be."</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"A névnek 1 és 200 karakter között kell lennie."</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"Nem sikerült elmenteni a profilképet."</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"Nem sikerült menteni a videó avatárt."</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"Nem sikerült menteni a bannert."</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"Válasszon ki egy videó- vagy fényképalbumot."</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"Nem sikerült menteni a bejegyzést. Ellenőrizze a rendelkezésre álló tárhelyet."</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"Kérjük, várjon, amíg a biztonsági mentés helyreállítása befejeződik."</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"A helyi adatok nem írhatók."</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"Nem sikerült a helyi adatok mentése. Szabadítson fel helyet, és próbálja újra."</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"A felvétel indítása"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"A felvétel leállítása"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"Felvétel. Meg lehet hallgatni, mielőtt elküldi."</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"Figyelj!"</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"Küldés"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"Engedélyezze a mikrofonhozzáférést az iOS beállításokban."</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"Legfeljebb 3 perc"</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"Mentett"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"- Igen."</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"Kikapcsolva"</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"Neked"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"Felfedezés"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"Beszélgetések"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"Tevékenység"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"Post Description: 1"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"Nincs leírás"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"Mi érdekel téged?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"Kész"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"Utazás"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"Zene"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"Sport"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"Filmek"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"Faj"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"Technológia"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"Természet"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"Élelmiszer"</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"Játékok"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"Humor"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"Fényképek"</string>
+    <string name="kadr_27cd4734c9c724e6">"Fénykép %1$s a(z) %2$s közül"</string>
+    <string name="kadr_6ab2caf995be372d">"Fénykép %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"Fénykép terület kiválasztása"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"Húzza a fényképeket és nagyítsa meg két ujjal."</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"Tovább a gyűjteményhez"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"Új kollekció 2017"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"Név"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"Privát megjegyzés"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"Megjegyzés"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"Csak te látod."</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"Előző bejegyzés Previous post"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"A bejegyzések típusa"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"Videók"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"Fényképek"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"Sebesség"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"Nem érdekes"</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"Több, mint ez"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"Szerző elrejtése"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"Szerző blokkolása"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"Hozzászólás szerkesztése"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"Hozzászólás beküldése"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"Rendezés"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"Új"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"Népszerű"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"A szerzőtől"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"A hozzászóláshoz jelentkezz be"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"Írj egy hozzászólást"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"Nem sikerült elmenteni a megjegyzést."</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"Még nincs hozzászólás"</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" 1 · Szerző neve"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"Jelentkezz be a kapcsolatfelvételhez"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"Válasz erre @"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"Rögzítés / rögzítetlenség"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"Megjegyzés"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"Az összes bejegyzés"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"Fotók, videók és fotótörténetek"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"Statisztika"</string>
+    <string name="kadr_014d9d168aa977b9">"Kedvelések:%1$s"</string>
+    <string name="kadr_ac209022ef93f490">"Következő:%1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"Az Ön könyvtára"</string>
+    <string name="kadr_36d49bba5583a553">"Mentett:%1$s · Piszkozatok:%2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"Kedvelések"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"Akiknek tetszett"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"Az Ön hozzászólásai"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"Vissza a beszélgetésekhez"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"Tervezés, könyvtár, adatvédelem és alkalmazás"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"Nincsenek bejegyzések ebben a kategóriában."</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"QR kód letöltése"</string>
+    <string name="kadr_dffcff971a1d72f9">"Profil QR-kódja @%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"Háttér"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"Kód"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"Paletta"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"Az első szín"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"A második szín"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"Háttér minta 1"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"Minta"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"QR kód háttér"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"QR kód jelölők"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"Lekerekített jelölők"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"A kód fehér háttérrel kontrasztos marad. A szín és a minta megváltoztatja a hátteret körülötte."</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"Kód nézet"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"Nem sikerült létrehozni a QR kódot. Próbálja újra."</string>
+    <string name="kadr_73081346de28c243" formatted="false">"QR kód küldése"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"Kép az Ön tervezésével"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"Link másolása"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"A linket másoltuk"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"QR kód beolvasása"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"Engedélyezze a kamera hozzáférését az iOS beállításokban."</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"Mentettek"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"Profil stílus választása"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"A profilod valódi megjelenése. Válasszon egy stílust, akkor azonnal alkalmazni."</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"Jelentkezzen be az elrendezés konfigurálásához."</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"Válasszon"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"Kiválasztva: 1 db "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"Válasszon: "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"Az Ön profilja"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"Hozzon létre egy fiókot, hogy hozzáadjon egy fényképet, felhasználónevet és saját videókat."</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"Fénykép megváltoztatása"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"Név szerkesztése"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"Felhasználónév szerkesztése"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"Felhasználónév"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"Név"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"Egyedi @felhasználónév: 3-30 latin betű, szám, pont vagy _."</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"Egyedi @felhasználónév: 3-24 latin betű, szám vagy _."</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"Blokk"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"Nem sikerült megnyitni a banner videót."</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"Ez a videó nem játszható le."</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"Nem sikerült létrehozni a videó előnézetét."</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"Nem sikerült megnyitni a fényképet."</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"Nem sikerült menteni a banner fotót."</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"Fotó. . "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"Videó. . "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"Új hozzászólás 1"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"#utazás #inspiration"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"Hely hozzáadása"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"Hozzászólás bezárása"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"Tervezetek"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"Média átrendezése vagy törlése"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"Készítsd el saját történetedet"</string>
+    <string name="kadr_53c815f3db34302b">"Média ·%1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"A Postáról"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"Koppintson az előnézethez. Húzza el az ujját balra egy sorral a borító kiválasztásához vagy törléséhez. A Szerkesztés elemre koppintva rendezheti át a fényképeket."</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"A bejegyzések és a vázlatok jelenleg ezen az iPhone-on tárolódnak."</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"A játék folytatódik..."</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"Fényképek hozzáadása"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"Válasszon videót"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"Adja meg a hozzászólás leírását"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"Eszközök, feliratok és megjelenés"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"Hozzászólások engedélyezése"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"Csak én"</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"Közzététel"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"Vázlat mentése"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"Vázlat · "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"Fényképek kiválasztása"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"Nézet"</string>
+    <string name="kadr_94496cfd4edf3476">"Nem sikerült importálni a következő fájlokat: %1$s. A többi fájl hozzá lett adva."</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"Előnézet"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"Borító"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"A leírás legfeljebb 2200 karakter lehet."</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"Nem sikerült a bejegyzést menteni."</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"Mentsd el a bejegyzést?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"A szerkesztő bezárása"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"Folytatás"</string>
+    <string name="kadr_68b7be5b27055e64">"Fénykép %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"Szürkület"</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"Óceán"</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"Aurora."</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"Őszibarack"</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"Zafír"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"Levendula"</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"Mangó"</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"Menta"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"Grafit"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"Ruby."</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"Dawn."</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"Éjfél"</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"Nincs"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"Pálya"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"Hullám"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"Pont"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"Átlós"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"Gyűrűk"</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"Csillagképek"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"Sugarak"</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"Szirmok"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"Kontúrok"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"Funkció vagy beállítás keresése"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"Fiók, kapcsolat és feltöltés"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"Frissítések"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"Haptikus visszajelzés"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"Automatikus hangzás"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"Lejátszási sebesség 1000 Hz"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"Ki indíthatja el a csevegést"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"Blokkolt felhasználók listája"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"Blokkolva"</string>
+    <string name="kadr_97ae3286724d659a">"Blokkolás feloldása @%1$s"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"Megjegyzés szó szűrő"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"Vesszővel elválasztott szavak"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"Gyorsítótár"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"Biztonsági mentés"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"Biztonsági mentés visszaállítása"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"A szerverfiók a bejelentkezéssel helyreáll. A helyi Prototype archívumok csak helyi módban érhetők el."</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"Az alkalmazás nyelve"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"Hozzáférhetőség"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"Szövegméret, VoiceOver, mozgáscsökkentés, átlátszóság - iOS Rendszerbeállítások"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"Profil és megjelenés"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"Stílus, akcentus, link és QR kód"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"QR kód készítés"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"Színátmenet, minták és megosztás"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"Profil megtekintése"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"Bejegyzések és elemzések"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"Hozzászólások, vázlatok és statisztikák"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"A hozzászólásaim"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"Szerkesztés, borító és privát jegyzetek"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"Saját statisztikák »"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"Adatok ezen az eszközön"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"Könyvtár"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"Mentett, gyűjtemények és megtekintési előzmények"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"Gyűjtemények és mentett"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"Az előzmények megtekintése"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"Folytassa a nézést"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"Feed és lejátszás"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"Érdeklődési körök, hang- és videósebesség"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"Érdeklődési köröm"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"Adatvédelem &amp; kommunikáció"</string>
+    <string name="kadr_0388132352634024" formatted="false">"Üzenet, blokk és szó szűrő"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"Adat és szinkronizálás"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"Kapcsolatok, gyorsítótár és helyi biztonsági mentés"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"Alkalmazás"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"Haptikus visszajelzés, kisegítő lehetőségek és frissítések"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"Az Ön tere"</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"Az Ön kedvencei"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"Az alkalmazás viselkedése"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"A keresés minden kategóriában megtalálja a függvényeket."</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"Megjelenés"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"Stílus"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"Akcentus"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"Rólad szóló információk"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"Ismerje meg a szerzőt"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"Linkek"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"Profil tartalma"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"Videó banner kezdő keret"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"Pinned Posts |"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"Profil megosztása"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"Csatlakozás és tárolás"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"Helyi adatok"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"A helyi módú másolatok továbbra is elérhetők. A szerverfiók visszaállítása a bejelentkezés és a szinkronizálás révén történik."</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"Az Ön tartalma"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"Analitika"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"Az eszközön tárolt statisztikákat a rendszer külön tárolja a kiszolgálóoldali elemzésektől."</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"Kölcsönhatás"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"A Kadr -ról"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"Ez a profil még nem érhető el helyben."</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"Használja a szinkronizálást a kiszolgálói fiókhoz. Több fiók megosztott gyorsítótárának exportálása le van tiltva."</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"Helyi adatok visszaállítása?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"A jelenlegi profilok és bejegyzések a biztonsági mentés által kerülnek lecserélésre."</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"Visszaállítás"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"Hozzászólás szerkesztése"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"Leírás"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"1 Privát üzenet"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"Csak neked elérhető"</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"Fénykép száma:"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"Kövesd ezt a felhasználót, hogy csevegést indíts."</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"Nem sikerült betölteni az adatokat. Próbálja újra."</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"Az üzenet 1-4000 karaktert tartalmazhat."</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7 nap alatt"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30 nap"</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90 nap"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"Statisztikai időszak"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"Nézetek"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"Diagram metrikus"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"Érintse meg a grafikont, hogy lássa a napot és a pontos értéket."</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"Aktív napok száma"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"Maximum naponta"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"Profil most!"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"A bejegyzés formátumai"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"A megtekintések száma az egyes napokon megtekintett különböző bejegyzéseket tartalmazza. Az újbóli szüneteltetés nem növeli a számláló értéket. Ugyanazon bejegyzés különböző napokon történő megjelenése naponta egyszer számít. A bejegyzések létrehozás dátuma szerint vannak csoportosítva; a dátum nélküli bejegyzéseket csak az összesítésben láthatja. A profilösszegek a növekedés helyett az aktuális adatokat mutatják. A háttér intenzitása követi a megtekintéseket és a bejegyzéseket a kiválasztott időszakban."</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"Hogyan olvassuk a statisztikákat?"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"Hozzászólások időszakonként"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"Megtekintések ebben az időszakban"</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"Hozzászólások nap szerint"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"Megtekintett elemek száma:"</string>
+    <string name="kadr_f3ae3454e3c8579b">"Videó ·%1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"Fénykép ·%1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"A készülékre letöltött aktuális adatok. A teljes kiszolgálóoldali eléréselemzés még nincs csatlakoztatva."</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"Statisztikák erről az eszközről."</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" A megtekintések száma minden nap külön kerül számolásra. A vázlatok nem jelennek meg a közzétett bejegyzések között."</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" A régebbi feljegyzések csak a legutóbbi megtekintést tartalmazzák, így a korábbi napok nem teljesek."</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"Nap"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"Mennyiség"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"A kiválasztott nap"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"Nincs adat ebben az időszakban"</string>
+    <string name="kadr_010ec971a3396e06">"Videó:%1$s, Fénykép:%2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"Nincs aktivitás"</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"A csendes időszak után is van aktivitás"</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"Ugyanaz, mint az előző időszakban"</string>
+    <string name="kadr_1eea7bd378d88ea7">"%1$s az előző időszakhoz képest"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"Soft Start funkció"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"Lassan megtanulod a ritmust."</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"Az aktív időszak"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"Energiával telve"</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"Légkör"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"Minimalizmus"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"Filmes"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"Fényes"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"Őszibarack"</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"Menta"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"Lila"</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"Kék"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"Rózsaszín"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"Az általam követett emberek"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"Senki."</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"Teljes kép megtekintése"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"Négyzet"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"Portré"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"Dátum szerint"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"Szerző szerint"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"Média típus szerint"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"Üdvözlő szöveg"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"HTTPS linkek, szóközzel elválasztva"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"Indítás másodpercek alatt"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"Legfeljebb három"</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"Az első gyűjtemény neve"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"Gyűjtemény"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"Gyűjtemények"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"Az összes mentett"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"Új kollekció 2017"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"Gyűjtemény neve:"</string>
+    <string name="kadr_60b85cc257c3f5fc">"Hozzászólások:%1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"A gyűjtemény borítója"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"Összes áthelyezése egy másik gyűjteménybe"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"Mozgás"</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"Történelem"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s - Igen. %2$s másodperc"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"Érdeklődés"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Kadr"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"Oké."</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"Kadr frissítések"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"Új alkalmazás verzió telepítve."</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"Újdonságok · "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"Beállítások → Frissítések"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"Interfész nyelvek és stabil profil"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"Az angol az alapnyelv. A kezelőfelület automatikusan követi az iPhone nyelvét."</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"Csomagolt fordítások, regionális formátumok és a jobbról balra író nyelvek támogatása."</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"Stabilizált profil görgetés, fotók, elmosódás, háttérszín."</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"A készülék nyelve"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"A felhasználói felület szövege, a hibák, a tippek, a kisegítő lehetőségekkel kapcsolatos címkék és a frissítési megjegyzések csomagolt nyelvi erőforrásokat használnak. A rendszer kiválasztja a nyelvet, az angolt pedig tartalékként használja. Az üzenetek, nevek és hozzászólások az eredeti nyelven maradnak."</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"Regionális formátumok"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"A dátumok és számok a rendszer területi beállításait követik. A numerikus mezők elfogadják a helyi tizedes elválasztót. A fordításokban a formátum argumentumok ellenőrzése külön történik a szövegtől."</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"Sima profil görgetés"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"Eltávolította a kényszerített görgetés visszaállítását és az instabil alsó távolságot. A fénykép, az elmosódás és a színátmenet együtt mozog. A nem kapcsolódó beállítások módosításai többé nem töltik újra a képet, vagy nem állítják vissza a színét."</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"Új ikon, QR hátterek és mentett üzenetek"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"Új logó betűk nélkül: puha keret és játék szimbólum."</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"Kék és teal háttér egy réteges Icon Composer ikon."</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"12 paletta és 12 minta a QR kód háttér."</string>
+    <string name="kadr_14412c788af470db" formatted="false">"A személyes mentett üzenetek csevegés szöveg, hivatkozások, fényképek és fájlok."</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"Az alkalmazás ikon"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"Az iOS alkalmazás új AppIcon-t használ. A keret és a lejátszási szimbólum különálló vektorrétegek. A rendszer az üveg anyagát, tükröződéseit és mélységét adja vissza."</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"Paletta és egyszerűség"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"A némított kék és teal háttér, egy könnyű központi szimbólum és puha sarkok. Az ikonon nincs K betű, szöveg vagy apró díszítő elemek."</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"Több QR háttérkép"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"Az új színek és minták között rács, átló, gyűrű, csillagkép, sugár, szirom, mozaik és kontúr is található. A paletták a háttérlapban egy rácsot használnak. A mintáknak külön menüje van. Az élő képernyő és az exportált kép azonos mintageometriát használ."</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"Mentett üzenetek a Beérkezett üzenetek mappában"</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"A Mentett üzenetek a bejelentkezés után is a beszélgetések tetején marad. Támogatja a szöveget, linkeket, fényképeket, hangüzeneteket, fájlokat, megosztott bejegyzéseket, keresést, szerkesztést és törlést. Minden fiók külön adatokkal és vázlatokkal rendelkezik, amelyek túlélik az alkalmazás újraindítását."</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"Előkészítés a kiszolgálótárolásra"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"A Mentett üzenetek saját tárolófelülettel rendelkezik stabil üzenet UUID-kkal és fióktulajdonlással. A tárolás jelenleg helyi. Az üzenetek, mellékletek, vázlatok és törlések a rendszeres csevegési szinkronizáláson kívül maradnak, amíg a dedikált szervertároló nem csatlakozik."</string>
+    <string name="kadr_d352236519023da3" formatted="false">"Színes statisztikák és natív kapcsolók"</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"Új statisztikai képernyő interaktív grafikonokkal és 7/30/90 napos időszakokkal."</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"A dinamikus színátmenet reagál a tevékenységre, és az alsó színskála finoman kitöltődik."</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"A rendszer szöveg helyett be- és kikapcsol."</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"Statisztikák valós adatokból"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"A napi grafikonok a megtekintett és új bejegyzéseket, az előző időszakkal való összehasonlítást, a pontos napi értékeket, az aktív napokat és a napi maximumot mutatják. Az inaktív napok száma nulla. A növekedési százalék nem található meg, ha hiányoznak a korábbi adatok."</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"Profil és formátumok"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"Az aktuális bejegyzések, kedvelések, követők és megjegyzések külön jelennek meg. A gyűrűdiagram a fotó és a videó arányát mutatja. A többi profil soha nem tartalmazza a privát megtekintési előzményeket."</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"Élő háttérkép 2"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"A színek tevékenység nélkül nyugodtak maradnak, és gazdagabbak lesznek, ahogy a megtekintések és a bejegyzések száma növekszik. Az alsó gradiens fokozatosan emelkedik, és a nullánál rejtve marad. Az animációk tiszteletben tartják a Mozgás csökkentése funkciót."</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"Pontosabb számítás"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"Az ugyanazon a bejegyzésen történő ismételt szünetek nem növelik a napi számlálást. A régi történelem megőrződik, és a hiányos történelmi adatok jelölve vannak. A teljes kiszolgálóoldali eléréselemzés még nincs csatlakoztatva. A profilösszegek a készülékre letöltött adatokat használják."</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"Kapcsolók cél szerint"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"A haptikus visszajelzés, az automatikus hang, a megjegyzések, a poszt adatvédelme és a rejtett kedvelések natív UISwitch vezérlőket használnak. A változtatások mentésre kerülnek a teljes lista újratöltése nélkül az animáció során."</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"Nagy QR kód és teljes képernyős háttér"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"A nagy QR kód a képernyő közepén található."</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"A színátmenet és a minta kitölti az egész képernyőt."</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"Három művelet az alsó üvegsávban; a testreszabás lapokon nyílik meg."</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"Középre helyezett kód"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"A kis kártyát egy nagy, kontrasztos QR-kód váltja fel lágy sarkokkal. A neve és a felhasználóneve alatta helyezkedik el, a háttér pedig kitölti a képernyőt."</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"Compact Control vezérlés"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"Az alsó sáv tartalmazza a Háttér, Kód és Megosztás. A paletták, egyéni színátmenetes színek és minták natív lapon nyílnak meg. A háttér változásai nem állítják újra a QR-kódot."</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"Megjelenés és megosztás"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"A mentett fiókbeállítások továbbra is működnek. A megosztási lapon küldhet QR-kódot tartalmazó képet, vagy másolhatja profilja hivatkozását."</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"A QR kód és a QR kód beállításai"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"A Studio összes funkciója hét egyértelműen meghatározott beállítási kategóriába van csoportosítva."</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"A keresés minden kategóriában megtalálja a konkrét funkciókat."</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"Új QR kód lágy sarkokkal, színátmenetekkel, mintázatokkal és képexportálással."</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"Egyetlen vezérlőközpont"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"A Beállítások a különálló Studio alkalmazást váltja fel. Hét kategória szervezi a profil megjelenését, a bejegyzéseket és az elemzéseket, a könyvtárat, a feedet és a lejátszást, az adatvédelmet és a kommunikációt, az adatokat és a szinkronizálást, valamint az alkalmazásbeállításokat. A kapcsolódó funkciók az egyes kategóriákban vannak csoportosítva."</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"Minden funkció elmentve"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"A vázlatok, a szerkesztés utáni szerkesztések, a rögzítések, a gyűjtemények és a borítók, a privát jegyzetek, a történelem, a figyelés folytatása, a helyi statisztikák, az érdeklődések, az ékezetek, a blokkolás, a szószűrők és a helyi biztonsági mentések továbbra is elérhetők."</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"QR kód karakterrel"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"Külön QR képernyő gradiens kártyával, négy palettát, egyedi színeket, négy mintát, jelölő opciókat és képmegosztást. A kód megjelenése fiókonként van mentve. A kód körüli csendes zóna megőrzi a beolvasás megbízhatóságát."</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"Fix navigáció és új fotó nézet"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"A csevegésváltó és a gombok a felső ablaktáblában vannak dokkolva, a keresés gomb nélkül."</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"Rendszer vissza gomb és gesztus, hogy visszatérjen a közzétételhez."</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"Azonnali fotó oldal pontok és elmosódott háttér körül illesztett média."</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"Chatek úszó szigetek nélkül"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"A szűrők, az új beszélgetés gomb és a csevegések / tevékenység váltó megosztja a navigációs sávot. A görgetés közben a tetején maradnak. A feed és chat váltók egy komponenst használnak zökkenőmentes átmenet mellett."</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"Vissza a navigációhoz"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"A bejegyzésszerkesztő a szabványos Vissza gombot használja. A rendszernavigáció kezeli a visszalépést, és a befejezetlen változtatásokat vázlatként menti."</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"Fotó jelző késleltetés nélkül"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"A numerikus számláló helyett egy natív oldaljelző jelenik meg, amelyen egy nagyobb aktív pont látható. A program azonnal követi a fénykép aktuális pozícióját, nem várja meg a görgetés befejezését."</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"Elmosódott háttér"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"Bármely tájolású fénykép a saját tartalmának elmosódott változatát használja háttérként. Az elhelyezett videók már nem tartalmaznak fekete sávokat a fel nem használt területen."</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"Összehangolt szigetek és csillagrendszeri átmenetek"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"Egy kompakt beszélgetés kapcsoló átfedő üveg nélkül."</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"Csökkentette a felső térközt a csevegőlistában."</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"A bejegyzésszerkesztő natív átmenet és megosztott navigációs sáv segítségével nyílik meg."</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"Chat lista megtekintése"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"Eltávolította az extra üveg hátteret a natív kapcsoló körül, és csökkentette a felső térközt. A szűrők, a kategóriák és az új beszélgetés gomb mostantól egy sorban és magasságban jelennek meg."</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"Az iOS koordinálja a képernyő és az eszköztár gomb átmeneteit, beleértve a visszatérési gesztust is, így a szerkesztő külön képernyőkként nyílik meg az aktuális navigációs halomban. A Studio-vázlatok ugyanígy nyílnak meg."</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"Fiók törlése és új beszélgetések"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"A tesztvideókat a rendszer már nem adja hozzá az online hírcsatornához."</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"Frissített regisztráció, avatar vágás és üveg mezők."</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"Külön chat és post képernyők, új chat buborékok és háttérképek."</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"Kezdjen egy üres fiókkal"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"Fix demo videók megjelennek a regisztráció után. Az online fiókok valódi bejegyzéseket használnak; a teszt tartalom külön helyi módban marad."</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"Iratkozz fel hírlevelünkre"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"A fényképek a Mégse és a Kész gombokkal ellátott teljes képernyős vágószerkesztőben nyílnak meg. Az új beviteli mezők natív UITextField vezérlőket használnak a Liquid Glass alkalmazásban. A fénykép kiválasztása előtt megjelenik egy látható sziluett."</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"Új beszélgetések"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"Üveg beszélgetés kártyák és egy profil stílusú kapcsoló. Minden chat külön képernyővel rendelkezik, profil hozzáférés az avatáron keresztül, külön csatolási és küldési gombok, új animált buborékok és megőrzött olvasási pozíció. A készülék minden csevegéshez tárol háttérképeket."</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"Média és bejegyzések"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"A bejegyzésszerkesztő különálló, teljes képernyős oldalként nyílik meg kompakt felső gombokkal. A csevegések támogatják a fényképeket, videókat és hangmellékleteket. Más dokumentumtípusok még nem érhetők el."</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"Kadr online lesz"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"Cloud fiókok egyedi felhasználónevekkel."</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"Profilok, reakciók, követések és csevegések szerver szinkronizálása."</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"Új szinkronizálási állapotképernyő és streaming média."</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"Cloud fiók létrehozása"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"Jelentkezzen be e-mailben egy kód vagy hivatkozás segítségével. A kulcstartó védi a munkamenetet. A felhasználónevek egyediek a Kadr-ban: az új felhasználónévnek legalább egy karakterrel el kell térnie. A kis- és nagybetűk nem külön felhasználónevet hoznak létre."</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"True Sync 2.0"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"A profilok, bejegyzések, reakciók, követések, megjegyzések és üzenetek szerverintegrációval rendelkeznek. A függőben lévő módosítások helyileg tárolódnak. A vázlatok soha nem kerülnek automatikusan közzétételre. A régi tesztfiókok nem kerülnek átadásra személyazonosság igazolása nélkül."</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"Élő üzenetek fogadása"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"Valós idejű frissítések beszélgetések, reakciók és tevékenység, míg az alkalmazás nyitva van. Újra csatlakozik a kapcsolat megszakadása után. A háttérben futó push értesítések még nincsenek konfigurálva."</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"Média"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"Az eredeti fájlok feltöltése darabokban, átkódolás nélkül. A befejezett darabok nem kerülnek újra feltöltésre. A távoli videók streaming linkeket használnak támogatás keresésével. A feltöltés elérhetősége a kiszolgáló tárhely aktiválásától függ."</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"A kapcsolat állapota"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"A szinkronizálás a Studio és a Beállítások alkalmazásban érhető el. Megmutatja a kiszolgáló és a tároló állapotát, az utolsó sikeres szinkronizálást, a függőben lévő változásokat és egy újrapróbálkozási műveletet. A bejelentkezési szolgáltató elérhetősége a kiszolgáló konfigurációjától függ. A Google és az Apple külön beállítást igényel."</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"Az Ön színe és profilja"</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"Videó avatárok időtartam korlát nélkül."</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"Alkalmazás hangsúly: Egyéni szín vagy profil háttérszín."</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"Új stílus kiválasztás, frissített klasszikus profilok és gyorsabb listák."</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"Videó avatárok"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"Válasszon ki egy fényképet vagy videót. Az eredeti videó átkódolás vagy időkorlát nélkül tárolódik, és csendesen ismétlődik. A listák álló előnézetet használnak. Helyi tárolás, biztonsági mentések és átvitel a meglévő szinkronizálási interfészen keresztül támogatott. A szerver még nem csatlakozik."</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"Akcentus az egész App"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"A Beállítások → Alkalmazás kiemelése menüpontban válasszon egy fix színt vagy árnyalatot a profilképből vagy bannerből. Az aktív vezérlők, a lapsávok és a kiemelt ikonok újraindítás nélkül frissülnek."</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"A teljes stílus Picker"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"A rövid menü helyett teljes képernyős megjelenésre váltott, nagy kártyákkal, amelyeken minden profilstílus és a hozzá tartozó háttérkép látható. Nyissa meg a teljes előnézetet, és alkalmazza a stílust."</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"Három klasszikus profil"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"A minimalizmus kompakt horizontális identitással és visszafogott statisztikákkal rendelkezik. A Cinematic nagy borítót, középre helyezett elrendezést és merész tipográfiát használ. A Bright aszimmetrikus identitással, színes kártyákkal és akcentussal rendelkezik. A légköri tervezés megmarad."</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"Teljesítmény és hibajavítások"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"A csevegőüzenetek rendezését és szűrését a rendszer gyorsítótárazza, amíg az adatok vagy a lekérdezés meg nem változik. A videóavatarok csak akkor hoznak létre lejátszót, ha láthatók, és szünetelnek a háttérben. A natív gesztusok és átmenetek megmaradnak. A beállítási képernyők a Lágy görgetés él effektust használják."</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"Frissítési előzmények megtekintése"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"Minden új build telepítése után egyszer megjelenik egy rövid frissítési üzenet. A gomb megnyitja a Beállítások → Frissítések menüpontot a teljes jegyzetek megjelenítésével. Az előzmények a Studio alkalmazásban is elérhetők. A jegyzetek a megfelelő buildhez vannak csomagolva."</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"További fotók és új beszélgetések"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"Profil és üzenetek"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"Nagyobb profilkép, látható cím és egységes ikonok. A beérkezett üzenetek mappájában mostantól üvegváltó, szűrőmenü és egyenletesen elrendezett beszélgetéssorok találhatók."</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"Profil, Keresés és Beérkezett üzenetek"</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"Keresés és médiatár"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"A Keresés mostantól tartalmaz alkotói és bejegyzésszűrőket, médiaelőnézeteket, címkéket és legutóbbi kereséseket. A légkör kategóriák külön profil oldalakra kerültek. Az Üzenetek mostantól támogatja a vázlatokat, a rögzítést és a környezeti műveleteket."</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"Hangüzenetek rögzítése küldés előtt."</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"Profil QR kódok beolvasása."</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"A személyes chat jegyzetek, linkek és fájlok. Az üzenetek a szerveren tárolódnak, és szinkronizálódnak az eszközök között."</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"Server Messageing (kiszolgáló üzenetküldés)"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"A mentett üzenetek szinkronizálnak a szerverrel. A fájlok feltöltése a teljes üzenet elküldése előtt történik. Az újrapróbálkozás nem hoz létre duplikátumot. A szerkesztések, törlések és reakciók szinkronizálódnak a résztvevők között."</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"Cloud Mentett üzenetek és teljes melléklet kézbesítése."</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"A művelet sikertelen."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"Használja az e-mail bejelentkezést."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"Nem sikerült olvasni a mentett adatokat. A fájl változatlanul mentésre került."</string>
+    <string name="kadr_05be0b161b4085f9">"A változtatások mentése sikertelen: %1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"A helyi adatok még nem állnak készen, vagy csak olvashatók."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"A fájl nem elérhető"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"Jelentkezz be vagy hozz létre fiókot a művelet elvégzéséhez."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"A fotó nem támogatott."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"A fiók megváltozott."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"A szerző letiltotta a hozzászólásokat."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"A hozzászólásnak 1-500 karaktert kell tartalmaznia."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"Csak a bejegyzés szerzője rögzítheti a megjegyzéseket."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"Az üzenetnek 1-4000 karaktert kell tartalmaznia."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"Kövesd ezt a felhasználót elsőként."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"A felhasználó nem regisztrált még."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"Jelöljön ki egy fényképet vagy videót."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"Adjon hozzá egy fényképet vagy videót."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"Túl sok fájl van a biztonsági mentésben."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"Érvénytelen útvonal a biztonsági mentésben."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"Nincs elég hely a biztonsági mentés visszaállításához."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"Érvénytelen biztonsági mentés."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"Hiányzik egy médiafájl a biztonsági mentésből."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"A fiók megváltozott a biztonsági mentés visszaállítása közben."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"Felhasználónév: 3–30 latin betű, számjegy, pont vagy aláhúzás."</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"Ez a @felhasználónév foglalt. Legalább egy karaktert módosítson."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"Írjon be egy 1 és 80 karakter közötti nevet."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"Felhasználó"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"Új beszélgetés indítása"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"Keress egy felhasználót, kövesd őt, majd koppints az Üzenet lehetőségre."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"Fájl megnyitása"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"Hozzászólás szerkesztése"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"Új hozzászólás »"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"Ossza meg véleményét"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"Fotók, videók vagy teljes történetek - az eredeti tömörítés nélkül maradnak."</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"Eredeti dokumentumok hozzáadása..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"Fotó vagy videó hozzáadása"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"✓ Cover"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"Make Cover játék"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"Mozgás felfelé"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"Eltávolítás"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"Fotó felirat"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"Post description:"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"Címkék"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"Helyszín"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"Album"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"Kollázs"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"Nem roncsoló vágás"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"Indítás, másodperc"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"Másodpercek vége (opcionális)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"Fedőkeret, másodperc"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"Csak én látom."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"Elrejtés, mint számláló"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"A vázlat automatikusan mentve lesz erre az eszközre."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"Érvénytelen videó indítása"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"Érvénytelen videó vége"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"Érvénytelen fedezeti idő"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"Ellenőrizze a videotartományt."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"A változtatások mentése"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"Stúdió"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"Tervezés"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"Helyet az ötleteidnek"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"Profil tervezési szolgáltatások"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"Létrehozás"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"Vissza"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"Hozzon létre egy profilt, hogy posztoljon, mentse és csevegjen."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"Fiók létrehozása »"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"Az Ön Kadr profilja"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"A helyi fiók az eszközön. A Google / Apple bejelentkezés a szerverkapcsolat után elérhető lesz."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"Egyedi @felhasználónév"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"Rólam szóló információk"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"Fénykép kiválasztva"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"Bejelentkezés a helyi fiókba"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"Szerző"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"Szerzői profil megnyitása"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"Bezárás"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"Találd meg a következő bejegyzésedet"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"Szerző keresése"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"Emberek, fotók, videók és #tag-ek"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"Keresés név vagy @felhasználónév alapján"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"Mit keresünk?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"Név vagy @felhasználónév"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"Keresés törlése"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"Tiszta."</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"Keresés eltávolítása"</string>
+    <string name="kadr_6f96c0f58708d2f4">"Szerzők · %1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"Nincsenek szerzők itt még"</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"Nincsenek szerzők"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"A profilok itt jelennek meg, miután létrehozták őket."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"Próbáljon ki egy másik nevet vagy @becenév."</string>
+    <string name="kadr_606c0471eaac7ba4">"Hozzászólások · %1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"Nincsenek bejegyzések"</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"Próbáljon ki egy másik leírást vagy #tag-et."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"Fotó történet"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"Videó bejegyzés"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"Név, felhasználónév és bio"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"Fotó és videó avatárok"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"Négy különböző elrendezés"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"Fotó színe vagy árnyalata"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"Leírás, linkek és érdeklődési körök"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"Befejezetlen publikációk"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"Kedvenc bejegyzések -"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"Gyűjtemények és borítók"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"Az előzmények megtekintése"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"Folytatás ott, ahol abbahagyta"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"Témák, amelyek érdeklik Önt"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"Lejátszás"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"Hang, sebesség és adagolási elrendezés"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"Beléptetési ellenőrzés"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"Rejtett szavak és kifejezések"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"Kiszolgáló, tároló és kapcsolat állapota"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"Média és ideiglenes fájlok"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"Helyi mód exportálása és visszaállítása"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"A gomb interakciója"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"Android rendszerbeállítások"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"Újdonságok a Kadrban"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"Próbáljon ki egy másik lekérdezést"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"Válasszon ki egy fényképet vagy videót. A videó átkódolás és időkorlát nélkül kerül mentésre."</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"Blokkolás feloldása"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"Szerver fiók létrehozása"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"Helyi mód"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"Függőben lévő változtatások: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"A gyorsítótár kiürítve"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"A gyorsítótár törlése"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"Helyi adatok és média eredetik"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"Szövegméret, mozgás, kontraszt és képernyőolvasó"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"Visszaállítani a biztonsági mentést?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"A biztonsági mentés nem elérhető"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"Eredeti még nem töltött be"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"Hozzászólások · %1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"Beszélgetés indítása"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"Az első megjegyzés inspirálhatja a szerző."</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" 1 · szerző"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"A szerző által kitűzött"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"Tetszik a hozzászólás"</string>
+    <string name="kadr_cd29c666aab21950">"Válasz:%1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"Hozzászólás törlése"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"Írjon egy hozzászólást…"</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"Szerző letiltva hozzászólások"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"Megjegyzés szerkesztése"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"A régi feljegyzések csak az anyag utolsó nézetét tartalmazzák, így a régi idők hiányosak lehetnek."</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"Engedélyezze a mikrofonhozzáférést az Android beállításaiban."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"Kadr Android és iPhone rendszereken"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"E-mail bejelentkezés, megosztott profilok és szerver üzenetküldés."</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"Új beállítások, profilok, QR kódok és statisztikák."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"Interfész nyelvek, videó avatárok és akcentus kiválasztása."</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"Egyetlen szerver"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"Jelentkezz be e-mail kóddal, tartsd biztonságban a munkamenetedet, válassz egyedi felhasználónevet, keress embereket és nyisd meg a profilokat QR kódok segítségével. A bejegyzések, reakciók, követések, megjegyzések és üzenetek ugyanazt a szervert használják, mint az iPhone."</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"Külön chat képernyő, személyes mentett üzenetek, válaszok, reakciók, szerkesztés, törlés, mellékletek, hangüzenetek és helyi háttérképek. Az üzenet létrehozása előtt az eredeti fájlok feltöltése megtörténik."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"Profilok és beállítások"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"Négy stílus nagy előnézetekkel. A hangulat egy nagy fényképet, fokozatos elmosódást és a képből rajzolt hátteret ötvöz. A Studio funkciói hét kereshető Beállítások kategóriában jelennek meg."</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"QR kód és statisztika"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"Teljes képernyős színátmenetek, 12 paletta, 10 minta, lekerekített QR kódok, kép exportálás és szkennelés fényképezőgéppel vagy fotó. A statisztikák valós helyi adatokat, interaktív grafikonokat és 7, 30 és 90 napos időszakokat használnak."</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"Nyelv és elrendezés"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"Készülék nyelv, angol alapértelmezés szerint, fix vagy automatikus akcentus profilkép. A videó avatárok átkódolás és időkorlátozás nélkül kerülnek mentésre."</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"Érvénytelen azonosító."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"Érvénytelen fájlnév."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"A kérés túl nagy."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"Üres kérés."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"Érvénytelen JSON."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"Ez a becenév vagy azonosító már használatban van. Legalább egy karaktert módosítson."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"Nem rendelkezik elegendő jogosultsággal ehhez a művelethez."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"A webhely átmenetileg nem érhető el."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"Érvénytelen munkamenet."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"A munkamenet lejárt. Jelentkezzen be újra."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"Ehhez a művelethez teljes fiók szükséges."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"A tárolás még mindig konfigurálás alatt áll."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"A fájl nem található."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"A kért oldal nem található."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"Kezdje el először a feltöltést."</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"Érvénytelen rész."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"Az alkatrész mérete nem egyezik."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"Még nem minden rész került feltöltésre."</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"A fájlméret ellenőrzése sikertelen."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"Az útvonal nem található."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"A médiatároló még nincs engedélyezve. Kérjük, próbálja meg később."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"Érvénytelen fájlméret."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"Nem támogatott médiatípus."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"Érvénytelen kurzor."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"Maximum 50 változás kérelemre."</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"Nem módosítható valaki más fiókja."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"Érvénytelen szinkronizálási adatok."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"Jelentkezzen be a fiókjába."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"Profil létrehozása."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"Nem tudod követni magad."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"A webhely átmenetileg nem érhető el. Próbálja újra."</string>
+</resources>

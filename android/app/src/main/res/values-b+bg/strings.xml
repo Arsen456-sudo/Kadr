@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"Профил на Кадр"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"Създайте местен профил, за да харесвате, коментирате и качвате видеоклипове."</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"Създаване на локален акаунт"</string>
+    <string name="kadr_d5baefbf5017d9b5">"Продължаване като @%1$s"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"Не можах да отворя профила."</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"Настройки &amp; възстановяване"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"Гледайте без акаунт"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"Снимка на профила"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"Изберете снимка"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"Следваща"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"Прескачане на снимка"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"Не можах да отворя снимката."</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"Потребителско име"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"@потребителското име позволява на другите да намерят вашия профил."</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"@ потребителско име"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"Вашето име *"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"Име"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"Описание на профила"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"Край."</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"Акцент на приложението"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"Съвпадение на профила"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"Автоматично от снимка или банер"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"Избрани"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"Фиксиран акцент"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"Публикации"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"Последователи"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"Следвани"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"Следващият"</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"Следвай ме."</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"Съобщение"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"Настройки"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"Споделяне"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"Повече"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"Изход от акаунта"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"За автора"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"Запазени съобщения"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"Обратно към Разговори"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"Отвори профил @"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"Всичко за Запазено"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"Съобщение"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"Текст на съобщението"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"Изпрати съобщение"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"Добавяне на прикачен файл"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"Снимка"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"Гласово съобщение"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"Поща"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"Изпрати съобщение"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"Файл"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"Фото тапети за десктоп"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"Премахване на тапет"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"Закачане / откачане на разговор"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"Дръжте бележки, връзки, снимки и файлове тук. Те остават на разположение след рестартиране на приложението."</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"Започнете чат с @"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"Отговор"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"Отговор на: "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"Редактиране"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"Запази"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"Отказ"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"Изтриване"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"Вашият личен чат за бележки, връзки и прикачени файлове. В момента се съхранява на това устройство, отделно за всеки акаунт."</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"Запазени съобщения Бележки"</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"Разговори"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"Всички"</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"Закачено"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"С медии"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"Вашите съобщения"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"Влезте, за да започнете разговор."</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"Вход"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"Няма активност."</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"Няма намерени разговори"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"Нови последователи, реакции и коментари ще се появят тук."</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"Опитайте друга заявка, променете филтъра или започнете нов чат."</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"Започнах да те следвам"</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"Хареса ми публикацията ти"</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"Оставете коментар"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"потребител"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"Проект: "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"Прикачени файлове"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"Бележки, връзки, снимки и файлове"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"Откачване"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"Игли"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"Отваряне на запазени съобщения"</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"Отвори профила си"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"Вашият кадър"</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"Вашата история започва тук."</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"Влезте, за да публикувате, запазете любимите си и чат. Не се изисква акаунт, за да видите отворени публикации."</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"Имейл"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"Получаване на имейл за вход"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"Продължете с Гугъл"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"Въведете имейл адреса си."</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"Проверка на пощата"</string>
+    <string name="kadr_4cc82a41bb0687c5">"Изпратихме имейл до %1$s. Въведете кода. Ако имейлът има бутон за влизане, можете да копирате връзката и да я поставите тук."</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"Код или линк от пощата"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"Използвайте друг имейл"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"Създаване на профил"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"Как могат хората да те намерят?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"Потребителското ви име е уникално в Кадр. Използвайте 3–30 знака: цифри, точки или долни черти."</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"Изберете снимка на профила"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"Докоснете силует, за да добавите снимка"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"Създаване на профил"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"Проверете името и потребителското име."</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"Сървърът не успя да потвърди влизането."</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"Не е потвърдил входа."</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"Това не е връзка за вход."</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"Не можа да се защити сесията в ключодържателя."</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"Неуспешно записване на сесията."</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"Не можах да вляза. Проверете пощата и кода."</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" · редактирано"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"▶ Гласово съобщение"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"↓ Отваряне на файл"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"Преглед на публикацията"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"Отговор: "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"Синхронизиране"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"Сметка"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"Преглед без вход"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"Връзка"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"Наличен сървър"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"Няма връзка"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"Проверява се..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"Медийните файлове"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"Налични качвания"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"Сайтът е временно недостъпен"</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"Последна синхронизация"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"Все още не е завършен"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"Има чакащи промени"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"Те остават на устройството до успешно синхронизиране."</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"Не можах да завърша"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"Повторно синхронизиране"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"Не можа да се свърже със сървъра."</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"Файлът е празен."</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"Файлът е променен по време на качване."</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"Инструменти за публикуване"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"Скриване като брой"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"Формат на албума"</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"Формат"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"Създаване на колаж"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"Шаблон"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"Мрежа"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"Вертикално подаване на хартия"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"Мозайка"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"Разстояние на колаж"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"Разстояние между редовете: 0–32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"Надпис на снимката %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"Надпис"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"Изберете рамка на корицата"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s секунда"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"Време на кадъра в секунди"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"Изрязване на видео"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"Оригиналът се запазва"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"Диапазон на видеото"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"Старт и край за секунди"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"Старт"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"Край"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"Прилагане"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"Проверете диапазона."</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"Колажът се нуждае от поне две снимки."</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"Данните за тази промяна са твърде големи, за да бъдат синхронизирани."</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"Харесвам"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"Коментари"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"Няма видеоклипове в тази категория."</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"Следвайте създателите, за да видите техните публикации."</string>
+    <string name="kadr_de57206c51381643" formatted="false">" · В очакване на синхронизация"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"Включване на звука"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"Изключване на звука"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"Изключване на звука"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"Звук е разрешен"</string>
+    <string name="kadr_bf2b07380ccaa58f">"Отвори профила @%1$s"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"Автор на демо видео"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"Премахване на харесване"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"Премахване от Запазени"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"Пауза"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"Пауза на видеото"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"Позиция на възпроизвеждане"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s - Да. %2$s секунда"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"Пусни видеото"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"Пусни"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", закачен"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"Вашият личен чат"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"Запазени съобщения, личен чат, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"повече"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"Отваряне на пълното описание"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"Емисия"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"Профил"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"Добавяне"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"Входящи"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"Изход"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"Нов разговор"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"Редактиране на профила"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"Търсене"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"Филтър за разговори"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"Режим на цял екран"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"Профил код"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"Изберете снимка или видео"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"Премахване на банер"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"Промяна на снимката на профила"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"Промяна на банера"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"Този материал все още не е наличен на местно ниво."</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"Снимка @"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"Авторско пространство"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"Влезте или създайте акаунт"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"Запазени видеоклипове"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"Няма запазени видеоклипове"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"Моля, влезте в профила си, за да запазите видеото на това устройство."</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"Кликнете върху отметка под видеото, за да го добавите тук."</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"Хора, публикации и #тагове"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"Всички"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"Хора"</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"Изчистване на историята"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"Нищо не е намерено"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"Опитайте с друго име, описание или #таг."</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"Автори"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"Фото и видео"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"Последни търсения"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"Теми в Общомедия"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"Не можа да отворите локални данни."</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"Потребителското име трябва да съдържа 3-24 латински букви, цифри или _."</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"Това @потребителско име вече е използвано. Променете поне един знак."</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"Въведете името си."</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"Не можа да се запише профила."</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"Влезте първо."</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"Името трябва да съдържа между 1 и 200 знака."</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"Не можах да запазя профилната снимка."</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"Не можа да се запази видео аватара."</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"Не можах да запазя банера."</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"Изберете един видеоклип или фотоалбум."</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"Не можах да запиша публикацията. Проверете наличното място за съхранение."</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"Моля, изчакайте, докато възстановяването на архива завърши."</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"Локалните данни не могат да се записват."</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"Неуспешно записване на локални данни. Направете място и опитайте отново."</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"Започване на записа"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"Спиране на записа"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"Записано. Можете да слушате преди изпращане."</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"Слушай."</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"Изпрати"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"Разрешаване на достъпа до микрофона в настройките на ОС."</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"До 3 минути"</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"Запазено"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"- Да."</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"Изкл."</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"За теб"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"Откриване"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"Чатове"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"Дейност"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"Описание на публикацията"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"Няма описание"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"Какво ви интересува?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"Готово"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"Пътуване"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"Музика"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"Спорт"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"Филми"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"Видове"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"Технологии"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"Природа"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"Храна"</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"Игри"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"Хумор"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"Снимки"</string>
+    <string name="kadr_27cd4734c9c724e6">"Снимка %1$s от %2$s"</string>
+    <string name="kadr_6ab2caf995be372d">"Снимка %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"Изберете фото зона"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"Плъзнете снимки и мащабиране с два пръста."</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"Към колекцията"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"Нова колекция от 2016"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"Име"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"Частна бележка"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"Бележка"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"Само ти можеш да видиш."</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"Предишна публикация Следваща публикация"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"Вид на публикациите"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"Видео"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"Снимки"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"Скорост"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"Не е интересно"</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"Още като това"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"Скриване на автора"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"Блокиране на автора"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"Редактиране на публикация"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"Изпрати коментар"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"Ред"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"Нов"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"Популярни"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"От автора"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"Влезте, за да коментирате"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"Напиши коментар"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"Не можах да запазя коментара."</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"Все още няма коментари"</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" Автор"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"Влезте, за да взаимодействате"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"Отговорете на @"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"Закачане / Откачване"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"Коментар"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"Всички публикации »"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"Снимки, видеоклипове и фото истории"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"Статистика"</string>
+    <string name="kadr_014d9d168aa977b9">"Харесва: %1$s"</string>
+    <string name="kadr_ac209022ef93f490">"Следваща:%1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"Вашата библиотека"</string>
+    <string name="kadr_36d49bba5583a553">"Записано:%1$s · Чернови:%2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"Харесвания"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"Публикации, които харесвате"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"Вашите коментари и предложения"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"Връщане към разговорите"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"Дизайн, библиотека, поверителност и приложение"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"Няма публикации с етикет мъже."</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"QR код"</string>
+    <string name="kadr_dffcff971a1d72f9">"Код на профила @%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"Контекст"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"Код"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"Палитра"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"Първи цвят"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"Втори цвят на кожата"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"Модел на фона"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"Модел"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"Код за фон"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"Заоблени код маркери"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"Заоблени маркери"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"Кодът остава контрастен на бял фон. Цветът и моделът променят фона около него."</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"Изглед на кода"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"Не можа да генерира кода. Опитай отново."</string>
+    <string name="kadr_73081346de28c243" formatted="false">"Изпращане на код"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"Изображение с вашия дизайн"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"Копирай връзката"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"Връзката е копирана"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"Сканиране на код"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"Разрешаване на достъпа до камерата в настройките на ОС."</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"Запазени"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"Стил на профила"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"Истинският вид на профила ви. Изберете стил, той ще се прилага веднага."</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"Влезте в системата, за да конфигурирате оформлението."</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"Изберете"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"Избрани: 0 "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"Избери: "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"Вашият профил »"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"Създайте профил, за да добавите снимка, потребителско име и собствени видеоклипове."</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"Промяна на снимка"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"Редактиране на име"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"Редактиране на потребителско име"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"Потребителско име"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"Име"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"Уникално @потребителско име: 3-30 латински букви, цифри, точки или _."</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"Уникално @потребителско име: 3-24 латински букви, цифри или _."</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"Блок"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"Не можах да отворя банер видео."</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"Този видеоклип не може да бъде възпроизведен."</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"Неуспешно създаване на видео преглед."</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"Не можах да отворя снимката."</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"Не можах да запазя банерната снимка."</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"Снимка. "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"Видео. "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"Нова публикация »"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"#пътуване #вдъхновение"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"Добавяне на местоположение"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"Затвори публикацията"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"Проекти"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"Пренареждане или изтриване на мултимедия"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"Създайте своята история"</string>
+    <string name="kadr_53c815f3db34302b">"Медия ·%1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"За Пост"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"Докоснете, за да прегледате. Плъзнете бързо наляво един ред, за да изберете корица или да я изтриете. Докоснете Редактиране, за да пренаредите снимките."</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"Публикациите и черновите се съхраняват на този засега."</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"За да се..."</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"Добавяне на снимки"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"Изберете видеоклип"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"Добавяне на описание на публикацията ви"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"Инструменти, надписи и външен вид"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"Разрешаване на коментари"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"Само аз"</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"Публикуване"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"Запазване на чернова"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"Проект "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"Избор на снимки"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"Преглед"</string>
+    <string name="kadr_94496cfd4edf3476">"Не можа да се импортират следните файлове:%1$s. Останалите файлове бяха добавени."</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"Преглед"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"Корица"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"Описанието може да бъде до 2200 знака."</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"Не можах да запиша публикацията."</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"Запазване на публикация?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"Затваряне на редактора"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"Продължи"</string>
+    <string name="kadr_68b7be5b27055e64">"Снимка %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"Здрач"</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"Океан"</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"Аврора."</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"Праскова"</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"Сапфир"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"Лавандула"</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"Манго"</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"Мента"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"Графит"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"Руби."</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"Зора."</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"Полунощ."</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"Няма"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"Орбити"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"Вълни"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"Точки"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"Диагонали"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"Пръстени"</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"Съзвездия"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"Лъчи"</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"Венчелистчета"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"Контури"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"Намиране на функция или настройка"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"Профил, връзка и качване"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"Актуализации"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"Хаптик обратна връзка"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"Автоматичен звук"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"Скорост на възпроизвеждане"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"Кой може да започне чат"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"Блокирани потребители"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"Блокирано"</string>
+    <string name="kadr_97ae3286724d659a">"Отблокиране @%1$s"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"Филтър за коментарни думи"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"Думи, разделени със запетая"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"Кеш"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"Архивиране"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"Възстановяване на архив"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"Сървърният акаунт се възстановява чрез влизане. Архивите на локалния прототип са достъпни само в локален режим."</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"Език на приложението"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"Достъпност"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"Размер на текста, намаляване на движението, прозрачност - Настройки на системата"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"Профил и външен вид"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"Стил, акцент, връзка и код"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"Моят код"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"Градиенти, модели и споделяне"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"Преглед на профила"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"Публикации и анализи"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"Публикации, чернови и статистика"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"Моите публикации »"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"Редактиране, покриване и лични бележки"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"Моята статистика"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"Данни за това устройство"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"Библиотека"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"Запазени, колекции и история на преглед"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"Колекции и Запазени"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"Преглед на историята"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"Продължете да гледате"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"Хранене и възпроизвеждане"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"Интереси, скорост на аудио и видео"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"Моите интереси и хоби"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"Поверителност &amp; комуникация"</string>
+    <string name="kadr_0388132352634024" formatted="false">"Филтър за съобщения, блокиране и думи"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"Данни и синхронизация"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"Връзки, кеширане и локално архивиране"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"Приложение"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"Хаптик обратна връзка, достъпност и актуализации"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"Вашето пространство за работа"</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"Вашите харесвания"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"Поведение на приложението"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"Търсенето намира функции във всички категории."</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"Външен вид"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"Стил"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"Акцент"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"За теб"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"Запознайте се с автора"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"Връзки"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"Съдържание на профила"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"Видео банер Старт рамка"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"Закачени публикации"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"Сподели профила си"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"Свързване и съхранение"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"Местни данни"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"Копията в локален режим остават налични. Сървърният акаунт се възстановява чрез влизане и синхронизиране."</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"Вашето съдържание"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"Анализи"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"Статистическите данни за това устройство се съхраняват отделно от анализите от страна на сървъра."</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"Взаимодействие"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"Всичко за Кадр"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"Този профил все още не е достъпен на местно ниво."</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"Използвайте синхронизация за сървър акаунт. Експортирането на споделен кеш на няколко профила е забранено."</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"Възстановяване на локални данни?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"Текущите профили и публикации ще бъдат заменени от резервното копие."</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"Възстановяване"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"Редактиране на публикация"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"Описание"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"Частен пост"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"Достъпно само за вас"</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"Номер на снимката"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"Следвайте този потребител, за да започнете чат."</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"Не можа да зареди данните. Опитай отново."</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"Съобщението трябва да съдържа от 1 до 4000 знака."</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7 дни"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30 дни"</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90 дни"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"Период на статистиката"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"Прегледи"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"Метрична диаграма"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"Докоснете графиката, за да видите деня и точната стойност."</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"Активни дни на екскурзията"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"Максимум на ден"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"Профил сега"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"Формати на публикации"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"Прегледите отчитат различните публикации, гледани през всеки ден. Паузата отново не увеличава броя. Една и съща публикация в различни дни се брои по веднъж всеки ден. Публикациите са групирани по дата на създаване; недатирани публикации се появяват само в общата сума. Общите суми в профила показват текущите данни, а не растежа. Интензивността на фона следва прегледите и публикациите в избрания период."</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"Как да четете статистиката"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"Публикации за период"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"Прегледи в този период"</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"Публикации по дни"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"Елементи, разгледани по дни"</string>
+    <string name="kadr_f3ae3454e3c8579b">"Видео · %1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"Снимка ·%1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"Текущи данни, изтеглени на това устройство. Пълният анализ на обхвата от страна на сървъра все още не е свързан."</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"Статистика на това устройство."</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" Показванията се отчитат отделно за всеки ден. Вашите чернови са изключени от публикуваните публикации."</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" По-старите записи съдържат само най-скорошния изглед на всяка публикация, така че по-ранните дни може да са непълни."</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"Ден"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"Количество"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"Избран ден от седмицата"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"Няма налични данни за този период"</string>
+    <string name="kadr_010ec971a3396e06">"Видео:%1$s, Снимка:%2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"Няма активност."</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"Има активност след тихия период"</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"Същото като предходния период"</string>
+    <string name="kadr_1eea7bd378d88ea7">"%1$s в сравнение с предишния период"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"Меко стартиране"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"Бавно научаваш ритъма."</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"Активен период на работа"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"Изпълнен с енергия"</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"Атмосфера"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"Минимализмът"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"Кинематографично"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"Ярко"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"Праскова"</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"Мента"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"Лилаво."</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"Синя"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"Розово"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"Хора, които следвам"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"Никой."</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"Пълно изображение"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"Квадрат"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"Портрет"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"По дата на публикуване"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"По автор"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"По тип носител"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"Текст за добре дошли"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"Връзки, разделени с интервали"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"Стартирайте за секунди"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"До три"</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"Име на първата колекция"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"Колекция"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"Колекции"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"Всички запазени"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"Нова колекция от 2016"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"Име на колекцията"</string>
+    <string name="kadr_60b85cc257c3f5fc">"Публикации:%1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"Корица на колекцията"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"Преместване на всички в друга колекция"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"Преместване"</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"История"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s - Да. %2$s секунда"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"Лихви"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Kadr"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"Добре."</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"Актуализации на кадрите"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"Инсталирана е нова версия на приложението."</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"Какво е новото · "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"Настройки → Актуализации"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"Езици на интерфейса и стабилен профил"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"Английският е основният език. Интерфейсът автоматично следва езика на iPhone."</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"Пакетни преводи, регионални формати и поддръжка за езици отдясно наляво."</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"Стабилизиран профил на превъртане, снимки, замъгляване, цвят на фона."</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"Език на устройството"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"Текстът на интерфейса, грешките, съветите, етикетите за достъпност и бележките за актуализацията използват пакетирани езикови ресурси. Системата избира езика, като английският е резервният. Вашите съобщения, имена и публикации остават на оригиналния си език."</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"Регионални формати"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"Датите и числата следват системната локализация. Числени полета приемат локалния десетичен разделител. Формат аргументи в преводи се проверяват отделно от текста."</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"Плавно превъртане на профила"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"Премахнати са принудителните нулирани превъртания и нестабилното разстояние отдолу. Снимката, размазването и градиентът се движат заедно. Несвързаните промени в настройките вече не презареждат изображението или нулират цвета му."</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"Нова икона, фонове и запазени съобщения"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"Ново лого без букви: мека рамка и символ за игра."</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"Син и зелен фон с наслоена икона на композитора на икони."</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"12 палитри и 12 модели за вашия код фон."</string>
+    <string name="kadr_14412c788af470db" formatted="false">"Лични Запазени съобщения чат за текст, връзки, снимки и файлове."</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"Икона на приложението"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"Приложението използва нова икона на приложение. Рамката и символът за възпроизвеждане са отделни векторни слоеве. Системата изобразява материала на стъклото, отраженията и дълбочината."</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"Палитра и простота"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"Заглушен син и зелен фон, светъл централен символ и меки ъгли. Иконата няма буква К, текст или малки декоративни детайли."</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"Още фонове за кодове"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"Новите цветове и модели включват мрежи, диагонали, пръстени, съзвездия, лъчи, венчелистчета, мозайки и контури. Палитрите използват мрежа във фоновия лист. Моделите имат отделно меню. Екранът на живо и експортираното изображение използват идентична геометрия на шаблона."</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"Запазени съобщения в папка \"Входящи\""</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"Запазените съобщения остават в началото на разговорите ви след влизане. Той поддържа текст, връзки, снимки, гласови съобщения, файлове, споделени публикации, търсене, редактиране и изтриване. Всеки акаунт има отделни данни и чернови, които оцеляват рестартирането на приложението."</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"Подготовка за съхранение на сървъра"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"Запазените съобщения имат свой собствен интерфейс за съхранение със стабилни съобщения и собственост на акаунта. Съхранението в момента е локално. Неговите съобщения, прикачени файлове, чернови и изтривания остават извън редовното синхронизиране на чата, докато не се свърже специално съхранение на сървъра."</string>
+    <string name="kadr_d352236519023da3" formatted="false">"Цветни статистики и местни превключватели"</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"Нов екран за статистика с интерактивни графики и 7/30/90-дневни периоди."</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"Динамичният градиент реагира на активността, а долната цветова скала се запълва плавно."</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"Системните превключватели вместо текст включват и изключват."</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"Статистика от реални данни"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"Дневни графики показват разгледани публикации и нови публикации, сравнения с предходния период, точни дневни стойности, активни дни и дневния максимум. Неактивните дни показват нула. Не се измисля процент на растеж, когато липсват предишни данни."</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"Профил и формати"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"Текущите публикации, харесванията, последователите и коментарите се показват отделно. Пръстеновидната диаграма показва съотношението на снимките към видеото. Другите потребителски профили никога не включват историята ви на частно гледане."</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"Живи тапети на живо"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"Цветовете остават спокойни без активност и стават по-богати, когато се увеличават прегледите и публикациите. По-нисък градиент постепенно се издига и остава скрит на нула. Анимации спазват Намаляване на движението."</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"По-точно изчисление"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"Повтарящите се паузи на една и съща публикация не увеличават дневния брой. Старата история се запазва и непълните исторически данни са маркирани. Пълният анализ на обхвата от страна на сървъра все още не е свързан. Общите суми в профила използват данни, изтеглени на устройството."</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"Превключватели по предназначение"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"Хаптични обратна връзка, автоматичен звук, коментари, публикуване на поверителност и скрити харесвания използват местни контроли. Промените се записват без презареждане на целия списък по време на анимацията."</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"Голям код и фон на цял екран"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"Големият код е в средата на екрана."</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"Градиентът и моделът запълват целия екран."</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"Три действия в долната стъклена лента; персонализирането се отваря в листове."</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"Центриран код"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"Голям, висококонтрастен код с меки ъгли замества малката карта. Името и потребителското ви име са под него, с фон, който запълва екрана."</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"Компактен контролен панел"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"Долната лента съдържа фон, код и споделяне. Палитри, персонализирани градиентни цветове и модели се отварят в собствен лист. Промените на фона не регенерират кода."</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"Външен вид и споделяне"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"Запазените настройки на акаунта ви ще продължат да работят. Използвайте листа за споделяне, за да изпратите изображение с код или копирайте връзката към профила си."</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"Организирани настройки и вашия код"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"Всички функции на Студио са групирани в седем ясно дефинирани категории настройки."</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"Търсенето намира конкретни функции във всички категории."</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"Нов код с меки ъгли, градиенти, модели и експортиране на изображения."</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"Един контролен център"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"Настройките заменят отделното студио. Седем категории организират външния вид на профила, публикациите и анализите, библиотеката, емисиите и възпроизвеждането, поверителността и комуникацията, данните и синхронизирането и предпочитанията за приложенията. Свързаните функции са групирани във всяка категория."</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"Всички функции са запазени"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"Чертежи, редактиране на публикации, закачане, колекции и корици, лични бележки, история, продължаване на гледането, местни статистики, интереси, акценти, блокиране, филтри за думи и локални резервни копия остават на разположение."</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"Код с символ"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"Отделен екран с градиент карта, четири палитри, потребителски цветове, четири модели, опции за маркер и споделяне на изображения. Външният вид на кода ви се запазва за всеки акаунт. Лека тиха зона около кода запазва надеждността на сканирането."</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"Фиксирана навигация и нов изглед на снимките"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"Превключвателят за чат и бутоните са закрепени в горния екран без бутона за търсене."</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"Система бутон назад и жест, за да се върнете към публикуване."</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"Незабавни снимки на страници с точки и замъглени фонове около прикрепените носители."</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"Чатове без плаващи острови"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"Филтрите, новият бутон за разговор и превключвателят за чатове / дейност споделят навигационната лента. Те остават в горната част, докато превъртате. Превключвателите за емисии и чат използват един компонент с плавен преход."</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"Назад Навигация на страниците"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"Редакторът на публикации използва стандартния бутон Назад. Системната навигация обработва жеста за връщане и незавършените промени се записват като чернова."</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"Снимка без забавяне на индикатора"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"Индикаторът за нативна страница с по-голяма активна точка замества цифровия брояч. Тя следва текущата позиция на снимката веднага, без да чака анимацията за превъртане да приключи."</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"Замъглен фон"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"Снимките с всякаква ориентация използват замъглена версия на собственото си съдържание като фон. Поставените видеоклипове вече нямат черни ленти, покриващи неизползваното пространство."</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"Подредени острови и преходи на системите"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"Един компактен превключвател за разговори без припокриващо се стъкло."</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"Намалява се горната разредка в списъка с чатове."</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"Редакторът на публикации се отваря с естествен преход и споделена навигационна лента."</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"Списък с чатове"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"Премахна допълнителния стъклен фон около местния превключвател и намали горното разстояние. Филтрите, категориите и новият бутон за разговор вече споделят един ред и височина."</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"Редакторът се отваря като отделен екран в текущия навигационен стек. координира преходите на екрана и бутоните на лентата с инструменти, включително жеста за връщане. Студийните чернови се отварят по същия начин."</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"Изчистване на акаунта и нови разговори"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"Тестовите видеоклипове вече не се добавят към онлайн емисията."</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"Актуализирана регистрация, изрязване на аватари и стъклени полета."</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"Отделни чат и пост екрани, нови чат мехурчета и тапети."</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"Започнете с празен акаунт"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"Фиксирани демо видеоклипове, които се появяват след регистрация. Онлайн акаунтите използват реални публикации; тестовото съдържание остава в отделен локален режим."</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"Регистрирай се сега"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"Снимките се отварят в редактор за изрязване на цял екран с бутони Отказ и Готово. Новите полета за въвеждане използват местни контроли в течно стъкло. Преди да изберете снимка, се появява видим силует."</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"Нови разговори"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"Стъклени разговорни карти и профилен превключвател. Всеки чат има отделен екран, достъп до профила чрез аватара, отделни бутони за прикачване и изпращане, нови анимирани мехурчета и запазена позиция за четене. Фото тапети се съхраняват за всеки чат на това устройство."</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"Медии и публикации"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"Редакторът на публикации се отваря като отделна страница на цял екран с компактни горни бутони. Чатовете поддържат снимки, видеоклипове и аудио прикачени файлове. Други видове документи все още не са налични."</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"Кадр отива онлайн"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"Облачни акаунти с уникални потребителски имена."</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"Сървър синхронизация на профили, реакции, следене и чатове."</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"Нов екран за състояние на синхронизация и стрийминг медии."</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"Акаунт в облака"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"Влезте по имейл, като използвате код или връзка. Ключодържател защитава сесията. Потребителските имена са уникални в Кадр: новото потребителско име трябва да се различава с поне един знак. Стойността на главните букви не създава отделно потребителско име."</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"Истинска синхронизация"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"Профилите, публикациите, реакциите, последователите, коментарите, частните отметки и съобщенията имат сървърна интеграция. Чакащите промени се съхраняват локално. Черновите никога не се публикуват автоматично. Старите тестови акаунти не се прехвърлят без потвърждение на самоличността."</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"Съобщения на живо"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"В реално време актуализира разговори, реакции и дейност, докато приложението е отворено. Той се свързва отново след загуба на връзка. Известията за изпращане на фона все още не са конфигурирани."</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"Медия"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"Оригиналните файлове се качват на парчета без транскодиране. Завършените парчета не се качват отново. Отдалечените видеоклипове използват стрийминг връзки с търсене на поддръжка. Наличността на качване зависи от активирането на сървърното хранилище."</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"Статус на връзката"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"Синхронизацията е налична в Студио и Настройки. Той показва състоянието на сървъра и съхранението, последното успешно синхронизиране, чакащи промени и повторно действие. Наличността на доставчика за влизане зависи от конфигурацията на сървъра. Гугъл и Епъл изискват отделна настройка."</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"Вашият цвят и вашият профил"</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"Видео аватари без ограничение на продължителността."</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"Акцент на приложението: Цвят по избор или цвят на фона на профила."</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"Нов избор на стил, актуализирани класически профили и по-бързи списъци."</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"Видео аватари"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"Изберете снимка или видеоклип. Оригиналното видео се съхранява без транскодиране или ограничение на продължителността и се връща тихо. Списъците използват неподвижен преглед. Поддържат се локално съхранение, архивиране и прехвърляне чрез съществуващия интерфейс за синхронизиране. Сървърът все още не е свързан."</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"Акцент в цялото приложение"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"В Настройки → Акцент на приложението изберете фиксиран цвят или нюанс от профилната си снимка или банер. Активни контроли, лентата на разделите и акцент икони актуализират без рестартиране."</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"Пълен стил на избор"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"Цял екран замества краткото меню, с големи карти, показващи всеки стил на профила и неговия фон на снимката. Отворете пълен преглед и приложете стила."</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"Три класически профила"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"Минимализмът има компактна хоризонтална идентичност и задържана статистика. Кинематографичното използва голяма корица, центрирано оформление и смела типография. Ярко има асиметрична идентичност, цветни карти и акцент действия. Дизайнът на атмосферата е запазен."</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"Ефективност и корекции на грешки"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"Сортирането и филтрирането на чата се кешират, докато данните или заявката не се променят. Видео аватарите създават плейър само когато са видими и се паузират на заден план. Запазват се местните жестове и преходи. Екранът за настройки използва ефекта \"Меко превъртане\"."</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"Хронология на актуализацията"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"Кратко съобщение за актуализация се появява веднъж след инсталирането на всяка нова компилация. Неговият бутон отваря Настройки → Актуализации с пълните бележки. Историята е налична и в Студио. Бележките са в комплект със съответната конструкция."</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"Още снимки и нови разговори"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"Профил и съобщения"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"По-голяма снимка на профила, видимо заглавие и последователни икони. Входящата кутия вече има стъклен превключвател, меню за филтриране и равномерно подравнени редове за разговори."</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"Профил, търсене и папка \"Входящи\""</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"Търсене и медиен архив"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"Търсенето вече има филтри за създател и публикация, медийни визуализации, тагове и скорошни търсения. Категориите за атмосферата са преместени на отделни страници с профили. Съобщенията вече поддържат чернови, закачане и контекстни действия."</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"Запис на гласови съобщения преди изпращане."</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"Сканиране на профил кодове."</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"Вашият личен чат за бележки, връзки и файлове. Съобщенията се съхраняват на сървъра и се синхронизират между вашите устройства."</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"Съобщения на сървъра"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"Запазените съобщения се синхронизират със сървъра. Файловете се качват, преди да бъде изпратено цялото съобщение. Повторният опит не създава дубликат. Редакциите, изтриванията и реакциите се синхронизират между участниците."</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"Облак запазени съобщения и пълна доставка на прикачени файлове."</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"Операцията е неуспешна."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"Използвайте имейл вход."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"Не можах да прочета запазени данни. Файлът се записва непроменен."</string>
+    <string name="kadr_05be0b161b4085f9">"Неуспешно записване на промените: %1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"Локалните данни все още не са готови или само за четене."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"Файлът не е наличен"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"Влезте или създайте акаунт, за да извършите това действие."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"Снимката не се поддържа."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"Акаунтът е променен."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"Авторът е забранил коментарите."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"Коментарът трябва да съдържа 1-500 знака."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"Само авторът на публикацията може да закача коментари."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"Съобщението трябва да съдържа 1-4000 знака."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"Следвайте този потребител първи."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"Съобщения за този потребител не са налични."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"Изберете снимка или видеоклип."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"Добавете снимка или видеоклип."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"Твърде много файлове в архива."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"Невалиден път в архива."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"Няма достатъчно място за възстановяване на архивното копие."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"Невалидни резервни данни."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"Липсва мултимедиен файл от архивното копие."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"Профилът е променен при възстановяване на архива."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"Потребителско име: 3-30 латински букви, цифри, точки или долни черти."</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"Това @потребителско име е заето. Променете поне един знак."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"Въведете име между 1 и 80 знака."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"Потребител"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"Започване на нов разговор"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"Намерете потребител, следвайте го и докоснете Съобщение."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"Отвори файл"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"Редактиране на публикация"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"Нов пост »"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"Споделете мнението си"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"Снимки, видеоклипове или цели истории - оригиналите се запазват без компресия."</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"Добавяне на оригинали..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"Добавяне на снимка или видео"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"Покритие"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"Направи покритие"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"Премести нагоре"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"Премахване"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"Надпис на снимката"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"Описание на публикацията"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"Тагове"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"Местоположение"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"Албум"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"Колаж"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"Неразрушително изрязване на материали"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"Стартиране, секунди"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"Крайни секунди (по избор)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"Рамка на капака, секунди"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"Само аз мога да го видя."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"Скриване като брой"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"Черновата се записва автоматично на това устройство."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"Невалидно видео старт"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"Невалиден край на видеото"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"Невалидно време за покриване"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"Проверете видео обхвата."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"Запазване на промените"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"Студио"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"Проектиране"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"Място за вашите идеи"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"Дизайн на профила"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"Създаване"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"Назад"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"Създайте профил, за да публикувате, запазвате и чатите."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"Създаване на акаунт"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"Вашият Кадр профил"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"Локалният акаунт на това устройство. Входът ще бъде на разположение след свързване със сървъра."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"Уникален @ потребителско име"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"За мен"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"Избрана е снимка"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"Влизане в локалния акаунт"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"Автор"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"Отвори профила на автора"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"Затвори"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"Намерете следващата си публикация"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"Намери автора"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"Хора, снимки, видеоклипове и #тагове"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"Търсене по име или @потребителско име"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"Какво търсим?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"Име или @потребителско име"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"Изчистване на търсенето"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"Изчистване"</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"Премахване на търсенето"</string>
+    <string name="kadr_6f96c0f58708d2f4">"Автори ·%1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"Няма автори тук."</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"Няма намерени автори"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"Профилите ще се появят тук, след като са създадени."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"Опитайте друго име или @псевдоним."</string>
+    <string name="kadr_606c0471eaac7ba4">"Публикации ·%1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"Няма намерени публикации"</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"Опитайте друго описание или #таг."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"Фото история на деня"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"Видео постинг"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"Име, потребителско име и биография"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"Фото и видео аватари"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"Четири различни оформления"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"Цвят или нюанс на снимката"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"Описание, линкове и интереси"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"Незавършени публикации"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"Любими публикации"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"Колекции и корици"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"Преглед на историята"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"Продължете оттам, където сте спрели"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"Теми, от които се интересувате"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"Възпроизвеждане"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"Звук, скорост и оформление на подаването"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"Контрол на достъпа"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"Скрити думи и фрази"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"Състояние на сървъра, съхранението и връзката"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"Медии и временни файлове"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"Експортиране и възстановяване на локален режим"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"Взаимодействие с бутони"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"Настройки на системата"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"Какво е новото в Кадр"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"Опитайте друга заявка"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"Изберете снимка или видеоклип. Видеото се записва без ограничения за транскодиране и продължителност."</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"Отблокиране"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"Акаунт на сървър"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"Локален режим"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"Очаквани промени: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"Кешът е изчистен"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"Изчистване на кеша"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"Местните данни и медийни оригинали"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"Размер на текста, движение, контраст и екранен четец"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"Възстановяване на архив?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"Архивът не е наличен"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"Оригиналът все още не е зареден"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"Коментари ·%1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"Започване на разговор"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"Първият коментар може да вдъхнови автора."</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" · автор"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"Изпратени от автора"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"Харесвам коментара"</string>
+    <string name="kadr_cd29c666aab21950">"Отговор:%1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"Отказ на отговор"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"Напиши коментар…"</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"Авторът е забранил коментарите"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"Редактиране на коментар"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"Старите записи съдържат само последния изглед на материала, така че старите дни могат да бъдат непълни."</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"Разрешаване на достъпа до микрофона в настройките на Андроид."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"Свържете се с нас чрез Андроид и Айфон"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"Влизане в имейл, споделени профили и съобщения на сървъра."</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"Нови настройки, профили, кодове и статистика."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"Интерфейс езици, видео аватари и избор на акцент."</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"Единичен сървър"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"Влезте с имейл код, запазете сесията си защитена, изберете уникално потребителско име, намерете хора и отворете профили, използвайки кодове. Публикации, реакции, последователи, коментари и съобщения използват същия сървър като iPhone."</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"Отделен чат екран, лични запазени съобщения, отговори, реакции, редактиране, изтриване, прикачени файлове, гласови съобщения и местни тапети. Оригиналните файлове се качват преди създаването на съобщението."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"Профили и настройки"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"Четири стила с големи визуализации. Атмосферата съчетава голяма снимка, постепенно замъгляване и фон, изтеглен от изображението. Функциите на Студио вече са в седем категории с възможност за търсене."</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"Код и статистика"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"Градиенти на цял екран, 12 палитри, 10 шаблона, закръглени кодове, експортиране на изображения и сканиране с камера или снимка. Статистиката използва реални местни данни, интерактивни графики и 7, 30 и 90-дневни периоди."</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"Език и оформление"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"Език на устройството, английски по подразбиране, фиксиран или автоматичен акцент от профилна снимка. Видео аватари се записват без транскодиране и ограничение на продължителността."</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"Невалиден идентификатор."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"Невалидно име на файл."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"Заявката е твърде голяма."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"Празна заявка."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"Невалиден JSON."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"Този псевдоним или идентификатор вече се използва. Променете поне един знак."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"Нямате достатъчно разрешения за тази операция."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"Сайтът е временно недостъпен."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"Невалидна сесия."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"Сесията ви е изтекла. Влезте отново."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"Това действие изисква пълна сметка."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"Все още се конфигурира хранилището."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"Страницата не е намерена."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"Страницата не е намерена."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"Започнете качване първо."</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"Невалидна част."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"Размерът на частта не съвпада."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"Не всички части са качени все още."</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"Проверката на размера на файла не успя."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"Страницата не е намерена."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"Медия магазин все още не е разрешен. Моля, опитайте отново по-късно."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"Невалиден размер на файла."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"Неподдържан тип носител."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"Невалиден курсор."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"Максимум 50 промени на заявка."</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"Не можете да промените акаунта на някой друг."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"Невалидни данни за синхронизиране."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"Влезте в профила си."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"Създаване на профил."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"Не можете да следвате себе си."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"Сайтът е временно недостъпен. Опитай отново."</string>
+</resources>

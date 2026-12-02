@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"Profiel op Kadr"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"Maak een lokaal profiel aan om video\'s te liken, commentaar te geven en te uploaden."</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"Een lokaal account aanmaken"</string>
+    <string name="kadr_d5baefbf5017d9b5">"Doorgaan als @%1$s"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"Kon profiel niet openen."</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"Instellingen &amp; herstellen"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"Kijken zonder account"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"Profiel foto bekijken"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"Selecteer foto"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"Volgende"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"Foto overslaan"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"Kon foto niet openen."</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"Gebruikersnaam"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"Met de @gebruikersnaam kunnen anderen je profiel vinden."</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"@gebruikersnaam"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"Uw naam *"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"Naam"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"Profielbeschrijving van de klant"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"Afsluiten"</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"App Accent 2.0"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"Match profiel achtergrond"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"Automatisch van foto of banner"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"Geselecteerd"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"Vast accent"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"Berichten"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"Volgers"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"Volgend"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"Volgen"</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"Volg"</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"Bericht"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"Instellingen"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"Aandeel"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"Meer"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"Afmelden van account"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"Over de auteur"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"Opgeslagen berichten"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"Terug naar Gesprekken"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"Open profiel @"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"Over Saved op Facebook"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"Bericht"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"Berichttekst"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"Stuur een bericht"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"Bijlage toevoegen"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"Foto"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"Spraakbericht"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"Post"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"Bericht verzenden"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"Bestand"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"Foto achtergronden 1"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"Verwijder de achtergrond"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"Gesprek vastmaken / losmaken"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"Bewaar hier notities, links, foto\'s en bestanden. Ze blijven beschikbaar na het opnieuw starten van de app."</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"Start een chat met @"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"Antwoord"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"Reactie op: "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"Bewerken"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"Bewaren"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"Annuleren"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"Verwijderen"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"Uw persoonlijke chat voor notities, links en bijlagen. Het wordt momenteel op dit apparaat opgeslagen, afzonderlijk voor elk account."</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"Opgeslagen berichten Notities"</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"Gesprekken"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"Iedereen."</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"Vastgemaakt"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"Met media"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"Uw berichten bekijken"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"Meld je aan om een gesprek te beginnen."</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"Inloggen"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"Nog geen activiteit"</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"Geen gesprekken gevonden"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"Nieuwe volgers, reacties en commentaren verschijnen hier."</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"Probeer een andere zoekopdracht, wijzig het filter of start een nieuwe chat."</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"Ben je gaan volgen"</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"Vind je post leuk"</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"Een reactie achterlaten"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"gebruiker"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"Ontwerp: "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"Bijlagen"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"Notities, Links, Foto\'s en Bestanden"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"Ontkoppelen"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"Pin"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"Opgeslagen berichten openen"</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"Profiel openen"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"Uw Kadr"</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"Uw verhaal begint hier."</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"Meld je aan om te posten, favorieten op te slaan en te chatten. Er is geen account nodig om open berichten te bekijken."</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"E-mail"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"Ontvang login e-mail"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"Ga verder met Google"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"Vul uw e-mailadres in."</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"Controleer de mail"</string>
+    <string name="kadr_4cc82a41bb0687c5">"We hebben een e-mail gestuurd naar %1$s. Voer de code in. Als de e-mail een aanmeldingsknop bevat, kunt u de link kopiëren en hier plakken."</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"Code of link van mail"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"Een ander e-mailadres gebruiken"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"Profiel aanmaken"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"Hoe kunnen mensen jou vinden?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"Uw gebruikersnaam is uniek voor Kadr. Gebruik 3-30 tekens: a-z, cijfers, punten of onderstrepingstekens."</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"Profielfoto selecteren"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"Tik op het silhouet om een foto toe te voegen"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"Profiel aanmaken"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"Controleer naam en gebruikersnaam."</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"Server kon de aanmelding niet bevestigen."</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"Apple heeft de login niet bevestigd."</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"Dit is geen login link."</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"De sessie kon niet worden beveiligd in de sleutelhanger."</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"Kan de sessie niet opslaan."</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"Kan niet inloggen. Controleer uw mail en code."</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" · bewerkt"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"▶ Spraakbericht"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"↓ Bestand openen"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"▶ Bericht bekijken"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"Antwoord: "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"Synchroniseren"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"Account"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"Bekijk zonder login"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"Verbinding"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"Server beschikbaar"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"Geen verbinding met internet"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"Ik ben benieuwd..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"Mediabestanden"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"Beschikbare uploads"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"Deze website is tijdelijk niet beschikbaar."</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"Laatste synchronisatie"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"Nog niet voltooid"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"Heeft lopende wijzigingen"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"Ze blijven op het apparaat totdat de synchronisatie is voltooid."</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"Kon niet afmaken"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"Synchronisatie herhalen"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"Kan geen verbinding maken met de server."</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"Het bestand is leeg."</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"Bestand gewijzigd tijdens upload."</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"Hulpmiddelen voor publiceren"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"Verbergen als count"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"Album formaat:"</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"Formaat"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"Maak een collage"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"Sjabloon"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"Raster"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"Verticale voeding"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"Mozaïek"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"Collage-afstand"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"Tussenruimte: 0-32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"Fotobijschrift %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"Bijschrift"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"Selecteer Cover Frame"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s sec"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"Frametijd in seconden"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"Video bijsnijden"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"Het origineel wordt behouden"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"Videobereik van 1080p"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"Start en eind in seconden"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"Start"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"Einde"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"Toepassen"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"Controleer het bereik."</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"Een collage heeft minimaal twee foto\'s nodig."</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"De gegevens voor deze wijziging zijn te groot om te worden gesynchroniseerd."</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"Vind ik leuk"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"Reacties"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"Er zijn geen video\'s in deze categorie."</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"Volg makers om hun berichten te zien."</string>
+    <string name="kadr_de57206c51381643" formatted="false">" · Wachten op synchronisatie"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"Geluid inschakelen"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"Geluid dempen"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"Geluid gedempt"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"Geluid ingeschakeld"</string>
+    <string name="kadr_bf2b07380ccaa58f">"Profiel @%1$s openen"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"Demo video auteur"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"Verwijder Like"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"Verwijder uit favorieten"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"Pauze"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"Video pauzeren"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"Afspeelpositie"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s - Ja. %2$s sec"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"Video afspelen"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"Afspelen"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", gespeld"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"Uw privé chat"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"Opgeslagen berichten, Persoonlijke chat, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"meer"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"Volledige beschrijving openen"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"Feed"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"Profiel"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"Toevoegen"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"Postvak IN"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"Uitloggen"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"Een nieuw gesprek"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"Profiel bewerken"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"Zoeken"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"Gespreksfilter"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"Volledig scherm modus"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"QR Code Profiel"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"Selecteer foto of video"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"Banner verwijderen"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"Profielfoto wijzigen"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"Banner wijzigen"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"Dit materiaal is nog niet lokaal beschikbaar."</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"Foto @"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"De auteur ruimte"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"Inloggen of een account aanmaken"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"Opgeslagen video\'s"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"Geen opgeslagen video\'s"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"Log in om video op te slaan op dit apparaat."</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"Klik op de bladwijzer onder de video om deze hier toe te voegen."</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"Mensen, berichten en #tags"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"Allemaal"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"Mensen"</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"Geschiedenis wissen"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"Niets gevonden »"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"Probeer een andere naam, beschrijving of #tag."</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"Auteurs"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"Foto en video"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"Recente zoekopdrachten"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"Onderwerpen in Kadr"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"Lokale gegevens kunnen niet worden geopend."</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"De gebruikersnaam moet 3-24 Latijnse letters, cijfers of _ bevatten."</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"Deze @gebruikersnaam is al in gebruik. Wijzig ten minste één teken."</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"Vul uw naam in."</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"Kan profiel niet opslaan."</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"Log eerst in."</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"Naam moet tussen 1 en 200 tekens bevatten."</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"Kan profielfoto niet opslaan."</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"Kan video-avatar niet opslaan."</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"Kan banner niet opslaan."</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"Selecteer een enkel video- of fotoalbum."</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"Het bericht kon niet worden opgeslagen. Controleer uw beschikbare opslagruimte."</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"Wacht tot het herstel van de back-up is voltooid."</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"Lokale gegevens zijn niet schrijfbaar."</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"Kan lokale gegevens niet opslaan. Maak ruimte en probeer het opnieuw."</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"Start de opname"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"Stoppen met opnemen"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"Opgenomen. U kunt luisteren voordat u verzendt."</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"Luister."</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"Versturen"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"Toegang tot microfoon toestaan in iOS-instellingen."</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"Tot 3 minuten opnemen"</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"Opgeslagen"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"Aan"</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"Uit"</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"Voor jou"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"Ontdekken"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"Chats"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"Activiteit"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"Post beschrijving:"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"Geen beschrijving beschikbaar"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"Wat interesseert u?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"Gereed"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"Reizen"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"Muziek"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"Sport"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"Films"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"Soort"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"Technologie"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"Natuur"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"Voedsel"</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"Spellen"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"Humor"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"Foto\'s"</string>
+    <string name="kadr_27cd4734c9c724e6">"Foto %1$s van %2$s"</string>
+    <string name="kadr_6ab2caf995be372d">"Foto %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"Selecteer fotogebied"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"Sleep foto\'s en zoom met twee vingers."</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"Naar de collectie"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"Nieuwe collectie 2017"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"Naam"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"Privé opmerking"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"Opmerking"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"Alleen jij kunt zien."</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"Vorige bericht Volgende bericht"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"Soort berichten"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"Video\'s"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"Foto\'s"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"Snelheid"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"Niet interessant"</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"Meer zoals dit"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"Verberg auteur"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"Auteur blokkeren"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"Bericht bewerken"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"Reactie verzenden"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"Volgorde"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"Nieuw"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"Populair"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"Van de auteur"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"Log in om te reageren"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"Schrijf een review"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"Kan de reactie niet opslaan."</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"Nog geen reacties"</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" · Auteur"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"Log in om te reageren"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"Antwoord @"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"Vastmaken / losmaken"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"Opmerking"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"Alle berichten weergeven"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"Foto\'s, video\'s en fotoverhalen"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"Statistieken"</string>
+    <string name="kadr_014d9d168aa977b9">"Vind ik leuk: %1$s"</string>
+    <string name="kadr_ac209022ef93f490">"Volgende: %1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"Uw bibliotheek bekijken"</string>
+    <string name="kadr_36d49bba5583a553">"Opgeslagen: %1$s · Concepten: %2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"Vind-ik-leuks"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"Berichten die je leuk vond"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"Uw opmerkingen en vragen"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"Terug naar Gesprekken"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"Ontwerp, bibliotheek, privacy en toepassing"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"Er zijn nog geen posts."</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"QR Code"</string>
+    <string name="kadr_dffcff971a1d72f9">"Profiel QR-code @%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"Achtergrond"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"Code"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"Palet"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"Eerste kleur"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"De tweede kleur"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"Gekleurde achtergrond patroon"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"Patroon"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"QR Code Achtergrond"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"QR Code Markers"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"Afgeronde markeringen"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"De code blijft contrasterend op een witte achtergrond. Kleur en patroon veranderen de achtergrond eromheen."</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"Codeweergave"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"QR code kan niet worden gegenereerd. Probeer het nog eens."</string>
+    <string name="kadr_73081346de28c243" formatted="false">"QR Code Verzenden"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"Afbeelding met uw ontwerp"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"Link kopiëren"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"Link gekopieerd"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"QR Code scannen"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"Cameratoegang toestaan in iOS-instellingen."</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"Opgeslagen"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"Profielstijl"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"De echte look van je profiel. Kies een stijl, het zal onmiddellijk van toepassing zijn."</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"Log in om de lay-out te configureren."</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"Kies"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"Geselecteerd: 1 "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"Selecteer: "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"Uw profiel bekijken"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"Maak een account aan om een foto, gebruikersnaam en je eigen video\'s toe te voegen."</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"Foto wijzigen"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"Naam bewerken"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"Gebruikersnaam bewerken"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"Gebruikersnaam"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"Naam"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"Unieke @gebruikersnaam: 3-30 Latijnse letters, cijfers, punten of _."</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"Unieke @gebruikersnaam: 3-24 Latijnse letters, cijfers of _."</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"Blok"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"Kan de bannervideo niet openen."</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"Deze video kan niet worden afgespeeld."</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"Kan videovoorbeeld niet maken."</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"Kon foto niet openen."</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"Kan bannerfoto niet opslaan."</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"Foto. "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"Video. "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"Nieuw bericht »"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"#reizen #inspiratie #reistips"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"Locatie toevoegen"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"Sluit bericht"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"Concepten"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"Media opnieuw ordenen of verwijderen"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"Maak je verhaal"</string>
+    <string name="kadr_53c815f3db34302b">"Media · %1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"Over Post NL"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"Tik op om een voorbeeld te bekijken. Veeg een rij naar links om een cover te kiezen of te verwijderen. Tik op \'Wijzig\' om de volgorde van foto\'s te wijzigen."</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"Berichten en concepten worden voorlopig op deze iPhone bewaard."</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"Ik heb een..."</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"Foto\'s toevoegen"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"Selecteer video"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"Voeg een beschrijving toe van je bericht"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"Gereedschappen, bijschriften en uiterlijk"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"Reacties toestaan"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"Alleen voor mij"</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"Publiceren"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"Concept opslaan"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"Concept · "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"Selecteer foto\'s"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"Bekijken"</string>
+    <string name="kadr_94496cfd4edf3476">"Kan deze bestanden niet importeren: %1$s. De overige bestanden werden toegevoegd."</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"Voorbeeld"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"Omslag"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"De beschrijving kan maximaal 2200 tekens bevatten."</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"Kan post niet opslaan."</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"Een bericht opslaan?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"Editor sluiten"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"Ga verder"</string>
+    <string name="kadr_68b7be5b27055e64">"Foto %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"Schemer"</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"Oceaan"</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"Noorderlicht"</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"Perzik"</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"Saffier"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"Lavendel"</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"Mango"</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"Munt"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"Grafiet"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"Robijnroodcolor"</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"Ochtend"</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"Middernacht"</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"Geen"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"Omloopbanen"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"Golven"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"Punten"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"Diagonaal"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"Ringen"</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"Sterrenbeelden"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"Stralen"</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"Bloemblaadjes"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"Contouren"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"Functie of instellingen zoeken"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"Account, verbinding en uploaden"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"Updates"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"Haptische feedback"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"Automatisch geluid"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"Afspeelsnelheid 1000 MB/s"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"Wie kan een chat starten"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"Geblokkeerde gebruikers"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"Geblokkeerd"</string>
+    <string name="kadr_97ae3286724d659a">"Deblokkeren @%1$s"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"Opmerking woordfilter"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"Door komma\'s gescheiden woorden"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"Cache"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"Back-up"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"Back-up herstellen"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"Het serveraccount wordt hersteld door in te loggen. Lokale Prototype-archieven zijn alleen beschikbaar in de lokale modus."</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"Taal van de app"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"Toegankelijkheid"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"Tekstgrootte, VoiceOver, vermindering van beweging, transparantie - iOS Systeeminstellingen"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"Profiel en uiterlijk"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"Stijl, accent, link en QR-code"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"QR Code"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"Verlopen, patronen en delen"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"Profiel voorbeeld"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"Berichten en analyses"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"Berichten, concepten en statistieken"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"Mijn berichten »"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"Bewerken, Cover en Privé notities"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"Mijn statistieken"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"Gegevens op dit apparaat"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"Bibliotheek"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"Opgeslagen, collecties en bekijkgeschiedenis"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"Verzamelingen en Opgeslagen"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"Geschiedenis bekijken"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"Doorgaan met kijken"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"Feed en afspelen"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"Interesses, audio- en videosnelheid"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"Mijn interesses en hobby\'s"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"Privacy &amp; communicatie"</string>
+    <string name="kadr_0388132352634024" formatted="false">"Bericht, Blok en Woordfilter"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"Gegevens en synchronisatie"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"Verbindingen, cache en lokale back-up"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"App"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"Haptische feedback, toegankelijkheid en updates"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"Uw ruimte inrichten"</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"Jouw Likes"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"Gedrag van app"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"Zoeken vindt functies in alle categorieën."</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"Verschijning"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"Stijl"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"Accent"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"Over u en mij"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"Ontmoet de auteur"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"Links"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"Profiel inhoud"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"Video Banner Start Frame"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"Gepinned posts"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"Profiel delen"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"Verbinding en opslag"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"Lokale gegevens"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"Kopieën in de lokale modus blijven beschikbaar. Het serveraccount wordt hersteld via login en synchronisatie."</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"Uw inhoud bekijken"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"Analyse"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"Statistieken op dit apparaat worden apart opgeslagen van analyses aan de serverzijde."</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"Interactie"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"Informatie over Kadr"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"Dit profiel is nog niet lokaal beschikbaar."</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"Synchronisatie gebruiken voor serveraccount. Exporteren van gedeelde cache van meerdere accounts is uitgeschakeld."</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"Lokale gegevens herstellen?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"Huidige profielen en berichten worden vervangen door de back-up."</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"Herstellen"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"Bericht bewerken"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"Beschrijving"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"Privébericht verzenden"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"Alleen beschikbaar voor jou"</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"Foto nummer 1"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"Volg deze gebruiker om een chat te starten."</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"Kan geen gegevens laden. Probeer het nog eens."</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"Het bericht moet 1 tot 4000 tekens bevatten."</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7 dagen"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30 dagen garantie"</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90 dagen garantie"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"Statistieken Periode"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"Weergaven"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"Grafiek metrisch"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"Tik op de grafiek om de dag en de exacte waarde te zien."</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"Actieve dagen"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"Maximum per dag"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"Profiel nu aanmaken"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"Post formaten"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"Weergaven tellen verschillende berichten die elke dag worden bekeken. Als u opnieuw pauzeert, wordt de telling niet verhoogd. Eenzelfde post op verschillende dagen telt één keer per dag. Berichten worden gegroepeerd op aanmaakdatum; ongedateerde berichten verschijnen alleen in het totaal. Profieltotalen geven actuele gegevens weer in plaats van groei. De achtergrondintensiteit volgt weergaven en berichten in de geselecteerde periode."</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"Hoe lees je statistieken"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"Berichten per periode"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"Weergaven in deze periode"</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"Berichten per dag"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"Items bekeken per dag"</string>
+    <string name="kadr_f3ae3454e3c8579b">"Video · %1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"Foto · %1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"Huidige gegevens gedownload naar dit apparaat. Volledige server-side reach analytics is nog niet aangesloten."</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"Statistieken van dit apparaat."</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" Weergaven worden voor elke dag apart geteld. Je concepten worden uitgesloten van gepubliceerde berichten."</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" Oudere records bevatten alleen de meest recente weergave van elke post, dus eerdere dagen kunnen onvolledig zijn."</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"Dag"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"Hoeveelheid"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"Geselecteerde dag"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"Geen gegevens beschikbaar voor deze periode"</string>
+    <string name="kadr_010ec971a3396e06">"Video: %1$s, Foto: %2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"Nog geen activiteit"</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"Er is activiteit na de stilteperiode"</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"Zelfde als de vorige periode"</string>
+    <string name="kadr_1eea7bd378d88ea7">"%1$s vergeleken met de vorige periode"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"Soft Start 2.0"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"Je krijgt langzaam het ritme."</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"Actieve periode 2016"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"Gevuld met energie"</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"Atmosfeer"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"Minimalistisch"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"Cinematisch"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"Heldere"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"Perzik"</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"Munt"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"Paars"</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"Blauw"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"Roze"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"Mensen die ik volg"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"Niemand."</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"Volledige afbeelding bekijken"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"Vierkant"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"Portret"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"Op datum zoeken"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"Op auteur zoeken"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"Op mediatype"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"Welkom tekst"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"HTTPS-links, gescheiden door spaties"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"Start in seconden"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"Tot drie"</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"Naam van de eerste collectie"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"Collectie"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"Verzamelingen"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"Alle opgeslagen items"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"Nieuwe collectie 2017"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"Naam van de collectie"</string>
+    <string name="kadr_60b85cc257c3f5fc">"Berichten: %1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"De cover van de collectie"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"Alles verplaatsen naar andere collectie"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"Verplaatsen"</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"Geschiedenis"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s - Ja. %2$s sec"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"Interest"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Kadr"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"Oké."</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"Kadr updates"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"Nieuwe applicatie versie geïnstalleerd."</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"Wat is er nieuw · "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"Instellingen → Updates"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"Interfacetalen en stabiel profiel"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"Engels is de basistaal. De interface volgt automatisch de iPhone taal."</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"Gebundelde vertalingen, regionale formaten en ondersteuning voor rechts-naar-links talen."</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"Gestabiliseerd profiel scrollen, foto\'s, onscherpte, achtergrondkleur."</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"Apparaattaal"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"Interfacetekst, fouten, hints, toegankelijkheidslabels en updateopmerkingen gebruiken gebundelde taalbronnen. Het systeem selecteert de taal, met Engels als back-up. Uw berichten, namen en berichten blijven in hun oorspronkelijke taal."</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"Regionale formaten"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"Datums en getallen volgen de systeemtaal. Numerieke velden accepteren het lokale decimale scheidingsteken. Format argumenten in vertalingen worden gecontroleerd afzonderlijk van de tekst."</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"Vloeiend profiel scrollen"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"Verwijderde geforceerde scroll-resets en onstabiele onderste afstand. De foto, de vervaging en het verloop bewegen samen. Niet-gerelateerde instellingen veranderen niet langer de afbeelding opnieuw laden of de kleur opnieuw instellen."</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"Nieuw pictogram, QR achtergronden en opgeslagen berichten"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"Een nieuw logo zonder letters: een zachte rand en een speelsymbool."</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"Een blauwe en teal achtergrond met een gelaagd pictogram van de pictogramcomponist."</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"12 paletten en 12 patronen voor uw QR code achtergrond."</string>
+    <string name="kadr_14412c788af470db" formatted="false">"Een persoonlijke chat met opgeslagen berichten voor tekst, links, foto\'s en bestanden."</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"Pictogram van toepassing"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"De iOS app gebruikt een nieuw AppIcon. Het frame en het afspeelsymbool zijn afzonderlijke vectorlagen. Het systeem geeft het glasmateriaal, reflecties en diepte weer."</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"Palet en eenvoud"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"Een gedempte blauwe en teal achtergrond, een licht centraal symbool en zachte hoeken. Het icoon heeft geen letter K, tekst of kleine decoratieve details."</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"Meer QR achtergronden"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"Nieuwe kleuren en patronen zijn onder andere rasters, diagonalen, ringen, sterrenbeelden, stralen, bloemblaadjes, mozaïeken en contouren. Paletten gebruiken een raster in het achtergrondblad. Patronen hebben een apart menu. Het live scherm en de geëxporteerde afbeelding gebruiken identieke patroongeometrie."</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"Opgeslagen berichten in Inbox"</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"Opgeslagen berichten blijven bovenaan je gesprekken staan nadat je bent ingelogd. Het ondersteunt tekst, links, foto\'s, voicemails, bestanden, gedeelde berichten, zoeken, bewerken en verwijderen. Elk account heeft aparte gegevens en concepten die overleven app herstart."</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"Voorbereiden op serveropslag"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"Opgeslagen berichten heeft een eigen opslaginterface met stabiele bericht-UUID\'s en accounteigendom. Opslag is momenteel lokaal. De berichten, bijlagen, concepten en verwijderingen blijven buiten de reguliere chatsynchronisatie totdat speciale serveropslag is aangesloten."</string>
+    <string name="kadr_d352236519023da3" formatted="false">"Kleurrijke statistieken en Native Switches"</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"Nieuw statistiekenscherm met interactieve grafieken en 7/30/90-dagen periodes."</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"Het dynamische verloop reageert op activiteit en de onderste kleurschaal vult soepel."</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"Systeem schakelt in plaats van tekst aan en uit."</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"Statistieken vanuit echte data"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"Dagelijkse grafieken tonen bekeken berichten en nieuwe berichten, vergelijkingen met de vorige periode, exacte dagelijkse waarden, actieve dagen en het dagelijkse maximum. Inactieve dagen tonen nul. Er wordt geen groeipercentage bedacht als er eerdere gegevens ontbreken."</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"Profiel en Formaten"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"Huidige berichten, likes, volgers en reacties worden apart weergegeven. Een ringdiagram toont de foto-tot-video verhouding. Andere profielen bevatten nooit uw privé kijkgeschiedenis."</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"Live wallpapers"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"Kleuren blijven kalm bij geen activiteit en worden rijker naarmate het aantal weergaven en berichten toeneemt. Een lager gradiënt stijgt geleidelijk en blijft verborgen bij nul. Animaties respecteren Beweging verminderen."</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"Nauwkeurigere berekening"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"Herhaalde pauzes op hetzelfde bericht verhogen de dagelijkse telling niet. Oude geschiedenis wordt bewaard en onvolledige historische gegevens worden gemarkeerd. Volledige server-side reach analytics is nog niet aangesloten. Profieltotalen gebruiken gegevens die naar het apparaat zijn gedownload."</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"Schakelaars per doel"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"Haptische feedback, automatisch geluid, commentaren, post privacy en verborgen likes gebruiken native UISwitch controles. Wijzigingen worden opgeslagen zonder de hele lijst opnieuw te laden tijdens de animatie."</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"Grote QR Code en Volledige Schermachtergrond"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"De grote QR code staat in het midden van het scherm."</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"Het verloop en patroon vullen het hele scherm."</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"Drie acties in de onderste glazen balk; aanpassing wordt geopend in bladen."</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"Gecentreerde code"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"Een grote, contrastrijke QR-code met zachte hoeken vervangt de kleine kaart. Je naam en gebruikersnaam staan eronder, met een achtergrond die het scherm vult."</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"Compacte besturing"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"De onderste balk bevat Achtergrond, Code en Delen. Paletten, aangepaste verloopkleuren en patronen worden geopend in een eigen werkblad. De QR-code wordt niet opnieuw gegenereerd door achtergrondwijzigingen."</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"Verschijning en delen"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"Uw opgeslagen accountinstellingen blijven werken. Gebruik het deelvenster om een QR-code te versturen of kopieer je profiellink."</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"Georganiseerde instellingen en uw QR-code"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"Alle Studio-functies zijn gegroepeerd in zeven duidelijk omschreven instellingencategorieën."</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"Zoeken vindt specifieke functies in alle categorieën."</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"Nieuwe QR-code met zachte hoeken, gradiënten, patronen en afbeelding export."</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"Eén controlecentrum"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"Instellingen vervangt de aparte Studio. Zeven categorieën organiseren profielweergave, berichten en analyses, bibliotheek, feed en afspelen, privacy en communicatie, gegevens en synchronisatie en app-voorkeuren. Gerelateerde functies worden binnen elke categorie gegroepeerd."</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"Alle functies opgeslagen"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"Concepten, post-editing, pinnen, collecties en covers, privé notities, geschiedenis, doorgaan met kijken, lokale statistieken, interesses, accenten, blokkeren, woordfilters en lokale back-ups blijven beschikbaar."</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"QR code met karakter"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"Een apart QR-scherm met een gradiëntkaart, vier paletten, aangepaste kleuren, vier patronen, markeropties en het delen van afbeeldingen. Uw code verschijning wordt opgeslagen per account. Een lichte stille zone rond de code behoudt de scanbetrouwbaarheid."</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"Vaste navigatie en nieuwe fotoweergave"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"De chatwisselaar en knoppen zijn vastgemaakt in het bovenste deelvenster zonder de zoekknop."</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"Systeem terug knop en gebaar om terug te keren naar het plaatsen."</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"Instant foto pagina stippen en wazige achtergronden rond aangepaste media."</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"Chats zonder drijvende eilanden"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"Filters, de nieuwe conversatieknop en de Chats / Activiteit-schakelaar delen de navigatiebalk. Ze blijven bovenaan staan tijdens het scrollen. Feed- en chat switchers gebruiken één component met een soepele overgang."</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"Terug naar navigatie"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"De post editor gebruikt de standaard Back knop. Systeemnavigatie behandelt het terug gebaar en onvoltooide wijzigingen worden opgeslagen als concept."</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"Foto zonder indicatorvertraging"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"Een native pagina-indicator met een grotere actieve stip vervangt de numerieke teller. Het volgt de huidige fotopositie onmiddellijk, zonder te wachten tot de scrollanimatie is voltooid."</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"Wazige achtergrond"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"Foto\'s van elke oriëntatie gebruiken een wazige versie van hun eigen inhoud als achtergrond. Aangepaste video\'s hebben niet langer zwarte balken die de ongebruikte ruimte bedekken."</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"Uitgelijnd Eilanden en Systeem Transities"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"Eén compacte gespreksschakelaar zonder overlappend glas."</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"De bovenste afstand in de chatlijst is verminderd."</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"De berichteneditor wordt geopend met een standaardovergang en een gedeelde navigatiebalk."</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"Chatlijst van de maand"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"De extra glazen achtergrond rond de native switcher verwijderd en de bovenste afstand verminderd. Filters, categorieën en de nieuwe conversatieknop delen nu één rij en hoogte."</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"De editor wordt geopend als een afzonderlijk scherm in de huidige navigatiestack. iOS coördineert de overgangen tussen scherm- en werkbalkknoppen, inclusief het terugkeergebaar. Studio-concepten worden op dezelfde manier geopend."</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"Account wissen en nieuwe gesprekken"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"Testvideo\'s worden niet langer toegevoegd aan de online feed."</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"Bijgewerkte registratie, avatar bijsnijden en glazen velden."</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"Afzonderlijke chat- en postschermen, nieuwe chatballonnen en achtergronden."</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"Begin met een leeg account"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"Demovideo\'s die na registratie verschijnen. Online accounts gebruiken echte berichten; test content blijft in een aparte lokale modus."</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"Schrijf je in"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"Foto\'s worden geopend in een schermvullende bijsnijdingseditor met knoppen Annuleren en Gereed. Nieuwe invoervelden gebruiken native UITextField-besturingselementen in Liquid Glass. Er verschijnt een zichtbaar silhouet voordat u een foto kiest."</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"Nieuwe gesprekken"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"Glazen conversatie kaarten en een profiel-stijl switcher. Elke chat heeft een apart scherm, profiel toegang via de avatar, aparte bijlage en verzendknoppen, nieuwe geanimeerde bellen en behouden leespositie. Foto achtergronden worden opgeslagen voor elke chat op dit apparaat."</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"Media en berichten"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"De post editor opent als een aparte pagina op volledig scherm met compacte bovenste knoppen. Chats ondersteunen foto\'s, video\'s en audiobijlagen. Andere documenttypen zijn nog niet beschikbaar."</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"Kadr gaat online"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"Cloudaccounts met unieke gebruikersnamen."</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"Serversynchronisatie van profielen, reacties, volgen en chats."</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"Nieuw synchronisatiestatusscherm en streaming media."</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"Een cloudaccount"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"Meld je aan via e-mail met een code of link. Keychain beschermt de sessie. Gebruikersnamen zijn uniek in Kadr: een nieuwe gebruikersnaam moet ten minste één teken verschillen. Hoofdletters maken geen aparte gebruikersnaam aan."</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"True Sync"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"Profielen, berichten, reacties, volgers, opmerkingen, privé bladwijzers en berichten hebben serverintegratie. Wijzigingen in behandeling worden lokaal opgeslagen. Concepten worden nooit automatisch gepubliceerd. Oude testaccounts worden niet overgedragen zonder identiteitscontrole."</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"Live berichten delen"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"Realtime updates van gesprekken, reacties en activiteit terwijl de app is geopend. Het maakt opnieuw verbinding na een verbindingsverlies. Pushmeldingen op de achtergrond zijn nog niet geconfigureerd."</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"Media"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"Originele bestanden uploaden in stukken zonder transcodering. Voltooide stukken worden niet opnieuw geüpload. Video\'s op afstand gebruiken streaming links met zoeken naar ondersteuning. Uploadbeschikbaarheid is afhankelijk van de activering van serveropslag."</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"Verbindingsstatus"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"Synchroniseren is beschikbaar in Studio en Instellingen. Het toont de server- en opslagstatus, de laatste succesvolle synchronisatie, lopende wijzigingen en een opnieuw proberen actie. De beschikbaarheid van aanmeldingsproviders is afhankelijk van de serverconfiguratie. Google en Apple vereisen een aparte installatie."</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"Uw kleur en uw profiel"</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"Videoavatars zonder duurlimiet."</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"Toepassingsaccent: Aangepaste kleur of profielachtergrondkleur."</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"Nieuwe stijl selectie, bijgewerkte klassieke profielen en snellere lijsten."</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"Avatars voor video\'s"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"Kies een foto of video. Originele video wordt opgeslagen zonder transcodering of een duurlimiet en loopt stil. Lijsten gebruiken een stilstaande voorvertoning. Lokale opslag, back-ups en overdracht via de bestaande synchronisatieinterface worden ondersteund. De server is nog niet verbonden."</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"Accent door de App"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"Kies in Instellingen → App-accent een vaste kleur of een tint van je profielfoto of banner. Actieve besturingselementen, de tabbladbalk en accentpictogrammen worden bijgewerkt zonder opnieuw te starten."</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"Een volledige stijl kiezer"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"Een volledig scherm vervangt het korte menu, met grote kaarten die elke profielstijl en de achtergrondfoto tonen. Open een volledige voorvertoning en pas de stijl toe."</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"Drie klassieke profielen"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"Minimalisme heeft een compacte horizontale identiteit en ingetogen statistieken. Cinematic gebruikt een grote cover, gecentreerde lay-out en gedurfde typografie. Bright heeft een asymmetrische identiteit, kleurrijke kaarten en accentacties. Het Atmosphere-ontwerp blijft behouden."</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"Prestaties en bugfixes"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"Sorteren en filteren van chats worden in cache opgeslagen totdat de gegevens of query wordt gewijzigd. Videoavatars maken alleen een speler wanneer ze zichtbaar zijn en pauzeren op de achtergrond. Native gebaren en overgangen blijven behouden. Instellingenschermen gebruiken het effect Zachte scrollrand."</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"Updategeschiedenis"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"Na het installeren van elke nieuwe build verschijnt er een kort updatebericht. De knop opent Instellingen → Updates met de volledige notities. De geschiedenis is ook beschikbaar in Studio. Notities worden gebundeld met de bijbehorende build."</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"Meer foto\'s en nieuwe gesprekken"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"Profiel en Berichten"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"Een grotere profielfoto, een zichtbare titel en consistente pictogrammen. De inbox heeft nu een glazen schakelaar, filtermenu en gelijkmatig uitgelijnde conversatie rijen."</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"Profiel, Zoeken en Inbox"</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"Zoeken en Media Bibliotheek"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"Zoeken heeft nu maker en post filters, media previews, tags en recente zoekopdrachten. Sfeercategorieën verplaatst naar aparte profielpagina\'s. Berichten ondersteunen nu concepten, vastmaken en contextacties."</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"Neem spraakberichten op voordat u ze verzendt."</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"Scannen profiel QR-codes."</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"Uw persoonlijke chat voor notities, links en bestanden. Berichten worden opgeslagen op de server en gesynchroniseerd tussen uw apparaten."</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"Server Messaging instellen"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"Opgeslagen berichten worden gesynchroniseerd met de server. Bestanden worden geüpload voordat het volledige bericht wordt verzonden. Als u het opnieuw probeert, wordt er geen duplicaat gemaakt. Bewerkingen, verwijderingen en reacties worden gesynchroniseerd tussen deelnemers."</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"Cloud opgeslagen berichten en complete bijlage levering."</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"De bewerking is mislukt."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"Gebruik e-mail login."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"Kan opgeslagen gegevens niet lezen. Bestand ongewijzigd opgeslagen."</string>
+    <string name="kadr_05be0b161b4085f9">"Kan wijzigingen niet opslaan: %1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"Lokale gegevens zijn nog niet klaar of alleen-lezen."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"Bestand niet beschikbaar"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"Log in of maak een account aan om deze actie uit te voeren."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"Foto niet ondersteund."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"Account is gewijzigd."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"De auteur heeft reacties uitgeschakeld."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"Opmerking moet 1-500 tekens bevatten."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"Alleen de auteur van het bericht kan reacties vastmaken."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"Bericht moet 1-4000 tekens bevatten."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"Volg deze gebruiker eerst."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"Berichten voor deze gebruiker zijn niet beschikbaar."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"Selecteer een foto of video."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"Voeg een foto of video toe."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"Te veel bestanden in de back-up."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"Ongeldig pad in de back-up."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"Onvoldoende ruimte om de back-up te herstellen."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"Ongeldige back-upgegevens."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"Een mediabestand ontbreekt in de back-up."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"De account is gewijzigd tijdens het herstellen van de back-up."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"Gebruikersnaam: 3-30 Latijnse letters, cijfers, punten of onderstrepingstekens."</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"Deze @gebruikersnaam is bezet. Wijzig ten minste één teken."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"Voer een naam in tussen 1 en 80 tekens."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"Gebruiker"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"Een nieuw gesprek starten"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"Zoek een gebruiker, volg hem/haar en tik op Bericht."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"Bestand openen"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"Bericht bewerken"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"Nieuw bericht »"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"Deel uw mening"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"Foto\'s, video\'s of hele verhalen - de originelen worden bewaard zonder compressie."</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"Originelen worden toegevoegd..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"Foto of video toevoegen"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"✓ Cover"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"Maak een Cover"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"Omhoog gaan"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"Verwijderen"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"Bijschrift bij foto"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"Post beschrijving »"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"Tags"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"Locatie"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"Album"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"Collage"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"Niet-destructief bijsnijden"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"Start, seconden"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"Eindseconden (optioneel)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"Afdekraam, seconden"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"Alleen ik kan het zien."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"Verbergen als count"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"Het concept wordt automatisch opgeslagen op dit apparaat."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"Ongeldige video start"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"Ongeldig video-einde"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"Ongeldige covertijd"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"Controleer het videobereik."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"Wijzigingen opslaan"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"Studio"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"Ontwerp"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"Een plek voor uw ideeën"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"Profielontwerp en -ontwikkeling"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"Aanmaken"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"Terug"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"Maak een profiel aan om te posten, op te slaan en te chatten."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"Maak een account aan"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"Uw Kadr profiel"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"De lokale account op dit apparaat. Google / Apple login zal beschikbaar zijn na serververbinding."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"Unieke @gebruikersnaam"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"Over mij /"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"Foto geselecteerd"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"Aanmelden bij lokale account"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"Auteur"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"Open auteursprofiel"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"Sluiten"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"Vind je volgende post"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"Zoek auteur »"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"Mensen, foto\'s, video\'s en #tags"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"Zoeken op naam of @gebruikersnaam"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"Waar zijn we naar op zoek?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"Naam of @gebruikersnaam"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"Zoeken wissen"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"Duidelijk"</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"Verwijder zoekopdracht"</string>
+    <string name="kadr_6f96c0f58708d2f4">"Auteurs · %1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"Er zijn nog geen auteurs"</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"Geen auteurs gevonden"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"Profielen verschijnen hier nadat ze zijn aangemaakt."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"Probeer een andere naam of @nickname."</string>
+    <string name="kadr_606c0471eaac7ba4">"Berichten · %1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"Geen posts gevonden"</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"Probeer een andere beschrijving of #tag."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"Fotoverhaal van de dag"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"Video post -"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"Naam, gebruikersnaam en bio"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"Foto en video avatars"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"Vier verschillende lay-outs"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"Fotokleur of tint"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"Beschrijving, Links en Interesses"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"Onvoltooide publicaties"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"Favoriete berichten"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"Collecties en Covers"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"Geschiedenis bekijken"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"Ga verder waar u gebleven bent"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"Onderwerpen waarin u geïnteresseerd bent"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"Afspelen"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"Geluid, snelheid en toevoer lay-out"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"Toegangscontrole voor kantoor"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"Verborgen woorden en zinnen"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"Server-, opslag- en verbindingsstatus"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"Media en tijdelijke bestanden"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"Exporteren en herstellen van lokale modus"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"Interactie met knoppen"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"Android-systeeminstellingen"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"Wat is er nieuw in Kadr"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"Probeer een andere zoekopdracht"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"Kies een foto of video. Video wordt opgeslagen zonder transcodering en duurlimieten."</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"Deblokkeren"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"Serveraccount"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"Lokale modus"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"In behandeling zijnde wijzigingen: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"Cache is leeggemaakt"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"Cache wissen"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"Lokale data en media originelen"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"Tekstgrootte, beweging, contrast en schermlezer"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"Back-up herstellen?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"Back-up niet beschikbaar"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"Origineel nog niet geladen"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"Reacties · %1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"Een gesprek beginnen"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"De eerste opmerking kan de auteur inspireren."</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" · auteur"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"Gepind door de auteur"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"Like de reactie"</string>
+    <string name="kadr_cd29c666aab21950">"Antwoord: %1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"Reactie annuleren"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"Schrijf een reactie…"</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"Auteur uitgeschakelde reacties"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"Reactie bewerken"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"Oude records bevatten alleen de laatste weergave van het materiaal, dus oude dagen kunnen onvolledig zijn."</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"Toestaan microfoon toegang in Android-instellingen."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"Kadr voor Android en iPhone"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"E-mail aanmelden, gedeelde profielen en server messaging."</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"Nieuwe instellingen, profielen, QR-codes en statistieken."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"Interface talen, video avatars en accent selectie."</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"Enkele server"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"Meld je aan met een e-mailcode, houd je sessie veilig, kies een unieke gebruikersnaam, vind mensen en open profielen met QR-codes. Posts, reacties, volgers, opmerkingen en berichten gebruiken dezelfde server als iPhone."</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"Een apart chatscherm, persoonlijke opgeslagen berichten, antwoorden, reacties, bewerken, verwijderen, bijlagen, voicemails en lokale achtergronden. Originele bestanden worden geüpload voordat een bericht wordt gemaakt."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"Profielen en instellingen"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"Vier stijlen met grote previews. Atmosphere combineert een grote foto, geleidelijke vervaging en een achtergrond die uit de afbeelding is getrokken. Studio-functies zijn nu beschikbaar in zeven doorzoekbare categorieën van Instellingen."</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"QR Code en Statistieken"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"Volledig scherm gradiënten, 12 paletten, 10 patronen, afgeronde QR-codes, afbeelding exporteren en scannen met een camera of foto. Statistieken maken gebruik van echte lokale gegevens, interactieve grafieken en 7, 30 en 90 dagen periodes."</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"Taal en lay-out"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"Apparaat taal, Engels standaard, vaste of automatische accent van profielfoto. Video-avatars worden opgeslagen zonder transcodering en duurbeperking."</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"Ongeldige identificatiecode."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"Ongeldige bestandsnaam."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"Het verzoek is te groot."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"Uw aanvraag is leeg."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"Ongeldige JSON."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"Deze bijnaam of identificatie is al in gebruik. Wijzig ten minste één teken."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"U hebt niet voldoende rechten voor deze bewerking."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"Deze website is tijdelijk niet beschikbaar."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"Ongeldige sessie."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"Uw sessie is verlopen. Meld je opnieuw aan."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"Voor deze actie is een volledig account vereist."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"Opslag wordt nog steeds geconfigureerd."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"Pagina niet gevonden."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"Pagina niet gevonden."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"Start eerst een upload."</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"Ongeldig onderdeel."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"De grootte van het onderdeel komt niet overeen."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"Nog niet alle onderdelen zijn geüpload."</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"Bestandsgroottecontrole mislukt."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"Route niet gevonden."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"Media store is nog niet ingeschakeld. Probeer het later nog eens."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"Ongeldige bestandsgrootte."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"Niet-ondersteund mediatype."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"Ongeldige cursor."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"Maximaal 50 wijzigingen per aanvraag."</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"Kan niet veranderen iemand anders\' account."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"Ongeldige synchronisatiegegevens."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"Log in op uw account."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"Maak een profiel aan."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"Je kunt jezelf niet volgen."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"Deze website is tijdelijk niet beschikbaar. Probeer het nog eens."</string>
+</resources>

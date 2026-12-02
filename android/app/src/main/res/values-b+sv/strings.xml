@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"Profil på Kadr"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"Skapa en lokal profil för att gilla, kommentera och ladda upp videor."</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"Skapa lokalt konto"</string>
+    <string name="kadr_d5baefbf5017d9b5">"Fortsätt som @%1$s"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"Kunde inte öppna profilen."</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"Inställningar &amp; återställning"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"Titta utan konto"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"Profilbild på Facebook"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"Välj foto"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"Nästa"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"Hoppa över foto"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"Kunde inte öppna fotot."</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"Användarnamn"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"@användarnamnet gör det möjligt för andra att hitta din profil."</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"@ användarnamn"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"Ditt namn *"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"Namn"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"Profilbeskrivning för 100%"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"Avsluta"</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"App Accent"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"Match profil bakgrund"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"Auto från foto eller banner"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"Valda"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"Fast accent"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"Inlägg"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"Följare"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"Följer"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"Följande"</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"Följ"</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"Meddelande"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"Inställningar"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"Dela"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"Mer"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"Logga ut från kontot"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"Om författaren"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"Sparade meddelanden"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"Tillbaka till Konversationer"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"Öppna profil @"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"Om Saved AB"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"Meddelande"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"Meddelandetext"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"Skicka ett meddelande"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"Lägg till bilaga"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"Foto"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"Röstmeddelande"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"Post"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"Skicka inlägg"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"Fil"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"Foto bakgrundsbilder"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"Ta bort bakgrundsbild"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"Fäst / ta bort fäste Konversation"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"Håll anteckningar, länkar, foton och filer här. De förblir tillgängliga efter att du startat om appen."</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"Börja chatta med @"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"Svara"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"Svara till: "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"Redigera"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"Spara"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"Avbryt"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"Radera"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"Din personliga chatt för anteckningar, länkar och bilagor. Det lagras för närvarande på den här enheten, separat för varje konto."</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"Sparade meddelanden Anteckningar"</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"Samtal"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"Alla"</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"Fäst"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"Med media"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"Dina meddelanden"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"Logga in för att starta en konversation."</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"Logga in"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"Ingen aktivitet ännu"</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"Inga konversationer hittades"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"Nya följare, reaktioner och kommentarer kommer att visas här."</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"Försök med en annan sökning, ändra filter eller starta en ny chatt."</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"Började följa dig"</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"Gillade ditt inlägg"</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"Lämna en kommentar"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"användare"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"Utkast: "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"Bilagor"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"Anteckningar, länkar, foton och filer"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"Ta bort fäste"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"Stift"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"Öppna sparade meddelanden"</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"Öppna profil"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"Din Kadr"</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"Din berättelse börjar här."</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"Logga in för att lägga upp, spara favoriter och chatta. Inget konto krävs för att visa öppna inlägg."</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"E- post"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"Få inloggningsmail"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"Fortsätt med Google"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"Ange din e-postadress."</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"Kontrollera e- post"</string>
+    <string name="kadr_4cc82a41bb0687c5">"Vi har skickat ett e- postmeddelande till %1$s. Ange koden. Om e-postmeddelandet har en inloggningsknapp kan du kopiera länken och klistra in den här."</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"Kod eller länk från mail"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"Använd en annan e-postadress"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"Skapa profil »"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"Hur kan folk hitta dig?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"Ditt användarnamn är unikt för Kadr. Använd 3–30 tecken: a–z, siffror, punkter eller understreck."</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"Välj profilbild"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"Tryck på silhuetten för att lägga till ett foto"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"Skapa profil »"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"Kontrollera namn och användarnamn."</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"Servern kunde inte bekräfta inloggningen."</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"Apple har inte bekräftat inloggningen."</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"Detta är inte en inloggningslänk."</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"Det gick inte att säkra sessionen i nyckelringen."</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"Det gick inte att spara sessionen."</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"Kunde inte logga in. Kolla din mail och kod."</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" · redigerad"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"▶ Röstmeddelande"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"↓ Öppna fil"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"Visa inlägg"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"Svar: "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"Synkronisera"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"Konto"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"Visa utan inloggning"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"Anslutning"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"Server tillgänglig"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"Ingen anslutning till internet"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"Läs in mer..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"Mediafiler"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"Uppladdningar tillgängliga"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"Webbplatsen är tillfälligt otillgänglig"</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"Senast synkroniserad"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"Inte färdig ännu"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"Har väntande ändringar"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"De stannar kvar på enheten tills synkroniseringen är klar."</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"Kunde inte avsluta"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"Upprepa synkronisering"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"Det gick inte att kontakta servern."</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"Filen är tom."</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"Filen ändrades under uppladdning."</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"Verktyg för publicering"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"Dölj som count"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"Albumformat: 12\""</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"Format"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"Skapa ett kollage"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"Mall"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"Rutnät"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"Vertikal matning"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"Mosaik"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"Avstånd i collage"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"Avstånd: 0–32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"Bildtext %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"Bildtext"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"Välj Cover Frame"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s sec"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"Frame Time i sekunder"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"Trimma video"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"Originalet behålls"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"Visa video Range"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"Start och slut på några sekunder"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"Start"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"Slut"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"Använd"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"Kontrollera räckvidden."</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"Ett collage behöver minst två bilder."</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"Data för denna ändring är för stor för att synkroniseras."</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"Gilla"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"Kommentarer"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"Det finns inga videor i följande ännu"</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"Följ skapare för att se deras inlägg."</string>
+    <string name="kadr_de57206c51381643" formatted="false">" · Väntar på synkronisering"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"Slå på ljud"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"Stäng av ljud"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"Ljudet är avstängt"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"Ljud aktiverat"</string>
+    <string name="kadr_bf2b07380ccaa58f">"Öppna @%1$s - profilen"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"Demo video författare"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"Ta bort Gilla"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"Ta bort från sparade favoriter"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"Paus"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"Pausa video"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"Uppspelningsposition"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s - Det är jag. %2$s sek"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"Spela upp video"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"Spela"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", pinned"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"Din privata chatt"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"Sparade meddelanden, Privat chatt, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"mer"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"Öppna fullständig beskrivning"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"Flöde"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"Profil"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"Lägg till"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"Inkorg"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"Logga ut"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"Ny konversation"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"Redigera profil"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"Sök"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"Konversationsfilter"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"Fullskärmsläge"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"QR-kod för profil"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"Välj foto eller video"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"Ta bort banner"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"Ändra profilbild"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"Ändra banner"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"Detta material är ännu inte tillgängligt lokalt."</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"Foto @"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"Författarutrymme"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"Logga in eller skapa ett konto"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"Sparade videoklipp"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"Inga sparade videor"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"Logga in för att spara video till denna enhet."</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"Klicka på bokmärket under videon för att lägga till den här."</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"Personer, inlägg och #taggar"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"Alla"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"Människor"</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"Rensa historik"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"Inget hittades"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"Försök med ett annat namn, en annan beskrivning eller en annan #tag."</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"Författare"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"Foto och video"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"Senaste sökningarna"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"Ämnen i Kadr"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"Det gick inte att öppna lokala data."</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"Användarnamnet måste innehålla 3-24 latinska bokstäver, siffror eller _."</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"Detta @användarnamn används redan. Ändra minst ett tecken."</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"Ange ditt namn."</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"Det gick inte att spara profilen."</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"Logga in först."</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"Namnet måste innehålla mellan 1 och 200 tecken."</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"Kunde inte spara profilbild."</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"Det gick inte att spara videoavataren."</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"Kunde inte spara bannern."</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"Välj en enskild video eller ett fotoalbum."</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"Kunde inte spara inlägget. Kontrollera ditt tillgängliga lagringsutrymme."</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"Vänta tills säkerhetskopieringen är klar."</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"Lokala data är inte skrivbara."</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"Det gick inte att spara lokala data. Gör plats och försök igen."</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"Starta inspelning"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"Stoppa inspelning"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"Inspelat. Du kan lyssna innan du skickar."</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"Lyssna."</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"Skicka"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"Tillåt mikrofonåtkomst i iOS-inställningarna."</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"Upp till 3 minuter"</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"Sparat"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"På"</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"Av"</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"För dig"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"Utforska"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"Chatt"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"Aktivitet"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"Inläggsbeskrivning:"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"Ingen beskrivning ännu"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"Vad intresserar dig?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"Klart"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"Resa"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"Musik"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"Sport"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"Filmer"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"Art"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"Teknik"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"Natur"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"Livsmedel"</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"Spel"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"Humor"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"Foton"</string>
+    <string name="kadr_27cd4734c9c724e6">"Foto %1$s av %2$s"</string>
+    <string name="kadr_6ab2caf995be372d">"Foto %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"Välj fotoområde"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"Dra foton och zooma med två fingrar."</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"Till kollektionen"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"Ny kollektion från 2017"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"Namn"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"Privat anteckning"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"Anmärkning"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"Bara du kan se."</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"Föregående inlägg Nästa inlägg"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"Typ av inlägg"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"Videor"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"Foton"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"Hastighet"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"Inte intressant"</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"Mer som detta"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"Dölj författare"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"Blockera författare"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"Redigera inlägg"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"Skicka in kommentar"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"Beställning"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"Ny"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"Populära"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"Från författaren"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"Logga in för att kommentera"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"Skriv en kommentar"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"Kunde inte spara kommentaren."</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"Inga kommentarer ännu"</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" · Författare"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"Logga in för att interagera"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"Svara @"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"Fäst/ta bort fäste"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"Kommentar"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"Alla inlägg »"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"Foton, videor och fotoberättelser"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"Statistik"</string>
+    <string name="kadr_014d9d168aa977b9">"Gillar:%1$s"</string>
+    <string name="kadr_ac209022ef93f490">"Följande:%1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"Ditt bibliotek"</string>
+    <string name="kadr_36d49bba5583a553">"Sparad:%1$s · Utkast:%2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"Gilla-markeringar"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"Inlägg du gillar"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"Dina kommentarer och frågor"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"Återgå till konversationer"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"Design, bibliotek, integritet och tillämpning"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"Inga inlägg ännu."</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"QR-kod"</string>
+    <string name="kadr_dffcff971a1d72f9">"Profil QR-kod @%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"Bakgrund"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"Kod"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"Palett"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"Första färg"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"Andra färgen"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"Abstrakt bakgrund mönster"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"Mönster"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"QR-kod bakgrund"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"QR-kodmarkörer"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"Rundade markörer"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"Koden förblir kontrasterande på en vit bakgrund. Färg och mönster ändrar bakgrunden runt den."</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"Kodvy"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"QR-kod kan inte genereras. Försök igen."</string>
+    <string name="kadr_73081346de28c243" formatted="false">"QR-kod"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"Bild med din design"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"Kopiera länk"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"Länk kopierad"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"QR-kod"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"Tillåt kameraåtkomst i iOS-inställningarna."</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"Sparade"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"Profilstil"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"Det verkliga utseendet på din profil. Välj en stil, kommer det att gälla omedelbart."</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"Logga in för att konfigurera layouten."</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"Välj"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"Valda: "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"Välj: "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"Din profil - 1"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"Skapa ett konto för att lägga till en bild, användarnamn och dina egna videoklipp."</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"Ändra foto"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"Redigera namn"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"Redigera användarnamn"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"Användarnamn"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"Namn"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"Unikt @användarnamn: 3–30 latinska bokstäver, siffror, punkter eller _."</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"Unikt @användarnamn: 3–24 latinska bokstäver, siffror eller _."</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"Block"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"Kunde inte öppna bannervideo."</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"Denna video kan inte spelas upp."</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"Det gick inte att skapa videoförhandsvisning."</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"Kunde inte öppna fotot."</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"Kunde inte spara bannerfoto."</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"Foto. "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"Video. "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"Nytt inlägg »"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"#resor #inspiration"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"Lägg till plats"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"Stäng inlägget"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"Utkast"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"Ändra ordning på eller radera media"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"Skapa din berättelse"</string>
+    <string name="kadr_53c815f3db34302b">"Media ·%1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"Om Posten AB"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"Tryck på för att förhandsgranska. Svep en rad åt vänster för att välja ett omslag eller radera det. Tryck på Redigera om du vill ändra ordning på bilderna."</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"Inlägg och utkast lagras på den här iPhonen för tillfället."</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"Läs in mer..."</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"Lägg till foton"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"Välj video"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"Lägg till en beskrivning av ditt inlägg"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"Verktyg, bildtexter och utseende"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"Tillåt kommentarer"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"Bara jag"</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"Publicera"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"Spara utkast"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"Utkast · "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"Välj foton"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"Visa"</string>
+    <string name="kadr_94496cfd4edf3476">"Det gick inte att importera följande filer: %1$s. De återstående filerna lades till."</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"Förhandsgranska"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"Omslag"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"Beskrivningen kan vara upp till 2200 tecken."</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"Kunde inte spara inlägget."</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"Spara inlägg?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"Stäng redigeringsverktyget"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"Fortsätt"</string>
+    <string name="kadr_68b7be5b27055e64">"Foto %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"Skymning"</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"Hav"</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"AuroraCity in Alaska USA"</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"Persikor"</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"Safir"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"Lavendel"</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"Mango"</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"Mint"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"Grafit"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"Rubin"</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"Gryning"</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"Midnatt"</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"Ingen"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"Banor"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"Vågor"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"Punkter"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"Diagonaler"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"Ringar"</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"Konstellationer"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"Strålar"</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"Kronblad"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"Konturer"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"Hitta funktion eller inställning"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"Konto, anslutning och överföring"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"Uppdateringar"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"Haptisk feedback"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"Automatiskt ljud"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"Uppspelningshastighet"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"Vem kan starta en chatt"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"Blockerade användare"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"Blockerad"</string>
+    <string name="kadr_97ae3286724d659a">"Avblockera @%1$s"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"Kommentar ordfilter"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"Kommaseparerade ord"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"Cache"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"Säkerhetskopia"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"Återställa en säkerhetskopia"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"Serverkontot återställs genom inloggning. Lokala Prototyparkiv är endast tillgängliga i lokalt läge."</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"Språk i appen"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"Tillgänglighet"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"Textstorlek, VoiceOver, rörelsereducering, genomskinlighet - iOS Systeminställningar"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"Profil och utseende"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"Stil, accent, länk och QR-kod"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"QR-kod"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"Gradienter, mönster och delning"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"Profilförhandsgranskning för"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"Inlägg och analyser"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"Inlägg, utkast och statistik"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"Mina inlägg »"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"Redigera, omslag och privata anteckningar"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"Min statistik"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"Data på denna enhet"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"Bibliotek"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"Sparade, samlingar och visningshistorik"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"Samlingar och sparade"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"Visa historik"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"Fortsätt titta på"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"Matning och uppspelning"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"Intressen, ljud- och videohastighet"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"Mina intressen"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"Sekretess &amp; kommunikation"</string>
+    <string name="kadr_0388132352634024" formatted="false">"Meddelande, block och ordfilter"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"Data och synkronisering"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"Anslutningar, cacheminne och lokal säkerhetskopiering"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"App"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"Haptisk feedback, tillgänglighet och uppdateringar"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"Ditt utrymme i Stockholm"</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"Dina gillar"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"Appbeteende"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"Sök hittar funktioner i alla kategorier."</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"Utseende"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"Stil"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"Accent"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"Om dig själv"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"Möt författaren"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"Länkar"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"Profilinnehåll"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"Video banner startram"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"Pinnade inlägg"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"Dela profil »"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"Anslutning och lagring"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"Lokala data"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"Kopior i lokalt läge förblir tillgängliga. Serverkontot återställs genom inloggning och synkronisering."</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"Ditt innehåll"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"Analys"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"Statistiken på den här enheten lagras separat från serverns analys."</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"Interaktion"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"Om Kadr AB"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"Denna profil är ännu inte tillgänglig lokalt."</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"Använd synkronisering för serverkonto. Export av delad cache för flera konton är inaktiverat."</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"Återställ lokala data?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"Aktuella profiler och inlägg kommer att ersättas av säkerhetskopian."</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"Återställ"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"Redigerar inlägg"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"Beskrivning"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"Privat inlägg"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"Endast tillgängligt för dig"</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"Fotonummer"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"Följ denna användare för att starta en chatt."</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"Kunde inte ladda data. Försök igen."</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"Meddelandet måste innehålla 1 till 4000 tecken."</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7 dagar sedan"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30 dagars öppet köp"</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90 dagars öppet köp"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"Statistikperiod"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"Visningar"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"Diagram metrisk"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"Tryck på grafen för att se dagen och det exakta värdet."</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"Aktiva dagar"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"Maximalt per dag"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"Profil nu"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"Inläggsformat"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"Visningar räknar olika inlägg som tittat på under varje dag. Om du pausar igen ökar inte antalet. Samma inlägg på olika dagar räknas en gång varje dag. Inlägg grupperas efter datum för skapande; odaterade inlägg visas endast i totalen. Profilsummor visar aktuella data snarare än tillväxt. Bakgrundsintensiteten följer visningar och inlägg under den valda perioden."</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"Hur man läser statistik"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"Inlägg per period"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"Visar inlägg med etikett Denna period."</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"Inlägg per dag"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"Visade objekt efter dagar"</string>
+    <string name="kadr_f3ae3454e3c8579b">"Video ·%1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"Foto ·%1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"Aktuella data som hämtats till enheten. Fullständig server-sida räckvidd analys är inte ansluten ännu."</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"Statistik för denna enhet."</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" Visningarna räknas separat för varje dag. Dina utkast är undantagna från publicerade inlägg."</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" Äldre poster innehåller endast den senaste vyn av varje inlägg, så tidigare dagar kan vara ofullständiga."</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"Dag"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"Antal"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"Vald dag"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"Inga data tillgängliga för denna period"</string>
+    <string name="kadr_010ec971a3396e06">"Video:%1$s, Foto:%2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"Ingen aktivitet ännu"</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"Det finns aktivitet efter den tysta perioden"</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"Samma som föregående period"</string>
+    <string name="kadr_1eea7bd378d88ea7">"%1$s jämfört med föregående period"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"Mjukstart"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"Du börjar få rytmen."</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"Aktiv period"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"Fylld med energi"</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"Atmosfär"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"Minimalism"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"Filmisk"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"Ljus"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"Persikor"</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"Mint"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"Lila"</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"Blå"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"Rosa"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"Personer jag följer"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"Ingen"</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"Full bild"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"Kvadrat"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"Stående"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"Sortera efter datum"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"Sortera efter författare"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"Efter medietyp"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"Välkomsttext"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"HTTPS-länkar, avgränsade med blanksteg"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"Starta på några sekunder"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"Upp till tre"</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"Namn på första samlingen"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"Samling"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"Samlingar"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"Alla sparade bilder"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"Ny kollektion från 2017"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"Samlingsnamn"</string>
+    <string name="kadr_60b85cc257c3f5fc">"Inlägg:%1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"Omslag till samling"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"Flytta alla till annan samling"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"Flytta"</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"Historik"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s - Det är jag. %2$s sek"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"Intressen"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Kadr"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"Okej."</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"Kadr uppdateringar"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"Ny programversion installerad."</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"Vad är nytt · "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"Inställningar → Uppdateringar"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"Gränssnittsspråk och stabil profil"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"Engelska är basspråket. Gränssnittet följer automatiskt iPhone språk."</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"Paketerade översättningar, regionala format och stöd för höger-till-vänster språk."</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"Stabiliserad profil rullning, foton, oskärpa, bakgrundsfärg."</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"Språk för enhet"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"Gränssnittstext, fel, tips, tillgänglighetsetiketter och uppdateringsmeddelanden använder medföljande språkresurser. Systemet väljer språket, med engelska som reserv. Dina meddelanden, namn och inlägg förblir på sitt ursprungliga språk."</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"Regionala format"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"Datum och siffror följer systemets språkinställningar. Numeriska fält accepterar den lokala decimalavgränsaren. Formatargument i översättningar kontrolleras separat från texten."</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"Jämn profilrullning"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"Borttagen tvingade rullningsåterställningar och instabilt bottenavstånd. Fotot, oskärpan och övertoningen flyttas tillsammans. Icke-relaterade inställningsändringar laddar inte längre om bilden eller återställer dess färg."</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"Ny ikon, QR bakgrunder och sparade meddelanden"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"En ny logotyp utan bokstäver: en mjuk ram och en leksymbol."</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"En blå och teal bakgrund med en lager ikon Composer ikon."</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"12 paletter och 12 mönster för din QR-kod bakgrund."</string>
+    <string name="kadr_14412c788af470db" formatted="false">"En personlig Sparade meddelanden chatt för text, länkar, bilder och filer."</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"Programikon"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"iOS-appen använder en ny AppIcon. Ramen och uppspelningssymbolen är separata vektorlager. Systemet återger glasmaterial, reflektioner och djup."</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"Palett och enkelhet"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"En dämpad blå och teal bakgrund, en ljus central symbol och mjuka hörn. Ikonen har ingen bokstav K, text eller små dekorativa detaljer."</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"Fler QR-bakgrunder"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"Nya färger och mönster inkluderar rutnät, diagonaler, ringar, konstellationer, strålar, kronblad, mosaik och konturer. Paletter använder ett rutnät i bakgrundsarket. Mönster har en separat meny. Live-skärmen och den exporterade bilden använder identisk mönstergeometri."</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"Sparade meddelanden i Inkorgen"</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"Sparade meddelanden finns kvar överst i dina konversationer efter inloggning. Den stöder text, länkar, foton, röstmeddelanden, filer, delade inlägg, sökning, redigering och radering. Varje konto har separata data och utkast som överlever app omstarter."</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"Förbereda för serverlagring"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"Sparade meddelanden har sitt eget lagringsgränssnitt med stabila meddelande-UUID och kontoägande. Lagring är för närvarande lokal. Dess meddelanden, bilagor, utkast och raderingar stannar utanför vanlig chattsynkronisering tills dedikerad serverlagring är ansluten."</string>
+    <string name="kadr_d352236519023da3" formatted="false">"Färgglada statistik och inbyggda växlar"</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"Ny statistik skärm med interaktiva grafer och 7/30/90-dagars perioder."</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"Den dynamiska övertoningen reagerar på aktivitet och den nedre färgskalan fylls mjukt."</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"Systemet växlar istället för text på och av."</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"Statistik från verkliga data"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"Dagliga diagram visar visade inlägg och nya inlägg, jämförelser med föregående period, exakta dagliga värden, aktiva dagar och dagliga max. Inaktiva dagar visar noll. Ingen tillväxtprocent uppfinns när tidigare data saknas."</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"Profil och format"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"Aktuella inlägg, gillar, följare och kommentarer visas separat. Ett ringdiagram visar förhållandet mellan foto och video. Andra profiler inkluderar aldrig din privata visningshistorik."</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"Live Wallpaper 2017"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"Färgerna förblir lugna utan aktivitet och blir rikare när visningar och inlägg ökar. En lägre gradient stiger gradvis och förblir dold vid noll. Animeringar respekterar Minska rörelse."</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"Mer exakt beräkning"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"Upprepade pauser på samma inlägg ökar inte den dagliga antalet. Gammal historia bevaras och ofullständiga historiska data markeras. Fullständig server-sida räckvidd analys är inte ansluten ännu. Profilsummor använder data som hämtats till enheten."</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"Switchar efter ändamål"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"Haptisk feedback, automatiskt ljud, kommentarer, inläggssekretess och dolda gillar använder inbyggda UISwitch-kontroller. Ändringar sparas utan att hela listan laddas om under animeringen."</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"Stor QR-kod och helskärmsbakgrund"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"Den stora QR-koden finns i mitten av skärmen."</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"Toningen och mönstret fyller hela skärmen."</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"Tre åtgärder i den nedre glasraden; anpassning öppnas i blad."</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"Centrerad kod"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"En stor, kontrastrik QR-kod med mjuka hörn ersätter det lilla kortet. Ditt namn och användarnamn visas under den, med en bakgrund som fyller skärmen."</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"Kompakt kontrollenhet"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"Den nedre raden innehåller Bakgrund, Kod och Dela. Paletter, anpassade övertoningsfärger och mönster öppnas i ett eget ark. Bakgrundsändringar återskapar inte QR-koden."</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"Utseende och delning"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"Dina sparade kontoinställningar fortsätter att fungera. Använd delningsarket för att skicka en QR-kodbild eller kopiera din profillänk."</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"Organiserade inställningar och din QR-kod"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"Alla Studio-funktioner är grupperade i sju tydligt definierade inställningskategorier."</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"Sök hittar specifika funktioner i alla kategorier."</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"Ny QR-kod med mjuka hörn, gradienter, mönster och bildexport."</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"Ett kontrollcenter"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"Inställningar ersätter den separata Studio. Sju kategorier organiserar profilutseende, inlägg och analyser, bibliotek, flöde och uppspelning, sekretess och kommunikation, data och synkronisering och appinställningar. Relaterade funktioner grupperas inom varje kategori."</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"Alla funktioner sparas"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"Utkast, efter redigering, pinning, samlingar och omslag, privata anteckningar, historia, fortsätta titta, lokal statistik, intressen, accenter, blockering, ordfilter och lokala säkerhetskopior förblir tillgängliga."</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"QR-kod med tecken"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"En separat QR-skärm med ett gradientkort, fyra paletter, anpassade färger, fyra mönster, marköralternativ och bilddelning. Din kods utseende sparas per konto. En lätt tyst zon runt koden bevarar skanningssäkerheten."</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"Fast navigering och ny fotovy"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"Chattväxlaren och knapparna är dockade i den övre rutan utan sökknappen."</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"System bakåtknapp och gest för att återvända till postning."</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"Omedelbar fotosida prickar och suddig bakgrund runt monterade media."</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"Chattar utan flytande öar"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"Filter, den nya konversationsknappen och växlingsknappen Chattar/aktivitet delar navigeringsfältet. De stannar överst när du bläddrar. Feed- och chattväxlare använder en komponent med en smidig övergång."</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"Tillbaka till navigering"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"Inläggsredigeraren använder standardknappen Tillbaka. Systemnavigeringen hanterar tillbaka gesten, och oavslutade ändringar sparas som ett utkast."</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"Foto utan indikatorfördröjning"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"En inbyggd sidindikator med en större aktiv punkt ersätter den numeriska räknaren. Den följer den aktuella fotopositionen omedelbart, utan att vänta på att rullningsanimeringen ska slutföras."</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"Suddig bakgrund"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"Foton i alla riktningar använder en suddig version av sitt eget innehåll som bakgrund. Monterade videor har inte längre svarta fält som täcker det oanvända utrymmet."</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"Inriktade öar och systemövergångar"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"En kompakt samtalsväxlare utan överlappande glas."</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"Minskade det övre avståndet i chattlistan."</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"Inläggsredigeraren öppnas med en inbyggd övergång och ett delat navigeringsfält."</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"Chattlista"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"Ta bort den extra glasbakgrunden runt den inbyggda switchern och minska det övre avståndet. Filter, kategorier och den nya konversationsknappen delar nu en rad och höjd."</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"Redigeraren öppnas som en separat skärm i den aktuella navigeringsstapeln. iOS koordinerar övergångar mellan skärmen och verktygsfältets knappar, inklusive returgesten. Studio-utkast öppnas på samma sätt."</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"Rensa konto och nya konversationer"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"Testvideor läggs inte längre till i onlineflödet."</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"Uppdaterad registrering, avatar beskärning och glasfält."</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"Separata chatt- och inläggsskärmar, nya chattbubblor och bakgrunder."</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"Börja med ett tomt konto"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"Fast demovideor som visas efter registrering. Onlinekonton använder riktiga inlägg; testinnehållet förblir i ett separat lokalt läge."</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"Anmäl dig till nyhetsbrevet"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"Bilder öppnas i en beskärningsredigerare på helskärm med knapparna Avbryt och Klar. Nya inmatningsfält använder inbyggda UITextField-kontroller i Liquid Glass. En synlig silhuett visas innan du väljer ett foto."</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"Nya konversationer"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"Glas konversationskort och en profil-stil switcher. Varje chatt har en separat skärm, profilåtkomst genom avataren, separata bifoga och skicka knappar, nya animerade bubblor och bevarad läsposition. Fotobakgrunder lagras för varje chatt på den här enheten."</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"Media och inlägg"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"Inläggsredigeraren öppnas som en separat helskärmssida med kompakta toppknappar. Chattar stöder foton, videor och ljudbilagor. Andra dokumenttyper är ännu inte tillgängliga."</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"Kadr går online"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"Molnkonton med unika användarnamn."</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"Serversynkronisering av profiler, reaktioner, följande och chattar."</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"Ny synk statusskärm och streaming media."</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"Ett molnkonto"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"Logga in via e-post med hjälp av en kod eller länk. Nyckelring skyddar sessionen. Användarnamn är unika i Kadr: ett nytt användarnamn måste skilja sig åt med minst ett tecken. Stora och små bokstäver skapar inte ett separat användarnamn."</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"True Sync"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"Profiler, inlägg, reaktioner, följer, kommentarer, privata bokmärken och meddelanden har serverintegration. Väntande ändringar lagras lokalt. Utkast publiceras aldrig automatiskt. Gamla testkonton överförs inte utan identitetsverifiering."</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"Live meddelanden"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"Realtidsuppdateringar av konversationer, reaktioner och aktivitet medan appen är öppen. Den återansluter efter en anslutningsförlust. Push-meddelanden i bakgrunden är inte konfigurerade ännu."</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"Media"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"Originalfiler laddas upp i bitar utan omkodning. Färdiga bitar laddas inte upp igen. Fjärrvideor använder streaminglänkar med sökande stöd. Tillgängligheten för överföring beror på aktivering av serverlagring."</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"Anslutningsstatus"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"Synkronisering är tillgängligt i Studio och Inställningar. Den visar server- och lagringsstatus, den senaste lyckade synkroniseringen, väntande ändringar och en försöksåtgärd. Tillgängligheten för inloggningsprovidern beror på serverkonfigurationen. Google och Apple kräver separata inställningar."</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"Din färg och din profil"</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"Videoavatarer utan tidsgräns."</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"Ansökan accent: Anpassad färg eller profil bakgrundsfärg."</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"Nytt stilval, uppdaterade klassiska profiler och snabbare listor."</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"Videoavatarer"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"Välj en bild eller video. Originalvideo lagras utan omkodning eller en varaktighetsgräns och loopar tyst. Listor använder en stillbildsförhandsvisning. Lokal lagring, säkerhetskopiering och överföring via det befintliga synkroniseringsgränssnittet stöds. Servern är inte ansluten ännu."</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"Accent i hela appen"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"I Inställningar → App Accent, välj en fast färg eller en nyans från din profilbild eller banner. Aktiva kontroller, flikfältet och accentikoner uppdateras utan omstart."</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"En fullständig stilväljare"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"En helskärm ersätter den korta menyn, med stora kort som visar varje profilstil och dess fotobakgrund. Öppna en fullständig förhandsgranskning och använd formatet."</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"Tre klassiska profiler"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"Minimalism har en kompakt horisontell identitet och återhållsam statistik. Cinematic använder ett stort omslag, centrerad layout och djärv typografi. Bright har en asymmetrisk identitet, färgglada kort och accent åtgärder. Atmosfärdesignen bevaras."</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"Prestanda och buggfixar"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"Sortering och filtrering av chattar cachelagras tills data eller frågor ändras. Videoavatarer skapar en spelare endast när de är synliga och pausas i bakgrunden. Inbyggda gester och övergångar bevaras. Inställningsskärmar använder effekten Mjuk rullningskant."</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"Uppdateringshistorik för Windows"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"Ett kort uppdateringsmeddelande visas en gång efter installation av varje ny version. Dess knapp öppnar Inställningar → Uppdateringar med de fullständiga anteckningarna. Historiken finns också i Studio. Anteckningarna är buntade med motsvarande bygga."</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"Fler bilder och nya konversationer"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"Profil och meddelanden"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"En större profilbild, en synlig titel och konsekventa ikoner. Inkorgen har nu en glasväxlare, filtermeny och jämnt justerade konversationsrader."</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"Profil, Sök och Inkorg"</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"Sök och Mediabibliotek"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"Sök har nu filter för skapare och inlägg, medieförhandsvisningar, taggar och senaste sökningar. Atmosfärskategorier flyttade till separata profilsidor. Meddelanden har nu stöd för utkast, fästning och kontextåtgärder."</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"Spela in röstmeddelanden innan du skickar."</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"Skanning profil QR-koder."</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"Din personliga chatt för anteckningar, länkar och filer. Meddelanden lagras på servern och synkroniseras mellan dina enheter."</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"Servermeddelanden"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"Sparade meddelanden synkroniseras med servern. Filer överförs innan hela meddelandet skickas. Om du försöker igen skapas inte en dubblett. Redigeringar, raderingar och reaktioner synkroniseras mellan deltagarna."</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"Cloud Sparade meddelanden och komplett bilaga leverans."</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"Åtgärden misslyckades."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"Använd e-postinloggning."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"Det gick inte att läsa sparade data. Filen sparas oförändrad."</string>
+    <string name="kadr_05be0b161b4085f9">"Det gick inte att spara ändringar:%1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"Lokala data är ännu inte färdiga eller skrivskyddade."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"Filen är inte tillgänglig"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"Logga in eller skapa ett konto för att utföra denna åtgärd."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"Foto stöds inte."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"Konto ändrats."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"Författaren har inaktiverat kommentarer."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"Kommentaren måste innehålla 1-500 tecken."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"Endast inläggsförfattaren kan fästa kommentarer."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"Meddelandet måste innehålla 1-4000 tecken."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"Följ denna användare först."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"Meddelanden för denna användare är inte tillgängliga."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"Markera en bild eller video."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"Lägg till ett foto eller en video."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"För många filer i säkerhetskopian."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"Ogiltig sökväg i säkerhetskopian."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"Det finns inte tillräckligt med utrymme för att återställa säkerhetskopian."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"Ogiltiga säkerhetskopieringsdata."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"En mediefil saknas i säkerhetskopian."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"Kontoändringen skedde när säkerhetskopian återställdes."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"Användarnamn: 3–30 latinska bokstäver, siffror, punkter eller understreck."</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"Detta @användarnamn är upptaget. Ändra minst ett tecken."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"Ange ett namn mellan 1 och 80 tecken."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"Användare"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"Starta en ny konversation"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"Hitta en användare, följ dem och tryck på Meddelande."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"Öppna fil"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"Redigera inlägg »"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"Nytt inlägg »"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"Dela din åsikt"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"Foton, videor eller hela berättelser - originalen hålls utan komprimering."</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"Lägger till original..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"Lägg till foto eller video"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"✓ Omslag"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"Gör omslag"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"Flytta upp"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"Ta bort"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"Bildtext för foto"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"Inläggsbeskrivning"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"Taggar"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"Plats"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"Album"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"Kollage"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"Icke-förstörande beskärning"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"Start, sekunder"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"Slutsekunder (valfritt)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"Täckram, sekunder"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"Bara jag kan se det."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"Dölj som count"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"Utkastet sparas automatiskt på den här enheten."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"Ogiltig videostart"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"Ogiltigt videoslut"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"Ogiltig täcktid"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"Kontrollera videoomfånget."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"Spara ändringar"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"Studio"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"Utformning"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"En plats för dina idéer"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"Profildesign och design"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"Skapa"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"Tillbaka"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"Skapa en profil för att lägga upp, spara och chatta."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"Skapa konto »"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"Din Kadr-profil"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"Det lokala kontot på den här enheten. Google / Apple inloggning kommer att vara tillgänglig efter serveranslutning."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"Unikt @användarnamn"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"Om mig och mig"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"Foto valt"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"Logga in på lokalt konto"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"Författare"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"Öppna författarprofil"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"Stäng"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"Hitta ditt nästa inlägg"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"Hitta författare »"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"Personer, foton, videor och #taggar"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"Sök efter namn eller @användarnamn"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"Vad letar vi efter?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"Namn eller @användarnamn"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"Rensa sökningen"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"Rensa"</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"Ta bort sök"</string>
+    <string name="kadr_6f96c0f58708d2f4">"Författare · %1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"Inga författare här ännu"</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"Inga författare hittades"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"Profiler visas här efter att de har skapats."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"Prova ett annat namn eller @nickname."</string>
+    <string name="kadr_606c0471eaac7ba4">"Inlägg · %1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"Inga inlägg hittades"</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"Prova en annan beskrivning eller #tag."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"Fotoberättelsen"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"Videoinlägg"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"Namn, användarnamn och bio"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"Foto och video Avatarer"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"Fyra olika layouter"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"Fotofärg eller nyans"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"Beskrivning, länkar och intressen"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"Oavslutade publikationer"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"Favorit inlägg"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"Samlingar och omslag"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"Visa historik"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"Fortsätt där du slutade"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"Ämnen du är intresserad av"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"Uppspelning"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"Ljud, hastighet och matningslayout"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"Passerkontroll för säkerhet"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"Dolda ord och fraser"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"Server-, lagrings- och anslutningsstatus"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"Media och temporära filer"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"Exportera och återställ lokalt läge"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"Interaktion med knappar"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"Android systeminställningar"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"Vad är nytt i Kadr"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"Försök med en annan fråga"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"Välj en bild eller video. Video sparas utan omkodning och varaktighetsgränser."</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"Avblockera"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"Serverkonto"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"Lokalt läge"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"Väntande ändringar: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"Cachen rensad"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"Rensa cacheminnet"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"Lokala data och medieoriginal"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"Textstorlek, rörelse, kontrast och skärmläsare"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"Återställa säkerhetskopia?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"Backup inte tillgänglig"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"Original inte laddat ännu"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"Kommentarer · %1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"Starta en konversation"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"Den första kommentaren kan inspirera författaren."</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" · författare"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"Pinnat av författaren"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"Gilla kommentaren"</string>
+    <string name="kadr_cd29c666aab21950">"Svar:%1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"Avbryt svar"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"Skriv en kommentar…"</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"Författare inaktiverade kommentarer"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"Redigera kommentar"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"Gamla arkivhandlingar innehåller endast den senaste vyn av materialet, så gamla dagar kan vara ofullständiga."</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"Tillåt mikrofonåtkomst i Android-inställningar."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"Kadr över Android och iPhone"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"E-postinloggning, delade profiler och servermeddelanden."</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"Nya inställningar, profiler, QR-koder och statistik."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"Gränssnittsspråk, videoavatarer och accentval."</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"En enda server"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"Logga in med en e-kod, hålla din session säker, välja ett unikt användarnamn, hitta människor och öppna profiler med QR-koder. Inlägg, reaktioner, följer, kommentarer och meddelanden använder samma server som iPhone."</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"En separat chattskärm, personliga sparade meddelanden, svar, reaktioner, redigering, radering, bilagor, röstmeddelanden och lokala bakgrunder. Originalfiler överförs innan ett meddelande skapas."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"Profiler och inställningar"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"Fyra stilar med stora förhandsvisningar. Atmosfär kombinerar ett stort foto, gradvis oskärpa och en bakgrund som dras från bilden. Studio-funktioner finns nu i sju sökbara Inställningskategorier."</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"QR-kod och statistik"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"Helskärm övertoningar, 12 paletter, 13 mönster, rundade QR-koder, bildexport och skanning med en kamera eller foto. Statistiken använder verkliga lokala data, interaktiva diagram och 7, 30 och 90 dagars perioder."</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"Språk och layout"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"Enhetens språk, engelska som standard, fast eller automatisk accent från profilfoto. Videoavatarer sparas utan transkodning och tidsbegränsning."</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"Ogiltig identifierare."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"Ogiltigt filnamn."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"Förfrågan är för stor."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"Tom begäran."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"Ogiltig JSON-fil."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"Detta smeknamn eller identifierare används redan. Ändra minst ett tecken."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"Du har inte tillräckliga behörigheter för den här åtgärden."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"Servern är tillfälligt otillgänglig."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"Ogiltig session."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"Din session har upphört. Logga in igen."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"Denna åtgärd kräver ett fullständigt konto."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"Lagring konfigureras fortfarande."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"Sidan hittades inte."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"Sidan hittades inte."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"Starta en uppladdning först."</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"Ogiltig del."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"Delstorlek matchar inte."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"Alla delar har inte laddats upp ännu."</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"Filstorlekskontrollen misslyckades."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"Sidan hittades inte."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"Mediabutiken är ännu inte aktiverad. Försök igen senare."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"Ogiltig filstorlek."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"Medietyp som inte stöds."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"Ogiltig markör."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"Maximalt 50 ändringar per förfrågan."</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"Kan inte ändra någon annans konto."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"Ogiltiga synkroniseringsdata."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"Logga in på ditt konto."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"Skapa en profil."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"Du kan inte följa dig själv."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"Servern är tillfälligt otillgänglig. Försök igen."</string>
+</resources>

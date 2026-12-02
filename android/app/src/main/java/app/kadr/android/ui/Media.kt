@@ -13,8 +13,11 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.blur
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.unit.IntSize
+import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
@@ -43,6 +46,7 @@ object Posters {
             val reader = MediaMetadataRetriever()
             try {
                 if (uri.scheme == "asset") context.assets.openFd(uri.path!!.trimStart('/')).use { reader.setDataSource(it.fileDescriptor, it.startOffset, it.length) }
+                else if(uri.scheme in listOf("http","https"))reader.setDataSource(uri.toString(),emptyMap())
                 else reader.setDataSource(context, uri)
                 val poster = if (android.os.Build.VERSION.SDK_INT >= 27) reader.getScaledFrameAtTime((atSeconds * 1000000).toLong(), MediaMetadataRetriever.OPTION_CLOSEST_SYNC, 640, 640)
                     else reader.getFrameAtTime((atSeconds * 1000000).toLong(), MediaMetadataRetriever.OPTION_CLOSEST_SYNC)?.let { source -> val scale = minOf(1f, 640f / maxOf(source.width, source.height)); Bitmap.createScaledBitmap(source, (source.width * scale).toInt().coerceAtLeast(1), (source.height * scale).toInt().coerceAtLeast(1), true).also { if (it !== source) source.recycle() } }
@@ -74,7 +78,7 @@ object Posters {
             if (post.extras.trimStart > 0 || post.extras.trimEnd != null) setClippingConfiguration(MediaItem.ClippingConfiguration.Builder().setStartPositionMs((post.extras.trimStart * 1000).toLong()).apply { post.extras.trimEnd?.let { setEndPositionMs((it * 1000).toLong()) } }.build())
         }.build()
         setMediaItem(media); repeatMode = Player.REPEAT_MODE_ONE; prepare()
-        repository.state.value.studio.watches[post.id]?.let { seekTo((it.seconds * 1000).toLong()) }
+        if(post.authorID!=null || post.id in setOf("bunny","sintel")) repository.state.value.studio.watches[post.id]?.let { seekTo((it.seconds * 1000).toLong()) }
     } }
     val state by repository.state.collectAsStateWithLifecycle()
     val latestPaused by rememberUpdatedState(paused)
@@ -88,18 +92,18 @@ object Posters {
         onDispose {
             val seconds = player.currentPosition / 1000.0; val duration = (player.duration / 1000.0).coerceAtLeast(0.0)
             player.release(); lifecycle.removeObserver(observer)
-            if (repository.ready.value) repository.changeStudio { it.copy(watches = it.watches + (post.id to Watch(post.id, seconds, duration))) }
+            if (repository.ready.value && (post.authorID!=null || post.id in setOf("bunny","sintel"))) repository.changeStudio { it.copy(watches = it.watches + (post.id to Watch(post.id, seconds, duration))) }
         }
     }
-    AndroidView(factory = { PlayerView(it).apply { useController = false; resizeMode = AspectRatioFrameLayout.RESIZE_MODE_FIT; setBackgroundColor(android.graphics.Color.TRANSPARENT); setShutterBackgroundColor(android.graphics.Color.TRANSPARENT); this.player = player; setOnClickListener { onTap() } } }, modifier = modifier, update = { it.player = player; it.setOnClickListener { onTap() } })
+    AndroidView(factory = { android.view.LayoutInflater.from(it).inflate(app.kadr.android.R.layout.media_player,null) as PlayerView }, modifier = modifier, update = { it.useController=false;it.resizeMode=AspectRatioFrameLayout.RESIZE_MODE_FIT;it.setBackgroundColor(android.graphics.Color.TRANSPARENT);it.setShutterBackgroundColor(android.graphics.Color.TRANSPARENT);it.player=player;it.setOnClickListener { onTap() } })
 }
 
-@Composable fun PostMediaView(post: Post, repository: LocalRepository, active: Boolean, muted: Boolean, paused: Boolean, modifier: Modifier = Modifier, onTap: () -> Unit = {}) {
+@Composable fun PostMediaView(post: Post, repository: LocalRepository, active: Boolean, muted: Boolean, paused: Boolean, modifier: Modifier = Modifier, indicatorBottom: androidx.compose.ui.unit.Dp = 12.dp, showIndicator: Boolean = true, onTap: () -> Unit = {}) {
     val collage = post.extras.albumLayout == "collage" && post.items.all { it.kind == "photo" }
     val count = if (collage) (post.items.size + 3) / 4 else post.items.size
     val pages = androidx.compose.foundation.pager.rememberPagerState { count }
     Box(modifier.background(Color.Black)) {
-        MediaPoster(post.items[(if (collage) pages.currentPage * 4 else pages.currentPage).coerceIn(post.items.indices)], repository, Modifier.matchParentSize().blur(22.dp))
+        MediaBackdrop(post.items[(if (collage) pages.currentPage * 4 else pages.currentPage).coerceIn(post.items.indices)], repository, Modifier.matchParentSize())
         Box(Modifier.matchParentSize().background(Color.Black.copy(alpha = 0.30f)))
         androidx.compose.foundation.pager.HorizontalPager(pages, Modifier.fillMaxSize(), userScrollEnabled = count > 1) { page ->
             if (collage) {
@@ -116,6 +120,12 @@ object Posters {
                 else Video(item, post, repository, active && page == pages.currentPage, muted, paused, Modifier.fillMaxSize(), onTap)
             }
         }
-        if (count > 1) Surface(Modifier.align(androidx.compose.ui.Alignment.TopEnd).padding(16.dp), shape = MaterialTheme.shapes.large, color = Color.Black.copy(alpha = .5f)) { Text("${pages.currentPage + 1}/$count", Modifier.padding(horizontal = 12.dp, vertical = 6.dp), color = Color.White) }
+        if(count>1 && showIndicator) Row(Modifier.align(androidx.compose.ui.Alignment.BottomCenter).padding(bottom=indicatorBottom).navigationBarsPadding(),horizontalArrangement=Arrangement.spacedBy(6.dp),verticalAlignment=androidx.compose.ui.Alignment.CenterVertically) {
+            val start=(pages.currentPage-3).coerceAtLeast(0).coerceAtMost((count-7).coerceAtLeast(0))
+            for(index in start until minOf(count,start+7)) {
+                val size by animateDpAsState(if(index==pages.currentPage)8.dp else 4.dp,label="album-page")
+                Box(Modifier.size(size).clip(androidx.compose.foundation.shape.CircleShape).background(if(index==pages.currentPage)Color.White else Color.White.copy(alpha=.45f)))
+            }
+        }
     }
 }

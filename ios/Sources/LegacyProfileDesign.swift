@@ -62,7 +62,7 @@ enum LegacyProfileDesign {
         let actions = UIStackView(); actions.distribution = .fillEqually; actions.spacing = 10
         if let following {
             actions.addArrangedSubview(textButton(following ? L("Стежу") : L("Стежити"), symbol: "person.badge.plus", prominent: !following, action: onFollow))
-            if following { actions.addArrangedSubview(textButton(L("Написати"), symbol: "bubble.left", action: onMessage)) }
+            if following && AppFeatures.shared.inboxEnabled { actions.addArrangedSubview(textButton(L("Написати"), symbol: "bubble.left", action: onMessage)) }
         }
         if own { actions.addArrangedSubview(textButton(L("Налаштування"), symbol: "gearshape", action: onSettings)) }
         actions.addArrangedSubview(textButton(L("Поділитися"), symbol: "square.and.arrow.up", action: onShare))

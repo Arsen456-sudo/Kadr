@@ -66,6 +66,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     private weak var observedScroll: UIScrollView?
     private var observedImmersive = false
     private let addTab = UIViewController()
+    private var appliedInboxEnabled = AppFeatures.shared.inboxEnabled
     private lazy var services = store.services
     private var social: any SocialRepository { services.social }
     private lazy var inbox = InboxController(store: store, repository: social)
@@ -80,13 +81,15 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     private var syncRequested = false
     private var cloudBootstrap: Task<Void, Never>?
     private let realtime = CloudRealtime()
-    var sceneActive = false { didSet { updatePlayback(); if sceneActive { synchronizeIfConfigured(); realtime.start() } else { realtime.stop() } } }
+    var sceneActive = false { didSet { AppFeatures.shared.setActive(sceneActive); updatePlayback(); if sceneActive { synchronizeIfConfigured(); realtime.start() } else { realtime.stop() } } }
 
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = .black
         delegate = self
         configureCloudConnection()
+        AppFeatures.shared.setActive(true)
+        NotificationCenter.default.addObserver(self, selector: #selector(featuresChanged), name: .kadrFeaturesDidChange, object: nil)
         NotificationCenter.default.addObserver(self, selector: #selector(synchronizeIfConfigured), name: .kadrLocalDidChange, object: store)
         NotificationCenter.default.addObserver(self, selector: #selector(accentDidChange), name: .kadrAccentDidChange, object: nil)
         NotificationCenter.default.addObserver(self, selector: #selector(cloudSessionChanged), name: .kadrCloudSessionChanged, object: nil)
@@ -98,7 +101,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         addTab.tabBarItem = UITabBarItem(title: L("Додати"), image: AppSymbol.image( "plus.circle.fill"), selectedImage: nil)
         inbox.tabBarItem = UITabBarItem(title: L("Вхідні"), image: AppSymbol.image( "tray"),
                                          selectedImage: AppSymbol.image( "tray.fill"))
-        setViewControllers([feed, addTab, inbox, profile], animated: false)
+        setViewControllers(AppFeatures.shared.inboxEnabled ? [feed, addTab, inbox, profile] : [feed, addTab, profile], animated: false)
         selectedScreen = feed
         configureActions()
         configureChrome()
@@ -445,7 +448,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
                     NotificationCenter.default.post(name: .kadrCloudDidChange, object: self.store)
                 }
             } catch {
-                if !(error is CancellationError) {
+                if !(error is CancellationError), !Task.isCancelled {
                     self.store.cloudLastError = error.localizedDescription
                     self.refresh(animated: false)
                     NotificationCenter.default.post(name: .kadrCloudDidChange, object: self.store)
@@ -604,7 +607,39 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         showSheet(author)
     }
 
+    @objc private func featuresChanged() {
+        guard appliedInboxEnabled != AppFeatures.shared.inboxEnabled else { return }
+        if let transition = navigationController?.transitionCoordinator {
+            let scheduled = transition.animate(alongsideTransition: nil) { [weak self] _ in
+                DispatchQueue.main.async { self?.featuresChanged() }
+            }
+            if scheduled { return }
+        }
+        syncTask?.cancel()
+        let enabled = AppFeatures.shared.inboxEnabled
+        appliedInboxEnabled = enabled
+        let previous = selectedViewController
+        if !enabled, previous === inbox { selectedViewController = feed; selectedScreen = feed }
+        setViewControllers(enabled ? [feed, addTab, inbox, profile] : [feed, addTab, profile], animated: !UIAccessibility.isReduceMotionEnabled)
+        if previous !== inbox, let previous, viewControllers?.contains(where: { $0 === previous }) == true { selectedViewController = previous }
+        if !enabled, let navigation = navigationController,
+           let index = navigation.viewControllers.firstIndex(where: { $0 is ChatController }) {
+            if index > 0 {
+                navigation.topViewController?.dismiss(animated: false)
+                navigation.setViewControllers(Array(navigation.viewControllers.prefix(index)), animated: !UIAccessibility.isReduceMotionEnabled)
+            }
+        }
+        if !enabled, let modal = presentedViewController as? UINavigationController,
+           let index = modal.viewControllers.firstIndex(where: { $0 is ChatController }) {
+            if index > 0 { modal.setViewControllers(Array(modal.viewControllers.prefix(index)), animated: true) }
+            else { modal.dismiss(animated: true) }
+        }
+        profile.refresh(); refresh()
+        if enabled { inbox.refresh() }; synchronizeIfConfigured()
+    }
+
     private func openChat(_ peer: Profile) {
+        guard AppFeatures.shared.inboxEnabled else { return }
         guard store.active != nil else { openAccount(); return }
         let chat = ChatController(store: store, repository: social, peer: peer)
         chat.hidesBottomBarWhenPushed = true

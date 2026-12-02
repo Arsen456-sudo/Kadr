@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"Profili Kadıköy Belediyesi"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"Videoları beğenmek, yorumlamak ve yüklemek için yerel bir profil oluşturun."</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"Yerel Hesap Yarat"</string>
+    <string name="kadr_d5baefbf5017d9b5">"@%1$s olarak devam et"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"Profil açılamadı."</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"Ayarları Geri Al"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"Hesap olmadan izle"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"Profil fotoğrafı"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"Fotoğrafı Seç"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"Sonraki"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"Fotoğrafı Atla"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"Fotoğraf açılamadı."</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"Kullanıcı Adı"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"@username profilinizin diğer kişiler tarafından bulunmasına olanak tanır."</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"@username"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"Adınız"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"Adı"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"Profil Açıklaması"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"Bitti"</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"Uygulama Açığı"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"Profilin arka planını eşle"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"Fotoğraf veya Banner\' dan Otomatik"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"Seçilmiş"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"Sabit Aksent"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"Gönderiler"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"Takipçiler"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"Takip edilenler"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"- İzle."</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"- İzle."</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"Mesaj"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"Ayarlar"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"Paylaş"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"Daha fazla"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"Hesaptan Çık"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"Yazar hakkında"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"Kaydedilen mesajlar"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"Konuşmalara Geri Dönüş"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"Profil Aç"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"Kaydedilmiş Hakkında"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"Mesaj"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"Mesaj Metinleri"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"Mesaj Gönder"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"Ekle"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"Fotoğraf"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"Sesli Mesaj"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"Posta"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"Posta Gönder"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"Dosya"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"Fotoğraf Duvar Kağıtları"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"Duvar Kağıdı Sil"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"Konuşmayı sabitle / kaldır"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"Notlar, bağlantılar, fotoğraflar ve dosyaları burada sakla. Uygulamayı yeniden başlattıktan sonra kullanılabilir kalırlar."</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"@ ile sohbet başlat"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"Cevap"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"Cevap: "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"Düzenle"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"Kaydet"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"İptal"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"Sil"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"Notlar, bağlantılar ve eklentiler için kişisel sohbetiniz. Şu anda bu cihazda, her hesap için ayrı olarak depolanır."</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"Kayıtlı Mesajlar Notları"</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"Konuşma"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"Herkes."</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"Dikilmiş"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"Medya ile"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"Mesajlarınız"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"Konuşmaya başlamak için giriş yapın."</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"Giriş yap"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"Henüz etkinlik yok"</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"Konuşma bulunmuyor"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"Yeni takipçiler, tepkiler ve yorumlar burada görünecek."</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"Başka bir sorgu deneyin, filtreyi değiştirin veya yeni bir sohbet başlatın."</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"Seni takip etmeye başladı."</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"Postunuzu beğendim."</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"Bir yorum bırak"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"kullanıcı"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"Taslak: "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"Eklentiler"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"Notlar, bağlantılar, fotoğraflar ve dosyalar"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"Çıkar"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"Iğne"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"Aç"</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"Profil Aç"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"Kadr\'ın."</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"Hikayen burada başlıyor."</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"Posta göndermek, favorileri kaydetmek ve sohbet etmek için giriş yapın. Açık mesajları görmek için hesap gerekmez."</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"E-posta"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"Giriş E- posta Adresi Al"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"Google ile devam et"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"E-posta adresinizi giriniz."</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"Postayı Kontrol Et"</string>
+    <string name="kadr_4cc82a41bb0687c5">"%1$s\' a e- posta gönderdik. Kodu girin. E-postada bir giriş düğmesi varsa, bağlantısını kopyalayıp buraya yapıştırabilirsiniz."</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"E-postadan kod veya bağlantı"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"Başka E-posta Kullan"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"Profil Yarat"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"İnsanlar seni nasıl buluyor?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"Kullanıcı adınız Kadr\'da eşsiz. 3-30 karakter kullanın: a–z, rakamlar, noktalar veya alt çizgiler."</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"Profil Fotoğrafı Seç"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"Fotoğraf eklemek için siluete dokun"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"Profil Yarat"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"Ad ve kullanıcı adını kontrol et."</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"Sunucu girişi onaylayamamıştır."</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"Apple girişi doğrulamadı."</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"Bu bir giriş bağlantısı değil."</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"Anahtarlar dizisinde oturum güvence altına alınamadı."</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"Oturumun kaydedilmesi başarısız oldu."</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"Giriş yapılamadı. E-posta ve şifreni kontrol et."</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" Düzenlendi"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"Sesli Mesaj"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"Dosya Aç"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"Mesaj Görüntüle"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"Cevap: "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"Sinkronlaştır"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"Hesap"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"Giriş olmadan görüntüle"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"Bağlantı"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"Sunucu mevcut"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"Bağlantı yok"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"Kontrol ediliyor..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"Medya Dosyaları"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"Yükleme Yapılıyor"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"Depolama Geçici Olarak Ulaşılamaz"</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"Son senkronizasyon"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"Henüz tamamlanmadı"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"Beklenen değişiklikleri var"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"Başarılı bir senkronizasyona kadar cihazda kalıyorlar."</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"Bitirmedi"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"Sinkronizasyonu Tekrarla"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"Sunucuya bağlanamadı."</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"Dosya boş."</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"Dosya yükleme sırasında değiştirildi."</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"Yayınlama Araçları"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"Sayıda gizle"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"Albüm Biçimi"</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"Düzenle"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"Kollaj Yarat"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"Şablon"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"Çizgi"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"Dikey İlerileme"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"Mozaik"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"Kollaj Aralığı"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"Ara ara: 0-32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"Fotoğraf etiketi %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"Başlık"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"Kapak Çerçevesini Seç"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s sec"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"Çerçeve Zamanı Saniyeler"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"Videoyu Kestir"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"Orijinal korunur"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"Video Aralığı"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"Başlat ve Sonlandır saniyeler içinde"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"Başlat"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"Son"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"Uygula"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"Menzili kontrol et."</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"Bir kolaj için en az iki fotoğraf gerekir."</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"Bu değişiklik için veriler senkronize edilemeyecek kadar büyük."</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"Beğen"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"Yorumlar"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"Takip edilenler arasında henüz video yok"</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"Yazarları takip ederek yazılarını görüntüleyin."</string>
+    <string name="kadr_de57206c51381643" formatted="false">" · Senkronizasyon bekleniyor"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"Ses aç"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"Sessizleştir"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"Ses Sessizleştirildi"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"Ses etkinleştirildi"</string>
+    <string name="kadr_bf2b07380ccaa58f">"@%1$s profilini aç"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"Demo video yazarı"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"Beğendiğimi Sil"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"Kaydedilenlerden sil"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"Durdur"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"Videoyu Durdur"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"Oynatma Konumları"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s - Ne? %2$s saniye"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"Video oynat"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"Oyna"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", sabitlenmiş"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"Özel Konuşmanız"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"Kaydedilmiş Mesajlar, Kişisel Konuşmalar, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"daha fazla"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"Tam açıklamayı aç"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"Akış"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"Profil"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"Ekle"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"Gelen kutusu"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"Çıkış yap"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"Yeni Konuşma"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"Profili Düzenle"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"Ara"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"Konuşma Filtresi"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"Tam Ekran Modu"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"QR kodları"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"Fotoğraf veya Video Seç"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"Banner\' ı Sil"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"Profil Fotoğrafını Değiştir"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"Banner Değiştir"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"Bu malzeme henüz yerel olarak mevcut değildir."</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"Fotoğraf"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"Yazar"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"Giriş Yap veya Hesap Yarat"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"Kaydedilmiş videolar"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"Kaydedilmiş video yok"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"Lütfen videoyu bu aygıta kaydetmek için giriş yapın."</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"Videoyu buraya eklemek için videonun altındaki sayfaya tıklayın."</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"İnsanlar, yazılar ve #etiketler"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"Hepsi"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"İnsanlar."</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"Geçmişi Sil"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"Hiçbir şey bulunmadı"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"Farklı bir isim, tanım veya #tag deneyin."</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"Yazarlar"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"Fotoğraf ve Video"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"Son Aramalar"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"Kadr\'daki Konular"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"Yerel veri açılamadı."</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"Kullanıcı adı 3-24 Latin harfi, rakam veya _ içermelidir."</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"Bu @username zaten kullanılıyor. En az bir karakter değiştirin."</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"Adınızı girin."</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"Profil kaydedilemedi."</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"Önce giriş yap."</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"Adı 1 ile 200 karakter arasında olmalıdır."</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"Profil resmi kaydedilemedi."</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"Video avatarı kaydedilemedi."</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"Banner kaydedilemedi."</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"Tek bir video veya fotoğraf albümü seç."</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"Mesaj kaydedilemedi. Depolama alanını kontrol et."</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"Lütfen yedekleme geri yükleme tamamlanana kadar bekleyin."</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"Yerel veri yazılamaz."</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"Yerel veri kaydedildi. Açıp tekrar dene."</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"Kayıt Etmeye Başla"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"Kayıt Etmeyi Durdur"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"Kayıtlı. Göndermeden önce dinleyebilirsiniz."</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"Dinle."</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"Gönder"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"iOS ayarlarında mikrofon erişimine izin ver."</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"Kayıt yapılıyor... 3 dakikaya kadar"</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"Kaydedilenler"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"- Evet."</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"Kapalı"</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"Senin için"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"Keşfet"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"Konuşma"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"Etkinlik"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"Mesaj Açıklaması"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"Açıklama yok"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"Ne ilgilendiriyor?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"Bitti"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"Seyahat"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"Müzik"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"Spor"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"Filmler"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"Sanat"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"Teknoloji"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"Doğa"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"Yemek."</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"Oyunlar"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"Mizah"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"Fotoğraflar"</string>
+    <string name="kadr_27cd4734c9c724e6">"Fotoğraf %1$s /%2$s"</string>
+    <string name="kadr_6ab2caf995be372d">"Fotoğraf %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"Fotoğraf Alanı Seç"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"Fotoğrafları iki parmakla çekin ve büyütün."</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"Koleksiyona"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"Yeni Koleksiyon"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"Adı"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"Özel not"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"Not"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"Sadece sen görebilirsin."</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"Önceki Posta"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"Mesaj türleri"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"Videolar"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"Fotoğraflar"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"Hız"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"İlginç değil."</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"Bu gibi daha fazlası"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"Yazarını Gizle"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"Blok Yazar"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"Mesajı Düzenle"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"Yorum Gönder"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"Düzenle"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"Yeni"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"Popüler"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"Yazardan"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"Yorum için giriş yapın"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"Bir yorum yaz"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"Yorum kaydedilemedi."</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"Hiç yorum yok."</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" · Yazar"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"Etkileşim için giriş yapın"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"@\'a cevap ver"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"Yapıştır / Çıkar"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"Yorum"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"Tüm Mesajlar"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"Fotoğraflar, Videolar ve Fotoğraf Hikayeleri"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"İstatistikler"</string>
+    <string name="kadr_014d9d168aa977b9">"Beğendiği: %1$s"</string>
+    <string name="kadr_ac209022ef93f490">"Sonraki:%1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"Kütüphaneniz"</string>
+    <string name="kadr_36d49bba5583a553">"Kaydedildi:%1$s · Taslak:%2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"Beğeniler"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"Beğendiğiniz Konular"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"Yorumlarınız"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"Konuşmalara Dön"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"Tasarım, Kütüphane, Gizlilik ve Uygulama"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"Burada hiçbir yazı yok."</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"QR Kodu"</string>
+    <string name="kadr_dffcff971a1d72f9">"Profil QR Kodu @%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"Arka Plan"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"Kod"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"Palet"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"İlk Renk"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"İkinci Renk"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"Arka Plan Deseni"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"Örnek"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"QR Kod Arka Planı"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"QR Kodları"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"Yuvarlak Markerler"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"Kod beyaz bir arka plan üzerinde kontrastlı olarak kalır. Renk ve desen etrafındaki arka planı değiştirir."</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"Kod Görünümü"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"QR kodu üretilemedi. Tekrar deneyelim."</string>
+    <string name="kadr_73081346de28c243" formatted="false">"QR Kodu Gönder"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"Tasarımı ile resim"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"Bağlantı kopyala"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"Link kopyalandı"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"QR Kodu"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"iOS ayarlarında kamera erişimine izin ver."</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"Kaydedilenler"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"Profil Tarzı"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"Profilin gerçek görünümü. Bir stil seçin, hemen uygulanacak."</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"Yapılandırmayı ayarlamak için giriş yapın."</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"Seç"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"Seçilmiş: "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"Seç: "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"Profiliniz"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"Fotoğraf, kullanıcı adı ve kendi videolarınızı eklemek için bir hesap oluşturun."</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"Fotoğrafı Değiştir"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"Adını Düzenle"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"Kullanıcı Adı Düzenle"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"Kullanıcı Adı"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"Adı"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"Benzersiz @username: 3-30 Latin harfi, rakam, nokta veya _."</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"Tek @username: 3-24 Latin harfleri, rakamlar veya _."</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"Blok"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"Banner videosu açılamadı."</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"Bu video oynatılamaz."</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"Video önizlemesi oluşturulmadı."</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"Fotoğraf açılamadı."</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"Banner fotoğrafı kaydedilemedi."</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"Fotoğraf. "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"Video. "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"Yeni Mesaj"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"#seyahat #ilham"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"Konum Ekle"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"Mesaj kapa"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"Taslak"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"Medyayı yeniden düzenleyin veya siliniz"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"Hikayenizi yaratın"</string>
+    <string name="kadr_53c815f3db34302b">"Medya · %1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"Posta Hakkında"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"Önizleme için dokun. Bir kapağı seçmek veya silmek için bir satır sola kaydırın. Fotoğrafları yeniden düzenlemek için Düzenle\'ye dokunun."</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"Postalar ve taslaklar şimdilik bu iPhone\'da saklanıyor."</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"- Ne?"</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"Fotoğraf Ekle"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"Video Seç"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"Mesajınızın bir tanımını ekle"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"Araçlar, Etiketler ve Görünüm"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"Yorumlara izin ver"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"Sadece ben"</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"Yayınla"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"Taslak Kaydet"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"Taslak · "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"Fotoğrafları Seç"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"Görüntü"</string>
+    <string name="kadr_94496cfd4edf3476">"Bu dosyalar ithal edilemedi:%1$s. Geri kalan dosyalar eklendi."</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"Önizleme"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"Kapak"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"Açıklama 2200 karaktere kadar olabilir."</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"Mesaj kaydedilemedi."</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"Postayı Kaydet?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"Düzenleyicisi kapatın"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"Devam et"</string>
+    <string name="kadr_68b7be5b27055e64">"Fotoğraf %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"Alacakaranlık."</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"Okyanus."</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"Aurora."</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"Peach."</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"Safırcolor"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"Lavanta."</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"Mango."</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"Mentol"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"Grafit"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"Ruby."</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"Şafak."</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"Gece yarısı."</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"Hiçbiri"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"Yörüngeler"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"Dalgalar"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"Noktalar"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"Diyagonal"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"Yüzükler."</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"Takımyıldızlar"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"Rays."</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"Yapraklar"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"Kontürler"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"Özellik veya Ayarları Bul"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"Hesap, Bağlantı ve Yükleme"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"Güncellemeler"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"Haptik Geribildirim"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"Otomatik Ses"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"Oynatma Hızı"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"Sohbet Etmeye Başlayanlar"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"Engellenen Kullanıcılar"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"Engellendi"</string>
+    <string name="kadr_97ae3286724d659a">"@%1$s\' ın engelini kaldır"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"Yorum Sözcük Filtresi"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"Virgül ile ayrılmış kelimeler"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"Önbellek"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"Yedekleme"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"Yedeklemeyi Geri Al"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"Sunucu hesabı girişle geri getirilir. Yerel Prototip arşivleri sadece yerel modunda mevcuttur."</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"Uygulama Dili"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"Erişim"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"Metin büyüklüğü, VoiceOver, hareket azaltımı, şeffaflık - iOS Sistem ayarları"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"Profil ve Görünüm"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"Tarz, aksan, bağlantı ve QR kodu"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"QR kodu"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"Gradyanlar, Modeller ve Paylaşma"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"Profil Önizlemesi"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"Mesajlar ve Analizler"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"Mesajlar, Taslaklar ve İstatistikler"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"Benim Mesajlarım"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"Düzenle, Kapak ve Gizli Notlar"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"İstatistiklerim"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"Bu aygıttaki veri"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"Kütüphane"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"Kaydedilmiş, Koleksiyonlar ve Görüntü Tarihi"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"Koleksiyonlar ve Kaydedilmiş"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"Geçmişi Gör"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"İzlemeye devam et"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"Gönderme ve Oynatma"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"İlgiler, ses ve video hızı"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"İlgi Alanlarım"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"Gizlilik ve İletişim"</string>
+    <string name="kadr_0388132352634024" formatted="false">"Mesaj, Blok ve Sözcük Filtreleri"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"Veri ve senkronizasyon"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"Bağlantılar, Önbellek ve Yerel Yedekleme"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"Uygulama"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"Haptik Geribildirim, Erişim ve Güncellemeler"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"Senin alanı"</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"Beğendiğinizler"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"Uygulama Davranışı"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"Ara, tüm kategorilerdeki fonksiyonları bulur."</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"Görünüm"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"Stil"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"Aksan"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"Seninle ilgili"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"Yazarınla tanışın"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"Sol"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"Profil İçeriği"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"Video Banner Başlangıç Çerçeve"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"Bağlanmış Makaleler"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"Profili Paylaş"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"Bağlantı ve Depolama"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"Yerel Veri"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"Yerel mod kopyaları mevcuttur. Sunucu hesabı giriş ve senkronizasyon yoluyla geri getirilir."</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"İçerikiniz"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"Analitik"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"Bu cihazdaki istatistikler sunucu tarafı analizlerinden ayrı olarak depolanır."</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"Etkileşim"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"Kadr Hakkında"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"Bu profil yerel olarak henüz mevcut değil."</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"Sunucu hesabı için senkronizasyonu kullan. Çoklu hesapların paylaşılan önbelleğini ihraç etme engellenmiştir."</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"Yerel verileri geri yükle?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"Mevcut profiller ve yazılar yedekle değiştirilecek."</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"Geri Al"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"Mesaj Düzenleniyor"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"Açıklama"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"Özel Mesaj"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"Sadece sana açık."</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"Fotoğraf Sayısı"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"Konuşmaya başlamak için bu kullanıcıyı takip et."</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"Veri yüklenemedi. Tekrar deneyelim."</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"Mesaj 1 ile 4000 karakter arasında olmalıdır."</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7 Gün"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30 gün."</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90 Gün"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"İstatistikler"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"Görüntüler"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"Metrik Grafik"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"Gün ve kesin değeri görmek için grafike dokun."</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"Aktif günler"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"Günde maksimum"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"Profil"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"Posta Biçimleri"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"Görüntüler her gün boyunca izlenen farklı yazıları sayar. Tekrar durdurmak sayıyı artırmaz. Farklı günlerde aynı posta her gün bir kez sayılır. Mesajlar yaratım tarihi ile gruplandırılır; tarihlendirilmemiş mesajlar sadece toplamda görüntülenir. Profil toplamları büyüme yerine mevcut verileri gösterir. Arka plan yoğunluğu seçili dönemdeki görüntüleri ve yazıları takip eder."</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"İstatistikleri nasıl okunur"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"Dönem başına yazılar"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"Bu dönemdeki görüntüler"</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"Günlük yazılar"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"Günlerce Görüldüğü Nesneler"</string>
+    <string name="kadr_f3ae3454e3c8579b">"Video ·%1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"Fotoğraf ·%1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"Bu cihaza indirilen mevcut veri. Tam sunucu tarafı erişim analizi henüz bağlantıya bağlanmadı."</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"Bu cihazın istatistikleri."</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" Görüntüler her gün ayrı ayrı sayılır. Taslaklarınız yayınlanan yazılardan çıkarılmıştır."</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" Eski kayıtlar her postanın sadece en son görüntüsünü içerir, bu yüzden daha önceki günler eksik olabilir."</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"Gün"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"Miktar"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"Seçilmiş Gün"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"Bu dönem için veri mevcut değil"</string>
+    <string name="kadr_010ec971a3396e06">"Video: %1$sFotoğraf: %2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"Henüz etkinlik yok"</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"Sessizlik döneminden sonra etkinlik var."</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"Önceki Dönemle Aynı"</string>
+    <string name="kadr_1eea7bd378d88ea7">"%1$s önceki döneme göre"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"Yumuşak Başlama"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"Yavaşça ritim buluyorsun."</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"Etkin dönem"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"Enerji dolu"</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"Atmosfer"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"Minimalizm"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"Sinematik"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"Parlak"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"Peach."</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"Mentol"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"Mor"</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"Mavi"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"Pembe"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"İzlediğim İnsanlar"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"Kimse yok."</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"Tam Resim"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"Kare"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"Dikey"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"Tarihe Göre"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"Yazar"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"Medya Tipi İle"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"Hoşgeldiniz Mesajı"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"HTTPS bağlantıları, boşluklarla ayrılmış"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"Saniyeler içinde başla"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"Üç\'e kadar."</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"İlk koleksiyonun adı"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"Koleksiyon"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"Toplama"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"Tüm Kaydedilmişler"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"Yeni Koleksiyon"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"Koleksiyon adı"</string>
+    <string name="kadr_60b85cc257c3f5fc">"Mesajlar:%1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"Koleksiyon kapağı"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"Herşeyi Diğer Koleksiyona Taşıştır"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"Hareket et"</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"Tarih"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s - Ne? %2$s saniye"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"İlgiler"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Kadr"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"Tamam."</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"Kadr Güncellemeleri"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"Yeni uygulama sürümü yüklendi."</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"Yeni Ne Var? "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"Ayarlar → Güncellemeler"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"Arayüz Dilleri ve İstikrarlı Profil"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"İngilizce temel dildir. Arayüz otomatik olarak iPhone dilini izler."</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"Paketli çeviriler, bölgesel formatlar ve sağdan sola diller için destek."</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"Profilin hareketi, fotoğraflar, belirsizlik, arka plan rengi."</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"Cihazın Dili"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"Arayüz metinleri, hatalar, ipuçları, erişim etiketleri ve güncelleme notları paketli dil kaynaklarını kullanır. Sistem, İngilizce\'nin yedek olarak kullanıldığı dilleri seçer. Mesajlarınız, isimleriniz ve yazılarınız orijinal dillerinde kalacak."</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"Bölgesel Biçimleri"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"Tarihler ve sayılar sistem yerelleştirmesini takip eder. Sayılar alanları yerel ondalık ayırıcıyı kabul eder. Çevirilerdeki biçim argümanları metinden ayrı olarak kontrol edilir."</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"Profilin yumuşak bir şekilde kaydırılması"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"Zorla kaydırma geri yükleme ve istikrarsız alt boşluk kaldırıldı. Fotoğraf, bulanıklık ve gradient birlikte hareket eder. İlgili olmayan ayar değişiklikleri artık görüntüyü yeniden yükleme veya renklerini geri yükleme."</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"Yeni İkon, QR Arka Planları ve Sağlanan Mesajlar"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"Yeni logoda harfler yok: yumuşak bir çerçeve ve oyun sembolü."</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"Mavi ve yeşil arka plan, katmanlı Icon Composer simgesi ile."</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"QR kodu arka planınız için 12 palet ve 12 desen."</string>
+    <string name="kadr_14412c788af470db" formatted="false">"Metin, bağlantılar, fotoğraflar ve dosyalar için kişisel bir Sağlanmış Mesajlar sohbeti."</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"Uygulama simgesi"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"iOS uygulaması yeni bir AppIcon kullanır. Çerçeve ve oynatma sembolü ayrı vektör katmanlarıdır. Sistem cam malzemesini, yansımaları ve derinliği gösterir."</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"Palet ve Basitlik"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"Mavi ve yeşil arka plan, ortada açık bir sembolü ve yumuşak köşeleri. İkonun K harfi, metni veya küçük süs detayları yoktur."</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"Daha fazla QR arka planları"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"Yeni renkler ve desenler, ağlar, diyagramlar, halkalar, yıldız kümeleri, ışınlar, yapraklar, mozaikler ve konturlar içerir. Paletler arka plan sayfasında bir ağ kullanır. Patterns ayrı bir menüye sahiptir. Canlı ekran ve ihraç edilmiş görüntü aynı desen geometrisini kullanır."</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"Geçen Mesajlar"</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"Sağlanmış Mesajlar, giriş yaptıktan sonra sohbetlerinizin en üstünde kalır. Metin, bağlantılar, fotoğraflar, sesli mesajlar, dosyalar, paylaşılan yazılar, arama, düzenleme ve silme destekler. Her hesap, uygulama yeniden başlatmalarını koruyan ayrı veri ve taslaklara sahiptir."</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"Sunucu Depolama için Hazırlanıyor"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"Sağlanmış Mesajlar, istikrarlı mesaj UUID\'leri ve hesap sahipliği ile kendi depolama arayüzüne sahiptir. Depolama şu anda yereldir. Mesajları, eklentileri, taslakları ve silmeleri özel sunucu depolama bağlanana kadar düzenli sohbet senkronizasyonunun dışında kalır."</string>
+    <string name="kadr_d352236519023da3" formatted="false">"Renkli İstatistikler ve Yerli Değişkenler"</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"Yeni istatistik ekranı etkileşimli grafikler ve 7/30/90 gün dönemleri ile."</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"Dinamik gradient aktiviteye tepki verir ve alt renk ölçeği yumuşak bir şekilde doldurulur."</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"Sistem metin yerine ayarları açıp kapatır."</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"Gerçek verilerden istatistikler"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"Günlük grafikler, görüntülenen yazılar ve yeni yazılar, önceki dönemle karşılaştırmalar, kesin günlük değerler, aktif günler ve günlük maksimumu gösterir. Etkin olmayan günler sıfır gösteriyor. Önceki verilerin eksik olduğu durumlarda hiçbir büyüme yüzdesi icat edilmez."</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"Profil ve biçimler"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"Mevcut yazılar, beğenmeler, takipçiler ve yorumlar ayrı olarak gösterilir. Bir halka grafiği fotoğraf-video oranı gösterir. Diğer profiller asla özel izleme geçmişinizi içermez."</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"Canlı Duvar Kağıdı"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"Renkler herhangi bir aktivite olmadan sakin kalır ve görüntüler ve yazılar arttıkça zenginleşir. Daha düşük bir gradient yavaşça yükselir ve sıfırda gizli kalır. Animasyonlar Reduce Motion\'a saygı duyar."</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"Daha doğru hesaplama"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"Aynı posta üzerinde tekrarlanan molalar günlük sayıyı artırmaz. Eski tarih korunur ve eksik tarihi veriler işaretlenir. Tam sunucu tarafı erişim analizi henüz bağlantıya bağlanmadı. Profil toplamları cihaza indirilen verileri kullanır."</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"Amaçlı Döngüler"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"Haptik geri bildirim, otomatik ses, yorumlar, post gizliliği ve gizli beğenmeler yerli UISwitch kontrollerini kullanır. Değişiklikler animasyon sırasında tüm listeyi yeniden yüklemeden kaydedilmektedir."</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"Büyük QR Kodu ve Tam Ekran Arka Planı"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"Büyük QR kodu ekranın ortasında."</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"Sıcaklık ve sıcaklık değişimi ekranın tümünü doldurur."</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"Alt cam barda üç eylem; özelleştirme sayfalarda açılır."</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"Merkezi Kod"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"Yumuşak köşelerle büyük, yüksek kontrastlı bir QR kodu küçük kartın yerini alır. Adınız ve kullanıcı adınız ekranı dolduran bir arka planla altta oturuyor."</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"Kompakt Kontrol"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"Alt çubukta Background, Code ve Share bulunur. Paletler, özel derece renkleri ve desenler yerel bir sayfada açılır. Arka plan değişiklikleri QR kodunu yeniden oluşturmaz."</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"Görünüm ve Paylaşma"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"Kaydedilmiş hesap ayarlarınız çalışmaya devam eder. QR kodu görüntüsü göndermek veya profil bağlantınızı kopyalamak için paylaşım sayfasını kullanın."</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"Örgütlenmiş ayarlamalar ve QR kodunuz"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"Tüm Studio özellikleri yedi açıkça tanımlanmış ayar kategorisine gruplandırılır."</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"Ara, tüm kategorilerde belirli fonksiyonları bulur."</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"Yumuşak köşeler, gradientler, desenler ve görüntü ihracatıyla yeni QR kodu."</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"Bir Kontrol Merkezi"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"Seçenekleri ayrı Studio\'nun yerini alır. Yedi kategori profil görünümünü, yazıları ve analizleri, kütüphaneyi, feed ve oynatmayı, gizlilik ve iletişim, veri ve senkronizasyonu ve uygulama tercihlerini düzenler. İlgili özellikler her kategori içinde gruplandırılır."</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"Tüm özellikler kaydedildi"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"Taslak, post editasyon, pinning, koleksiyonlar ve kapak, özel notlar, tarih, izleme devam, yerel istatistikler, ilgiler, aksanlar, engelleme, kelime filtreleri ve yerel yedekleme mevcut kalmaktadır."</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"QR kodu"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"Bir gradient kartı, dört palet, özel renkler, dört desen, işaret seçenekleri ve resim paylaşımı ile ayrı bir QR ekranı. Kod görünümünüz hesap başına kaydedilir. Kod etrafındaki hafif sessiz bir bölge tarama güvenilirliğini koruyor."</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"Düzeltilmiş navigasyon ve yeni fotoğraf görüntüsü"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"Sohbet değiştirici ve düğmeler, arama düğmesi olmadan üst panelde dokunmuştur."</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"Sistem geri düğmesi ve göndermeye dönmek için hareket."</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"Anında fotoğraf sayfası noktaları ve uygun medya etrafındaki bulanık arka planlar."</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"Yüzen adalar olmadan sohbetler"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"Filtreler, yeni konuşma düğmesi ve Chats / Activity switcher navigasyon çubuğunu paylaşırlar. Sıfırdan başlatma. Feed ve chat switcher\'lar, yumuşak bir geçişle tek bir bileşen kullanır."</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"Yerli Geri Navigasyon"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"Post editor standart Geri düğmesini kullanır. Sistem navigasyonu geri hareketi yönetir ve bitmeyen değişiklikler taslak olarak kaydedilmektedir."</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"Fotoğraf gösterge gecikmesi olmadan"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"Daha büyük bir aktif nokta ile yerli sayfa göstergesi sayısal sayacın yerini alır. Görüntü animasyonu bitmeden beklemeden, mevcut fotoğraf konumu hemen takip eder."</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"Bulutsulu Arka Plan"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"Herhangi bir yöndeki fotoğraflar, arka plan olarak kendi içeriklerinin bulanık bir versiyonunu kullanır. Uygun videolar artık kullanılmayan alanı kaplayan siyah çizgilere sahip değildir."</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"Adalar ve sistem geçişleri"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"Bir kompakt konuşma değiştirici cam örtüşme olmadan."</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"Konuşma listesinin üst boşluğunu azalt."</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"Post editor, yerli bir geçiş ve paylaşılan bir navigasyon çubuğu ile açılır."</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"Sohbet Listesi"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"Doğal değiştiricinin etrafındaki ekstra cam arka planı kaldırıldı ve üst boşluk azaltıldı. Filtreler, kategoriler ve yeni sohbet düğmesi artık bir satır ve yüksekliği paylaşıyor."</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"Editörün, mevcut navigasyon yığınında ayrı bir ekran olarak açılır. iOS, dönüş hareketi de dahil olmak üzere ekran ve araç çubuğu düğme geçişlerini koordine eder. Stüdyo taslakları da aynı şekilde açılır."</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"Hesap ve Yeni Konuşmaları Sil"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"Test videoları artık çevrimiçi feed\'e eklenmiyor."</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"Güncellenmiş kayıt, avatar kesme ve cam alanları."</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"Farklı sohbet ve posta ekranları, yeni sohbet baloncukları ve duvar kağıtları."</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"Boş bir hesapla başla"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"Kayıt sonrasında görünen demo videoları sabitlendi. Çevrimiçi hesaplar gerçek mesajları kullanır; test içeriği ayrı bir yerel modunda kalır."</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"Kayıt Ol"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"Fotoğraflar, İptal ve Bitti düğmeleri ile tam ekran bir kesme editöründe açılır. Yeni girdi alanları Liquid Glass\'ta yerli UITextField kontrollerini kullanır. Fotoğrafı seçmeden önce görünen bir siluet ortaya çıkar."</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"Yeni Konuşma"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"Cam konuşma kartları ve profil-stilinde bir değiştirici. Her sohbet ayrı bir ekrana, avatar aracılığıyla profil erişimine, ayrı bağlantı ve gönderme düğmelerine, yeni animasyon baloncuklara ve korunmuş okuma pozisyonuna sahiptir. Fotoğraf duvar kağıtları bu cihazdaki her sohbet için depolanır."</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"Medya ve Mesajlar"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"Post editor, kompakt üst düğmelerle ayrı bir tam ekran sayfası olarak açılır. Chatler fotoğraflar, videolar ve ses bağlantılarını destekler. Diğer belge türleri henüz mevcut değil."</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"Kadr İnternete Giriyor"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"Benzersiz kullanıcı adlarıyla bulut hesapları."</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"Profillerin, tepkilerin, takiplerin ve sohbetlerin sunucu senkronizasyonu."</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"Yeni senkronizasyon durum ekranı ve medya akışı."</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"Bulut hesabı"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"Kod veya bağlantı kullanarak e-posta ile giriş yapın. Anahtarlık oturumu korur. Kullanıcı adları Kadr\'da eşsizdir: yeni bir kullanıcı adı en az bir karakterle farklı olmalıdır. Büyük harf ayrı bir kullanıcı adı oluşturmaz."</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"Gerçek senkronizasyon"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"Profiller, yazılar, tepkiler, takipler, yorumlar, özel notlar ve mesajlar sunucu entegrasyonuna sahiptir. Beklenen değişiklikler yerel olarak depolanır. Taslaklar asla otomatik olarak yayınlanmaz. Eski test hesapları kimlik doğrulama olmadan transfer edilmez."</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"Canlı Mesajlar"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"Gerçek zamanlı güncellemeler, uygulama açıkken konuşmalar, tepkiler ve aktiviteleri güncelleştirir. Bağlantı kaybından sonra yeniden bağlanır. Arka plan bildirimleri henüz ayarlanmamıştır."</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"Medya"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"Orijinal dosyalar transkode edilmeden parçalar halinde yüklenir. Tamamlanmış parçalar tekrar yüklenmez. Uzak videolar destek arayan yayın bağlantılarını kullanır. Yükleme erişimi sunucu depolama etkinleştirmesine bağlıdır."</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"Bağlantı durumu"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"Sync, Studio ve Settings\'te mevcuttur. Sunucu ve depolama durumunu, son başarılı senkronizasyonu, bekleyen değişiklikleri ve tekrar denemeyi gösterir. Giriş sağlayıcısının ulaşılabilirliği sunucu yapılandırmasına bağlıdır. Google ve Apple ayrı kurulum gerektirir."</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"Renk ve profilin"</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"Video avatarı süre sınırı olmadan."</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"Uygulama aksan: Özel renk veya profil arka plan rengi."</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"Yeni stil seçimi, güncellenmiş klasik profiller ve daha hızlı listeler."</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"Video Avatarları"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"Bir fotoğraf veya video seç. Orijinal video, transkodlama veya süre sınırı olmadan depolanır ve sessizce döner. Listeler sabit bir önizleme kullanır. Yerel depolama, yedekleme ve mevcut senkronizasyon arayüzü aracılığıyla transfer desteklenmektedir. Sunucu henüz bağlanmadı."</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"Uygulamada Aksan"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"Ayarlar → Uygulama Aksenti\'nde, profil fotoğrafınızdan veya bannerinizden sabit bir renk veya gölge seçiniz. Aktif kontroller, sekme çubuğu ve aksan simgeleri yeniden başlatmadan güncellenir."</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"Tam bir tarz seçici"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"Tüm ekran, kısa menü yerine, her profil stili ve fotoğraf arka planını gösteren büyük kartlarla yer alır. Tamamlayıcı bir önizleme aç ve stili uygula."</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"Üç klasik profil"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"Minimalizmin kompakt yatay bir kimliği ve kısıtlı istatistikleri vardır. Cinematic büyük bir kapak, merkezli düzenleme ve cesur tipografi kullanır. Bright asimetrik bir kimliğe, renkli kartlara ve aksan hareketlerine sahiptir. Atmosfer tasarımı korunmuştur."</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"Performans ve hata düzeltmeleri"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"Chat sıralama ve filtreleme, veri veya sorgu değişmeye kadar önbelleklenir. Video avatarı, sadece göründüğünde ve arka planda durduğunda bir oyuncu yaratır. Yerli jestler ve geçişler korunur. Ayar ekranları Soft scroll-edge etkisini kullanır."</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"Güncelleme tarihi"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"Her yeni yapıyı yükledikten sonra kısa bir güncelleme mesajı görüntülenir. Onun düğmesi, Seçenekler → Güncellemeler ile tam notları açar. Tarihi de Studio\'da mevcuttur. Notlar, ilgili yapı ile paketlenir."</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"Daha fazla fotoğraf ve yeni sohbetler"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"Profil ve Mesajlar"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"Daha büyük bir profil fotoğrafı, görünen bir başlık ve tutarlı ikonlar. Gelen kutusu artık bir cam değiştirici, filtre menü ve eşit şekilde sıralanmış konuşma satırlarına sahiptir."</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"Profil, Arama ve Geçen"</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"Ara ve Medya Kütüphanesi"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"Arama şimdi yaratıcı ve post filtreleri, medya önizleme, etiketler ve son aramalara sahiptir. Atmosfer kategorileri ayrı profil sayfalarına taşındı. Mesajlar artık taslak, sabitleme ve bağlam eylemlerini destekler."</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"Sesli mesajları göndermeden önce kaydet."</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"Profil QR kodları taranacak."</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"Notlar, bağlantılar ve dosyalar için kişisel sohbetiniz. Mesajlar sunucuda depolanır ve cihazlarınız arasında senkronize edilir."</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"Sunucu Mesajlaşma"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"Kaydedilen Mesajlar sunucu ile senkronize edilir. Dosyalar, tam mesaj gönderilmeden önce yüklenir. Yeniden denemek bir kopya oluşturmaz. Düzenlemeler, silmeler ve tepkiler katılımcılar arasında senkronize edilir."</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"Bulut\'ta saklanan mesajlar ve bağlantı teslimatı tamamlandı."</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"Ameliyat başarısız oldu."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"E-posta girişi kullan."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"Sağlanan veri okunamıyor. Dosya değişmeden kaydedildi."</string>
+    <string name="kadr_05be0b161b4085f9">"Değişiklikleri kaydetme başarısız oldu: %1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"Yerel veri henüz hazır değil ya da sadece okunabilir."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"Dosya mevcut değil"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"Bu işlemi yapmak için giriş yapın veya bir hesap oluşturun."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"Fotoğraf desteklenmiyor."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"Hesap değiştirildi."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"Yazar yorumları engellemiştir."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"Yorum 1-500 karakter içermelidir."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"Sadece yazı yazarı yorumları sabitleyebilir."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"Mesaj 1-4000 karakter içermelidir."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"Bu kullanıcıyı takip et."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"Bu kullanıcı için mesajlar mevcut değil."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"Bir fotoğraf veya video seç."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"Fotoğraf veya video ekle."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"Yedeklemede çok fazla dosya var."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"Yedeklemede geçersiz yol."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"Yedeklemeyi geri yüklemek için yeterli alan yok."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"Geçersiz yedek veri."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"Yedeklemede bir medya dosyası eksik."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"Yedeklemeyi geri yüklerken hesap değişti."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"Kullanıcı adı: 3-30 Latin harfi, rakam, nokta veya alt çizgi."</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"Bu @username kullanılıyor. En az bir karakter değiştirin."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"1 ile 80 karakter arasında bir isim giriniz."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"Kullanıcı"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"Yeni bir sohbet başlat"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"Bir kullanıcı bul, onu takip et ve Mesaj\'a dokunun."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"Dosya Aç"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"Mesajı Düzenle"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"Yeni makale"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"Görünümünüzü paylaşın"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"Fotoğraflar, videolar veya tüm hikayeler - orijinaller sıkıştırılmadan tutulur."</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"Orijinaller ekleniyor..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"Fotoğraf veya Video Ekle"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"Kapak"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"Kapak Yap"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"Yukarı Taş"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"Sil"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"Fotoğrafın alt yazısı"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"Açıklama"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"# Etiketler"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"Konum"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"Albüm"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"Koleksiyon"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"Yok etme"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"Başlat, saniye"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"Son saniyeler (seçici)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"Kapak çerçevesi, saniye"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"Sadece ben görebiliyorum."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"Sayıda gizle"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"Taslak otomatik olarak bu cihazda kaydediliyor."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"Geçersiz video başlangıcı"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"Geçersiz video sonu"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"Geçersiz kapama zamanı"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"Video alanı kontrol et."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"Değişiklikleri Kaydet"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"Stüdyo"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"Tasarım"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"Fikirleriniz için bir yer"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"Profil Tasarımı"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"Yarat"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"Geri"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"Posta, kaydet ve sohbet için bir profil oluşturun."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"Hesap Yarat"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"Kadr profiliniz"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"Bu cihazdaki yerel hesap. Google/ Apple girişi sunucu bağlantısından sonra kullanılabilir olacak."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"Benzersiz @username"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"Benim Hakkımda"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"Fotoğraf Seçildi"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"Yerel hesaba giriş"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"Yazar"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"Yazar Profilini Aç"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"Kapat"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"Bir sonraki yazınızı bul"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"Yazarı Bul"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"İnsanlar, fotoğraflar, videolar ve #tag\'ler"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"Ad veya @username ile arama"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"Ne arıyoruz?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"Ad veya @username"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"Aramayı Sil"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"Açık"</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"Aramayı kaldır"</string>
+    <string name="kadr_6f96c0f58708d2f4">"Yazarlar ·%1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"Burada henüz yazar yok"</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"Yazar bulunmadı"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"Profiller oluşturulduktan sonra burada görünecek."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"Başka bir isim veya @takma ad deneyin."</string>
+    <string name="kadr_606c0471eaac7ba4">"Mesajlar ·%1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"Hiçbir yazı bulunmadı"</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"Başka bir tanımlama veya #tag deneyin."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"Fotoğraf hikayesi"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"Video yayını"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"Ad, kullanıcı adı ve biyografi"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"Fotoğraf ve Video Avatarları"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"Dört farklı düzenleme"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"Fotoğraf rengi veya ton"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"Açıklama, bağlantılar ve ilgi alanları"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"Yayınlanmamış kitaplar"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"Favori Makaleler"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"Koleksiyonlar ve Kapak"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"Tarih görüntüleniyor"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"Bıraktığın yerden devam et"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"İlgilendiğiniz konular"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"Oynatma"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"Ses, hız ve besleme düzeni"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"Erişim Kontrolü"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"Gizli Kelimeler ve Deyimler"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"Sunucu, Depolama ve Bağlantı Durumu"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"Medya ve Geçici Dosyalar"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"Yerel modu ihraç ve geri yükle"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"Düğme Etkileşmesi"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"Android Sistem Ayarları"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"Kadr\'da yeni ne var?"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"Başka bir sorgu deneyin"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"Bir fotoğraf veya video seç. Video, transkodlama ve süre sınırları olmadan kaydediliyor."</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"Bloku Aç"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"Sunucu Hesabı"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"Yerel Modu"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"Beklenen değişiklikler: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"Önbellek temizlendi"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"Önbelleği temizle"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"Yerelnet ve Medya Özel"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"Metin büyüklüğü, hareket, kontrast ve ekran okuyucusu"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"Yedeklemeyi geri yükle?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"Yedekleme mevcut değil"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"Orijinal henüz yüklenmedi"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"Yorumlar ·%1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"Konuşmaya başla"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"İlk yorum yazarı ilham verebilir."</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" · yazar"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"Yazar tarafından eklenmiş"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"Yorumları beğendim."</string>
+    <string name="kadr_cd29c666aab21950">"Cevap:%1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"Cevapını iptal et"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"Bir yorum yaz."</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"Yazar yorumları engelledi"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"Yorum Düzenle"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"Eski kayıtlar sadece materyalin son görüntüsünü içerir, bu yüzden eski günler eksik olabilir."</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"Android ayarlarında mikrofon erişimine izin ver."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"Kadr Android ve iPhone üzerinden"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"E-posta girişi, paylaşılan profiller ve sunucu mesajlaşma."</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"Yeni ayarlamalar, profiller, QR kodları ve istatistikler."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"Arayüz dilleri, video avatarı ve aksan seçimi."</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"Tek Sunucu"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"E-posta kodu ile giriş yapın, oturumlarınızı güvenli tutun, eşsiz bir kullanıcı adı seçin, QR kodları kullanarak insanları bulun ve profilleri açın. Postalar, tepkiler, takipler, yorumlar ve mesajlar iPhone ile aynı sunucuyu kullanır."</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"Bir ayrı sohbet ekranı, kişisel Sağlanmış Mesajlar, cevaplar, tepkiler, düzenleme, silme, eklentiler, sesli mesajlar ve yerel duvar kağıtları. Orijinal dosyalar bir mesaj oluşturulmadan önce yüklenir."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"Profiller ve Ayarlar"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"Büyük önizlemelerle dört stil. Atmosfer büyük bir fotoğraf, kademeli bulanıklık ve görüntüden çekilen bir arka planı birleştirir. Studio özellikleri şimdi yedi arama yapılabilir Seçenekler kategorisinde yaşamaktadır."</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"QR Kod ve İstatistikler"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"Tam ekran gradientler, 12 palet, 10 model, yuvarlak QR kodları, görüntü ihracat ve kamera veya fotoğraf ile tarama. İstatistikler gerçek yerel verileri, etkileşimli grafikleri ve 7, 30 ve 90 günlük dönemleri kullanıyor."</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"Dil ve düzenleme"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"Cihazın dili, varsayılan olarak İngilizce, profil fotoğrafından sabit veya otomatik aksan. Video avatarı transkodlama ve süre sınırlaması olmadan kaydediliyor."</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"Yanlış tanımlayıcı."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"Geçersiz dosya adı."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"İstek çok büyük."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"Boş istekler."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"Yanlış JSON."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"Bu takma ad veya tanımlayıcı zaten kullanılıyor. En az bir karakter değiştirin."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"Bu işlem için yeterli izine sahip değilsiniz."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"Sunucu geçici olarak erişilmez."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"Geçersiz oturum."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"Sesli sohbet oturumunuz sona erdi. Tekrar giriş yap."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"Bu işlem için tam bir hesap gerekiyor."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"Depolama hala ayarlanıyor."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"Dosya bulunamıyor."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"Yükleme bulunamamıştır."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"Önce yükleme başlat."</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"Yanlış bölüm."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"Parça büyüklüğü eşleşmedi."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"Bütün bölümler henüz yüklenmedi."</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"Dosya büyüklüğü kontrolü başarısız oldu."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"Yol bulunamıyor."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"Medya deposu henüz etkinleştirilmemiştir. Daha sonra tekrar deneyin."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"Geçersiz dosya boyutu."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"Desteklenmeyen medya türü."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"Geçersiz işaretçi."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"İstek başına maksimum 50 değişiklik."</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"Başka birinin hesabı değiştirilemez."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"Geçersiz senkronizasyon verileri."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"Hesabına gir."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"Profil oluştur."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"Kendini takip edemezsin."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"Sunucu geçici olarak erişilmez. Tekrar deneyelim."</string>
+</resources>

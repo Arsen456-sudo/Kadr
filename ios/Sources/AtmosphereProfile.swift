@@ -61,7 +61,7 @@ enum AtmosphereProfile {
         let actions = UIStackView(); actions.distribution = .fillEqually; actions.alignment = .top; actions.spacing = 10
         if let following {
             actions.addArrangedSubview(action(following ? L("Стежу") : L("Стежити"), symbol: following ? "person.badge.checkmark" : "person.badge.plus", onTap: onFollow))
-            if following { actions.addArrangedSubview(action(L("Написати"), symbol: "bubble.left.fill", onTap: onMessage)) }
+            if following && AppFeatures.shared.inboxEnabled { actions.addArrangedSubview(action(L("Написати"), symbol: "bubble.left.fill", onTap: onMessage)) }
         }
         if own { actions.addArrangedSubview(action(L("Налаштування"), symbol: "gearshape", onTap: onSettings)) }
         actions.addArrangedSubview(action(L("Поділитися"), symbol: "square.and.arrow.up", onTap: onShare))

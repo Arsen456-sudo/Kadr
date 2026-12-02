@@ -1,5 +1,8 @@
 package app.kadr.android.ui
 
+import app.kadr.android.L
+
+
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.background
 import androidx.compose.material.icons.Icons
@@ -14,12 +17,12 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 
 /** 44 dp visual islands in independent 48 dp touch targets, without a bar surface. */
-@Composable internal fun FloatingHeader(title: String, back: (() -> Unit)? = null, actions: @Composable RowScope.() -> Unit = {}) {
+@Composable internal fun FloatingHeader(title: String, back: (() -> Unit)? = null, showShade: Boolean = true, actions: @Composable RowScope.() -> Unit = {}) {
     Box(Modifier.fillMaxWidth().height(64.dp)) {
-    TopIslandShade(Modifier.offset(y = -WindowInsets.statusBars.asPaddingValues().calculateTopPadding()))
+    if(showShade) TopIslandShade(Modifier.offset(y = -WindowInsets.statusBars.asPaddingValues().calculateTopPadding()))
     Row(Modifier.fillMaxWidth().height(64.dp).padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         Box(Modifier.size(48.dp), contentAlignment = Alignment.Center) {
-            if (back != null) CircleAction(Icons.AutoMirrored.Outlined.ArrowBack, "Назад", back, visualSize = 44.dp)
+            if (back != null) CircleAction(Icons.AutoMirrored.Outlined.ArrowBack, L("Назад"), back, visualSize = 44.dp)
         }
         Text(title, Modifier.weight(1f), textAlign = TextAlign.Center, maxLines = 1, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.titleMedium)
         Row(Modifier.widthIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp), content = actions)
@@ -28,10 +31,10 @@ import androidx.compose.ui.unit.dp
 }
 
 /** Full-size content scrolls beneath the transparent header and system navigation area. */
-@Composable internal fun FloatingPage(title: String, back: () -> Unit, content: @Composable (PaddingValues) -> Unit) {
+@Composable internal fun FloatingPage(title: String, back: () -> Unit, background: Color? = null, content: @Composable (PaddingValues) -> Unit) {
     val top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + 80.dp
     val bottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding() + 16.dp
-    Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
+    Box(Modifier.fillMaxSize().background(background ?: MaterialTheme.colorScheme.background)) {
         content(PaddingValues(start = 16.dp, top = top, end = 16.dp, bottom = bottom))
         Box(Modifier.fillMaxWidth().statusBarsPadding()) { FloatingHeader(title, back) }
     }

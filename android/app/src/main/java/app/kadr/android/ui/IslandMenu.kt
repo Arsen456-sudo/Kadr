@@ -26,14 +26,15 @@ internal data class IslandMenuAction(val title: String, val icon: ImageVector, v
 
 /** The popup window and text layout stay fixed. Only its GPU clipping outline changes. */
 @Composable internal fun ExpandingIslandAction(icon: ImageVector, label: String, actions: List<IslandMenuAction>, visualSize: Dp = 44.dp) {
+    val targetSize = maxOf(48.dp, visualSize)
     val visible = remember { MutableTransitionState(false) }
     val transition = rememberTransition(visible, label = "expanding-action")
     val progress = transition.animateFloat(transitionSpec = { tween(460, easing = FastOutSlowInEasing) }, label = "capsule") { if (it) 1f else 0f }
     val rimSurface = MaterialTheme.colorScheme.surfaceContainerHigh
     val density = LocalDensity.current
-    val popupOffset = with(density) { IntOffset(-((48.dp - visualSize) / 2).roundToPx(), ((48.dp - visualSize) / 2).roundToPx()) }
+    val popupOffset = with(density) { IntOffset(-((targetSize - visualSize) / 2).roundToPx(), ((targetSize - visualSize) / 2).roundToPx()) }
     val popupHeight = (actions.size * 48).dp
-    Box(Modifier.size(48.dp), contentAlignment = Alignment.Center) {
+    Box(Modifier.size(targetSize), contentAlignment = Alignment.Center) {
         CircleAction(icon, label, { visible.targetState = true }, visualSize = visualSize)
         if (visible.currentState || visible.targetState) Popup(alignment = Alignment.TopEnd, offset = popupOffset, onDismissRequest = { visible.targetState = false }, properties = PopupProperties(focusable = true)) {
             Box(Modifier.size(240.dp, popupHeight)) {

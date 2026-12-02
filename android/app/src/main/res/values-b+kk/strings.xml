@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"Профиль на сайте КАФ"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"Видеоларды ұқыпты көру, пікір жазу және жүктеп беру үшін жергілікті профилін құрыңыз."</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"Жергілікті тіркелгіні құру"</string>
+    <string name="kadr_d5baefbf5017d9b5">"@%1$s дегенмен жалғастыру"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"Профиль ашылмады."</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"Баптауларын &amp; қалпына келтіру"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"Тіркелгісіз қарау"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"Профиль фотосы"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"Фотоны таңдау"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"Келесі"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"Фотоны ысырып тастау"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"Фото ашылмады."</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"Пайдаланушы"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"@username деген басқалар сіздің профиліңізді табуына мүмкіндік береді."</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"@ username"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"Атауыңыз"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"&amp; Жаңа хат"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"Профиль сипаттамасы"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"Аяқтау"</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"Қолданбаның акценті"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"Профильдің аясын сәйкестендіру"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"Фото не баннерден автоматты түрде"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"Таңдалған"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"Тұрақты акцент"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"Мақалалар"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"Келесілер"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"Келесі"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"Келесі"</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"Келесі"</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"Хабарлама"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"Баптау"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"Ортақ пайдалану"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"Көп"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"Тіркелгіні шығару"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"Авторы туралы"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"Сақталған хаттар"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"Ашық әңгімелерге қайту"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"Профильді ашу@ info: whatsthis"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"Сақталған туралы"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"Хабарлама"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"Хат мәтінінің түрі"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"Хабарламаны жіберу"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"Тіркемені қосу"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"Фото"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"Дыбыс хабарламасы"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"Пошта"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"Поштаны жіберу"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"Файл"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"Фотосурет төңкерісіName"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"Тұсқағазды өшіру"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"Ашық әңгіме"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"Мұнда жазбаларды, сілтемелерді, фотосуреттер мен файлдарды сақтауға болады. Олар қолданбаны қайта жегіп болған соң да қолжетімді болады."</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"@ дегенмен әңгімелесуді бастау"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"Жауап"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"Жауап беруші: "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"&amp; Түзету"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"Сақтау"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"Қайту"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"&amp; Өшіру"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"Жазба, сілтемелер мен тіркемелерді сақтау үшін жеке чатыңыз. Name Қазір ол осы құрылғыда сақталған, әрбір тіркелгі үшін бөлек."</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"&amp; Жаңа қапшық..."</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"Ашық әңгіме"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"Барлығы"</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"Тіркеу"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"Таспамен"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"Сіздің хабарламаларыңыз"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"Сөйлесуді бастау үшін жүйеге кіріңіз."</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"Кіру"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"Белсенділігі жоқ"</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"Ашық әңгіме табылмады"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"Мұнда жаңа бақылаушылар, реакциялар және пікірлер пайда болады."</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"Басқа сұранысты қолданып көріңіз, сүзгіні өзгертіңіз немесе жаңа әңгіме бастаңыз."</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"Сізге ілесу басталды"</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"Мақалаңыз ұнады"</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"Пікір қалдыру"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"пайдаланушы"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"Драфт: "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"Тіркемелер"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"Жазбалар, сілтемелер, фотосуреттер және файлдарName"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"Тіркеуді шешу"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"Қосқыш"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"&amp; Жаңа қапшық..."</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"Профильді ашу"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"Сіздің кадрыңыз"</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"Сіздің әңгімеңіз осыдан басталады."</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"Жазуға, сүйіктілерді сақтауға және сөйлесуге кіріңіз. Ашылған мақалаларды қарау үшін тіркелгі керек емес."</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"Эл. пошта"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"Эл. пошта арқылы кіру"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"Google-мен жалғастыру"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"Эл. поштаңызды келтіріңіз."</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"Поштаны тексеру"</string>
+    <string name="kadr_4cc82a41bb0687c5">"Эл. пошта жіберілді %1$sКодты келтіріңіз. Егер эл. поштада жүйеге кіру батырмасы болса, оның сілтемесін көшіріп алып, мұнда орналастыра аласыз."</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"Поштадан код не сілтеме"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"Басқа эл. поштаны қолдану"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"Профильді құру"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"Қайсысы сендерді іздеп табады?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"Пайдаланушы атауыңыз Kadr- да бір ғана. 3- 30 таңбаны қолданыңыз: a- z, цифрлар, нүктелер немесе асты сызылған."</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"Профиль суретін таңдау"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"Фотоны қосу үшін силуэтті басыңыз"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"Профильді құру"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"Атауы мен пайдаланушы атауын тексеріңіз."</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"Сервердің жүйеге кіруді растау қатесі."</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"Apple жүйеге кіруді растамады."</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"Бұл жүйеге кіру сілтемесі емес."</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"Сеанс кілт тізбегінде қорғалмаған."</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"Сеанс сақталмады."</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"Кіру мүмкін емес. Поштаңызды және кодты тексеріңіз."</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" өзгертілген"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"Дыбыс хабарламасыName"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"Файлды ашу"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"Мақаланы қарау"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"Жауап: "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"Қадамдастыру"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"Тіркелгі"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"Кірусіз қарау"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"Қосылым"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"Сервер бар"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"Қосылым жоқ"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"Тексеру..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"Медиа файлдар"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"Бар жүктеп берулер"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"Жүктеу жалғастырылды"</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"Соңғы қадамдастыру"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"Аяқталмаған"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"Күтуде тұрған өзгерістері бар"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"Олар қадамдастыру сәтті болғанша құрылғыда қалады."</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"Аяқталмады"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"Қадамдастыруды қайталау"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"Сервермен байланыс болмады."</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"Файл бос."</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"Файл жүктеп беру кезінде өзгертілді."</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"Жариялау құрал- жабдықтары"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"Сан ретінде жасыру"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"Альбом пішімі"</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"&amp; Пішім"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"Коллажды құру"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"Үлгі"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"Торы"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"Тік бергіш"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"Мозаика"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"Коллаж аралығы"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"Аралығы: 0- 32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"Фотосуреттің атауы %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"&amp; Жазу"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"Мұқабаның фреймін таңдау"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s сек"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"Фрейм уақыты секундта"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"Видеоны қиып алу"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"Бастапқысы сақталады"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"Видео аумағы"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"Бастау мен аяқтау секундта"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"Бастау"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"Аяқтау"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"Қолдану"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"Ауқымын тексеріңіз."</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"Коллаж үшін кемінде екі фотосурет керек."</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"Бұл өзгертудің деректері қадамдастыру үшін тым үлкен."</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"Салыстыру"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"Түсініктеме"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"Келесіде әлі видео жоқ"</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"Олардың жазбаларын көру үшін авторларды қадағалаңыз."</string>
+    <string name="kadr_de57206c51381643" formatted="false">" Қадамдастыруды күту"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"Дыбыс рұқсат етілсін"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"Дыбысты өшіру"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"Дыбыс өшірілген"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"Дыбыс рұқсат етілген"</string>
+    <string name="kadr_bf2b07380ccaa58f">"@%1$s профилін ашу"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"Демонстрациялық бейне авторы"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"Мұқият өшіру"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"Сақталғандардан өшіру"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"Аялдату"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"Видеоны аялдату"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"Ойнату орны"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s / %2$s сек"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"Видеоны ойнату"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"Ойнату"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", түйілген"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"Дербес әңгімелесуіңіз"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"Сақталған хаттар, жеке әңгіме, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"көбірек"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"Тұтас сипаттамасын ашу"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"Ақпар"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"Профиль"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"Қосу"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"Пошта жәшігі"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"Шығу"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"Жаңа әңгіме"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"Профильді өңдеу"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"Іздеу"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"Ашық диалог сүзгісі"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"Толық экранды режім"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"Профиль QR- коды"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"Фото не бейнені таңдау"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"Баннерді өшіру"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"Профиль суретін өзгерту"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"Баннерді өзгерту"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"Бұл материал әлі жергілікті түрде қолжетімді емес."</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"Фото"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"АВТОР ОРНЫ"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"Кіру не тіркелгіні құру"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"Сақталған видеолар"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"Сақталған бейнелер жоқ"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"Видеоны осы құрылғыға сақтау үшін жүйеге кіріңіз."</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"Видеоны қосу үшін оның астындағы бетбелгіні түртіңіз."</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"Адамдар, мақалалар және # тегтер"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"Барлығы"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"Адамдар"</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"Журналды тазалау"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"Табылмады"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"Басқа атау, сипаттама не # тег қолданыңыз."</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"Авторлары"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"Фото және бейне"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"Соңғы іздеу"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"Қатардағы тақырыптар"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"Жергілікті деректер ашылмады."</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"Пайдаланушының аты 3- 24 латин әріп, сан немесе _ болуы керек."</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"Бұл @ username қолданыста бар ғой. Кемінде бір таңбаны өзгертіңіз."</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"Атауыңыз."</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"Профиль сақталмады."</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"Алдымен жүйеге кіріңіз."</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"Атауы 1 мен 200 аралығындағы таңбалардан тұруы керек."</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"Профиль суреті сақталмады."</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"Видео аватары сақталмады."</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"Баннер сақталмады."</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"Бірнеше бейне не фотоальбомды таңдаңыз."</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"Мақала сақталмады. Бар сақтау орнын тексеріңіз."</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"Сақтық көшірмесін қалпына келтіру аяқталмасын күтіңіз."</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"Жергілікті деректер жазуға жарамсыз."</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"Жергілікті деректерді сақтау жаңылысы. Орынды босатып, қайталап көріңіз."</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"Жазуды бастау"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"Жазуды тоқтату"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"Жазылған. Жібермес бұрын тыңдай аласыз."</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"Есту"</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"Жіберу"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"iOS параметрлерінде микрофонға қатынауға рұқсат беру."</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"Жазу... 3 минутқа дейін"</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"Сақталған"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"Қосылған"</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"Бұғатталған"</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"Сізге"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"Тану"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"Чаттар"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"Белсенділік"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"Мақаланың сипаттамасы"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"Сипаттамасы жоқ"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"Сіз нені білесіз?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"Бітті"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"Жолығу"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"Музыка"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"Спорт"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"Фильмдер"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"Түрі"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"Технология"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"Табиғат"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"Тағам"</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"ОйындарName"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"Жұмбақ"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"Фотосуреттер"</string>
+    <string name="kadr_27cd4734c9c724e6">"Фото %1$s келесіден %2$s"</string>
+    <string name="kadr_6ab2caf995be372d">"Фото %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"Фотоның аумағын таңдау"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"Фотосуреттер мен масштабты екі саусақпен сүйреңіз."</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"Жинаққа"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"Жаңа жиын"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"&amp; Жаңа хат"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"Дербес жазба"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"Ескерту"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"Тек сен көресің."</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"Алдыңғы мақала"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"Мақалалардың түрі"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"Видео"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"Фотосуреттер"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"Жылдамдығы"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"Маңызды емес"</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"Осындай басқалары"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"Авторын жасыру"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"Авторын блоктау"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"Мақаланы өңдеу"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"Пікірді жіберу"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"Реттеу"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"Жаңа"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"Бейнелеу"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"Авторы"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"Пікір жазу үшін жүйеге кіріңіз"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"Пікір жазу"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"Түсініктеме сақталмады."</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"Түсініктеме жоқ"</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" Авторы"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"Араласу үшін жүйеге кіріңіз"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"Жауап адресі:"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"Тіркеу / Тіркеуді алып тастау"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"Кесте"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"Барлық мақалалар"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"Фотосуреттер, бейнелер және фото әңгімелерName"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"Статистика"</string>
+    <string name="kadr_014d9d168aa977b9">"Қалауы: %1$s"</string>
+    <string name="kadr_ac209022ef93f490">"Келесі: %1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"Жиыныңыз"</string>
+    <string name="kadr_36d49bba5583a553">"Сақталған: %1$s · Драфттар: %2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"Қалай"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"Сізге ұнаған мақалалар"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"Сіздің пікірлеріңіз"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"Ашық әңгімелерге қайту"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"Дизайн, жиын, жекелік және қолданба"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"Мақалалар жоқ"</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"QR коды"</string>
+    <string name="kadr_dffcff971a1d72f9">"Профильдің QR коды @%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"Аясының түсі"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"Код"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"Палитра"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"Бірінші түсі"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"Екінші түсі"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"Аясының үлгісі"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"Үлгі"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"QR кодының аясыName"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"Қиылысқан QR коды маркерлеріName"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"Қиылысқан маркерлер"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"Кодтың белокты бөлігіндегі амин қышқылы амин қышығының құрамына кіреді. Түсі мен үлгісі айналасындағы аясын өзгертеді."</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"Код көрінісі"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"QR коды құрылмады. Қайталап көріңіз."</string>
+    <string name="kadr_73081346de28c243" formatted="false">"QR кодын жіберу"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"Сіздің дизайныңыздың суреті"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"Сілтемені көшірмелеу"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"Сілтеме көшірілді"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"QR кодын сканерлеу"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"iOS параметрлерінде камераға қатынауға рұқсат беру."</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"Сақталған"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"Профиль стилі"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"Профильіңіздің шын көрінісі. Стильді таңдап, оны бірден қолданыңыз."</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"Сәйкестікті баптау үшін жүйеге кіріңіз."</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"Таңдау"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"Таңдалған: "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"Таңдау: "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"Сіздің профиліңіз"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"Фото, пайдаланушы атауы және өзіңіздің бейнелеріңізді қосу үшін тіркелгіні құрыңыз."</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"Фотоны өзгерту"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"Атауын өзгерту"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"Пайдаланушының атауын өзгерту"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"Пайдаланушы"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"&amp; Жаңа хат"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"Ерекше @username: 3- 30 латин әріп, сан, нүкте немесе _."</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"@username біркелкі: 3- 24 латин әріптері, сандары немесе _."</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"Блок"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"Баннер бейнесі ашылмады."</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"Бұл бейнені ойнату мүмкін емес."</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"Видеоның алдын- ала қарауын құру жаңылысы."</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"Фото ашылмады."</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"Банер фотосурет сақталмады."</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"Фото "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"Видео "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"Жаңа мақала"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"#сауда #инициация"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"Орнын қосу"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"Мақаланы жабу"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"Драфттар"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"Таспаларды ретімен қайталау не өшіру"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"Сіздің әңгімеңізді құру"</string>
+    <string name="kadr_53c815f3db34302b">"Таспа ·%1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"Пошта туралы"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"Нобайлау үшін түртіңіз. Мұқабаны таңдау немесе өшіру үшін жолды солға сүйреп өтіңіз. Фотосуреттер тізбегін өзгерту үшін Өзгерту дегенді басыңыз."</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"Мақалалар мен драфттар қазір iPhone-да сақталады."</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"Жүктелуде..."</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"Фотосуреттер қосу"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"Видеоны таңдау"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"Мақаланың сипаттамасын қосу"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"Құралдар, айдарлар және көрінісі"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"Түсініктемелерді рұқсат ету"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"Тек мені ғана"</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"Жариялау"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"Драфтты сақтау"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"Драфт · "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"Фотосуретті таңдау"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"Көрініс"</string>
+    <string name="kadr_94496cfd4edf3476">"Келесі файлдар импортталмады: %1$s. Қалған файлдар қосылды."</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"Нобайы"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"Мұқаба"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"Оның көлемі 2200 шаршы метр."</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"Хат сақталмады."</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"Поштаны сақтау керек пе?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"Редакторды жабу"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"&amp; Жалғастыру"</string>
+    <string name="kadr_68b7be5b27055e64">"Фото %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"Күн батқанда"</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"Океан"</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"АурораCity in Alaska USA"</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"Қараңғы қызылcolor"</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"Сапфир"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"Лавандаcolor"</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"Манго"</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"Жасыл"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"Графит"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"Руби"</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"Аспан ашық"</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"Түнгі"</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"Ештеңе жоқ"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"Орбиталар"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"Толқындар"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"Нүктелер"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"Диагональ"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"Қалқалар"</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"Шоқжұлдыздар"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"Шеңберлер"</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"Жемістер"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"Контурлар"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"Функция не параметрлерді табу"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"Тіркелгі, қосылым және жүктеп беру"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"Жаңартулар"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"Хаптық кері байланыс"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"Авто дыбыс"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"Ойнату жылдамдығы"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"Сұхбатты кім бастай алады"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"Бұғатталған пайдаланушылар"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"Бұғатталған"</string>
+    <string name="kadr_97ae3286724d659a">"Қосқыш %1$s"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"Түсініктеме сөз сүзгісіName"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"Бөлшекпен бөлінген сөздер"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"Кэш"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"Сақтық көшірмелеу"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"Сақтық көшірмені қалпына келтіру"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"Сервер тіркелгісі жүйеге кіргенде қалпына келтіріледі. Жергілікті Prototype архивтері тек жергілікті режімде қол жеткізеді."</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"Қолданба тілі"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"Арнайы мүмкіндіктер"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"Мәтін өлшемі, VoiceOver, қозғалысты азайту, мөлдірлік - iOS жүйе параметрлері"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"Профиль мен көрінісіName"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"Стиль, акцент, сілтеме және QR коды"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"QR коды"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"Градиенттер, үлгілер және бөлу"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"Профильдің алдын- ала қарауы"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"Жазбалар мен талдау"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"Пошта, драфт және статистика"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"Менің мақалаларым"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"Өзіндік жазбаларды өңдеу, қоршау және жеке жазуларName"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"Менің статистикам"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"Құрылғыдағы деректер"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"Жиын"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"Сақталған, жинақталған және журналды қарау"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"Жинақтар мен сақталғандар"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"Журналды қарау"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"Көруді жалғастыру"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"Ақпар мен ойнату"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"Мақсаты, аудио және бейне жылдамдығы"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"Маған ұнайтындары"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"Дербестік және байланысName"</string>
+    <string name="kadr_0388132352634024" formatted="false">"Хабарлама, блок және сөз сүзгісі"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"Деректер мен қадамдастыру"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"Қосылымдар, кэші және жергілікті сақтық көшірме"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"Қолданба"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"Хаптик пікір, қолжетімділік және жаңартуларName"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"Сіздің кеңістігіңіз"</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"Сіздің сүйіктілеріңіз"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"Қолданбаның қасиеттеріComment"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"Іздеу барлық санаттағы функцияларды табады."</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"Көрініс"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"Стиль"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"Акцент"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"Сіз туралы"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"Автормен танысу"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"Сол жақ"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"Профиль мазмұны"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"Видео баннерінің бастау фреймі"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"Қосылған мақалалар"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"Профильді ортақтастыру"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"Қосылым мен сақтауComment"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"Жергілікті деректер"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"Жергілікті режімдегі көшірме қолжетімді. Сервер тіркелгісі жүйеге кіру мен қадамдастыру арқылы қалпына келтіріледі."</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"Мазмұныңыз"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"Аналитика"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"Бұл құрылғының статистикасы сервердегі талдаулардан бөлек сақталады."</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"Араласу"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"Kadr туралы"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"Бұл профилі әлі жергілікті түрде қол жеткізбейді."</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"Сервер тіркелгісі қадамдастыруды қолдансын. Бірнеше тіркелгілердің ортақ кэшін экспорттау рұқсат етілмеген."</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"Жергілікті деректерді қалпына келтіру керек пе?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"Назардағы профилдер мен мақалалар сақтық көшірмемен ауыстырылады."</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"Қайталау"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"Мақаланы өңдеу"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"Сипаттамасы"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"Дербес хат"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"Тек Сізге қолжетімді"</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"Фото нөмірі"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"Сөйлесуді бастау үшін осы пайдаланушыны қадағалаңыз."</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"Деректер жүктелмеді. Қайталап көріңіз."</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"Хабарлама 1- ден 4000 таңбаға дейін болуы керек."</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7 күн"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30 күн"</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90 күн"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"Статистикалық кезеңі"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"Көріністер"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"Диаграмма метрикалық"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"Күн мен нақты мәнін көру үшін графикті түртіңіз."</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"Белсенді күндер"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"Күн сайынғы максимум"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"Профильді қазір"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"Пошта пішімдері"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"Көрулер әрбір күн ішінде қаралған мақалаларды есептейді. Қайта тоқтату санының артуына әкелмейді. Әрбір күннің өзінде бір пост әр түрлі күндерде есептеледі. Мақалалар құрылған күні бойынша топтастырылады, күні көрсетілмегендер тек жалпы санына ғана қосылады. Профильдің жалпы сомасы өсу емес, ағымдағы деректерді көрсетеді. Аяның күштілігі таңдалған кезеңдегі қарау мен мақалалардың санына қарай өзгереді."</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"Статистиканы қалай оқуға болады"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"Кезеңдегі мақалалар"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"Осы кезеңдегі қарау саны"</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"Күн бойынша мақалалар"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"Күндер бойынша қаралған нысандар"</string>
+    <string name="kadr_f3ae3454e3c8579b">"Видео %1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"Фото %1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"Құрылғыға жүктеп алынған деректер. Сервер жағынан толық қамту анализі әлі қосылмаған."</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"Құрылғының статистикасы."</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" Қазіргі таңда бұл қасиеттің бәрі де жойылып кеткен. Драфттарыңыз жарияланған мақалалардан шығарылады."</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" Ескі жазбалар әрбір посттың тек соңғы көрінісін ғана қамтиды, сондықтан бұрынғы күндер толық болмауы мүмкін."</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"Күн"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"Көлемі"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"Таңдалған күн"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"Бұл кезең үшін деректер жоқ"</string>
+    <string name="kadr_010ec971a3396e06">"Видео: %1$sФото: %2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"Белсенділігі жоқ"</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"Тыныштық кезеңнен кейін белсенділік бар"</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"Алдыңғы кезеңмен бірдей"</string>
+    <string name="kadr_1eea7bd378d88ea7">"%1$s алдыңғы кезеңмен салыстырғанда"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"Ыңғайлы бастау"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"Ритмді баяу үйреніп жатырсың."</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"Белсенді кезең"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"Энергиямен толған"</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"Атмосфера"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"Минималист"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"Кинематикалық"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"Жарық"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"Қараңғы қызылcolor"</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"Жасыл"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"Қызылcolor"</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"Көк"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"Қызылcolor"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"Келесі адамдар"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"Ешкім жоқ"</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"Толық кескін"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"Шаршы"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"Тік"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"Күні бойынша"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"Авторы бойынша"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"Тасушы түрі бойынша"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"Құттықтау мәтін"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"HTTPS сілтемелері бос орынмен бөлінген"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"Секунд ішінде бастау"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"Үшке дейін"</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"Бірінші жиынның атауы"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"Жинақтар"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"Жинақтар"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"Барлығын сақтау"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"Жаңа жиын"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"Коллекцияның атауы"</string>
+    <string name="kadr_60b85cc257c3f5fc">"Мақалалар: %1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"Жинақтың мұқабасы"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"Барлығын басқа жиынға жылжыту"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"Жылжыту"</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"Журнал"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s / %2$s сек"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"Қайталау"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Фрейм"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"Жақсы"</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"Frame жаңартулары"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"Қолданбаның жаңа нұсқасы орнатылды."</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"Жаңалықтар "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"Баптау → Жаңартулар"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"Интерфейс тілдері мен тұрақты профилі"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"Англия - Ұлыбританияның астанасы. iPhone-ның интерфейсі автоматты түрде тілге сәйкес келеді."</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"Біріктірілген аудармалар, аймақтық пішімдер және оңнан солға жазу тілдерін қолдау."</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"Стабилизацияланған профиль жүгіртуі, фотосуреттер, мөлдірлеу, ая түсі."</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"Құрылғының тілі"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"Интерфейс мәтіндері, қателер, кеңестер, қолжетімділік жарлықтары және жаңарту ескертпелері тіл ресурстарын пайдаланады. Жүйе тіл таңдайды, ал ағылшын тілі резервті тіл болып табылады. Хабарламаларыңыз, атауларыңыз және мақалаларыңыз өз тілдерінде қалады."</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"Жергілікті пішімдер"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"Күндер мен сандардың жүйесінің жергілікті тілінің нұсқасы қолданылады. Сан өрістері жергілікті ондық бөлгіштерді қабылдайды. Аудармадағы пішімдеу аргументтері мәтіннен бөлек тексеріледі."</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"Профильді тегіс жүгірту"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"Жүгіртудің мәжбүрлі ысырып тастауы және төменгі аралығының тұрақсыздығы алынып тасталды. Фото, көлеңке мен градиент бір уақытта жылжиды. Байланыссыз параметрлер өзгерген кезде сурет қайта жүктелмей, түстері де өзгермейді."</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"Жаңа таңбашасы, QR аясы және сақталған хаттар"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"Жаңа әріпсіз логотип: жұмсақ қоршау және ойын символы."</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"Көк пен көкшіл аясы, қабатты таңбаша құрастыру таңбашасы. Name"</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"QR кодтың аясы үшін 12 палитра мен 12 үлгі."</string>
+    <string name="kadr_14412c788af470db" formatted="false">"Мәтін, сілтемелер, фотосуреттер мен файлдар үшін жеке сақталған хаттар чаты. Name"</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"Қолданбаның таңбашасы"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"iOS-та AppIcon деген жаңа белгі қолданылады. Фрейм мен ойнату белгісі бөлек вектор қабаттары. Бұл жүйе шыны материалын, рефлекстер мен тереңдіктерді көрсетеді."</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"Палитра мен қарапайымдық"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"Көк пен көкшіл аясы, ортадағы жарқын белгісі мен жұмсақ бұрыштары. Name Таңбашада K әріпі, мәтін немесе қысқаша безендіруі жоқ."</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"QR- код аясындағы қосымшаларName"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"Жаңа түстер мен үлгілер: тор, диагональ, шаршы, шоқжұлдыздар, сәуле, жапырақ, мозаика және контур. Палитралар аясындағы бетінде тор қолданылады. Үлгілер бөлек мәзірде. Тізбекті және экспортталған кескіндер бір- біріне ұқсас үлгі геометриясын қолданады."</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"Пошта жәшігіне сақталған хаттар"</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"Сақталған хаттар кіргеннен кейін әңгімелердің үстінде қалады. Бұл мәтінді, сілтемелерді, фотосуреттер, дауыс хабарламаларын, файлдарды, ортақ посттарды, іздеуді, өңдеуді және жоюды қолдайды. Әрбір тіркелгіде қолданба қайта іске қосылғанда сақталатын жеке деректер мен драфттар бар."</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"Сервердің сақтау орнына дайындалу"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"Сақталған хаттарда тұрақты хат UUID- тері мен тіркелгі иесі бар өзінің сақтау интерфейсі бар. Қазіргі сақтау орны жергілікті. Оның хаттары, тіркемелері, драфттары және өшірілгендері арнайы сервердегі сақтау орны қосылғанша әдеттегі чат қадамдастырудан тыс қалады."</string>
+    <string name="kadr_d352236519023da3" formatted="false">"Түсті статистика мен жергілікті ауысу"</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"Интерактивті графиктер мен 7/ 30/ 90 күндік кезеңдермен жаңа статистикалық экраны."</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"Динамикалық градиент белсенділікке жауап береді, төменгі түстер шкаласы тегіс толтырылады."</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"Жүйелік мәтіннің орнына қосу/ өшіру."</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"Статистикалық деректер"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"Күнделікті диаграммада қаралған мақалалар мен жаңа мақалалар, бұрынғы кезеңмен салыстырулар, күнделікті мәндер, белсенді күндер және күнделікті максимум көрсетіледі. Белсенді емес күндер нөлге тең. Бұл ретте, ақшаның пайыздық мөлшерлемесі де есепке алынады."</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"Профиль мен пішімдер"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"Қазіргі мақалалар, ұнату, жалғастыру және пікірлер бөлек көрсетіледі. Фотографиялық монтаждау — фотосуреттерді бейнелеудің техникалық тәсілі. Басқа профилдер сіздің жеке қарау журналыңызды ешқашан қоспайды."</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"Тұсқағазды көрсетуComment"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"Түстер белсенділік болмаса тыныш болады, қарау мен жазбалардың көбеюіне қарай байи түседі. Төменгі градиент біртіндеп көтеріліп, нульде жасырылады. Анимациялық фильмдер мен телехикаялар түсіреді."</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"Тіпті дәл есептеу"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"Бірдей мақаладағы қайталанған аялдамалар күнделікті санды арттырмайды. Ескі журнал сақталады, ал толық емес тарихи деректер белгіленеді. Сервер жағынан толық қамту анализі әлі қосылмаған. Профильдің жалпы саны құрылғыға жүктеп алынған деректерді пайдаланады."</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"Мақсаты бойынша ауысу"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"Хаптық кері байланыс, автоматты дыбыс, пікірлер, посттың құпиялылығы және жасырылған ұқсастықтар UISwitch-тің өзінің басқаруын пайдаланады. Анимация кезінде өзгерістер тізімнің барлығын қайта жүктемей сақталады."</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"Үлкен QR коды мен толық экранды аясыName"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"Экранның ортасында үлкен QR- коды бар."</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"Градиент пен үлгі экранның бүкіл аумағын толтырады."</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"Төменгі панелінде үш әрекет; беттерінде өзгертулер ашылады."</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"Ортаға коды"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"QR-код – бұл қысқаша, қысқа әрі түсінікті ақпаратты білдіретін код. Сіздің аты мен пайдаланушы атауыңыз оның астында, экранды толтыратын аясында орналасады."</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"Түйінді басқару"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"Төменгі панелінде Аясы, Коды және Ортақтастыру дегендер бар. Палитралар, қалаған градиент түстері мен үлгілері өз бетінде ашылады. Ая өзгерістері QR кодты қайта құрмайды."</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"Көрініс пен ортақтастыруName"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"Тіркелгіңіздің сақталған параметрлері жұмыс істеп тұр. QR кодының суретін жіберу үшін немесе профиліңіздің сілтемесін көшіріп алу үшін ортақтастыру бетін қолданыңыз."</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"Ұйымдастырылған параметрлер мен QR кодыңызName"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"Studio- ның барлық мүмкіндіктері жеті айқын анықталған параметрлер санатына топтастырылған."</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"Іздеу барлық санаттардағы нақты функцияларды табады."</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"Жаңа QR коды, жеңіл бұрыштары, градиенттері, үлгілері және кескін экспорттау."</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"One Control орталығыName"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"Бұл ретте, студияның жұмысы тоқтап қалады. Жеті санатта профилдің көрінісі, мақалалар мен талдау, кітапхана, жаңалықтар мен ойнату, жекелік және байланыс, деректер мен қадамдастыру, қолданба параметрлері қамтылған. Әрбір категорияда байланысты мүмкіндіктер топталады."</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"Барлық қасиеттері сақталды"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"Драфттар, өңдеуден кейінгі өзгерістер, ілулі қою, жинақтар мен мұқабалар, жеке жазбалар, журнал, қарауды жалғастыру, жергілікті статистика, қызығушылықтар, акценттер, бұғаттау, сөз сүзгілері және жергілікті сақтық көшірме қол жеткізер."</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"QR коды таңбамен"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"Градиент картасы, төрт палитра, өз түстері, төрт үлгісі, маркер параметрлері және суреттерді ортақтастырумен бөлек QR экраны. Name Кодтың көрінісі әрбір тіркелгіге сәйкес сақталады. Бұл кодты сканерлеу кезіндегі ең маңызды параметрлердің бірі."</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"Жөндеулер мен жаңа фото көрінісі"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"Сөйлесу ауыстырғыш пен батырмалар жоғарғы панелінде іздеу батырмасысыз орналасады."</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"Жүйелік артқа батырмасы мен хабарлама жазуға қайту ым қимылдары."</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"Фотосуреттер бетінің нүктелері мен арнаулы тасымалдау құралдарының айналасындағы ала- қасы."</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"Жұмыс үстеліComment"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"Сүзгілер, жаңа әңгіме батырмасы және әңгімелер/ әрекеттер ауыстырғыштары шолу панелінде біріктірілген. Оның үстіне, олар әлі де қысқарған жоқ. Ақпарат және чат ауыстырғыштары бір компонентті жұмсайды, ол жылжуды жеңілдетеді."</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"Орнынан артқа жылжу"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"Мақала редакторы стандартты \"Арқаға\" батырмасын қолданады. Жүйелік шолу әрекеті бұны орындайды, ал аяқталмаған өзгерістер драфт ретінде сақталады."</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"Фотоны индикаторсыз кешіктіру"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"Қолданбаның көмегімен, іздеу нәтижелерінен бірден іздеу үшін, іздеуді бастау керек. Бұл фотосуреттің назардағы орнына тікелей, жүгірту анимациясы аяқталуын күтпей, сәйкес келеді."</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"Аясы мөлдір"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"Кез келген бағыттағы фотосуреттер аясындағы мазмұнының мөлдір емес нұсқасын қолданады. Бұл ретте, арнаулы қасиеттері бар қасиетті заттарды пайдалануға болмайды."</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"Тіркеудегі арал мен жүйелік ауысулар"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"Бір компактті әңгіме алмасушысы, үстінен түспейтін шыны."</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"Ашық әңгіме тізімінде жоғарғы аралығы қысқартылған."</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"Мақала редакторы өзінің ауысуымен және ортақ шолу панелімен ашылады."</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"Чат тізімі"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"Өзінің ауыстырғышының айналасындағы қосымша шыны аясы алынып тасталып, жоғарғы аралығы қысқартылды. Сүзгілер, санаттар және жаңа әңгіме батырмасы бір жолда және биіктікте орналасады."</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"Редактор назардағы шолу тізімінде бөлек экран ретінде ашылады. iOS экран мен құрал панелінің батырмаларының ауысуын, соның ішінде Return ым қимылдарын үйлестіреді. Studio драфттарын да осылай ашу керек."</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"Тіркелгіні және жаңа әңгімелерді тазалау"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"Сынақ видеолары қазір желідегі ақпарларға қосылмайды."</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"Регистрация, аватар кесу және шыны өрістері жаңартылды."</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"Жаңа чат пен пост экрандары, жаңа чат буферлері мен төңкеріс үстелінің суреттері."</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"Бос тіркелгімен бастау"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"Регистрациядан кейін көрсетілетін демо бейнелері түзетілді. Онлайн тіркелгілер шын мақалаларды қолданады; сынақ мазмұны бөлек жергілікті режімде қалады."</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"Жазылу"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"Фотосуреттер толық экранды кесу редакторында Қайту және Бітті батырмаларымен ашылады. Жаңа енгізу өрістері Liquid Glass- тың UITextField басқаруын қолданады. Фотоны таңдамас бұрын көрінетін силуэт пайда болады."</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"Жаңа әңгімелер"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"Glass әңгімелесуге арналған карточкалар мен профилді стильдегі ауыстырғыш. Name Әрбір әңгіме бөлек экранға, аватар арқылы профильге қол жеткізуге, тіркеме мен жіберу батырмаларына, жаңа анимацияланған шарларға және оқылатын орынға ие. Бұл құрылғыда әрбір әңгіме үшін фотосуреттің төңкерісі сақталады."</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"Таспа мен мақалалар"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"Мақала редакторы бөлек, толық экранды бет ретінде ашылады, жоғарғы батырмалары біріктірілген. Фотосуреттер, видеолар мен аудионы тіркеу. Басқа құжат түрлері әлі жоқ."</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"Кадр желіге қосылды"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"Бірдей емес пайдаланушы атаулары бар Cloud тіркелгілер."</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"Профильдер, реакциялар, қадағалаулар мен әңгімелерді сервермен қадамдастыру."</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"Жаңа қадамдастыру күй- жайы мен тасымалдау медиа экраны."</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"Тіркелгі"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"Эл. пошта арқылы код не сілтеме арқылы кіру. Кілт тізбегі сеансты қорғайды. Пайдаланушы атаулары Kadr- да біркелкі: жаңа пайдаланушы аты кемінде бір таңбамен өзгеше болуы керек. Үлкен- кішілігіне қарай жеке пайдаланушы атауы құрылмайды."</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"Тұтас қадамдастыру"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"Профильдер, мақалалар, реакциялар, жалғастырулар, пікірлер, жеке бетбелгілер және хабарламалар сервермен біріктірілген. Күтуде тұрған өзгерістер жергілікті түрде сақталады. Драфттар автоматты түрде жарияланбайды. Ескі сынақ тіркелгілері тексерілгенше ауыстырылмайды."</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"Тікелей хабарламалар"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"Қолданба ашылғанда сөйлесулер, реакциялар және белсенділіктер туралы нақты уақытты жаңарту. Содан кейін оған қайтадан қосылады. Аядағы құлақтандырулар әлі бапталмаған."</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"Медиа"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"Бастапқы файлдар кодтаудан тыс бөліктерге жүктеп беріледі. Аяқталған бөлшектер қайта жүктелмейді. Қашықтағы видеолар қолдау сұраған сұхбат сілтемелерін қолданады. Жүктеуді орындау сервердің сақтауын қосқаннан тәуелді."</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"Қосылым күй- жайы"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"Қадамдастыру Studio мен Баптауларда қолжетімді. Бұл сервер мен сақтау орнының күй- жайын, соңғы сәтті қадамдастыруды, күтіп тұрған өзгерістерді және қайталау әрекетін көрсетеді. Кіру провайдері сервердің баптауына байланысты. Google және Apple компаниялары өздерінің өнімдерін шығарады."</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"Түсі мен профиліңіз"</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"Видео аватарлардың ұзақтығы шектеулі емес."</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"Қолданбаның ерекшелігі: Өзіңіздің түсі немесе профилінің аясының түсі."</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"Жаңа стиль таңдау, жаңартылған классикалық профилдер және тезірек тізімдер."</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"Видео аватарлары"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"Фото не бейнені таңдаңыз. Бастапқы бейне транскодтаусыз немесе ұзақтығы шектеулі сақталады және үнсіз қайталанады. Тізімдер үшін тұрақты нобай қолданылады. Жергілікті сақтау, сақтық көшірмелеу және бар қадамдастыру интерфейсі арқылы тасымалдау қолдау табады. Сервер әлі қосылмаған."</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"Қолданбаның барлық акценті"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"Баптау → Қолданбаның ерекшелігі дегеннен, профиль суретіңіз не баннеріңізден біркелкі түс немесе көлеңкесін таңдаңыз. Назардағы басқару элементтері, қойындылар панелі мен нұсқау таңбашалары қайта жегілмей жаңартылсын."</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"Толық стиль таңдаушысы"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"Толық экранды қысқа мәзір орнына әрбір профилінің стилін және оның аясын көрсететін үлкен карталар көрсетіледі. Толық нобайын ашып, стилін қолданып көру."</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"Үш классикалық профилі"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"Минимализмнің горизонтальды бірегейлігі және статистикалық шектеулері бар. Кинофильмдер, телехикаялар, телесериалдар түсіреді. Бұл ретте, асиметрия, асимметрия, акцентуация, акценттік әрекеттер бар. Атмосфералық қысымның өзгеруі."</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"Жылдамдығы мен қателерді түзеу"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"Чат рұқсат етілген ретін және сүзгілеуін дерек не сұраныс өзгергенше кэште сақталады. Видео аватары тек көрінген кезде және аясында аялдаған кезде ғана ойнатқышты құрады. Ұлттық ым-ишара мен ауысулар сақталады. Баптау экраны \"Жұмсақ жүгірту\" эффектін қолданады."</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"Жаңарту журналы"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"Әрбір жаңа құрылым орнатылған соң бір рет қысқаша жаңарту хабарламасы көрсетіледі. Бұл ретте, әдетте, мәтінді жазу үшін мәтінді өңдеудің барлық тәсілдері қолданылады. Бұл ретте студияның тарихы да бар. Бұлар әдетте қысқаша мәтіндер түрінде жазылады."</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"Фотолар мен жаңа әңгімелерName"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"Профиль мен хабарламалар"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"Үлкен профиль суреті, көрінетін атауы және сәйкес таңбашалары. Пошта жәшігі қазір айнаға ауысу, сүзгі мәзірі және теңестірілген әңгіме жолдары бар."</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"Профиль, Іздеу және Пошта жәшігі"</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"Іздеу және медиа жиыныName"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"Іздеу құрастырушы мен мақала сүзгілері, медиа нобайы, тегтер және соңғы іздеулер бар. Атмосфера санаттары жеке профиль беттеріне жылжытылған. Хаттар драфт, ілмектеу және контекст әрекеттерін қолдайды."</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"Жіберу алдында дауыс хатты жазу."</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"Профильдің QR кодтарын сканерлеу."</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"Жазбалар, сілтемелер мен файлдар үшін жеке чатыңыз. Name Хабарламалар серверде сақталып, құрылғыларыңыз арасында қадамдастыруға арналған."</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"Сервер хабарламалары"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"Сақталған хаттар сервермен қадамдастыруда. Хатты жіберу алдында файлдар жүктеп беріледі. Қайталау дубликатын құрмайды. Өзгертулер, өшірулер және реакциялар қатысушылар арасында қадамдастыру."</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"Cloud- та сақталған хаттар мен тіркемелерді жеткізу аяқталды."</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"Амал жаңылысы."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"Эл. поштамен кіру."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"Сақталған деректер оқылмады. Файл өзгеріссіз сақталды."</string>
+    <string name="kadr_05be0b161b4085f9">"Өзгерістерді сақтау жаңылысы: %1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"Жергілікті деректер дайын емес не тек оқуға арналған."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"Файл жоқ"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"Бұл әрекетті орындау үшін жүйеге кіріңіз не тіркелгіні құрыңыз."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"Фотоның қолдауы жоқ."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"Тіркелгі өзгертілді."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"Автор түсініктемелерді рұқсат етпеді."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"Түсініктеме 1- 500 таңбадан тұруы керек."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"Түсініктемелерді тек мақала авторы ғана белгілей алады."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"Хабарлама 1- 4000 таңбадан тұруы керек."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"Алдымен осы пайдаланушыға бағыныңыз."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"Бұл пайдаланушының хабарламалары жоқ."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"Фото не бейнені таңдаңыз."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"Фото не бейнені қосу."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"Сақтық көшірмедегі файлдар тым көп."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"Сақтық көшірме жолы дұрыс емес."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"Сақтық көшірмені қалпына келтіру үшін орын жеткіліксіз."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"Сақтық көшірме деректері дұрыс емес."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"Сақтық көшірмедегі медиа файлы жоқ."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"Сақтық көшірмені қалпына келтіру кезінде тіркелгі өзгертілді."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"30-дан астам ғылыми еңбектің, оның ішінде 1 монографияның, 3 оқулықтың авторы."</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"Бұл @ username қолданыста. Кемінде бір таңбаны өзгертіңіз."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"1 мен 80 таңба арасындағы атауын келтіріңіз."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"Пайдаланушы"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"Жаңа әңгіме бастау"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"Пайдаланушыны тауып, оған бағынып, Хабарлама дегенді басыңыз."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"Файлды ашу"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"Мақаланы өңдеу"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"Жаңа мақала"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"Көрінісіңізді ортақтастыру"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"Фотосуреттер, бейнежазбалар немесе толық әңгімелер - бастапқылары сығусыз сақталады."</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"Бастапқыларды қосу..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"Фото не бейнені қосу"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"Мұқаба"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"Мұқабаны жасау"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"Жоғарлату"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"&amp; Өшіру"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"Фотосуреттің атауы"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"Жаңа хат"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"Тегтер"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"Орны"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"Альбом"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"Коллаж"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"Өшірусіз қисайту"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"Бастау, секунд"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"Соңғы секунды (келтірмеу керек)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"Қаптама фреймі, секундта"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"Оны тек мен ғана көре аламын."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"Сан ретінде жасыру"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"Драфт осы құрылғыда автоматты түрде сақталады."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"Видеоны бастау қатесі"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"Видеоның аяқталуы дұрыс емес"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"Дұрыс емес қоршау уақыты"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"Видео ауқымын тексеру."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"Өзгерістерді сақтау"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"Студия"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"Дизайн"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"Сіздің идеяларыңыз үшін орынName"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"Профильді жобалау"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"Жасау"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"Артқа"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"Жазуға, сақтауға және сөйлесуге арналған профилін құру."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"Тіркелгіні құру"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"Kadr профиліңіз"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"Құрылғыдағы жергілікті тіркелгі. Сервер қосылған соң Google/ Apple жүйеге кіру мүмкін болады."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"@ username біреу ғана"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"Өзім туралы"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"Фото таңдалған"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"Жергілікті тіркелгіге кіру"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"Авторы"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"Автор профилін ашу"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"Жабу"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"Келесі мақалаңызды табу"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"Авторын табу"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"Адамдар, фотосуреттер, бейнелер және #тегістерName"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"Атауы немесе @ пайдаланушы аты бойынша іздеу"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"Нені іздейміз?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"Атауы немесе @username"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"Іздейтінді тазалау"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"Тазалау"</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"Іздейтінді өшіру"</string>
+    <string name="kadr_6f96c0f58708d2f4">"Авторлары ·%1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"Авторлары жоқ"</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"Авторы табылмады"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"Профильдер құрылған соң мұнда көрсетіледі."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"Басқа атау не @ лақап атауды қолданыңыз."</string>
+    <string name="kadr_606c0471eaac7ba4">"Мақалалар ·%1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"Мақалалар табылмады"</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"Басқа сипаттамасын не # тегін қолданыңыз."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"Фото"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"Видео"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"Атауы, пайдаланушы аты және биографиясы"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"Фото және бейне аватарларыName"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"Төрт түрлі сәйкестік"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"Фото түсі не реңк"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"Сипаттамасы, сілтемелер мен қызығушылықтар"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"Аяқталмаған жарияланымдар"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"Жақсы көретін мақалалар"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"Жинақтар мен мұқабалар"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"Журналды қарау"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"Аяқталғаннан жалғастыру"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"Сіз қызығатын тақырыптар"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"Ойнату"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"Дыбыс, жылдамдық және ақпарлар орналасуы"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"Қатынауды басқару"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"Жасырын сөздер мен сөйлемдер"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"Сервер, сақтау және қосылым күй- жайыName"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"Таспа мен уақытша файлдар"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"Жергілікті режімді экспорттап, қалпына келтіру"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"Батырмалардың өзара әрекеттесуі"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"Android жүйелік параметрлеріName"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"Kadr- дың жаңалықтарыName"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"Басқа сұранысты қолданып көру"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"Фото не бейнені таңдаңыз. Видео транскодирлеу және ұзақтығы шектеусіз сақталады."</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"Блоктауларды алып тастау"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"Сервердің тіркелгісі"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"Жергілікті режімі"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"Күтуде тұрған өзгерістер: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"Кэш тазаланды"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"Кэшті тазалау"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"Жергілікті деректер мен тасымалдау құралдарының бастапқылары"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"Мәтіннің өлшемі, қозғалысы, контрасты және экранды оқуName"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"Сақтық көшірмесін қалпына келтіру керек пе?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"Сақтық көшірме жоқ"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"Бастапқысы әлі жүктелмеді"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"Пікірлер ·%1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"Ашық әңгіме"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"Автордың алғашқы пікірі авторды ынталандыра алады."</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" · авторы"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"Авторы"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"Түсініктеме ұқсайды"</string>
+    <string name="kadr_cd29c666aab21950">"Жауап: %1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"Жауап қайтару"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"Пікір жазу..."</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"Автордың рұқсат етілмеген түсініктемелері"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"Түсініктемені өңдеу"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"Ескі жазбалар материалдың тек соңғы көрінісін ғана қамтиды, сондықтан ескі күндер толық емес болуы мүмкін."</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"Android параметрлерінде микрофонға қатынауға рұқсат беру."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"Android және iPhone арасында Kadr"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"Эл. поштамен кіру, ортақ профилдер мен сервер хабарламалары. Name"</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"Жаңа параметрлер, профилдер, QR кодтар және статистика."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"Интерфейс тілдерін, бейне аватарларды және акцентті таңдау."</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"Бір сервер"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"Эл. пошта арқылы кіріңіз, сеансты қауіпсіз сақтаңыз, жеке пайдаланушы атауын таңдаңыз, адамдарды тауып, QR коды арқылы профилдерді ашыңыз. Посттар, реакциялар, жазылу, пікірлер және хабарламалар iPhone-мен бірдей серверді пайдаланады."</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"Екі бөлек әңгіме экраны, жеке сақталған хаттар, жауаптар, реакциялар, өңдеу, өшіру, тіркемелер, дауыс хаттары және жергілікті таяқшалар. Хат құрылмас бұрын бастапқы файлдар жүктеп беріледі."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"Профильдер мен баптаулар"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"Төрт стилі, үлкен нобайлары бар. Атмосфера үлкен фотосурет, біртіндеп мөлдірлеу және суреттен алынған аясымен біріктіріледі. 7-ші ғасырда қалада ежелгі римдіктердің қалашықтары болған."</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"QR коды мен статистикаName"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"Толық экранды градиенттер, 12 палитра, 10 үлгі, дөңгелек QR кодтары, сурет экспорттау және камера немесе фото арқылы сканерлеу. Статистикада нақты жергілікті деректер, интерактивті диаграммалар және 7, 30 және 90 күндік кезеңдер қолданылады."</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"Тіл мен сәйкестік"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"Құрылғының тілі, әдеттісі ағылшынша, профилінің суретінен фиксацияланған немесе автоматты акцент. Видео аватарлары транскодирлеу және ұзақтығы шектеусіз сақталады."</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"Жарамсыз идентификаторы."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"Жарамсыз файл атауы."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"Сұрау тым үлкен."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"Сұрау бос."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"Жарамсыз JSON."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"Бұл ник не идентификатор қолданыста бар ғой. Кемінде бір таңбаны өзгертіңіз."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"Бұл әрекетті орындау үшін жеткілікті рұқсатыңыз жоқ."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"Сервер уақытша қол жеткізбейді."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"Жарамсыз сеанс."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"Сеанстың уақыты өтті. Қайта кіріңіз."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"Бұл әрекет үшін толық тіркелгі керек."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"Қорларды баптау әлі жүріп жатыр."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"Файл табылмады."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"Жүктеп беретін файл табылмады."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"Жүктеп беру алдымен басталсын."</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"Жарамсыз бөлігі."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"Бөлшек өлшемі сәйкес келмейді."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"Барлық бөлшектері әлі жүктелмеді."</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"Файл өлшемі тексерілмеді."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"Жолы табылмады."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"Таспа сақтау орны әлі рұқсат етілмеген. Кейін қайталап көріңіз."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"Жарамсыз файл өлшемі."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"Қолдауы жоқ тасушының түрі."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"Жарамсыз меңзер."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"Бір сұраныстағы өзгерістер санының шегі 50."</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"Басқаның тіркелгісін өзгертуге болмайды."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"Қадамдастыру деректері дұрыс емес."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"Тіркелгіңізге кіріңіз."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"Профильді құру."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"Өзіңді өзің ұстай алмайсың."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"Сервер уақытша қол жеткізбейді. Қайталап көріңіз."</string>
+</resources>

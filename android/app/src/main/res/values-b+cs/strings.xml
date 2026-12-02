@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"Profil na Kadr"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"Vytvořte si místní profil, abyste mohli videa komentovat a nahrávat."</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"Vytvořit místní účet"</string>
+    <string name="kadr_d5baefbf5017d9b5">"Pokračovat jako @%1$s"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"Nelze otevřít profil."</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"Nastavení &amp; obnovení"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"Sledovat bez účtu"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"Profilová fotka"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"Vyberte fotografii"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"Další"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"Přeskočit fotografii"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"Nelze otevřít fotografii."</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"Uživatelské jméno"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"@uživatelské jméno umožňuje ostatním najít váš profil."</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"@username"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"Vaše jméno *"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"Název"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"Popis profilu"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"Konec"</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"Aplikace Accent"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"Pozadí profilu zápasu"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"Automaticky z fotografie nebo banneru"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"Vybrané"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"Fixed Accent"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"Příspěvky"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"Následovníci"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"Sledování"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"Následující"</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"Následovat"</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"Zpráva"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"Nastavení"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"Podíl"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"Více"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"Odhlášení z účtu"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"O autorovi"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"Uložené zprávy"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"Zpět na konverzace"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"Otevřít profil @"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"O společnosti Saved"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"Zpráva"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"Text zprávy"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"Odeslat zprávu"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"Přidat přílohu"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"Foto"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"Hlasová zpráva"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"Příspěvek"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"Odeslat příspěvek »"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"Soubor"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"Foto tapety zdarma"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"Odstranit tapetu"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"Připnout / odepnout konverzaci"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"Uchovávejte zde poznámky, odkazy, fotografie a soubory. Zůstávají k dispozici i po restartu aplikace."</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"Začněte chatovat s @"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"Odpověď"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"Odpověď na: "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"Edit"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"Uložit"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"Zrušit"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"Vymazat"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"Váš osobní chat pro poznámky, odkazy a přílohy. V současné době je uložena v tomto zařízení, zvlášť pro každý účet."</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"Uložené zprávy Poznámky"</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"Konverzace"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"Všichni."</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"Připnutý"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"S médii"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"Vaše zprávy"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"Přihlaste se a začněte konverzaci."</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"Přihlásit se"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"Zatím žádná aktivita"</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"Nebyly nalezeny žádné konverzace"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"Noví sledující, reakce a komentáře se objeví zde."</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"Zkuste jiný dotaz, změňte filtr nebo začněte nový chat."</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"Začal jsem tě následovat"</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"Líbí se mi tvůj příspěvek"</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"Zanechal komentář"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"uživatel"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"Draft: "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"Přílohy"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"Poznámky, odkazy, fotografie a soubory"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"Unpin"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"Kolík"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"Otevření uložených zpráv"</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"Otevřít profil"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"Your Kadr"</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"Váš příběh začíná zde."</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"Přihlaste se, abyste mohli psát, ukládat oblíbené položky a chatovat. Pro zobrazení otevřených příspěvků není vyžadován žádný účet."</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"E-mail"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"Získat přihlašovací email"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"Pokračovat s Google"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"Zadejte svůj email."</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"Check Mail"</string>
+    <string name="kadr_4cc82a41bb0687c5">"Poslali jsme e-mail na %1$s. Zadejte kód. Pokud e-mail obsahuje tlačítko pro přihlášení, můžete zkopírovat jeho odkaz a vložit ho sem."</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"Kód nebo odkaz z mailu"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"Použijte jiný e-mail"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"Vytvořit profil"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"Jak vás lidé najdou?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"Vaše uživatelské jméno je jedinečné napříč Kadr. Použijte 3–30 znaků: a–z, číslice, tečky nebo podtržítka."</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"Vyberte profilovou fotku"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"Klepnutím na siluetu přidejte fotografii"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"Vytvořit profil"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"Zkontrolujte jméno a uživatelské jméno."</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"Server nepotvrdil přihlášení."</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"Apple přihlášení nepotvrdil."</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"Toto není přihlašovací odkaz."</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"Nelze zabezpečit relaci v klíčence."</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"Nepodařilo se uložit relaci."</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"Nemohu se přihlásit. Zkontrolujte si e-mail a kód."</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" · editováno"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"▶ Hlasová zpráva"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"↓ Otevřít soubor"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"▶ Zobrazit příspěvek"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"Odpověď: "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"Synchronizace"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"Účet"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"Zobrazit bez přihlášení"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"Připojení"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"Server je k dispozici"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"Není žádné připojení"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"Ověřování..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"Soubory médií"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"Nahrávání k dispozici"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"Stránka je dočasně nedostupná"</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"Poslední synchronizace"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"Ještě není dokončeno"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"Má čekající změny"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"Zůstávají v zařízení až do úspěšné synchronizace."</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"Nemohl jsem dokončit"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"Opakovat synchronizaci"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"Nepodařilo se připojit k serveru."</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"Soubor je prázdný."</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"Soubor byl změněn během nahrávání."</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"Nástroje pro publikování"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"Skrýt jako počet"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"Album Format: CD"</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"Formát"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"Vytvořit koláž"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"Šablona"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"Mřížka"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"Vertikální posuv"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"Mozaika"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"Rozteč koláže"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"Mezery mezi řádky: 0–32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"Popisek k fotografii %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"Popisek"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"Vyberte Cover Frame"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s sekunda"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"Doba snímání v sekundách"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"Řezání trim Video"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"Originál je zachován"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"Rozsah videa"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"Start a konec během několika sekund"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"Start"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"Konec"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"Použít"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"Zkontrolujte rozsah."</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"Koláž potřebuje minimálně dvě fotografie."</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"Data pro tuto změnu jsou příliš velká na to, aby byla synchronizována."</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"To se mi líbí"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"Komentáře"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"V následujících kategoriích nejsou žádná videa"</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"Sledujte tvůrce a prohlédněte si jejich příspěvky."</string>
+    <string name="kadr_de57206c51381643" formatted="false">" · Čekání na synchronizaci"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"Zapnutí zvuku"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"Ztlumení zvuku"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"Ztlumený zvuk"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"Zvuk povolen"</string>
+    <string name="kadr_bf2b07380ccaa58f">"Otevřít profil @%1$s"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"Demo video autor"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"Odstranit Like"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"Odstranit z oblíbených"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"Pauza"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"Pozastavení videa"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"Pozice přehrávání"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s - Ne. %2$s sekunda"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"Přehrát video"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"Přehrát"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", připnutý"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"Váš soukromý chat"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"Uložené zprávy, Soukromý chat, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"více"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"Otevřít úplný popis"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"Kanál"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"Profil"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"Přidat"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"Doručené"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"Odhlásit se"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"Nová konverzace"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"Upravit profil"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"Hledat"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"Filtr konverzace"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"Režim celé obrazovky"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"Profil QR kód"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"Vyberte fotografii nebo video"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"Odstranit banner"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"Změnit profilovou fotku"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"Změnit banner"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"Tento materiál není zatím lokálně dostupný."</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"Foto @"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"Autorský prostor"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"Přihlásit se nebo vytvořit účet"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"Uložená videa"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"Žádná uložená videa"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"Pro uložení videa do tohoto zařízení se přihlaste."</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"Klikněte na záložku pod videem a přidejte ho sem."</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"Lidé, příspěvky a #značky"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"Všechny"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"Lidé"</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"Vymazat historii"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"Nic nenalezeno |"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"Zkuste jiný název, popis nebo #tag."</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"Autoři"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"Foto a video"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"Nedávné vyhledávání"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"Témata v Kadr"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"Nelze otevřít místní data."</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"Uživatelské jméno musí obsahovat 3-24 latinských písmen, číslic nebo _."</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"Toto @uživatelské jméno je již používáno. Změňte alespoň jeden znak."</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"Zadejte své jméno."</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"Profil nelze uložit."</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"Nejprve se přihlaste."</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"Název musí obsahovat 1 až 200 znaků."</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"Nelze uložit profilový obrázek."</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"Nelze uložit video avatara."</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"Nelze uložit banner."</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"Vyberte jedno video nebo fotoalbum."</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"Příspěvek se nepodařilo uložit. Zkontrolujte dostupné úložiště."</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"Počkejte prosím, než bude obnovení zálohy dokončeno."</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"Místní data nejsou zapisovatelná."</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"Nepodařilo se uložit místní data. Uvolněte místo a zkuste to znovu."</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"Spusťte nahrávání"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"Zastavit nahrávání"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"Nahráno. Před odesláním si můžete poslechnout."</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"Poslouchej."</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"Odeslat"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"Povolit přístup k mikrofonu v nastavení iOS."</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"Až 3 minuty"</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"Uloženo"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"On"</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"Off"</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"Pro tebe"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"Objevovat"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"Chaty"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"Aktivita"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"Popis příspěvku"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"Žádný popis k dispozici"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"Co vás zajímá?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"Hotovo"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"Cestování"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"Hudba"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"Sport"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"Filmy"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"Umění"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"Technologie"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"Příroda"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"Jídlo"</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"Hry"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"Humor"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"Fotografie"</string>
+    <string name="kadr_27cd4734c9c724e6">"Foto %1$s z %2$s"</string>
+    <string name="kadr_6ab2caf995be372d">"Foto %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"Vyberte oblast fotografie"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"Přetáhněte fotografie a přibližte dvěma prsty."</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"Přejít na kolekci"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"Nová kolekce 2016"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"Název"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"Soukromá poznámka"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"Poznámka"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"Jen ty můžeš vidět."</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"Předchozí příspěvek Previous post"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"Typ příspěvků"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"Videa"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"Fotografie"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"Rychlost"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"Není zajímavé"</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"Více jako tento"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"Skrýt autora"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"Blokovat autora"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"Editovat příspěvek"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"Odeslat komentář"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"Řád"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"Nové"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"Populární"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"Od autora"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"Přihlaste se pro komentář"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"Napsat komentář"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"Komentář nelze uložit."</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"Zatím žádné komentáře"</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" · Autor"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"Přihlaste se k interakci"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"Odpovědět @"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"Připnout / odepnout"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"Komentář"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"Všechny příspěvky »"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"Fotografie, videa a fotopříběhy"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"Statistiky"</string>
+    <string name="kadr_014d9d168aa977b9">"Líbí se:%1$s"</string>
+    <string name="kadr_ac209022ef93f490">"Následující: %1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"Vaše knihovna"</string>
+    <string name="kadr_36d49bba5583a553">"Uloženo: %1$s · Koncepty: %2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"To se mi líbí"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"Příspěvky, které se vám líbily"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"Vaše komentáře k článku"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"Návrat na konverzace"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"Design, knihovna, soukromí a aplikace"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"Zatím zde nejsou žádné příspěvky"</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"QR kód"</string>
+    <string name="kadr_dffcff971a1d72f9">"QR kód profilu @%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"Souvislosti"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"Kód"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"Palety"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"První barva"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"Druhá barva"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"Vzor na pozadí"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"Pattern"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"QR kód pozadí"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"QR kód pro tisk"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"Zaoblené značky"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"Kód zůstává kontrastní na bílém pozadí. Barva a vzor změní pozadí kolem něj."</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"Zobrazení kódu"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"Nepodařilo se vygenerovat QR kód. Zkuste to znovu."</string>
+    <string name="kadr_73081346de28c243" formatted="false">"Odeslat QR kód"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"Obrázek s vaším designem"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"Kopírovat odkaz"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"Odkaz zkopírován"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"Skenování QR kódu"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"Povolit přístup fotoaparátu v nastavení iOS."</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"Uložené"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"Styl profilu"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"Skutečný vzhled vašeho profilu. Vyberte styl, bude se vztahovat okamžitě."</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"Přihlaste se pro konfiguraci rozvržení."</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"Vybrat"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"Vybrané: "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"Vyberte: "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"Váš profil -"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"Vytvořte si účet a přidejte fotku, uživatelské jméno a vlastní videa."</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"Změnit fotografii"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"Upravit jméno"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"Upravit uživatelské jméno"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"Uživatelské jméno"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"Název"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"Jedinečné @uživatelské jméno: 3–30 latinských písmen, číslic, teček nebo _."</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"Jedinečné @uživatelské jméno: 3–24 latinských písmen, číslic nebo _."</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"Blok"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"Nelze otevřít banner video."</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"Toto video nelze přehrát."</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"Nepodařilo se vytvořit náhled videa."</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"Nelze otevřít fotografii."</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"Nelze uložit bannerovou fotografii."</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"Photo. "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"Video. "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"Nový příspěvek »"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"#cestování #inspirace"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"Přidat umístění"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"Zavřít příspěvek"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"Návrhy"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"Změna pořadí nebo smazání médií"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"Vytvořte si svůj příběh"</string>
+    <string name="kadr_53c815f3db34302b">"Média · %1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"O společnosti Post"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"Klepnutím zobrazíte náhled. Přejetím prstem po řádku doleva vyberte obal nebo ho smažte. Klepnutím na Upravit změníte pořadí fotek."</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"Příspěvky a koncepty jsou prozatím uloženy v tomto iPhonu."</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"Načítám další..."</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"Přidat fotky"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"Vyberte video"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"Přidejte popis svého příspěvku"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"Nástroje, titulky a vzhled"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"Povolit komentáře"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"Jen já"</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"Publikovat"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"Uložit koncept"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"Draft · "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"Vyberte fotografie"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"Zobrazit"</string>
+    <string name="kadr_94496cfd4edf3476">"Nelze importovat tyto soubory: %1$s. Zbývající soubory byly přidány."</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"Náhled"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"Kryt"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"Popis může mít až 2200 znaků."</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"Nelze uložit příspěvek."</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"Uložit příspěvek?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"Zavřít editor"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"Pokračovat"</string>
+    <string name="kadr_68b7be5b27055e64">"Foto %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"Soumrak"</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"Oceán"</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"Polární záře"</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"Broskev"</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"Safír"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"Levandule"</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"Mango"</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"Máta"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"Grafit"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"Rubín"</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"Úsvit"</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"Půlnoc"</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"Žádný"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"Oběžné dráhy"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"Vlny"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"Tečky"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"Diagonály"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"Prsteny"</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"Souhvězdí"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"Paprsky"</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"Okvětní lístky"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"Kontury"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"Vyhledání funkce nebo nastavení"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"Účet, připojení a nahrávání"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"Aktualizace"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"Haptická zpětná vazba"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"Automatický zvuk"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"Rychlost přehrávání"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"Kdo může zahájit chat"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"Blokovaní uživatelé"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"Blokováno"</string>
+    <string name="kadr_97ae3286724d659a">"Odblokovat @%1$s"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"Komentář slovní filtr"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"Slova oddělená čárkami"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"Cache"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"Zálohování"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"Obnovení zálohy"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"Účet serveru je obnoven přihlášením. Lokální archivy Prototyp jsou k dispozici pouze v místním režimu."</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"Jazyk aplikace"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"Přístupnost"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"Velikost textu, VoiceOver, redukce pohybu, průhlednost - Podpora Apple"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"Profil a vzhled"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"Styl, přízvuk, odkaz a QR kód"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"QR kód"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"Přechody, vzory a sdílení"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"Náhled profilu"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"Příspěvky a analýzy"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"Příspěvky, návrhy a statistiky"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"Moje příspěvky »"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"Upravit, překrýt a soukromé poznámky"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"Moje statistiky"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"Data na tomto zařízení"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"Knihovna"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"Uložené, kolekce a historie zobrazení"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"Sbírky a uložené"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"Zobrazit historii"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"Pokračovat ve sledování"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"Feed a přehrávání"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"Zájmy, rychlost zvuku a videa"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"Moje zájmy a koníčky"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"Soukromí &amp; komunikace"</string>
+    <string name="kadr_0388132352634024" formatted="false">"Filtr zpráv, blokování a slov"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"Data a synchronizace"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"Připojení, mezipaměť a místní zálohování"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"App"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"Haptická zpětná vazba, přístupnost a aktualizace"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"Váš prostor pro vás"</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"Vaše Likes"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"Chování aplikace"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"Hledání najde funkce ve všech kategoriích."</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"Vzhled"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"Styl"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"Přízvuk"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"O vás a nás"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"Seznamte se s autorem"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"Odkazy"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"Obsah profilu"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"Video Banner Start Frame"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"Připnuté příspěvky"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"Sdílet profil"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"Připojení a úložiště"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"Místní data"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"Kopie místního režimu zůstávají k dispozici. Účet serveru je obnoven pomocí přihlášení a synchronizace."</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"Váš obsah"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"Analytika"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"Statistiky na tomto zařízení jsou uloženy odděleně od analytiky na straně serveru."</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"Interakce"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"O společnosti Kadr"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"Tento profil není zatím lokálně dostupný."</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"Použít synchronizaci pro serverový účet. Export sdílené mezipaměti více účtů je zakázán."</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"Obnovit místní data?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"Aktuální profily a příspěvky budou nahrazeny zálohou."</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"Obnovit"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"Editace příspěvku"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"Popis"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"Soukromý příspěvek"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"Dostupné pouze pro vás"</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"Číslo fotografie"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"Sledujte tohoto uživatele a začněte chatovat."</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"Nepodařilo se načíst data. Zkuste to znovu."</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"Zpráva musí obsahovat 1 až 4000 znaků."</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7 dní"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30 dní"</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90 dní"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"Období statistiky"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"Pohledy"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"Graf metrický"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"Dotkněte se grafu a zobrazí se den a přesná hodnota."</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"Aktivní dny"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"Maximální denní limit"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"Profil nyní"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"Formáty příspěvků"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"Zobrazení počítá různé příspěvky sledované během každého dne. Opětovné pozastavení nezvyšuje počet. Stejný příspěvek v různých dnech se počítá jednou každý den. Příspěvky jsou seskupeny podle data vytvoření; nedatované příspěvky se zobrazí pouze v celkovém počtu. Celkové hodnoty profilu ukazují aktuální data, nikoli růst. Intenzita pozadí sleduje zobrazení a příspěvky ve vybraném období."</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"Jak číst statistiky"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"Příspěvky za období"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"Názory v tomto období"</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"Příspěvky podle dne"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"Položky prohlížené podle dnů"</string>
+    <string name="kadr_f3ae3454e3c8579b">"Video · 10 min %1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"Foto · %1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"Aktuální data stažená do tohoto zařízení. Úplná analýza dosahu na straně serveru ještě není připojena."</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"Statistiky tohoto zařízení."</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" Zobrazení jsou počítána zvlášť pro každý den. Vaše koncepty jsou vyloučeny z publikovaných příspěvků."</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" Starší záznamy obsahují pouze poslední zobrazení každého příspěvku, takže dřívější dny mohou být neúplné."</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"Den"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"Množství"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"Vybraný den"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"Za toto období nejsou k dispozici žádné údaje"</string>
+    <string name="kadr_010ec971a3396e06">"Video:%1$s, fotografie:%2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"Zatím žádná aktivita"</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"Po klidné době je aktivita"</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"Stejné jako v předchozím období"</string>
+    <string name="kadr_1eea7bd378d88ea7">"%1$s ve srovnání s předchozím obdobím"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"Měkký začátek"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"Pomalu získáváš rytmus."</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"Aktivní období"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"Plná energie"</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"Atmosféra"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"Minimalismus"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"Kinematograf"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"Jasný"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"Broskev"</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"Máta"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"Fialová"</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"Modrá"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"Růžová"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"Lidé, které sleduji"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"Nobody"</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"Celý obrázek »"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"Čtverec"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"Portrét"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"Podle data"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"Dle autora"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"Podle typu média"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"Uvítací text"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"HTTPS odkazy, oddělené mezerami"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"Začněte během několika sekund"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"Až tři"</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"Název první kolekce"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"Sbírka"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"Sbírky"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"Všechny uložené položky"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"Nová kolekce 2016"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"Název kolekce"</string>
+    <string name="kadr_60b85cc257c3f5fc">"Posts: %1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"Cover kolekce"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"Přesunout vše do jiné kolekce"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"Pohyb"</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"Historie"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s - Ne. %2$s sekunda"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"Zájmy"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Kadr"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"Dobře."</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"Kadr Updates"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"Nová verze aplikace nainstalována."</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"Co je nového · "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"Nastavení → Aktualizace"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"Jazyky rozhraní a stabilní profil"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"Základním jazykem je angličtina. Rozhraní automaticky sleduje jazyk iPhone."</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"Součástí jsou překlady, regionální formáty a podpora jazyků se zápisem zprava doleva."</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"Stabilizovaný profil rolování, fotografie, rozostření, barva pozadí."</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"Jazyk zařízení"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"Text rozhraní, chyby, tipy, štítky usnadnění přístupu a poznámky k aktualizacím používají součást jazykových zdrojů. Systém vybere jazyk, přičemž angličtina je záložní jazyk. Vaše zprávy, jména a příspěvky zůstávají v původním jazyce."</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"Regionální formáty"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"Data a čísla následují národní prostředí systému. Číselná pole akceptují místní oddělovač desetinných míst. Formát argumenty v překladech jsou kontrolovány odděleně od textu."</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"Plynulé posouvání profilu"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"Odstraněno nucené resetování rolování a nestabilní spodní mezery. Fotografie, rozostření a přechod se pohybují společně. Nesouvisející změny nastavení již neprovádějí opětovné načtení obrázku nebo obnovení jeho barvy."</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"Nová ikona, QR pozadí a uložené zprávy"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"Nové logo bez písmen: měkký rámeček a symbol hry."</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"Modré a teal pozadí s vrstvenou ikonou Icon Composer."</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"12 palet a 12 vzorů pro pozadí QR kódu."</string>
+    <string name="kadr_14412c788af470db" formatted="false">"Osobní chat Uložené zprávy pro text, odkazy, fotky a soubory."</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"Ikona aplikace"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"Aplikace pro iOS používá novou ikonu AppIcon. Symbol rámečku a symbol přehrávání jsou samostatné vektorové vrstvy. Systém vykresluje skleněný materiál, odrazy a hloubku."</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"Paleta a jednoduchost"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"Tlumené modré a teal pozadí, světlý centrální symbol a měkké rohy. Ikona nemá písmeno K, text ani drobné dekorativní detaily."</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"Více QR pozadí"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"Nové barvy a vzory zahrnují mřížky, úhlopříčky, kroužky, souhvězdí, paprsky, okvětní lístky, mozaiky a obrysy. Palety používají mřížku v listu pozadí. Vzory mají samostatné menu. Živá obrazovka a exportovaný obrázek používají identickou geometrii vzoru."</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"Uložené zprávy ve složce Doručená pošta"</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"Uložené zprávy zůstávají po přihlášení v horní části vašich konverzací. Podporuje text, odkazy, fotografie, hlasové zprávy, soubory, sdílené příspěvky, vyhledávání, úpravy a mazání. Každý účet má samostatná data a koncepty, které přežijí restartování aplikace."</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"Příprava pro serverové úložiště"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"Uložené zprávy mají vlastní rozhraní úložiště se stabilními UUID zpráv a vlastnictvím účtu. Úložiště je v současné době lokální. Zprávy, přílohy, koncepty a smazané položky zůstávají mimo běžnou synchronizaci chatu, dokud není připojeno vyhrazené úložiště serveru."</string>
+    <string name="kadr_d352236519023da3" formatted="false">"Barevné statistiky a nativní přepínače"</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"Nová obrazovka statistik s interaktivními grafy a 7/30/90-denní období."</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"Dynamický přechod reaguje na aktivitu a dolní barevná škála se plynule vyplňuje."</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"Systém přepínačů místo textu zapnutí a vypnutí."</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"Statistiky z reálných dat"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"Denní grafy zobrazují zobrazené příspěvky a nové příspěvky, srovnání s předchozím obdobím, přesné denní hodnoty, aktivní dny a denní maximum. Neaktivní dny zobrazují nulu. Pokud chybí předchozí data, není vytvořeno žádné procento růstu."</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"Profil a formáty"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"Aktuální příspěvky, lajky, sledující a komentáře jsou zobrazeny samostatně. Prstencový graf zobrazuje poměr fotografií k videu. Ostatní profily nikdy nezahrnují vaši soukromou historii sledování."</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"Živá tapeta 3D"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"Barvy zůstávají klidné bez aktivity a s rostoucím počtem zobrazení a příspěvků se stávají bohatšími. Nižší gradient postupně stoupá a zůstává skrytý na nule. Animace respektují funkci Snížit pohyb."</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"Přesnější výpočet"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"Opakované pauzy na stejném příspěvku nezvyšují denní počet. Stará historie je zachována a neúplné historické údaje jsou označeny. Úplná analýza dosahu na straně serveru ještě není připojena. Součty profilů používají data stažená do zařízení."</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"Přepínače podle účelu"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"Haptická zpětná vazba, automatický zvuk, komentáře, soukromí příspěvků a skryté lajky používají nativní ovládací prvky UISwitch. Změny jsou uloženy bez opětovného načtení celého seznamu během animace."</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"Velký QR kód a pozadí na celou obrazovku"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"Velký QR kód je ve středu obrazovky."</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"Přechod a vzor vyplní celou obrazovku."</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"Tři akce v dolní skleněné liště; přizpůsobení se otevře v listech."</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"Centered Code"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"Velký, vysoce kontrastní QR kód s měkkými rohy nahrazuje malou kartu. Pod ním je vaše jméno a uživatelské jméno, pozadí vyplňuje celou obrazovku."</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"Kompaktní řídicí systém"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"Spodní lišta obsahuje Pozadí, Kód a Sdílet. Palety, vlastní barvy přechodů a vzory se otevřou v nativním listu. Změny pozadí QR kód neregenerují."</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"Vzhled a sdílení"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"Vaše uložená nastavení účtu budou fungovat i nadále. Pomocí listu pro sdílení můžete odeslat obrázek QR kódu nebo zkopírovat odkaz na profil."</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"Organizované nastavení a QR kód"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"Všechny funkce aplikace Studio jsou seskupeny do sedmi jasně definovaných kategorií nastavení."</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"Vyhledávání najde konkrétní funkce ve všech kategoriích."</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"Nový QR kód s měkkými rohy, přechody, vzory a export obrázků."</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"Jedno řídicí centrum"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"Nastavení nahrazuje samostatné Studio. Sedm kategorií organizuje vzhled profilu, příspěvky a analýzy, knihovnu, zdroj a přehrávání, soukromí a komunikaci, data a synchronizaci a předvolby aplikací. Související funkce jsou seskupeny v rámci každé kategorie."</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"Všechny funkce uloženy"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"Koncepty, post editace, připínání, sbírky a obálky, soukromé poznámky, historie, pokračovat sledování, místní statistiky, zájmy, akcenty, blokování, slovo filtry a místní zálohy zůstávají k dispozici."</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"QR kód s znakem"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"Samostatná obrazovka QR s přechodovou kartou, čtyřmi paletami, vlastními barvami, čtyři vzory, možnosti značky a sdílení obrázků. Vzhled kódu je uložen pro každý účet. Lehce tichá zóna kolem kódu zachovává spolehlivost skenování."</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"Opravena navigace a nový pohled na fotografie"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"Přepínač chatu a tlačítka jsou ukotveny v horním podokně bez tlačítka hledání."</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"Tlačítko zpět systému a gesto pro návrat k přidávání."</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"Okamžité fotografie stránky tečky a rozmazané pozadí kolem přizpůsobených médií."</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"Chaty bez plovoucích ostrovů"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"Filtry, nové tlačítko konverzace a přepínač Chaty / Aktivita sdílejí navigační panel. Při posouvání zůstávají nahoře. Přepínače kanálů a chatu používají jednu komponentu s plynulým přechodem."</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"Zpětná navigace"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"Editor příspěvků používá standardní tlačítko Zpět. Systémová navigace zpracovává gesto zpět a nedokončené změny se ukládají jako koncept."</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"Fotografie bez zpoždění indikátoru"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"Numerický čítač nahrazuje nativní indikátor stránky s větší aktivní tečkou. Sleduje aktuální pozici fotografie okamžitě, aniž by čekal na animaci posouvání dokončit."</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"Rozmazané pozadí"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"Fotografie v libovolné orientaci používají jako pozadí rozmazanou verzi vlastního obsahu. Přizpůsobená videa již nemají černé pruhy pokrývající nevyužitý prostor."</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"Vyrovnané ostrovy a systémové přechody"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"Jeden kompaktní přepínač konverzace bez překrývajícího se skla."</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"Snížil horní mezery v seznamu chatu."</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"Editor příspěvků se otevře s nativním přechodem a sdíleným navigačním panelem."</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"Seznam chatů"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"Odstraněno extra skleněné pozadí kolem nativního přepínače a snížena horní mezera. Filtry, kategorie a nové tlačítko konverzace nyní sdílejí jeden řádek a výšku."</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"iOS koordinuje přechody mezi obrazovkou a tlačítky panelu nástrojů, včetně gesta návratu, a umožňuje tak uživatelům přizpůsobit si zobrazení. Koncepty aplikace Studio se otevírají stejným způsobem."</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"Vymazat účet a nové konverzace"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"Testovací videa se již nepřidávají do online zdroje."</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"Aktualizovaná registrace, oříznutí avatara a skleněná pole."</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"Samostatné obrazovky pro chat a příspěvky, nové bubliny chatu a tapety."</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"Začněte s prázdným účtem"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"Pevné demo videa, které se objevují po registraci. Online účty používají skutečné příspěvky, testovací obsah zůstává v samostatném místním režimu."</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"Zaregistrujte se zdarma"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"Fotografie se otevřou v editoru oříznutí na celé obrazovce s tlačítky Storno a Hotovo. Nová vstupní pole používají nativní ovládací prvky UITextField v Liquid Glass. Před výběrem fotografie se zobrazí viditelná silueta."</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"Nové konverzace"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"Skleněné konverzační karty a přepínač ve stylu profilu. Každý chat má samostatnou obrazovku, přístup k profilu prostřednictvím avatara, samostatná tlačítka pro připojení a odeslání, nové animované bubliny a zachovanou pozici čtení. Fotografické tapety jsou uloženy pro každý chat v tomto zařízení."</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"Média a příspěvky"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"Editor příspěvků se otevře jako samostatná stránka na celou obrazovku s kompaktními horními tlačítky. Chaty podporují fotky, videa a zvukové přílohy. Další typy dokumentů nejsou zatím k dispozici."</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"Kadr přejde do režimu online"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"Cloudové účty s jedinečnými uživatelskými jmény."</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"Serverová synchronizace profilů, reakcí, sledování a chatů."</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"Nová obrazovka stavu synchronizace a streamování médií."</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"Cloudový účet"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"Přihlaste se e-mailem pomocí kódu nebo odkazu. Keychain chrání relaci. Uživatelská jména jsou v Kadru jedinečná: nové uživatelské jméno se musí lišit alespoň o jeden znak. Rozlišování velkých a malých písmen nevytváří samostatné uživatelské jméno."</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"True Sync"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"Profily, příspěvky, reakce, sledování, komentáře, soukromé záložky a zprávy mají integraci serveru. Čekající změny jsou uloženy lokálně. Koncepty nejsou nikdy publikovány automaticky. Staré testovací účty nejsou převedeny bez ověření identity."</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"Živé zprávy"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"Realtime aktualizuje konverzace, reakce a aktivity, zatímco aplikace je otevřena. Po ztrátě spojení se znovu připojí. Push oznámení na pozadí nejsou zatím nakonfigurována."</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"Média"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"Původní soubory nahrávat v kusech bez překódování. Dokončené kusy nejsou znovu nahrávány. Vzdálená videa používají streamovací odkazy s hledáním podpory. Dostupnost nahrávání závisí na aktivaci úložiště serveru."</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"Stav připojení"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"Synchronizace je k dispozici v aplikaci Studio a v Nastavení. Zobrazuje stav serveru a úložiště, poslední úspěšnou synchronizaci, čekající změny a opakování akce. Dostupnost zprostředkovatele přihlašování závisí na konfiguraci serveru. Google a Apple vyžadují samostatné nastavení."</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"Vaše barva a váš profil"</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"Video avatary bez omezení délky."</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"Aplikace přízvuk: Vlastní barva nebo barva pozadí profilu."</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"Nový výběr stylu, aktualizované klasické profily a rychlejší seznamy."</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"Video Avatary"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"Vyberte fotku nebo video. Původní video je uloženo bez překódování nebo omezení trvání a smyčky tiše. Seznamy používají statický náhled. Podporováno je lokální ukládání, zálohování a přenos prostřednictvím stávajícího synchronizačního rozhraní. Server není připojen."</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"Přízvuk v celé aplikaci"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"V Nastavení → App Accent, zvolte pevnou barvu nebo odstín z profilové fotografie nebo banneru. Aktivní ovládací prvky, panel karet a ikony akcentu se aktualizují bez restartu."</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"Plné Style Picker"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"Krátké menu nahradí celoobrazovkové menu s velkými kartami zobrazujícími každý styl profilu a jeho fotografické pozadí. Otevřete úplný náhled a použijte styl."</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"Tři klasické profily"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"Minimalismus má kompaktní horizontální identitu a omezené statistiky. Filmový používá velký obal, centrální uspořádání a tučné typografie. Bright má asymetrickou identitu, barevné karty a akce akcentu. Design Atmosféra je zachován."</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"Výkon a opravy chyb"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"Třídění a filtrování chatu se ukládá do mezipaměti, dokud se data nebo dotaz nezmění. Video avatary vytvářejí přehrávač pouze tehdy, když jsou viditelné a pozastavené na pozadí. Nativní gesta a přechody jsou zachovány. Obrazovky nastavení používají efekt Měkký okraj posouvání."</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"Historie aktualizací"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"Po instalaci každé nové sestavy se zobrazí krátká zpráva o aktualizaci. Jeho tlačítko otevře Nastavení → Aktualizace s plnými poznámkami. Historie je k dispozici také v aplikaci Studio. Poznámky jsou dodávány s odpovídající sestavou."</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"Více fotek a nových konverzací"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"Profil a zprávy"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"Větší profilová fotka, viditelný název a konzistentní ikony. Doručená pošta má nyní skleněný přepínač, nabídku filtrů a rovnoměrně zarovnané řádky konverzací."</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"Profil, vyhledávání a složka Doručená pošta"</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"Vyhledávání a knihovna médií"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"Vyhledávání nyní obsahuje filtry tvůrců a příspěvků, náhledy médií, značky a nedávná vyhledávání. Kategorie atmosféry byly přesunuty na samostatné profilové stránky. Zprávy teď podporují koncepty, připnutí a kontextové akce."</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"Nahrávání hlasových zpráv před odesláním."</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"Skenování profilu QR kódy."</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"Váš osobní chat pro poznámky, odkazy a soubory. Zprávy jsou uloženy na serveru a synchronizovány mezi zařízeními."</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"Server Messaging"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"Uložené zprávy se synchronizují se serverem. Soubory se nahrají před odesláním celé zprávy. Opakováním se nevytvoří duplicitní položka. Úpravy, smazání a reakce se synchronizují mezi účastníky."</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"Cloud Uložené zprávy a kompletní příloha doručení."</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"Operace se nezdařila."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"Použijte e-mailové přihlášení."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"Nelze číst uložená data. Soubor se uloží beze změny."</string>
+    <string name="kadr_05be0b161b4085f9">"Nepodařilo se uložit změny: %1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"Místní data nejsou připravena nebo jsou pouze pro čtení."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"Soubor není k dispozici"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"Pro provedení této akce se přihlaste nebo vytvořte účet."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"Fotografie není podporována."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"Účet byl změněn."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"Autor má zakázáno komentáře."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"Komentář musí obsahovat 1-500 znaků."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"Komentáře může připnout pouze autor příspěvku."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"Zpráva musí obsahovat 1-4000 znaků."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"Sledujte tohoto uživatele jako první."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"Zprávy pro tohoto uživatele nejsou k dispozici."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"Vyberte fotku nebo video."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"Přidejte fotku nebo video."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"Příliš mnoho souborů v záloze."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"Neplatná cesta v záloze."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"Není dostatek místa k obnovení zálohy."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"Neplatná záložní data."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"V záloze chybí mediální soubor."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"Účet se změnil při obnovování zálohy."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"Uživatelské jméno: 3–30 latinských písmen, číslic, teček nebo podtržítek."</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"Toto @uživatelské jméno je obsazeno. Změňte alespoň jeden znak."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"Zadejte název mezi 1 a 80 znaky."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"Uživatel"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"Zahájení nové konverzace"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"Najděte uživatele, sledujte ho a klepněte na Zpráva."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"Otevřít soubor"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"Editovat příspěvek »"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"Nový příspěvek »"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"Sdílejte svůj názor"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"Fotografie, videa nebo celé příběhy - originály jsou uchovávány bez komprese."</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"Přidávání originálů..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"Přidat fotografii nebo video"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"✓ Kryt"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"Vytvořit kryt"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"Přesunout nahoru"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"Odstranit"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"Popisek k fotografii"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"Popis příspěvku"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"#Štítky"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"Umístění"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"Album"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"Koláž"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"Nedestruktivní ořezávání"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"Start, sekundy"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"Koncové sekundy (volitelné)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"Krycí rám, sekundy"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"Jen já to vidím."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"Skrýt jako počet"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"Koncepce se automaticky uloží do tohoto zařízení."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"Neplatný start videa"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"Neplatný konec videa"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"Neplatný čas krytí"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"Zkontrolujte rozsah videa."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"Uložit změny"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"Studio"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"Design"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"Místo pro vaše nápady"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"Návrh profilu"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"Vytvořit"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"Zpět"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"Vytvořte si profil, abyste mohli psát, ukládat a chatovat."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"Vytvořit účet"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"Váš Kadr profil"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"Místní účet v tomto zařízení. Google / Apple přihlášení bude k dispozici po připojení serveru."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"Jedinečné @username"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"O mně /"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"Fotografie vybrané"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"Přihlásit se k místnímu účtu"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"Autor"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"Otevřít profil autora"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"Close"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"Najděte svůj další příspěvek"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"Najít autora"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"Lidé, fotky, videa a #značky"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"Hledat podle jména nebo @username"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"Co hledáme?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"Jméno nebo @username"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"Vymazat vyhledávání"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"Clear"</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"Odstranit vyhledávání"</string>
+    <string name="kadr_6f96c0f58708d2f4">"Autoři · %1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"Zatím zde nejsou žádní autoři"</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"Nebyli nalezeni žádní autoři"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"Profily se zde zobrazí poté, co jsou vytvořeny."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"Zkuste jiné jméno nebo @nickname."</string>
+    <string name="kadr_606c0471eaac7ba4">"Příspěvky · %1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"Žádné příspěvky nenalezeny"</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"Zkuste jiný popis nebo #tag."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"Foto příběh"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"Příspěvek videa"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"Jméno, uživatelské jméno a biografie"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"Foto a video avatary"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"Čtyři různé rozvržení"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"Barva nebo odstín fotografie"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"Popis, odkazy a zájmy"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"Nedokončené publikace"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"Oblíbené příspěvky"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"Kolekce a obaly"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"Zobrazení historie"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"Pokračujte tam, kde jste skončili"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"Témata, která vás zajímají"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"Přehrávání"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"Zvuk, rychlost a rozvržení posuvu"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"Řízení přístupu"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"Skrytá slova a fráze"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"Server, úložiště a stav připojení"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"Média a dočasné soubory"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"Export a obnovení místního režimu"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"Interakce s tlačítky"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"Nastavení systému Android"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"Co je nového v Kadr"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"Zkuste jiný dotaz"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"Vyberte fotku nebo video. Video je uloženo bez překódování a trvání omezení."</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"Odblokování"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"Účet serveru"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"Místní režim"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"Čekající změny: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"Cache vymazáno"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"Vymazat mezipaměť"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"Místní data a mediální originály"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"Velikost textu, pohyb, kontrast a čtečka obrazovky"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"Obnovit zálohu?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"Záloha není k dispozici"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"Originál ještě není načten"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"Komentáře · %1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"Zahájení konverzace"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"První komentář může inspirovat autora."</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" · autor"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"Přidáno autorem"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"Líbí se mi komentář"</string>
+    <string name="kadr_cd29c666aab21950">"Odpověď: %1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"Zrušit odpověď na komentář"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"Napsat komentář…"</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"Autor zakázané komentáře"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"Editovat komentář"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"Staré záznamy obsahují pouze poslední pohled na materiál, takže staré dny mohou být neúplné."</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"Povolit přístup mikrofonu v nastavení Android."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"Kadr přes Android a iPhone"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"E-mailové přihlášení, sdílené profily a serverové zprávy."</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"Nová nastavení, profily, QR kódy a statistiky."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"Jazyky rozhraní, video avatary a výběr přízvuku."</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"Jeden server"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"Přihlaste se pomocí e-mailového kódu, udržujte svou relaci v bezpečí, zvolte jedinečné uživatelské jméno, vyhledejte lidi a otevřete profily pomocí QR kódů. Příspěvky, reakce, sledování, komentáře a zprávy používají stejný server jako iPhone."</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"Samostatná obrazovka chatu, osobní uložené zprávy, odpovědi, reakce, úpravy, mazání, přílohy, hlasové zprávy a místní tapety. Původní soubory jsou odeslány před vytvořením zprávy."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"Profily a nastavení"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"Čtyři styly s velkými náhledy. Atmosféra kombinuje velkou fotografii, postupné rozmazání a pozadí vytažené z obrazu. Funkce aplikace Studio jsou nyní rozděleny do sedmi kategorií nastavení s možností vyhledávání."</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"QR kód a statistiky"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"Celoobrazovkové přechody, 12 palet, 10 vzorů, zaoblené QR kódy, export obrázků a skenování fotoaparátem nebo fotografií. Statistiky využívají reálná lokální data, interaktivní grafy a 7, 30 a 90denní období."</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"Jazyk a rozvržení"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"Jazyk zařízení, angličtina ve výchozím nastavení, pevný nebo automatický přízvuk z profilové fotografie. Video avatary jsou uloženy bez překódování a omezení trvání."</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"Neplatný identifikátor."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"Neplatný název souboru."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"Požadavek je příliš velký."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"Prázdný požadavek."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"Neplatný JSON."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"Tato přezdívka nebo identifikátor je již používán. Změňte alespoň jeden znak."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"Nemáte dostatečná oprávnění pro tuto operaci."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"Server je dočasně nedostupný."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"Neplatná relace."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"Platnost vašeho účtu vypršela. Přihlaste se znovu."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"Tato akce vyžaduje úplný účet."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"Úložiště se stále konfiguruje."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"Stránka nenalezena."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"Stránka nenalezena."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"Nejprve spusťte nahrávání."</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"Neplatná část."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"Velikost dílu neodpovídá."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"Ne všechny části byly dosud nahrány."</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"Kontrola velikosti souboru se nezdařila."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"Stránka nenalezena."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"Úložiště médií zatím není povoleno. Zkuste to prosím později."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"Neplatná velikost souboru."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"Nepodporovaný typ média."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"Neplatný kurzor."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"Maximálně 50 změn na žádost."</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"Nemůžete změnit účet někoho jiného."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"Neplatná data synchronizace."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"Přihlaste se ke svému účtu."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"Vytvořit profil."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"Nemůžete následovat sami sebe."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"Server je dočasně nedostupný. Zkuste to znovu."</string>
+</resources>

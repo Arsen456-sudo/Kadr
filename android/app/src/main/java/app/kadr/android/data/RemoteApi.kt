@@ -20,7 +20,7 @@ import javax.crypto.KeyGenerator
 import javax.crypto.SecretKey
 import javax.crypto.spec.GCMParameterSpec
 
-@Serializable data class ApiSession(val baseURL: String, val userID: String, val token: String)
+@Serializable data class ApiSession(val baseURL: String, val userID: String, val token: String, val refreshToken: String? = null, val expiresAt: Long = Long.MAX_VALUE)
 
 class SessionVault(context: Context) {
     private val file = AtomicFile(File(context.filesDir, "session.enc"))
@@ -45,99 +45,73 @@ class SessionVault(context: Context) {
     fun clear() = file.delete()
 }
 
-/** The same REST and resource synchronization contract used by the iOS client. */
-class RemoteApi(private val session: ApiSession) {
-    init {
-        val uri = URI(session.baseURL)
-        require(uri.scheme == "https" && uri.host != null && uri.userInfo == null && uri.query == null && uri.fragment == null) { "Вкажи коректну HTTPS-адресу сервера." }
-        require(session.token.isNotBlank() && !session.token.contains('\n') && !session.token.contains('\r'))
-    }
-    private suspend fun request(path: String, method: String = "GET", body: ByteArray? = null): ByteArray = withContext(Dispatchers.IO) {
-        val connection = URI(session.baseURL.trimEnd('/') + "/" + path).toURL().openConnection() as HttpURLConnection
-        try {
-            connection.instanceFollowRedirects = false
-            connection.requestMethod = method; connection.connectTimeout = 15000; connection.readTimeout = 30000
-            connection.setRequestProperty("Authorization", "Bearer ${session.token}")
-            if (body != null) { connection.doOutput = true; connection.setRequestProperty("Content-Type", "application/json"); connection.outputStream.use { it.write(body) } }
-            val code = connection.responseCode
-            if (code !in 200..299) {
-                val message = connection.errorStream?.use { it.readBytes().decodeToString() }.orEmpty()
-                val readable = runCatching { Codec.parseToJsonElement(message).jsonObject["error"]?.jsonPrimitive?.content }.getOrNull()
-                error(readable ?: "Сервер відповів HTTP $code")
-            }
-            connection.inputStream.use { it.readBytes() }
-        } finally { connection.disconnect() }
-    }
-    suspend fun search(handle: String): List<Profile> {
-        val payload = request("users?handle=" + URLEncoder.encode(handle.removePrefix("@"), "UTF-8"))
-        return Codec.decodeFromString(payload.decodeToString())
-    }
-    suspend fun follow(id: String, following: Boolean) { request("users/$id/follow", if (following) "PUT" else "DELETE") }
-    suspend fun messages(peer: String): List<Message> = Codec.decodeFromString(request("conversations/$peer/messages").decodeToString())
-    suspend fun send(peer: String, message: Message): Message = Codec.decodeFromString(request("conversations/$peer/messages", "POST", Codec.encodeToString(buildJsonObject { put("id", message.id); put("text", message.text) }).toByteArray()).decodeToString())
-    suspend fun synchronize(repository: LocalRepository) {
-        val owner = repository.requireAccount()
-        require(owner.equals(session.userID, true)) { "Сесія сервера належить іншому акаунту." }
-        val snapshot = repository.state.value
-        val mutations = snapshot.outbox.filter { it.owner == owner }
-        val files = snapshot.posts.filter { it.authorID == owner }.flatMap { it.media.map(PostMedia::file) } + listOfNotNull(snapshot.active?.portraitFile)
-        for (name in files.distinct()) {
-            require(File(name).name == name && !name.contains(".."))
-            val file = File(repository.mediaDirectory, name)
-            if (file.exists()) withContext(Dispatchers.IO) {
-                val head = URI(session.baseURL.trimEnd('/') + "/assets/" + name).toURL().openConnection() as HttpURLConnection
-                val exists = try {
-                    head.instanceFollowRedirects = false; head.requestMethod = "HEAD"; head.connectTimeout = 15000; head.readTimeout = 15000
-                    head.setRequestProperty("Authorization", "Bearer ${session.token}")
-                    val code = head.responseCode
-                    require(code in 200..299 || code == 404) { "Сервер не підтвердив доступ до медіа: HTTP $code" }
-                    code in 200..299 && head.contentLengthLong == file.length()
-                } finally { head.disconnect() }
-                if (exists) return@withContext
-                val connection = URI(session.baseURL.trimEnd('/') + "/assets/" + name).toURL().openConnection() as HttpURLConnection
-                try {
-                    connection.instanceFollowRedirects = false; connection.requestMethod = "PUT"; connection.connectTimeout = 15000; connection.readTimeout = 60000
-                    connection.setRequestProperty("Authorization", "Bearer ${session.token}"); connection.setRequestProperty("Content-Type", "application/octet-stream")
-                    connection.doOutput = true; connection.setFixedLengthStreamingMode(file.length())
-                    connection.outputStream.use { output -> file.inputStream().use { it.copyTo(output) } }
-                    check(connection.responseCode in 200..299) { "Не вдалося надіслати оригінал медіа." }
-                } finally { connection.disconnect() }
+/** Authenticated adapter for the same deployed API and resumable uploads as iOS. */
+class RemoteApi(private val session: ApiSession, private val token: suspend () -> String = { session.token }) {
+    private var lastFullPull = 0L
+    init { val url=URI(session.baseURL);require(url.scheme=="https" && url.host!=null && url.userInfo==null && url.query==null && url.fragment==null) }
+    private suspend fun request(path: String, method: String="GET", body: ByteArray?=null, mime: String="application/json"): ByteArray =
+        KadrHttp.request(session.baseURL.trimEnd('/')+"/"+path,method,body,token(),mime=mime)
+    private inline fun <reified T> decode(bytes: ByteArray): T = Codec.decodeFromJsonElement(WireIds.normalize(Codec.parseToJsonElement(bytes.decodeToString())))
+    suspend fun me(): Profile = decode(request("me"))
+    suspend fun createProfile(profile: Profile): Profile = decode(request("profiles","POST",Codec.encodeToString(profile).toByteArray()))
+    suspend fun search(handle: String): List<Profile> = decode(request("users?handle="+URLEncoder.encode(handle.trim().removePrefix("@"),"UTF-8")))
+    suspend fun follow(id: String, following: Boolean) { request("users/$id/follow",if(following)"PUT" else "DELETE") }
+    suspend fun conversations(): List<ConversationSummary> = decode(request("conversations"))
+    suspend fun messages(peer: String): List<Message> = decode(request("conversations/$peer/messages"))
+    suspend fun send(peer: String, message: Message): Message = decode(request("conversations/$peer/messages","POST",Codec.encodeToString(message).toByteArray()))
+    private fun safeFile(name: String) { require(Regex("[A-Za-z0-9][A-Za-z0-9._-]{0,199}").matches(name) && !name.contains("..")) }
+    suspend fun upload(file: File) {
+        safeFile(file.name)
+        if (!file.exists()) { request("assets/${file.name}","HEAD");return }
+        val bytes=file.length();require(bytes>0)
+        val detected=android.webkit.MimeTypeMap.getSingleton().getMimeTypeFromExtension(file.extension.lowercase())
+        val mime=detected?.takeIf { it.startsWith("image/") || it.startsWith("video/") || it.startsWith("audio/") } ?: "application/octet-stream"
+        val start=Codec.parseToJsonElement(request("assets/${file.name}/uploads","POST",Codec.encodeToString(buildJsonObject { put("bytes",bytes);put("contentType",mime) }).toByteArray()).decodeToString()).jsonObject
+        if(start["ready"]?.jsonPrimitive?.booleanOrNull==true)return
+        val chunk=start["chunkBytes"]?.jsonPrimitive?.intOrNull ?: 8388608;require(chunk in 1..10485760)
+        val completed=start["parts"]?.jsonArray.orEmpty().mapNotNull { it.jsonObject["partNumber"]?.jsonPrimitive?.intOrNull }.toSet()
+        java.io.RandomAccessFile(file,"r").use { input ->
+            val count=(bytes+chunk-1)/chunk;require(count<=10000)
+            for(part in 1..count.toInt()) {
+                if(part in completed)continue
+                val offset=(part-1).toLong()*chunk;val size=minOf(chunk.toLong(),bytes-offset).toInt()
+                val data=withContext(Dispatchers.IO) { check(file.length()==bytes);input.seek(offset);ByteArray(size).also(input::readFully) }
+                request("assets/${file.name}/uploads/parts/$part","PUT",data,"application/octet-stream")
             }
         }
-        for (batch in mutations.chunked(50)) { request("sync", "POST", Codec.encodeToString(batch).toByteArray()); repository.acknowledge(batch) }
-        var cursor = snapshot.cursors[owner] ?: 0
-        while (true) {
-            val page = Codec.decodeFromString<SyncPage>(request("sync?after=$cursor").decodeToString())
-            for (record in page.records) {
-                val value = Codec.parseToJsonElement(Base64.decode(record.payload, Base64.DEFAULT).decodeToString()).jsonObject
-                val referenced = buildList {
-                    if (record.resource in setOf("post", "draft")) value["media"]?.jsonArray?.forEach { add(it.jsonObject["file"]?.jsonPrimitive?.content.orEmpty()) }
-                    if (record.resource == "profile") listOf("portraitFile", "bannerFile").forEach { value[it]?.jsonPrimitive?.contentOrNull?.let(::add) }
-                }
-                for (name in referenced.filter { it.isNotBlank() }) {
-                    require(File(name).name == name && !name.contains(".."))
-                    val target = File(repository.mediaDirectory, name)
-                    if (!target.exists()) {
-                        downloadAsset(name, target)
-                    }
+        request("assets/${file.name}/uploads/complete","POST","{}".toByteArray())
+    }
+    suspend fun synchronize(repository: LocalRepository, forceFull: Boolean=false) {
+        val owner=repository.state.value.activeID
+        require(owner==null || owner.equals(session.userID,true))
+        val snapshot=repository.state.value
+        val priority=mapOf("profile" to 0,"preferences" to 1,"appearance" to 1,"following" to 2,"post" to 3,"draft" to 3,"comment" to 4,"message" to 5)
+        val mutations=if(owner==null)emptyList() else snapshot.outbox.filter { it.owner==owner && (RemoteFeatures.inboxEnabled.value || it.resource !in setOf("message","messageReaction")) }.sortedBy { priority[it.resource] ?: 6 }
+        val files=buildSet<String> {
+            for(record in mutations) {
+                val value=Codec.parseToJsonElement(Base64.decode(record.payload,Base64.DEFAULT).decodeToString()).jsonObject
+                listOf("bannerFile","portraitFile","avatarVideoFile","attachmentFile").forEach { value[it]?.jsonPrimitive?.contentOrNull?.let(::add) }
+                if(record.resource in setOf("post","draft")) {
+                    value["media"]?.jsonArray?.forEach { it.jsonObject["file"]?.jsonPrimitive?.contentOrNull?.let(::add) }
+                    value["extras"]?.jsonObject?.get("coverFile")?.jsonPrimitive?.contentOrNull?.let(::add)
                 }
             }
-            repository.importRemote(page.records, page.cursor, owner)
-            if (page.cursor <= cursor) break
-            cursor = page.cursor
         }
+        for(name in files){safeFile(name);upload(File(repository.mediaDirectory,name));check(repository.state.value.activeID==owner)}
+        for(batch in mutations.chunked(50)) { request("sync","POST",Codec.encodeToString(batch).toByteArray());check(repository.state.value.activeID==owner);repository.acknowledge(batch) }
+        val key=owner ?: "guest"
+        val full=forceFull || System.currentTimeMillis()-lastFullPull>300000
+        var cursor=if(full)0 else repository.state.value.cursors[key] ?: 0
+        while(true) {
+            val page=decode<SyncPage>(request("sync?after=$cursor"))
+            check(repository.state.value.activeID==owner)
+            repository.importRemote(page.records,page.cursor,owner)
+            if(page.cursor<=cursor)break
+            cursor=page.cursor
+        }
+        if(full)lastFullPull=System.currentTimeMillis()
     }
-
-    private suspend fun downloadAsset(name: String, target: File) = withContext(Dispatchers.IO) {
-        val connection = URI(session.baseURL.trimEnd('/') + "/assets/" + name).toURL().openConnection() as HttpURLConnection
-        val atomic = AtomicFile(target)
-        var stream: java.io.FileOutputStream? = null
-        try {
-            connection.instanceFollowRedirects = false; connection.connectTimeout = 15000; connection.readTimeout = 60000
-            connection.setRequestProperty("Authorization", "Bearer ${session.token}")
-            check(connection.responseCode in 200..299) { "Не вдалося завантажити медіа: HTTP ${connection.responseCode}" }
-            stream = atomic.startWrite(); connection.inputStream.use { it.copyTo(stream) }; atomic.finishWrite(stream)
-        } catch (failure: Exception) { stream?.let(atomic::failWrite); throw failure }
-        finally { connection.disconnect() }
+    suspend fun downloadAsset(name:String,target:File) {
+        safeFile(name);KadrHttp.download(session.baseURL.trimEnd('/')+"/assets/"+name,token(),target)
     }
 }

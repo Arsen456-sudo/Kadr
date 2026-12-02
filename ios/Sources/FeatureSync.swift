@@ -100,12 +100,17 @@ final class FeatureSyncEngine {
         try await store.flush()
         let snapshot = store.state
         capturedRevision = store.localRevision
-        let allRecords = try await Task.detached(priority: .utility) { try Self.records(snapshot, owner: owner) }.value
+        let snapshotRecords = try await Task.detached(priority: .utility) { try Self.records(snapshot, owner: owner) }.value
+        let syncMessages = AppFeatures.shared.inboxEnabled
+        let hasDeferredMessages = !syncMessages && snapshotRecords.contains {
+            ["message", "messageReaction"].contains($0.resource) && snapshot.cloudFingerprints?[Self.key($0)] != Self.fingerprint($0.payload)
+        }
+        let allRecords = snapshotRecords.filter { syncMessages || !["message", "messageReaction"].contains($0.resource) }
         if store.isCloudEnabled, snapshot.cloudDirtyOwners?.contains(owner) != true {
             try await pullRemote(owner: owner)
             if store.localRevision == capturedRevision {
                 let refreshed = try Self.records(store.state, owner: owner)
-                rememberAcknowledged(refreshed)
+                rememberAcknowledged(refreshed.filter { AppFeatures.shared.inboxEnabled || !["message", "messageReaction"].contains($0.resource) })
             }
             try await store.flush(); return
         }
@@ -154,8 +159,8 @@ final class FeatureSyncEngine {
         let cutoff = snapshot.studio?.outbox.filter { $0.owner == owner }.map(\.createdAt).max() ?? .distantPast
         store.isApplyingRemote = true
         store.updateState { state in
-            state.studio?.outbox.removeAll { $0.owner == owner && $0.createdAt <= cutoff }
-            if self.store.localRevision == self.capturedRevision { state.cloudDirtyOwners?.remove(owner) }
+            state.studio?.outbox.removeAll { $0.owner == owner && $0.createdAt <= cutoff && (AppFeatures.shared.inboxEnabled || !["message", "messageReaction"].contains($0.resource)) }
+            if self.store.localRevision == self.capturedRevision && !hasDeferredMessages && !(state.studio?.outbox.contains { $0.owner == owner } ?? false) { state.cloudDirtyOwners?.remove(owner) }
         }
         store.isApplyingRemote = false
         try await store.flush()
@@ -163,6 +168,7 @@ final class FeatureSyncEngine {
     private func pushBatches(_ records: [ResourceRecord]) async throws {
         var batch: [ResourceRecord] = []; var bytes = 2
         for record in records {
+            guard AppFeatures.shared.inboxEnabled || !["message", "messageReaction"].contains(record.resource) else { throw CancellationError() }
             let estimate = record.payload.count * 14 / 10 + record.entityID.utf8.count + 256
             if store.isCloudEnabled && estimate > 7000000 { throw CloudFailure.message(L("Дані цієї зміни надто великі для синхронізації.")) }
             if !batch.isEmpty && (batch.count == 50 || (store.isCloudEnabled && bytes + estimate > 6000000)) {

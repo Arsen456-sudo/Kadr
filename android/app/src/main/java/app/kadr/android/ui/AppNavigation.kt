@@ -1,5 +1,8 @@
 package app.kadr.android.ui
 
+import app.kadr.android.L
+
+
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.CircleShape
@@ -24,15 +27,16 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 /** Native toggle surfaces include the complete destination inside their selected container. */
-@Composable fun AppNavigation(selectedTab: Int, select: (Int) -> Unit, modifier: Modifier = Modifier, profileColor: Color? = null) {
+@Composable fun AppNavigation(selectedTab: Int, select: (Int) -> Unit, modifier: Modifier = Modifier, profileColor: Color? = null, inboxEnabled: Boolean = true) {
     val ink = profileColor?.let { if (it.luminance() > .42f) Color.Black else Color.White } ?: MaterialTheme.colorScheme.onSurfaceVariant
     val container by animateColorAsState(profileColor?.let { lerp(it, ink, .10f) } ?: MaterialTheme.colorScheme.surfaceContainer, MaterialTheme.motionScheme.defaultEffectsSpec(), label = "tab-container")
     val indicator by animateColorAsState(profileColor?.let { lerp(it, ink, .20f) } ?: MaterialTheme.colorScheme.secondaryContainer, MaterialTheme.motionScheme.defaultEffectsSpec(), label = "tab-selection")
     Surface(modifier.requiredHeight(60.dp).testTag("bottom-navigation"), shape = CircleShape, color = container, border = islandRim(container), shadowElevation = 0.dp) {
         Row(Modifier.fillMaxWidth().padding(6.dp).selectableGroup(), horizontalArrangement = Arrangement.spacedBy(4.dp), verticalAlignment = Alignment.CenterVertically) {
-            val labels = listOf("Стрічка", "Додати", "Вхідні", "Профіль")
+            val labels = listOf(L("Стрічка"), L("Додати"), L("Вхідні"), L("Профіль"))
             val icons = listOf(Icons.Outlined.Home, Icons.Outlined.Add, Icons.Outlined.Inbox, Icons.Outlined.Person)
-            labels.forEachIndexed { index, label ->
+            labels.indices.filter{it!=2 || inboxEnabled}.forEach { index ->
+                val label=labels[index]
                 FilledTonalToggleButton(
                     checked = selectedTab == index,
                     onCheckedChange = { select(index) },

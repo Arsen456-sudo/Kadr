@@ -1,6 +1,9 @@
 @file:OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class, androidx.compose.foundation.ExperimentalFoundationApi::class)
 package app.kadr.android.ui
 
+import app.kadr.android.L
+
+
 import android.content.Intent
 import android.net.Uri
 import android.util.Base64
@@ -22,6 +25,9 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.graphics.rememberGraphicsLayer
+import androidx.compose.ui.graphics.layer.drawLayer
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.lerp
@@ -42,12 +48,12 @@ import coil3.compose.AsyncImage
 import java.io.File
 
 /** One scrolling coordinate space. The native sticky header never swaps or changes width. */
-@Composable fun ProfileScreen(vm: KadrViewModel, state: AppState, profileID: String?, onAccount: () -> Unit, open: (String) -> Unit, onPost: (Post) -> Unit, onBack: () -> Unit) {
+@Composable fun LegacyProfileScreen(vm: KadrViewModel, state: AppState, profileID: String?, onAccount: () -> Unit, open: (String) -> Unit, onPost: (Post) -> Unit, onBack: () -> Unit, preview: Boolean = false) {
     val profile = state.profiles.find { it.id == profileID }
     if (profile == null) {
-        Scaffold(topBar = { CenterAlignedTopAppBar(title = { Text("Профіль") }) }) { padding ->
+        Scaffold(topBar = { CenterAlignedTopAppBar(title = { Text(L("Профіль")) }) }) { padding ->
             Box(Modifier.fillMaxSize().padding(padding), contentAlignment = Alignment.Center) {
-                EmptyMessage("Твоя історія починається тут", "Створи профіль, щоб публікувати, зберігати та спілкуватися.", "Створити акаунт", onAccount)
+                EmptyMessage(L("Твоя історія починається тут"), L("Створи профіль, щоб публікувати, зберігати та спілкуватися."), L("Створити акаунт"), onAccount)
             }
         }
         return
@@ -57,7 +63,7 @@ import java.io.File
     var edit by remember(profile.id) { mutableStateOf(false) }
     var category by rememberSaveable(profile.id) { mutableIntStateOf(0) }
     val list = rememberLazyListState()
-    val photo = profile.portraitFile?.let { File(vm.repository.mediaDirectory, it) }
+    val photo = (profile.bannerFile ?: profile.portraitFile)?.let { File(vm.repository.mediaDirectory, it) }?.takeIf { it.exists() }
     val background = ProfilePalette(photo, MaterialTheme.colorScheme.background)
     val ink = MaterialTheme.colorScheme.onSurface
     val island = lerp(background, ink, .10f)
@@ -68,7 +74,7 @@ import java.io.File
         surfaceContainer = island, surfaceContainerHigh = island,
         primary = ink, onPrimary = background, primaryContainer = selectedIsland, onPrimaryContainer = ink,
         secondaryContainer = selectedIsland, onSecondaryContainer = ink)
-    val image: Any? = photo ?: remember(profile.avatar) { profile.avatar?.let { runCatching { Base64.decode(it, Base64.DEFAULT) }.getOrNull() } }
+    val image: Any? = photo ?: profile.bannerRemoteURL ?: profile.portraitRemoteURL ?: remember(profile.avatar) { profile.avatar?.let { runCatching { Base64.decode(it, Base64.DEFAULT) }.getOrNull() } }
     val appearance = state.studios[profile.id]?.appearance ?: Appearance()
     val mine = remember(state.posts, profile.id, own, appearance.pinnedPosts) {
         state.posts.filter { it.authorID == profile.id && !it.isDraft && (own || !it.options.onlyMe) }
@@ -84,19 +90,24 @@ import java.io.File
             else -> emptyList()
         }
     }
-    val picker = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri -> uri?.let { vm.act { setPhoto(it) } } }
+    val picker = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri -> uri?.let { if (!preview) vm.act { setPhoto(it) } } }
     MaterialTheme(colorScheme = islandScheme) {
-    val headerHeight = if (image == null) 224.dp else 360.dp
+    val headerHeight = when(appearance.theme){"minimal"->200.dp;"cinema"->420.dp;"vivid"->280.dp;else->360.dp}
     val topInset = WindowInsets.statusBars.asPaddingValues().calculateTopPadding() + 64.dp
     val headerPx = with(LocalDensity.current) { headerHeight.toPx() }
     val fullHeaderPx = with(LocalDensity.current) { (headerHeight + topInset).toPx() }
+    val heroLayer = rememberGraphicsLayer()
+    val heroScroll = remember(list, headerPx, fullHeaderPx) { {
+        -when (list.firstVisibleItemIndex) {
+            0 -> list.firstVisibleItemScrollOffset.toFloat()
+            1 -> headerPx + list.firstVisibleItemScrollOffset
+            else -> fullHeaderPx
+        }
+    } }
     Box(Modifier.fillMaxSize().background(background)) {
-        Box(Modifier.fillMaxWidth().height(headerHeight + topInset).graphicsLayer {
-            translationY = -when (list.firstVisibleItemIndex) {
-                0 -> list.firstVisibleItemScrollOffset.toFloat()
-                1 -> headerPx + list.firstVisibleItemScrollOffset
-                else -> fullHeaderPx
-            }
+        Box(Modifier.fillMaxWidth().height(headerHeight + topInset).graphicsLayer { translationY = heroScroll() }.drawWithContent {
+            heroLayer.record { this@drawWithContent.drawContent() }
+            drawLayer(heroLayer)
         }) {
             if (image != null) AsyncImage(image, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
             else Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(MaterialTheme.colorScheme.primaryContainer, background))))
@@ -106,8 +117,8 @@ import java.io.File
         LazyColumn(Modifier.fillMaxSize().testTag("profile-scroll"), state = list, contentPadding = PaddingValues(top = topInset, bottom = 120.dp + WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding())) {
             item(key = "identity") {
                 Box(Modifier.fillMaxWidth().height(headerHeight)) {
-                    Column(Modifier.align(Alignment.BottomStart).fillMaxWidth().padding(horizontal = 24.dp, vertical = 16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                        Text(profile.name, style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                    Column(Modifier.align(if(appearance.theme=="cinema") Alignment.BottomCenter else Alignment.BottomStart).fillMaxWidth().padding(horizontal = 24.dp, vertical = 16.dp), horizontalAlignment = if(appearance.theme=="cinema") Alignment.CenterHorizontally else Alignment.Start, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        Text(profile.name, style = if(appearance.theme=="minimal") MaterialTheme.typography.titleLarge else MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold, maxLines = 2, overflow = TextOverflow.Ellipsis)
                         Text("@${profile.handle}", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
                 }
@@ -117,39 +128,34 @@ import java.io.File
                     if (profile.bio.isNotBlank()) Text(profile.bio, style = MaterialTheme.typography.bodyLarge)
                     if (appearance.introduction.isNotBlank()) Text(appearance.introduction, style = MaterialTheme.typography.bodyMedium)
                     appearance.links.filter { it.startsWith("https://") }.forEach { link ->
-                        TextButton(onClick = { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(link))) }, contentPadding = PaddingValues(0.dp), shapes = ButtonDefaults.shapes()) { Icon(Icons.Outlined.Link, null, Modifier.size(18.dp)); Spacer(Modifier.width(8.dp)); Text(link, maxLines = 1, overflow = TextOverflow.Ellipsis) }
+                        TextButton(onClick = { if (!preview) context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(link))) }, contentPadding = PaddingValues(0.dp), shapes = ButtonDefaults.shapes()) { Icon(Icons.Outlined.Link, null, Modifier.size(18.dp)); Spacer(Modifier.width(8.dp)); Text(link, maxLines = 1, overflow = TextOverflow.Ellipsis) }
                     }
                 }
                 Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                    listOf("Публікації" to mine.size, "Підписники" to state.following.values.count { profile.id in it }, "Підписки" to state.following[profile.id].orEmpty().size).forEachIndexed { index, (label, count) ->
+                    listOf(L("Публікації") to mine.size, L("Підписники") to state.following.values.count { profile.id in it }, L("Підписки") to state.following[profile.id].orEmpty().size).forEachIndexed { index, (label, count) ->
                         TextButton(onClick = { if (index == 0) category = 1 else open((if (index == 1) "followers:" else "following:") + profile.id) }, modifier = Modifier.weight(1f), contentPadding = PaddingValues(horizontal = 4.dp, vertical = 12.dp), shapes = ButtonDefaults.shapes()) {
                             Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) { Text("$count", style = MaterialTheme.typography.titleLarge); Text(label, maxLines = 1, softWrap = false, style = MaterialTheme.typography.labelMedium) }
                         }
                     }
                 }
                 Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp).padding(bottom = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    if (own) ProfilePill(Icons.Outlined.Tune, "Студія", { open("studio") }, Modifier.weight(1f))
-                    else {
-                        val follows = profile.id in state.following[state.activeID].orEmpty()
-                        ProfilePill(if (follows) Icons.Outlined.PersonRemove else Icons.Outlined.PersonAdd, if (follows) "Стежу" else "Стежити", { if (state.active == null) onAccount() else vm.act { follow(profile.id) } }, Modifier.weight(1f))
-                        if (follows) ProfilePill(Icons.Outlined.ChatBubbleOutline, "Написати", { open("chat:${profile.id}") }, Modifier.weight(1f))
-                    }
-                    CircleAction(Icons.Outlined.Share, "Поділитися", { context.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, "kadr://profile/${profile.handle}"), "Поділитися")) })
-                    ExpandingIslandAction(Icons.Outlined.MoreHoriz, "Ще", listOf(
-                        if (own) IslandMenuAction("Вийти з акаунта", Icons.Outlined.Logout) { vm.act { activate(null) } }
-                        else IslandMenuAction("Заблокувати", Icons.Outlined.Block) { vm.act { requireAccount(); changeStudio { it.copy(preferences = it.preferences.copy(blocked = it.preferences.blocked + profile.id)) } }; onBack() }), visualSize = 48.dp)
+                    if (own) ProfilePill(Icons.Outlined.Tune, L("Налаштування"), { open("settings") }, Modifier.weight(1f))
+                    CircleAction(Icons.Outlined.Share, L("Поділитися"), { if (!preview) context.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, "kadr://profile/${profile.handle}"), L("Поділитися"))) })
+                    ExpandingIslandAction(Icons.Outlined.MoreHoriz, L("Ще"), listOf(
+                        if (own) IslandMenuAction(L("Вийти з акаунта"), Icons.Outlined.Logout) { if (!preview) vm.signOut() }
+                        else IslandMenuAction(L("Заблокувати"), Icons.Outlined.Block) { if (!preview) vm.act { requireAccount(); changeStudio { it.copy(preferences = it.preferences.copy(blocked = it.preferences.blocked + profile.id)) } }; onBack() }), visualSize = 48.dp)
                 }
             }
             item(key = "profile-sections") { Spacer(Modifier.height(64.dp)) }
             if (category == 0) {
                 item(key = "dashboard") {
                     val rows = buildList {
-                        add(Triple(Icons.Outlined.GridView, "Публікації" to "${mine.size} кадрів · ${mine.sumOf { state.likes[it.id]?.size ?: 0 }} уподобань", "posts"))
-                        add(Triple(Icons.Outlined.PeopleOutline, "Спільнота" to "${state.following.values.count { profile.id in it }} підписників", "people"))
+                        add(Triple(Icons.Outlined.GridView, L("Публікації") to L("%1\$@ кадрів · %2\$@ уподобань", mine.size, mine.sumOf { state.likes[it.id]?.size ?: 0 }), "posts"))
+                        add(Triple(Icons.Outlined.PeopleOutline, L("Спільнота") to L("%1\$@ підписників", state.following.values.count { profile.id in it }), "people"))
                         if (own) {
-                            add(Triple(Icons.Outlined.BookmarkBorder, "Бібліотека" to "${state.bookmarks.values.count { state.activeID in it }} збережених", "saved"))
-                            add(Triple(Icons.Outlined.Palette, "Оформлення" to "Фото та акценти", "studio"))
-                            add(Triple(Icons.Outlined.Settings, "Налаштування" to "Приватність і відтворення", "settings"))
+                            add(Triple(Icons.Outlined.BookmarkBorder, L("Бібліотека") to L("%1\$@ збережених", state.bookmarks.values.count { state.activeID in it }), "saved"))
+                            add(Triple(Icons.Outlined.Palette, L("Оформлення") to L("Фото та акценти"), "studio"))
+                            add(Triple(Icons.Outlined.Settings, L("Налаштування") to L("Приватність і відтворення"), "settings"))
                         }
                     }
                     Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap)) {
@@ -158,14 +164,14 @@ import java.io.File
                         }
                     }
                 }
-            } else if (posts.isEmpty()) item { EmptyMessage("Поки немає кадрів", if (own) "Тут будуть твої публікації та добірки." else "Автор ще не додав публікацій.") }
+            } else if (posts.isEmpty()) item { EmptyMessage(L("Поки немає кадрів"), if (own) L("Тут будуть твої публікації та добірки.") else L("Автор ще не додав публікацій.")) }
             else items(posts.chunked(3), key = { it.first().id }) { row ->
                 Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 3.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     row.forEach { post ->
                         Box(Modifier.weight(1f).aspectRatio(.74f).clip(MaterialTheme.shapes.medium).clickable { onPost(post) }) {
                             MediaPoster(post.items[post.options.coverIndex.coerceIn(0, post.items.lastIndex)], vm.repository, Modifier.fillMaxSize(), atSeconds = post.extras.coverTime)
                             Box(Modifier.fillMaxSize().background(Brush.verticalGradient(listOf(Color.Transparent, Color.Black.copy(alpha = .5f)), startY = 140f)))
-                            Icon(if (post.photo) Icons.Outlined.PhotoLibrary else Icons.Outlined.PlayArrow, if (post.photo) "Фото · ${post.items.size}" else "Відео", Modifier.align(Alignment.BottomStart).padding(8.dp).size(20.dp), tint = Color.White)
+                            Icon(if (post.photo) Icons.Outlined.PhotoLibrary else Icons.Outlined.PlayArrow, if (post.photo) L("Фото · %1\$@", post.items.size) else L("Відео"), Modifier.align(Alignment.BottomStart).padding(8.dp).size(20.dp), tint = Color.White)
                         }
                     }
                     repeat(3 - row.size) { Spacer(Modifier.weight(1f)) }
@@ -182,22 +188,22 @@ import java.io.File
                         val icons = listOf(Icons.Outlined.Person, Icons.Outlined.GridView, Icons.Outlined.BookmarkBorder, Icons.Outlined.FavoriteBorder, Icons.Outlined.ChatBubbleOutline).take(if (own) 5 else 2)
                         icons.forEachIndexed { index, icon ->
                             ToggleButton(checked = category == index, onCheckedChange = { category = index }, modifier = Modifier.weight(1f).heightIn(min = 44.dp).testTag("profile-category:$index"), contentPadding = PaddingValues(0.dp), shapes = when (index) { 0 -> ButtonGroupDefaults.connectedLeadingButtonShapes(); icons.lastIndex -> ButtonGroupDefaults.connectedTrailingButtonShapes(); else -> ButtonGroupDefaults.connectedMiddleButtonShapes() }, border = null) {
-                                Icon(icon, listOf("Профіль", "Публікації", "Збережені", "Уподобання", "Коментарі")[index], Modifier.size(24.dp))
+                                Icon(icon, listOf(L("Профіль"), L("Публікації"), L("Збережені"), L("Уподобання"), L("Коментарі"))[index], Modifier.size(24.dp))
                             }
                         }
                     }
         }
-        TopIslandShade()
+        LiveProfileTopShade(heroLayer, background, heroScroll)
         Row(Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 16.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            Box(Modifier.size(48.dp), contentAlignment = Alignment.Center) { CircleAction(if (own) Icons.Outlined.QrCode else Icons.AutoMirrored.Outlined.ArrowBack, if (own) "QR-код" else "Назад", { if (own) open("qr:${profile.id}") else onBack() }, visualSize = 44.dp) }
-            Text("Профіль", Modifier.weight(1f), textAlign = TextAlign.Center, style = MaterialTheme.typography.titleMedium, maxLines = 1)
-            if (own) ExpandingIslandAction(Icons.Outlined.Edit, "Редагувати", listOf(
-                IslandMenuAction("Змінити фото", Icons.Outlined.AddPhotoAlternate) { picker.launch("image/*") },
-                IslandMenuAction("Імʼя та @нікнейм", Icons.Outlined.Person) { edit = true }))
-            else CircleAction(Icons.Outlined.QrCode, "QR-код", { open("qr:${profile.id}") }, visualSize = 44.dp)
+            Box(Modifier.size(48.dp), contentAlignment = Alignment.Center) { CircleAction(if (own) Icons.Outlined.QrCode else Icons.AutoMirrored.Outlined.ArrowBack, if (own) L("QR-код") else L("Назад"), { if (own) open("qr:${profile.id}") else onBack() }, visualSize = 44.dp) }
+            Text(L("Профіль"), Modifier.weight(1f), textAlign = TextAlign.Center, style = MaterialTheme.typography.titleMedium, maxLines = 1)
+            if (own) ExpandingIslandAction(Icons.Outlined.Edit, L("Редагувати"), listOf(
+                IslandMenuAction(L("Змінити фото"), Icons.Outlined.AddPhotoAlternate) { picker.launch("image/*") },
+                IslandMenuAction(L("Імʼя та @нікнейм"), Icons.Outlined.Person) { edit = true }))
+            else CircleAction(Icons.Outlined.QrCode, L("QR-код"), { open("qr:${profile.id}") }, visualSize = 44.dp)
         }
     }
-    if (edit) AccountDialog(vm, state, { edit = false }, edit = true)
+    if (edit && !preview) AccountDialog(vm, state, { edit = false }, edit = true)
     }
 }
 

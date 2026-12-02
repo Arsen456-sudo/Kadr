@@ -86,6 +86,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         return section
     }
     private let backdrop = ProfileBackdrop()
+    private var displayedInboxEnabled = AppFeatures.shared.inboxEnabled
     private var cachedHeroHeight: CGFloat?
     private lazy var grid = UICollectionView(frame: .zero, collectionViewLayout: layout)
     private var visibleProfile: Profile?
@@ -135,6 +136,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         grid.accessibilityIdentifier = "profile.screen"
         NotificationCenter.default.addObserver(self, selector: #selector(contentSizeChanged), name: UIContentSizeCategory.didChangeNotification, object: nil)
         NotificationCenter.default.addObserver(self, selector: #selector(localAppearanceChanged), name: .kadrLocalDidChange, object: store)
+        NotificationCenter.default.addObserver(self, selector: #selector(featuresChanged), name: .kadrFeaturesDidChange, object: nil)
         grid.dataSource = self
         grid.delegate = self
         grid.register(ClipThumbnailCell.self, forCellWithReuseIdentifier: "clip")
@@ -303,8 +305,11 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         backdrop.setPlaying(false)
     }
 
+    @objc private func featuresChanged() { refresh() }
     func refresh() {
         guard isViewLoaded else { return }
+        let changedFeatures = displayedInboxEnabled != AppFeatures.shared.inboxEnabled
+        displayedInboxEnabled = AppFeatures.shared.inboxEnabled
         configureBannerMenu()
         let profile = profileID.flatMap { store.profile($0) } ?? (profileID == nil ? store.active : nil)
         let appearance = appearance(for: profile)
@@ -354,7 +359,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
             title = profileID == nil ? L("Профіль") : "@\(profile.handle)"
             let newClips = posts(for: profile)
             let state: Bool? = store.active?.id != profile.id ? store.follows(profile) : nil
-            if resetScroll || changedBanner || changedAvatar || changedAppearance || changedText || state != followState || clips != newClips || (atmosphere && selectedSection == .overview && changedDashboard) {
+            if changedFeatures || resetScroll || changedBanner || changedAvatar || changedAppearance || changedText || state != followState || clips != newClips || (atmosphere && selectedSection == .overview && changedDashboard) {
                 clips = newClips
                 followState = state
                 cachedHeroHeight = nil
@@ -464,7 +469,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         }, onSettings: { [weak self] in
             guard let self else { return }; self.showChild(SettingsController(store: self.store))
         }, onAvatar: { [weak self] in self?.openAvatar() }, onMessage: { [weak self] in
-            guard let self else { return }
+            guard let self, AppFeatures.shared.inboxEnabled else { return }
             if let onMessage = self.onMessage { onMessage(); return }
             guard self.store.active != nil else { self.onAccount?(); return }
             let chat = ChatController(store: self.store, repository: self.repository, peer: profile)

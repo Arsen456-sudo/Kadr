@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"Perfil a la Pàgina de l\'ACM"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"Creeu un perfil local per a \"m\'agrada\", comentar i pujar vídeos."</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"Crea un compte local"</string>
+    <string name="kadr_d5baefbf5017d9b5">"Continua com a @%1$s"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"No s\' ha pogut obrir el perfil."</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"Arranjament i restauració"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"Veure sense compte"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"Foto de perfil"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"Selecciona foto"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"Següent"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"Salta la foto"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"No s\' ha pogut obrir la foto."</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"Nom d\' usuari"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"El @nomusuari permet que altres persones trobin el vostre perfil."</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"@ username"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"El vostre nom"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"Noms"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"Descripció del perfil"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"Acaba"</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"Accents d\' aplicació"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"Coincideix amb el fons del perfil"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"Automàtic des de foto o pancarta"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"Seleccionat"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"Accent fix"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"Publicacions"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"Seguidors"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"Seguint"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"Seguint"</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"Segueix"</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"Missatge"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"Configuració"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"Compartir"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"Més"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"Sortida del compte"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"Quant a l\' autor"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"Missatges desats"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"Torna a les converses"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"Obre el perfil @"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"Quant a Desat"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"Missatge"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"Text del missatge"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"Envia un missatge"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"Afegeix adjunt"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"Foto"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"Missatge de veu"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"Post"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"Envia correu"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"Fitxer"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"Paper pintat de fotos"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"Elimina el paper pintat"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"Afegeix / desafegeix conversa"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"Mantingueu aquí les notes, enllaços, fotos i fitxers. Queden disponibles després de reiniciar l\'aplicació."</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"Inicia un xat amb @"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"Respon"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"Respon a: "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"Edita"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"Desa"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"Cancel·la"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"Esborra"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"El vostre xat personal per a notes, enllaços i adjunts. Name Actualment està emmagatzemat en aquest dispositiu, separadament per a cada compte."</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"Missatges desats Notes"</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"Converses"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"Tothom"</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"Apuntat"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"Amb suports"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"Els vostres missatges"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"Inicieu sessió per a començar una conversa."</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"Inicia la sessió"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"Encara no hi ha activitat"</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"No s\' han trobat converses"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"Aquí apareixeran els nous seguidors, reaccions i comentaris."</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"Proveu una altra consulta, canvieu el filtre o comenceu un nou xat."</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"Ha començat a seguir-te"</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"M\'ha agradat el vostre missatge"</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"Ha deixat un comentari"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"usuari"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"Esborrany: "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"Adjunts"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"Notes, enllaços, fotos i fitxersName"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"Desfixa"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"Pin"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"Obre missatges desats"</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"Obre perfil"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"El vostre Kadr"</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"La teva història comença aquí."</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"Inicieu sessió per publicar, desar favorits i xatejar. No es requereix cap compte per a veure els articles oberts."</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"Correu electrònic"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"Obtén el correu d\' accés"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"Continua amb Google"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"Introduïu el vostre correu electrònic."</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"Comprova el correu"</string>
+    <string name="kadr_4cc82a41bb0687c5">"S\' ha enviat un correu a %1$s. Introduïu el codi. Si el correu té un botó d\' accés, podeu copiar l\' enllaç i enganxar- lo aquí."</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"Codi o enllaç del correu"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"Usa un altre correu"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"Crea perfil"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"Com pot la gent trobar-te?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"El vostre nom d\' usuari és únic a Kadr. Utilitzeu 3- 30 caràcters: a- z, dígits, punts o subratllats."</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"Seleccioneu la foto del perfil"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"Toqueu la silueta per afegir una foto"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"Crea perfil"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"Comproveu el nom i el nom d\' usuari."</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"El servidor ha fallat en confirmar l\' accés."</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"Apple no ha confirmat l\'accés."</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"Això no és un enllaç d\' accés."</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"No s\' ha pogut assegurar la sessió al cadenat de claus."</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"Ha fallat en desar la sessió."</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"No s\' ha pogut connectar. Comproveu el correu i el codi."</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" · editat"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"▶ Missatge de veu"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"↓ Obre fitxer"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"▶ Veure l\' article"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"Resposta: "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"Sincronitza"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"Compte"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"Visualitza sense connexió"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"Connexió"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"Servidor disponible"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"Sense connexió"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"S\' està verificant..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"Fitxers multimèdia"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"Pujades disponibles"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"Emmagatzematge temporalment no disponible"</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"Última sincronització"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"Encara no s\' ha completat"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"Té canvis pendents"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"Es queden al dispositiu fins que la sincronització té èxit."</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"No s\' ha pogut acabar"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"Repeteix la sincronització"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"No s\' ha pogut contactar amb el servidor."</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"El fitxer és buit."</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"El fitxer ha canviat durant la pujada."</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"Eines de publicació"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"Oculta com a comptador"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"Format de l\' àlbum"</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"Format"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"Crea collage"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"Plantilla"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"Graella"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"Alimentació vertical"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"Mosaic"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"Espaiat del collage"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"Espaiat: 0- 32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"Títol de la foto %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"Capçalera"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"Selecciona el marc de la portada"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s sec"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"Temps de fotograma en segons"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"Retalla el vídeo"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"Es manté l\' original"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"Interval de vídeo"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"Inici i fi en segons"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"Inici"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"Fi"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"Aplica"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"Comproveu el rang."</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"Un collage necessita com a mínim dues fotos."</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"Les dades d\' aquest canvi són massa grans per a ser sincronitzades."</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"M’agrada"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"Comentaris"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"Encara no hi ha vídeos a la llista de seguiment"</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"Segueix els creadors per veure les seves publicacions."</string>
+    <string name="kadr_de57206c51381643" formatted="false">" · S\' està esperant la sincronització"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"Activa el so"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"Silencia el so"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"So silenciat"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"So habilitat"</string>
+    <string name="kadr_bf2b07380ccaa58f">"Obre el perfil @%1$s"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"Autor del vídeo de demostració"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"Elimina l\' afegit"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"Elimina de desat"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"Pausa"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"Pausa el vídeo"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"Posició de reproducció"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s / %2$s seg"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"Reprodueix el vídeo"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"Reprodueix"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", fixat"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"El vostre xat privat"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"Missatges desats, xat personal, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"més"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"Obre la descripció completa"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"Canal"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"Perfil"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"Afegeix"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"Safata d’entrada"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"Tanca la sessió"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"Nova conversa"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"Edita el perfil"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"Cerca"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"Filtre de conversa"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"Mode de pantalla completa"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"Codi QR del perfil"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"Seleccioneu una foto o un vídeo"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"Elimina la pancarta"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"Canvia la foto del perfil"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"Canvia la bandera"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"Aquest material encara no està disponible localment."</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"Foto @"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"ESPAI DE L\' AUTOR"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"Accedeix o crea un compte"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"Vídeos desats"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"No hi ha vídeos desats"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"Si us plau, connecteu- vos per desar el vídeo en aquest dispositiu."</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"Feu clic a l\' adreça d\' interès sota el vídeo per afegir- lo aquí."</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"Gent, publicacions i #etiquetes"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"Tots"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"Gent"</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"Neteja l\' historial"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"No s\' ha trobat res"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"Proveu un nom, descripció o etiqueta # diferent."</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"Autors"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"Foto i vídeo"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"Cerca recent"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"Temes a Kadr"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"No s\' han pogut obrir les dades locals."</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"El nom d\' usuari ha de contenir 3- 24 lletres llatines, números o _."</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"Aquest @ nom d\' usuari ja està en ús. Canvieu almenys un caràcter."</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"Introduïu el vostre nom."</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"No s\' ha pogut desar el perfil."</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"Inicia la sessió primer."</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"El nom ha de contenir entre 1 i 200 caràcters."</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"No s\' ha pogut desar la imatge del perfil."</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"No s\' ha pogut desar l\' avatar de vídeo."</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"No s\' ha pogut desar el rètol."</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"Seleccioneu un únic àlbum de fotos o de vídeo."</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"No s\' ha pogut desar l\' article. Comproveu l\' emmagatzematge disponible."</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"Espereu fins que la recuperació de la còpia de seguretat estigui completa."</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"Les dades locals no són escrivibles."</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"Ha fallat en desar les dades locals. Feu espai i torneu-ho a provar."</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"Inicia la gravació"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"Atura l\' enregistrament"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"Gravat. Pots escoltar abans d\'enviar."</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"Escolta"</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"Envia"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"Permet l\'accés al micròfon en els arranjaments de l\'iOS."</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"S\' està enregistrant... Fins a 3 minuts"</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"Desat"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"En"</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"Desactivat"</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"Per a tu"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"Explora"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"Xats"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"Activitat"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"Descripció de l\' entrada"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"Sense descripció"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"Què t\'interessa?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"Fet"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"Viatge"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"Música"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"Esports"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"Pel· lícules"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"Art"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"Tecnologia"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"Natura"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"Menjar"</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"Jocs"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"Humor"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"Fotos"</string>
+    <string name="kadr_27cd4734c9c724e6">"Foto %1$s de %2$s"</string>
+    <string name="kadr_6ab2caf995be372d">"Foto %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"Selecciona àrea de la foto"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"Arrossegueu fotos i amplieu-les amb dos dits."</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"A la col· lecció"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"Nova col· lecció"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"Noms"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"Nota privada"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"Nota"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"Només tu pots veure."</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"Entrada anterior"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"Tipus de missatge"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"Vídeos"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"Fotos"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"Velocitat"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"No interessant"</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"Més com aquest"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"Oculta l\' autor"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"Autor del bloc"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"Edita l\' article"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"Envia el comentari"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"Ordre"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"Nou"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"Popular"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"De l\' autor"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"Inicia sessió per comentar"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"Escriu un comentari"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"No s\' ha pogut desar el comentari."</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"Encara no hi ha comentaris"</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" · Autor"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"Connecteu- vos per interactuar"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"Respon a @"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"Fixa / Desfixa"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"&amp; Només"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"Tots els missatges"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"Fotos, vídeos i històries de fotos"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"Estadístiques"</string>
+    <string name="kadr_014d9d168aa977b9">"M\' agrada:%1$s"</string>
+    <string name="kadr_ac209022ef93f490">"Següent:%1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"La vostra biblioteca"</string>
+    <string name="kadr_36d49bba5583a553">"Desat:%1$s · Esborranys:%2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"M’agrada"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"Articles que t\' han agradat"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"Els vostres comentaris"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"Torna a les converses"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"Disseny, biblioteca, privacitat i aplicació"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"Encara no hi ha cap missatge aquí"</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"Codi QR"</string>
+    <string name="kadr_dffcff971a1d72f9">"Codi QR del perfil @%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"Fons"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"Codi"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"Paleta"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"Primer color"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"Segon color"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"Patró de fons"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"Patró"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"Fons de codi QRName"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"Marcadors de codi QR arrodonits"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"Marcadors arrodonits"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"El codi continua contrastant sobre un fons blanc. El color i el patró canvien el fons al seu voltant."</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"Vista de codi"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"No s\' ha pogut generar el codi QR. Torna-ho a provar."</string>
+    <string name="kadr_73081346de28c243" formatted="false">"Envia codi QR"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"Imatge amb el vostre disseny"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"Copia l\' enllaç"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"S\' ha copiat l\' enllaç"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"Escaneja codi QR"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"Permet l\'accés a la càmera en els arranjaments iOS."</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"Desats"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"Estil de perfil"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"L\'aspecte real del teu perfil. Seleccioneu un estil, s\' aplicarà immediatament."</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"Connecteu- vos per configurar la disposició."</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"Escolliu"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"Seleccionat: "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"Selecciona: "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"El vostre perfil"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"Creeu un compte per afegir una foto, nom d\'usuari i els vostres propis vídeos."</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"Canvia la foto"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"Edita el nom"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"Edita el nom d\' usuari"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"Nom d\' usuari"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"Noms"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"@nomusuari únic: 3- 30 lletres llatinoamericanes, números, punts o _."</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"@nomusuari únic: 3- 24 lletres llatinoamericanes, números o _."</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"Bloc"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"No s\' ha pogut obrir el vídeo de la pancarta."</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"Aquest vídeo no es pot reproduir."</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"Ha fallat en crear la vista prèvia del vídeo."</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"No s\' ha pogut obrir la foto."</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"No s\' ha pogut desar la foto del cartell."</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"Foto. "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"Vídeo. "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"Entrada nova"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"#travel #inspiration"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"Afegeix ubicació"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"Tanca l\' article"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"Esborranys"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"Reordena o esborra els suports"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"Creeu la vostra història"</string>
+    <string name="kadr_53c815f3db34302b">"Mitjà ·%1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"Quant a l\' article"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"Toqueu per a previsualitzar. Passeu una fila a l\' esquerra per escollir una caràtula o esborrar- la. Toqueu Edita per reordenar les fotos."</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"Els articles i els esborranys es guarden en aquest iPhone ara mateix."</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"S\' està carregant..."</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"Afegeix fotos"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"Selecciona vídeo"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"Afegeix una descripció del teu missatge"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"Eines, subtítols i aparença"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"Permet comentaris"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"Només jo"</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"Publica"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"Desa esborrany"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"Esborrany · "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"Selecciona fotos"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"Vista"</string>
+    <string name="kadr_94496cfd4edf3476">"No s\' han pogut importar aquests fitxers:%1$s. S\' han afegit els fitxers restants."</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"Vista prèvia"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"Coberta"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"La descripció pot tenir fins a 2200 caràcters."</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"No s\' ha pogut desar el missatge."</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"Desa l\' article?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"Tanca l\' editor"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"Continua"</string>
+    <string name="kadr_68b7be5b27055e64">"Foto %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"Crepuscle"</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"Oceà"</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"Aurora"</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"Pêsol"</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"Safircolor"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"Lavanda"</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"Mangocolor"</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"Mentacolor"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"Grafit"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"RubyLanguage"</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"Alba"</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"Mitjana nit"</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"Cap"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"Òrbites"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"Onades"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"Punts"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"Diagonals"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"Anells"</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"Constel· lacions"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"Raigs"</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"Pétals"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"Contorn"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"Cerca una característica o un arranjament"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"Compte, connexió i pujada"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"Actualitzacions"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"Reacció hàptica"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"So automàtic"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"Velocitat de reproducció"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"Qui pot iniciar un xat"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"Usuaris bloquejats"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"Blocat"</string>
+    <string name="kadr_97ae3286724d659a">"Desbloqueja @%1$s"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"Filtre de paraules de comentariName"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"Paraules separades per comes"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"Memòria cau"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"Còpia de seguretat"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"Restaura la còpia de seguretat"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"El compte del servidor es restaura en accedir. Els arxius Prototype locals només estan disponibles en mode local."</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"Idioma de l\' aplicació"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"Accessibilitat"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"Mida del text, VoiceOver, reducció del moviment, transparència - Arranjament del sistema iOS"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"Perfil i aparença"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"Estil, accent, enllaç i codi QRName"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"El meu codi QR"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"Degradats, patrons i compartició"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"Vista prèvia del perfil"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"Publicacions i analítiques"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"Publicacions, esborranys i estadístiques"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"Els meus articles"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"Editeu, coberteu i feu notes privades"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"Les meves estadístiques"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"Dades en aquest dispositiu"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"Biblioteca"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"Desat, col· leccions i historial de visualització"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"Col· leccions i desat"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"Mostra l\' historial"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"Continua mirant"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"Alimentació i reproducció"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"Interessos, velocitat d\' àudio i vídeo"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"Els meus interessos"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"Privadesa i comunicació"</string>
+    <string name="kadr_0388132352634024" formatted="false">"Filtre de missatges, blocs i paraules"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"Dades i sincronització"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"Connexions, memòria cau i còpia de seguretat local"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"Aplicació"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"Comentaris hàptics, accessibilitat i actualitzacions"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"El teu espai"</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"Els vostres amics"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"Comportament de l\' aplicació"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"La cerca troba funcions en totes les categories."</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"Aparença"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"Estil"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"Accents"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"Sobre tu"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"Coneix l\'autor"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"Esquerra"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"Contingut del perfil"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"Marc inicial del rètol de vídeo"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"Articles fixats"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"Perfil de compartició"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"Connexió i emmagatzematge"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"Dades locals"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"Les còpies en mode local continuen disponibles. El compte del servidor es restaura mitjançant l\' accés i la sincronització."</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"El vostre contingut"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"Analítica"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"Les estadístiques d\' aquest dispositiu es guarden separadament de les analítiques del servidor."</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"Interacció"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"Quant a Kadr"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"Aquest perfil encara no està disponible localment."</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"Usa sincronització per al compte del servidor. S\' ha deshabilitat l\' exportació del cau compartit de múltiples comptes."</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"Restaure les dades locals?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"Els perfils i articles actuals se substituiran per la còpia de seguretat."</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"Restaura"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"Editant l\' article"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"Descripció"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"Missatge privat"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"Només disponible per a tu"</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"Número de foto"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"Segueix aquest usuari per iniciar un xat."</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"No s\' han pogut carregar les dades. Torna-ho a provar."</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"El missatge ha de contenir entre 1 i 4000 caràcters."</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7 dies"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30 dies"</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90 dies"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"Període d\' estadístiques"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"Vistes"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"Gràfic mètric"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"Toqueu el gràfic per veure el dia i el valor exacte."</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"Dies actius"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"Màxim per dia"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"Perfil ara"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"Formats de l\' entrada"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"Les vistes compten els diferents articles vistos durant cada dia. Pausar de nou no augmenta el comptatge. La mateixa publicació en dies diferents compta una vegada cada dia. Els articles s\' agruparan per data de creació; els articles sense data només apareixen en el total. Els totals del perfil mostren les dades actuals en comptes de creixement. La intensitat del fons segueix les vistes i els articles en el període seleccionat."</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"Com llegir les estadístiques"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"Entrades per període"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"Vistes en aquest període"</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"Missatges per dia"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"Elements vistos per dies"</string>
+    <string name="kadr_f3ae3454e3c8579b">"Vídeo ·%1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"Foto ·%1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"Dades actuals baixades a aquest dispositiu. L\'anàlisi d\'abast complet del servidor encara no està connectada."</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"Estadístiques d\' aquest dispositiu."</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" Les vistes es compten per separat per a cada dia. Els vostres esborranys s\' exclouen dels articles publicats."</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" Els registres més antics contenen només la vista més recent de cada post, de manera que els dies anteriors poden ser incomplets."</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"Dia"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"Quantitat"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"Dia seleccionat"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"No hi ha dades disponibles per aquest període"</string>
+    <string name="kadr_010ec971a3396e06">"Vídeo: %1$s, Foto: %2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"Encara no hi ha activitat"</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"Hi ha activitat després del període de silenci"</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"Igual que el període anterior"</string>
+    <string name="kadr_1eea7bd378d88ea7">"%1$s comparat amb el període anterior"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"Engegament suau"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"Estàs agafant el ritme lentament."</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"Període actiu"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"Ple d\'energia"</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"Atmosfera"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"Minimalisme"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"Cinematogràfic"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"Brillant"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"Pêsol"</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"Mentacolor"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"Púrpura"</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"Blaucolor"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"Rosacolor"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"Persones que segueixo"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"Ningú"</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"Imatge completa"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"Quadrat"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"Vertical"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"Per data"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"Per autor"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"Per tipus de suport"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"Text de benvinguda"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"Enllaços HTTPS, separats per espais"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"Inicia en segons"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"Fins a tres"</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"Nom de la primera col· lecció"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"Col· lecció"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"Col· leccions"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"Tots els desats"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"Nova col· lecció"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"Nom de la col· lecció"</string>
+    <string name="kadr_60b85cc257c3f5fc">"Missatges:%1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"Coberta de la col· lecció"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"Mou- ho tot a una altra col· lecció"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"Mou"</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"Historial"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s / %2$s seg"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"Interessos"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Kadr"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"D\'acord."</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"Actualitzacions de Kadr"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"S\' ha instal· lat una nova versió de l\' aplicació."</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"Què hi ha de nou · "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"Arranjament → Actualitzacions"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"Idiomes de la interfície i perfil estable"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"L\'anglès és la llengua base. La interfície segueix automàticament l\'idioma de l\'iPhone."</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"Traduccions agrupades, formats regionals i suport per a idiomes de dreta a esquerra."</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"Desplaçament de perfil estabilitzat, fotos, desenfocament, color de fons."</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"Idioma del dispositiu"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"El text de la interfície, errors, consells, etiquetes d\'accessibilitat i notes d\'actualització utilitzen recursos de llenguatge empaquetats. El sistema selecciona l\' idioma, amb l\' anglès com a reserva. Els vostres missatges, noms i publicacions es mantenen en el seu idioma original."</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"Formats regionals"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"Les dates i els números segueixen la localització del sistema. Els camps numèrics accepten el separador decimal local. Els arguments de format en les traduccions es comproven separadament del text."</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"Desplaçament de perfil suau"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"S\' han eliminat els reinicialitzacions forçades del desplaçament i l\' espaiat inferior inestable. La foto, el desenfocament i el degradat es mouen junts. Els canvis d\' arranjament no relacionats ja no recarregaran la imatge ni reiniciaran el color."</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"Nova icona, fons QR i missatges desats"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"Un nou logo sense lletres: un marc suau i un símbol de joc."</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"Un fons blau i verd amb una icona de compositor d\' icones en capes. Name"</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"12 paletes i 12 patrons per al vostre fons de codi QR."</string>
+    <string name="kadr_14412c788af470db" formatted="false">"Un xat personal de missatges desats per a text, enllaços, fotos i fitxers."</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"Icona d\' aplicació"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"L\'aplicació iOS utilitza una nova AppIcon. El marc i el símbol de reproducció són capes vectorials separades. El sistema renderitza el material de vidre, reflexos i profunditat."</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"Paleta i simplicitat"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"Un fons blau apagat i verd, un símbol central clar i cantonades suaus. Name La icona no té cap lletra K, text o petits detalls decoratius."</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"Més fons QRName"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"Els nous colors i patrons inclouen graelles, diagonals, anells, constel· lacions, raigs, pètals, mosaics i contorn. Les paletes usen una graella en el full de fons. Els patrons tenen un menú separat. La pantalla en viu i la imatge exportada usen geometria de patró idèntica."</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"Missatges desats a la bústia d\' entrada"</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"Els missatges desats es mantenen a la part superior de les vostres converses després d\' iniciar sessió. Dóna suport a text, enllaços, fotos, missatges de veu, fitxers, publicacions compartides, cerca, edició i eliminació. Cada compte té dades i esborranys separats que sobreviuen a les reiniciacions de l\'aplicació."</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"S\' està preparant per a l\' emmagatzematge del servidor"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"Els missatges desats tenen la seva pròpia interfície d\'emmagatzematge amb UUIDs de missatge estables i propietat del compte. L\' emmagatzematge és local actualment. Els seus missatges, adjunts, esborranys i eliminacions es mantenen fora de la sincronització regular del xat fins que s\'hagi connectat l\'emmagatzematge dedicat del servidor."</string>
+    <string name="kadr_d352236519023da3" formatted="false">"Estadístiques acolorides i commutadors natius"</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"Nova pantalla d\' estadístiques amb gràfics interactius i períodes de 7/ 30/ 90 dies."</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"El degradat dinàmic reacciona a l\' activitat, i l\' escala de color inferior s\' omple suaument."</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"El sistema canvia d\' activar i desactivar en comptes de text."</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"Estadístiques de dades reals"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"Els gràfics diaris mostren els articles visualitzats i nous articles, comparacions amb el període anterior, valors diaris exactes, dies actius i el màxim diari. Els dies inactius mostren zero. No es inventa cap percentatge de creixement quan falten dades anteriors."</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"Perfil i formats"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"Les publicacions actuals, els likes, els seguidors i els comentaris es mostren per separat. Un gràfic d\'anell mostra la relació foto-vídeo. Els altres perfils mai inclouen la vostra història de visualització privada."</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"Paper pintat en viu"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"Els colors es mantenen calmats sense activitat i es tornen més rics a mesura que augmenten les vistes i els missatges. Un gradient inferior puja gradualment i es manté ocult a zero. Les animacions respecten Reduir moviment."</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"Càlcul més exacte"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"Pauses repetides en el mateix missatge no augmenten el compte diari. Es conserva la història antiga i es marquen les dades històriques incompletes. L\'anàlisi d\'abast complet del servidor encara no està connectada. Els totals de perfils usen dades baixades al dispositiu."</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"Commuta per propòsit"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"La retroalimentació hàptica, el so automàtic, els comentaris, la privacitat de les publicacions i els likes ocults utilitzen controls natius UISwitch. Els canvis es desen sense recarregar tota la llista durant l\' animació."</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"Codi QR gran i fons de pantalla completaName"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"El gran codi QR està al mig de la pantalla."</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"El degradat i el patró omplen tota la pantalla."</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"Tres accions en la barra inferior de vidre; la personalització s\' obre en fulls."</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"Codi centrat"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"Un codi QR gran, d\'alt contrast amb cantonades suaus substitueix la targeta petita. El vostre nom i nom d\' usuari estan a sota, amb un fons que omple la pantalla."</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"Control compacte"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"La barra inferior conté Fons, Codi i Compartir. Paletes, colors degradats personalitzats i patrons s\' obren en un full natiu. Els canvis de fons no regeneren el codi QR."</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"Aparença i compartició"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"Els paràmetres del compte desat continuen funcionant. Utilitzeu el full de compartició per enviar una imatge de codi QR o copiar l\'enllaç del vostre perfil."</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"Arranjament organitzat i el vostre codi QR"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"Totes les característiques de l\' Studio s\' agruparan en set categories d\' arranjament clarament definides."</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"La cerca troba funcions específiques en totes les categories."</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"Nou codi QR amb cantonades suaus, degradats, patrons i exportació d\' imatges."</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"Centre de control One"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"Arranjaments substitueix l\'estudi separat. Set categories organitzen l\'aparença del perfil, les publicacions i analítiques, la biblioteca, els feeds i la reproducció, la privacitat i comunicació, les dades i sincronització, i les preferències de les aplicacions. Les característiques relacionades s\'agrupen dins de cada categoria."</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"Totes les característiques desats"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"Els esborranys, l\' edició posterior, el pinning, les col· leccions i les caràtules, les notes privades, l\' historial, continuar mirant, les estadístiques locals, els interessos, els accents, el bloqueig, els filtres de paraules i les còpies de seguretat locals continuen disponibles."</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"Codi QR amb caràcter"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"Una pantalla QR separada amb una targeta de degradat, quatre paletes, colors personalitzats, quatre patrons, opcions de marcadors i compartició d\' imatges. L\'aparença del codi es desarà per compte. Una zona de silenci lleuger al voltant del codi preserva la fiabilitat de l\'escaneig."</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"Navegació fixa i nova vista de fotos"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"El commutador de xat i els botons estan ancorats al plafó superior sense el botó de cerca."</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"Botó de sistema enrere i gest per tornar a publicar."</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"Punts de pàgina de foto instantània i fons borrosos al voltant dels suports encaixats."</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"Xats sense illes flotants"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"Els filtres, el botó de conversa nova i el commutador Xat/ Activitat comparteixen la barra de navegació. Es queden a la part superior mentre es desplaça. Els commutadors de fonts i xat usen un component amb una transició suau."</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"Navegació nativa enrere"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"L\' editor d\' articles usa el botó estàndard Enrere. La navegació del sistema gestiona el gest de retrocés, i els canvis no acabats es desaven com a esborrany."</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"Foto sense retard indicador"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"Un indicador de pàgina natiu amb un punt actiu més gran substitueix el comptador numèric. Segueix la posició actual de la foto immediatament, sense esperar que acabi l\' animació de desplaçament."</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"Fons difuminat"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"Les fotos de qualsevol orientació usen una versió borrosa del seu propi contingut com a fons. Els vídeos ajustats ja no tenen barres negres que cobreixin l\'espai no utilitzat."</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"Illes alineades i transicions del sistema"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"Un commutador de conversa compacte sense vidre superposat."</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"S\' ha reduït l\' espai superior de la llista de xats."</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"L\' editor d\' entrades s\' obre amb una transició nativa i una barra de navegació compartida."</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"Llista de xats"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"S\' ha eliminat el fons de vidre extra al voltant del commutador natiu i s\' ha reduït l\' espaiat superior. Els filtres, les categories i el botó de conversa nova ara comparteixen una fila i alçada."</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"L\' editor s\' obre com una pantalla separada en la pila de navegació actual. iOS coordina les transicions de pantalla i botó de barra d\' eines, incloent el gest de retorn. Els esborranys de l\' estudi s\' obren de la mateixa manera."</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"Neteja el compte i les converses noves"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"Els vídeos de prova ja no s\' afegeixen a la font en línia."</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"S\' ha actualitzat el registre, el retall de l\' avatar i els camps de vidre."</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"Pantalles separades de xat i d\' escrit, noves bombolles de xat i papers pintats."</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"Comença amb un compte buit"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"S\' ha corregit l\' aparició de vídeos de demostració després del registre. Els comptes en línia utilitzen publicacions reals; el contingut de prova roman en un mode local separat."</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"Registra\' t"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"Les fotos s\' obren en un editor de retalls a pantalla completa amb els botons Cancel· la i Fet. Els nous camps d\' entrada usen controls UITextField natius en Liquid Glass. Apareix una silueta visible abans de triar una foto."</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"Converses noves"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"Targetes de conversa de vidre i un canviador d\'estil perfil. Cada xat té una pantalla separada, accés al perfil a través de l\' avatar, botons separats per adjuntar i enviar, noves bombolles animades i la posició de lectura preservada. Els fons d\'escriptori de fotos es deseu per a cada xat en aquest dispositiu."</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"Mitjans i publicacions"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"L\' editor d\' articles s\' obre com una pàgina separada a pantalla completa amb botons compactes superiors. Els xats permeten adjuntar fotos, vídeos i àudios. Encara no estan disponibles altres tipus de documents."</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"Kadr s\' enllaça"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"Comptes de núvol amb noms d\'usuari únics."</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"Sincronització del servidor dels perfils, reaccions, seguiments i xats."</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"Nova pantalla d\' estat de sincronització i flux de suports."</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"Compte del núvol"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"Accedeix per correu electrònic usant un codi o enllaç. El llavero protegeix la sessió. Els noms d\' usuari són únics a Kadr: un nou nom d\' usuaris ha de diferir en almenys un caràcter. La caixa no crea un nom d\' usuari separat."</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"Sincronització veritable"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"Els perfils, publicacions, reaccions, seguiments, comentaris, adreces d\' interès privades i missatges tenen integració amb el servidor. Els canvis pendents es desaten localment. Els esborranys mai no es publiquen automàticament. Els comptes de prova antics no es transfereixen sense verificar la identitat."</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"Missatges en viu"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"Actualitza en temps real les converses, reaccions i activitat mentre l\'aplicació està oberta. Es reconeix després d\'una pèrdua de connexió. Les notificacions push en segon pla encara no estan configurades."</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"Mitjà"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"Els fitxers originals es pugen en trossos sense transcodificar. Els trossos completats no es pugen de nou. Els vídeos remots utilitzen enllaços de flux amb suport de cerca. La disponibilitat de pujada depèn de l\' activació de l\' emmagatzematge del servidor."</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"Estat de la connexió"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"La sincronització està disponible a Studio i Arranjament. Mostra l\' estat del servidor i de l\' emmagatzematge, l\' última sincronització exitosa, canvis pendents i una acció de reintent. La disponibilitat del proveïdor d\' accés depèn de la configuració del servidor. Google i Apple requereixen configuració separada."</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"El teu color i el teu perfil"</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"Avatars de vídeo sense límit de durada."</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"Accents de l\' aplicació: Color personalitzat o color de fons del perfil."</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"Nova selecció d\' estil, perfils clàssics actualitzats i llistes més ràpides."</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"Avatars de vídeo"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"Escolliu una foto o un vídeo. El vídeo original s\'emmagatzema sense transcodificació o un límit de durada i bucles silenciosament. Les llistes usen una vista prèvia fixa. S\' accepta l\' emmagatzematge local, les còpies de seguretat i la transferència a través de la interfície de sincronització existent. El servidor encara no està connectat."</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"Accents a tota l\' aplicació"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"En Arranjament → Accents de l\' aplicació, escolliu un color fix o una ombra de la vostra foto de perfil o pancarta. Els controls actius, la barra de pestanyes i les icones d\' accent s\' actualitzen sense reiniciar."</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"Un selector d\' estil complet"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"Un menú a pantalla completa substitueix el menú curt, amb targetes grans que mostren cada estil de perfil i la seva foto de fons. Obre una vista prèvia completa i aplica l\' estil."</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"Tres perfils clàssics"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"El minimalisme té una identitat horitzontal compacta i estadístiques restringides. Cinematic utilitza una coberta gran, un disseny centrat i tipografia en negreta. Bright té una identitat asimètrica, cartes de colors i accions accentuades. El disseny de l\'atmosfera es conserva."</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"Rendiment i correcció d\' errors"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"L\' ordenació i filtratge del xat es emmagatzemen en memòria cau fins que les dades o la consulta canvien. Els avatars de vídeo creen un reproductor només quan són visibles i es paussen en el fons. Es conserven els gestos i transicions natius. Les pantalles d\' arranjament usen l\' efecte de vora de desplaçament suau."</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"Actualitza la història"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"Un breu missatge d\'actualització apareix una vegada després d\'instal·lar cada nova construcció. El seu botó obre Arranjament → Actualitzacions amb les notes completes. L\'historial també està disponible a Studio. Les notes estan agrupades amb la construcció corresponent."</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"Més fotos i noves converses"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"Perfil i missatges"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"Una foto de perfil més gran, un títol visible i icones consistents. La bústia d\' entrada ara té un canviador de vidre, menú de filtres i files de conversa alineades uniformement."</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"Perfil, cerca i bústia d\' entrada"</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"Cerca i biblioteca multimèdia"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"La cerca ara té filtres de creador i d\' entrada, vistes prèvies de mitjans, etiquetes i cerques recents. Les categories de l\' atmosfera s\' han traslladat a pàgines de perfil separades. Els missatges ara permeten esborranys, pins i accions contextuals."</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"Grava missatges de veu abans d\' enviar- los."</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"S\'estan escanejant els codis QR del perfil."</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"El vostre xat personal per a notes, enllaços i fitxers. Els missatges s\' emmagatzemen al servidor i es sincronitzen entre els dispositius."</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"Missatgeria del servidor"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"Els missatges desats es sincronitzen amb el servidor. Els fitxers es pugen abans d\' enviar el missatge complet. Tornar- ho a provar no crea un duplicat. Les edicions, esborraments i reaccions es sincronitzen entre els participants."</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"Missatges desats al núvol i lliurament complet d\' adjunts."</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"L\' operació ha fallat."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"Usa l\' accés per correu electrònic."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"No s\' han pogut llegir les dades desades. El fitxer s\' ha desat sense canvis."</string>
+    <string name="kadr_05be0b161b4085f9">"Ha fallat en desar els canvis: %1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"Les dades locals encara no estan preparades o són de només lectura."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"Fitxer no disponible"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"Connecteu- vos o creeu un compte per a realitzar aquesta acció."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"No s\' accepta la foto."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"El compte ha canviat."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"L\' autor ha deshabilitat els comentaris."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"El comentari ha de contenir 1- 500 caràcters."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"Només l\' autor de l\' entrada pot fixar comentaris."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"El missatge ha de contenir 1- 4000 caràcters."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"Segueix aquest usuari primer."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"No hi ha missatges disponibles per a aquest usuari."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"Seleccioneu una foto o un vídeo."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"Afegeix una foto o un vídeo."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"Massa fitxers a la còpia de seguretat."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"Camí no vàlid a la còpia de seguretat."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"No hi ha prou espai per restaurar la còpia de seguretat."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"Dades de còpia de seguretat no vàlides."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"Falta un fitxer multimèdia de la còpia de seguretat."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"El compte ha canviat mentre es restaurava la còpia de seguretat."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"Nom d\'usuari: 3-30 lletres llatines, dígits, punts o subratllats."</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"Aquest @ nom d\' usuari està ocupat. Canvieu almenys un caràcter."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"Introduïu un nom entre 1 i 80 caràcters."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"Usuari"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"Inicia una conversa nova"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"Trobeu un usuari, seguiu-lo i toqueu Missatge."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"Obre fitxer"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"Edita l\' entrada"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"Entrada nova"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"Comparteix la teva vista"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"Fotos, vídeos o històries senceres - els originals es mantenen sense compressió."</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"S\' estan afegint els originals..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"Afegeix foto o vídeo"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"Coberta"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"Fes la caràtula"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"Amunt"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"Elimina"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"Etiqueta de la foto"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"Descripció de l\' entrada"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"Etiquetes"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"Localització"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"Àlbum"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"Collage"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"Recort no destructiu"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"Inici, segons"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"Segons finals (opcional)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"Marc de la coberta, segons"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"Només jo ho puc veure."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"Oculta com a comptador"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"L\' esborrany es desarà automàticament en aquest dispositiu."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"Inici de vídeo no vàlid"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"Final de vídeo no vàlid"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"Hora de la portada no vàlida"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"Comproveu el rang de vídeo."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"Desa els canvis"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"Estudi"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"Disseny"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"Un lloc per a les vostres idees"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"Disseny de perfils"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"Crea"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"Enrere"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"Crea un perfil per publicar, desar i xatejar."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"Crea compte"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"El vostre perfil Kadr"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"El compte local en aquest dispositiu. L\' accés Google/ Apple estarà disponible després de connectar- se al servidor."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"@ username únic"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"Quant a mi"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"Foto seleccionada"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"Accedeix al compte local"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"Autor"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"Obre el perfil de l\' autor"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"Tanca"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"Cerca el següent article"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"Cerca autor"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"Gent, fotos, vídeos i #etiquetes"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"Cerca per nom o @usuari"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"Què busquem?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"Nom o @usuari"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"Neteja la cerca"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"Neteja"</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"Elimina la cerca"</string>
+    <string name="kadr_6f96c0f58708d2f4">"Autors ·%1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"Encara no hi ha autors aquí"</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"No s\' han trobat autors"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"Els perfils apareixeran aquí després de crear- se."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"Proveu un altre nom o @ sobrenom."</string>
+    <string name="kadr_606c0471eaac7ba4">"Missatges ·%1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"No s\' ha trobat cap article"</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"Proveu una altra descripció o # etiqueta."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"Història de la foto"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"Publicació de vídeo"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"Nom, nom d\' usuari i biografia"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"Avatars de fotos i vídeos"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"Quatre disposicions diferents"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"Color o matis de la foto"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"Descripció, enllaços i interessos"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"Publicacions sense acabar"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"Articles preferits"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"Col· leccions i caràtules"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"S\' està visualitzant l\' historial"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"Continua des d\' on has deixat"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"Temes que us interessen"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"Reproducció"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"So, velocitat i disposició de la font"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"Control d\' accés"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"Paraules i frases ocultes"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"Estat del servidor, emmagatzematge i connexióName"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"Mitjans i fitxers temporals"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"Exporta i restaura el mode local"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"Interacció de botó"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"Arranjament del sistema Android"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"Novetats del Kadr"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"Prova una altra consulta"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"Escolliu una foto o un vídeo. El vídeo es desarà sense límits de transcodificació i durada."</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"Desbloqueja"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"Compte del servidor"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"Mode local"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"Canvis pendents: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"El cau s\' ha netejat"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"Neteja el cau"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"Dades locals i originals de suports"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"Mida del text, moviment, contrast i lector de pantallaName"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"Restaurar la còpia de seguretat?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"Còpia de seguretat no disponible"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"L\' original encara no s\' ha carregat"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"Comentaris ·%1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"Inicia una conversa"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"El primer comentari pot inspirar l\'autor."</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" · autor"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"Pintat per l\' autor"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"M\' agrada el comentari"</string>
+    <string name="kadr_cd29c666aab21950">"Resposta:%1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"Cancel· la la resposta"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"Escriu un comentari..."</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"L\' autor ha deshabilitat els comentaris"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"Edita el comentari"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"Els registres antics contenen només l\'última vista del material, de manera que els dies antics poden ser incomplets."</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"Permet l\'accés al micròfon a la configuració de l\'Android."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"Kadr a Android i iPhone"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"Accés per correu electrònic, perfils compartits i missatgeria del servidor."</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"Nova configuració, perfils, codis QR i estadístiques."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"Idiomes de la interfície, avatars de vídeo i selecció d\' accents."</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"Servidor únic"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"Inicieu sessió amb un codi de correu electrònic, mantingueu la vostra sessió segura, trieu un nom d\'usuari únic, cerqueu persones i obriu perfils usant codis QR. Les publicacions, reaccions, seguiments, comentaris i missatges utilitzen el mateix servidor que l\'iPhone."</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"Una pantalla de xat separada, missatges desats personals, respostes, reaccions, edició, esborrat, adjunts, missatges d\' àudio i fons d\' escriptori locals. Els fitxers originals es pugen abans de crear un missatge."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"Perfils i arranjaments"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"Quatre estils amb vistes prèvies grans. L\' atmosfera combina una foto gran, difuminat gradual i un fons dibuixat a partir de la imatge. Les característiques de l\' Studio ara estan disponibles en set categories d\' Arranjament que es poden cercar."</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"Codi QR i estadístiques"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"Degradats a pantalla completa, 12 paletes, 13 patrons, codis QR arrodonits, exportació d\'imatges i escaneig amb una càmera o foto. Les estadístiques utilitzen dades locals reals, gràfics interactius i períodes de 7, 30 i 90 dies."</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"Idioma i disposició"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"Idioma del dispositiu, anglès per omissió, accent fix o automàtic de la foto del perfil. Els avatars de vídeo es desegen sense transcodificació i limitació de durada."</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"Identificador no vàlid."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"Nom de fitxer no vàlid."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"La petició és massa gran."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"Petició buida."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"JSON no vàlid."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"Aquest sobrenom o identificador ja està en ús. Canvieu almenys un caràcter."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"No teniu permisos suficients per a aquesta operació."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"El servidor està temporalment indisponible."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"Sessió no vàlida."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"La vostra sessió ha caducat. Torneu a entrar."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"Aquesta acció requereix un compte complet."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"Encara s\' està configurant l\' emmagatzematge."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"No s\' ha trobat el fitxer."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"No s\' ha trobat la pujada."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"Inicieu primer una pujada."</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"Part no vàlida."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"La mida de la peça no coincideix."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"Encara no s\' han pujat totes les parts."</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"Ha fallat la comprovació de la mida del fitxer."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"No s\' ha trobat la ruta."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"El magatzem de suports encara no està habilitat. Torneu a provar més tard."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"Mida de fitxer no vàlida."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"Tipus de suport no acceptat."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"Cursor no vàlid."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"Màxim 50 canvis per petició."</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"No es pot canviar el compte d\' una altra persona."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"Dades de sincronització no vàlides."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"Accedeix al teu compte."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"Crea perfil."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"No et pots seguir a tu mateix."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"El servidor està temporalment indisponible. Torna-ho a provar."</string>
+</resources>

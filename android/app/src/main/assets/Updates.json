@@ -1,0 +1,70 @@
+[
+  {
+    "version": "0.1.12",
+    "title": "Live availability of Inbox",
+    "summary": [
+      "Inbox availability is managed separately for iOS and Android.",
+      "Tabs and profile buttons adapt without restarting the app."
+    ],
+    "sections": [
+      {
+        "title": "Server-controlled messaging",
+        "detail": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+      },
+      {
+        "title": "Independent platform settings",
+        "detail": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+      }
+    ]
+  },
+  {
+    "version": "0.1.11",
+    "title": "Profiles, messaging and photo backgrounds",
+    "summary": [
+      "Follow controls stay visible on other profiles.",
+      "Messaging waits for the server to confirm a follow.",
+      "Photo indicators are at the bottom; album blur changes with the current photo."
+    ],
+    "sections": [
+      {
+        "title": "Profile and messaging fixes",
+        "detail": "Other profiles now keep Follow and Message actions accessible. Follow changes are confirmed by the server before messaging becomes available. Chats explain when a follow is required, and privacy restrictions remain enforced."
+      },
+      {
+        "title": "Media fixes",
+        "detail": "Album backgrounds reload when the current image changes. Remote video posters use the network data source. Video surfaces on older Android composite with the background, while newer devices keep SurfaceView. Photo dots appear at the bottom and disappear in full-screen mode."
+      }
+    ]
+  },
+  {
+    "version": "0.1.10",
+    "title": "Спільний Кадр на Android та iPhone",
+    "summary": [
+      "Вхід через пошту, спільні профілі та серверна переписка.",
+      "Нові налаштування, профілі, QR-коди й статистика.",
+      "Мови інтерфейсу, відеоаватарки та вибір акценту."
+    ],
+    "sections": [
+      {
+        "title": "Єдиний сервер",
+        "detail": "Авторизація через пошту й код, захищена сесія, унікальні нікнейми, пошук і перехід у профіль за QR-кодом. Публікації, реакції, підписки, коментарі та повідомлення використовують той самий сервер, що й iPhone."
+      },
+      {
+        "title": "Повідомлення",
+        "detail": "Окремий екран переписки, особисте Збережене, відповіді, реакції, редагування, видалення, вкладення, голосові повідомлення та локальні шпалери. Оригінали файлів завантажуються перед створенням повідомлення."
+      },
+      {
+        "title": "Профілі та налаштування",
+        "detail": "Чотири стилі з великими попередніми переглядами. Атмосфера має велике фото, поступове розмиття та фон із кольорів зображення. Функції Студії перенесені в сім категорій Налаштувань із пошуком."
+      },
+      {
+        "title": "QR-код і статистика",
+        "detail": "Повноекранні градієнти, 12 палітр, 12 візерунків, заокруглений QR-код, експорт зображення й сканування камерою або з фото. Статистика використовує реальні локальні дані, інтерактивні графіки та періоди 7, 30 і 90 днів."
+      },
+      {
+        "title": "Мова й оформлення",
+        "detail": "Мова пристрою, англійська за замовчуванням, фіксований або автоматичний акцент із фото профілю. Відеоаватарки зберігаються без перекодування та обмеження тривалості."
+      }
+    ]
+  }
+]

@@ -6,7 +6,7 @@ const encoder = new TextEncoder();
 const decoder = new TextDecoder('utf-8', { fatal: true });
 const validatedSessions = new Map();
 let signingSecret, signingKey;
-class APIError extends Error { constructor(status, message) { super(message); this.status = status; } }
+class APIError extends Error { constructor(status, message, code) { super(message); this.status = status; this.code = code; } }
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
 function bytes64(value) { let output = ''; for (let i = 0; i < value.length; i += 8192) output += String.fromCharCode(...value.subarray(i, i + 8192)); return btoa(output); }
 function from64(value) { return Uint8Array.from(atob(value), c => c.charCodeAt(0)); }
@@ -155,9 +155,29 @@ async function uploads(env, request, name, tail, user) {
   }
   throw new APIError(404, 'Маршрут не знайдено.');
 }
+function clientPlatform(request) {
+  const platform = request.headers.get('X-Kadr-Platform')?.toLowerCase();
+  return ['ios', 'android'].includes(platform) ? platform : null;
+}
+async function platformFeatures(env, platform) {
+  // Older clients have no platform header. New clients always declare their platform.
+  // This availability switch never replaces authentication or participant authorization.
+  if (!platform) return { platform: 'legacy', inboxEnabled: true, revision: null };
+  const rows = await database(env, '', restPath('app_features', { select: 'inbox_enabled,updated_at', platform: `eq.${platform}`, limit: 1 }));
+  if (!rows[0]) throw new APIError(503, 'Feature configuration is unavailable.');
+  return { platform, inboxEnabled: rows[0].inbox_enabled === true, revision: rows[0].updated_at };
+}
+function requireInbox(features) {
+  if (!features.inboxEnabled) throw new APIError(503, 'Messaging is currently unavailable.', 'inbox_disabled');
+}
 async function route(request, env) {
   const url = new URL(request.url); const path = url.pathname.replace(/\/$/, '') || '/'; const method = request.method;
   if (method === 'GET' && path === '/health') return json({ service: 'kadr', apiVersion: 1, databaseConfigured: Boolean(env.SUPABASE_URL), storageConfigured: Boolean(env.MEDIA && env.ASSET_SIGNING_SECRET) });
+  if (method === 'GET' && path === '/features') {
+    const platform = url.searchParams.get('platform') ?? clientPlatform(request);
+    if (!['ios', 'android'].includes(platform)) throw new APIError(400, 'Expected ios or android platform.');
+    return json(await platformFeatures(env, platform));
+  }
   if (method === 'GET' && path === '/config') {
     const response = await fetch(`${env.SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: env.SUPABASE_PUBLISHABLE_KEY } });
     const settings = response.ok ? await response.json() : {};
@@ -184,15 +204,20 @@ async function route(request, env) {
     throw new APIError(404, 'Маршрут не знайдено.');
   }
   const user = await identity(env, request, !['GET', 'HEAD'].includes(method));
+  const platform = clientPlatform(request);
+  const features = path === '/sync' || path.startsWith('/conversations') ? await platformFeatures(env, platform) : null;
+  if (path.startsWith('/conversations')) requireInbox(features);
   if (path === '/sync' && method === 'GET') {
     const after = Number(url.searchParams.get('after') ?? '0'); if (!Number.isSafeInteger(after) || after < 0) throw new APIError(400, 'Некоректний курсор.');
     const page = await rpc(env, user.token, 'pull_sync', { after_version: after, page_size: 10 });
+    if (!features.inboxEnabled) page.records = page.records.filter(record => !['message', 'messageReaction'].includes(record.resource));
     for (const record of page.records) record.payload = bytes64(encoder.encode(JSON.stringify(await decorate(env, user.token, url.origin, record.payload, record.resource, record.owner))));
     return json(page);
   }
   if (path === '/sync' && method === 'POST') {
     const batch = await bodyJSON(request);
     if (!Array.isArray(batch) || batch.length > 50) throw new APIError(400, 'Максимум 50 змін за запит.');
+    if (batch.some(record => ['message', 'messageReaction'].includes(record.resource))) requireInbox(features);
     for (const record of batch) {
       if (uuid(record.owner) !== user.id || typeof record.payload !== 'string') throw new APIError(403, 'Неможливо змінити чужий акаунт.');
       try { record.payload = JSON.parse(decoder.decode(from64(record.payload))); } catch { throw new APIError(400, 'Некоректні дані синхронізації.'); }
@@ -272,7 +297,7 @@ export default {
       response.headers.set('X-Content-Type-Options', 'nosniff');
       return response;
     } catch (error) {
-      if (error instanceof APIError) return json({ error: error.message }, error.status);
+      if (error instanceof APIError) return json({ error: error.message, code: error.code }, error.status);
       console.error('request_failed', { name: error?.name, method: request.method, route: new URL(request.url).pathname.split('/')[1] });
       return json({ error: 'Сервер тимчасово недоступний. Спробуй ще раз.' }, 503);
     }

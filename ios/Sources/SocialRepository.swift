@@ -99,6 +99,7 @@ final class RemoteSocialRepository: SocialRepository {
         var components = URLComponents(url: baseURL.appending(path: path), resolvingAgainstBaseURL: false)!
         if !query.isEmpty { components.queryItems = query }
         var request = URLRequest(url: components.url!)
+        request.setValue("ios", forHTTPHeaderField: "X-Kadr-Platform")
         request.httpMethod = method
         request.httpBody = body
         request.timeoutInterval = 20

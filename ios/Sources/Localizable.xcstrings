@@ -244979,6 +244979,2435 @@
           }
         }
       }
+    },
+    "Live availability of Inbox": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступність Вхідних у реальному часі"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Live availability of Inbox"
+          }
+        }
+      }
+    },
+    "Inbox availability is managed separately for iOS and Android.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Доступність Вхідних керується окремо для iOS та Android."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inbox availability is managed separately for iOS and Android."
+          }
+        }
+      }
+    },
+    "Tabs and profile buttons adapt without restarting the app.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вкладки й кнопки профілю адаптуються без перезапуску додатка."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tabs and profile buttons adapt without restarting the app."
+          }
+        }
+      }
+    },
+    "Server-controlled messaging": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Керування перепискою із сервера"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Server-controlled messaging"
+          }
+        }
+      }
+    },
+    "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Коли Вхідні вимкнено для цієї платформи, їхня вкладка, екрани чатів і кнопки Написати зникають. Відкриті чати закриваються; повідомлення й незавершені зміни залишаються збереженими. Зміни надходять через Realtime; у разі розриву з’єднання стан перечитується раз на 15 секунд у відкритому додатку."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions."
+          }
+        }
+      }
+    },
+    "Independent platform settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Independent platform settings"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Independent platform settings"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Independent platform settings"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Independent platform settings"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Незалежні налаштування платформ"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Independent platform settings"
+          }
+        }
+      }
+    },
+    "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced.": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Лише адміністратори проєкту можуть змінювати app_features у Supabase. Рядки ios та android мають незалежні перемикачі inbox_enabled. Авторизація, права учасників і решта функцій додатка зберігаються."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced."
+          }
+        }
+      }
     }
   },
   "version": "1.0"

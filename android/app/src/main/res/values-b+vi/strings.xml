@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"Profile on Kaspersky"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"Tạo một hồ sơ địa phương để thích, bình luận và tải lên video."</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"Tạo tài khoản cục bộ"</string>
+    <string name="kadr_d5baefbf5017d9b5">"Tiếp tục như @%1$s"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"Không thể mở hồ sơ."</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"Thiết lập &amp; khôi phục"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"Xem mà không có tài khoản"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"Hình ảnh hồ sơ"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"Chọn ảnh"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"Tiếp theo"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"Bỏ qua ảnh"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"Không thể mở ảnh."</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"Tên người dùng"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"@username cho phép người khác tìm thấy hồ sơ của bạn."</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"@ username"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"Tên anh"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"Tên"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"Mô tả hồ sơ"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"Kết thúc"</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"Từ vựng ứng dụng"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"Nền hồ sơ trùng khớp"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"Tự động từ ảnh hay cờ"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"Đã chọn"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"Giọng điệu cố định"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"Bài đăng"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"Người theo dõi"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"Đang theo dõi"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"Theo"</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"Theo"</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"Thông điệp"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"Cài đặt"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"Chia sẻ"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"Nhiều hơn"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"Ra khỏi tài khoản"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"Về tác giả"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"Tin nhắn đã lưu"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"Quay lại cuộc nói chuyện"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"Mở hồ sơ @"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"Về Lưu"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"Thông điệp"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"Văn bản thông điệp"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"Gửi thông điệp"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"Thêm liên kết"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"Ảnh"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"Tin nhắn giọng nói"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"Đang gửi"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"Gửi thư"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"Tập tin"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"Hình nền ảnh"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"Xoá nền"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"Đóng / Mở cuộc nói chuyện"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"Giữ ghi chú, liên kết, ảnh và tập tin ở đây. Chúng vẫn có sẵn sau khi khởi động lại ứng dụng."</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"Bắt đầu trò chuyện với @"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"Trả lời"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"Trả lời: "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"Sửa"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"Lưu"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"Hủy"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"Xoá"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"Truyền thoại cá nhân của bạn cho ghi chú, liên kết và tài liệu gắn liền. Nó hiện đang được lưu trữ trên thiết bị này, riêng biệt cho mỗi tài khoản."</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"Thư mục đã lưu"</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"Thảo luận"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"Mọi người"</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"Đóng"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"Với phương tiện"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"Thông điệp của bạn"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"Đăng nhập để bắt đầu cuộc nói chuyện."</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"Đăng nhập"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"Chưa có hoạt động nào"</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"Không tìm thấy cuộc nói chuyện"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"Người theo dõi mới, phản ứng và bình luận sẽ xuất hiện ở đây."</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"Thử hỏi lại, thay đổi bộ lọc hoặc bắt đầu cuộc nói chuyện mới."</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"Bắt đầu theo dõi anh"</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"Em thích bài viết của anh."</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"Để lại lời bình"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"người dùng"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"Dự thảo: "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"Đính kèm"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"Ghi chú, liên kết, ảnh và tập tinName"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"&amp; Tắt"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"Đóng"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"Mở thư đã lưu"</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"Mở hồ sơ"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"Kadr của anh."</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"Câu chuyện của anh bắt đầu ở đây."</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"Đăng nhập để đăng, lưu những người yêu thích và trò chuyện. Không cần tài khoản để xem bài viết mở."</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"Thư điện tử"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"Nhập địa chỉ thư điện tử"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"Tiếp tục với Google"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"Nhập email của bạn."</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"Kiểm tra thư"</string>
+    <string name="kadr_4cc82a41bb0687c5">"Chúng tôi đã gửi thư điện tử tới %1$s. Nhập mã. Nếu thư điện tử có nút đăng nhập, bạn có thể sao chép liên kết và dán nó vào đây."</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"Mã hoặc liên kết từ thư"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"Dùng thư điện tử khác"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"Tạo hồ sơ"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"Làm sao người ta tìm thấy anh?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"Tên người dùng của anh là duy nhất trên Kadr. Dùng 3-30 ký tự: a–z, số, dấu chấm hoặc dấu gạch ngang."</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"Chọn ảnh hồ sơ"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"Nhấn vào hình vẽ để thêm ảnh"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"Tạo hồ sơ"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"Kiểm tra tên và tên người dùng."</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"Máy phục vụ không xác nhận đăng nhập."</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"Apple chưa xác nhận việc đăng nhập."</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"Đây không phải là liên kết đăng nhập."</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"Không thể bảo vệ phiên chạy trong vòng chìa khóa."</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"Lỗi lưu phiên chạy."</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"Không thể đăng nhập. Kiểm tra thư và mã."</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" · sửa đổi"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"Tin nhắn giọng nói"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"Mở tập tin"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"Xem bài viết"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"Trả lời: "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"Đồng bộ"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"Tài khoản"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"Xem mà không đăng nhập"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"Kết nối"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"Máy phục vụ có sẵn"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"Không kết nối"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"Đang kiểm tra..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"Tập tin phương tiện"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"Tải lên"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"Nhà chứa tạm thời không sẵn sàng"</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"Đồng bộ cuối"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"Chưa hoàn thành"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"Có những thay đổi đang chờ"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"Chúng ở lại trên thiết bị cho đến khi đồng bộ hóa thành công."</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"Không thể kết thúc"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"Đồng bộ lại"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"Không thể liên lạc với máy phục vụ."</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"Tập tin trống."</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"Tập tin đã thay đổi trong khi tải lên."</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"Công cụ xuất bản"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"Ẩn như số lượng"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"Định dạng tập ảnh"</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"Định dạng"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"Tạo bản ghép"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"&amp; Tự động"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"Đường kẻ"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"Đưa dọc"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"Đáy"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"Khoảng cách dán"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"Khoảng cách: 0-32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"Tiêu đề ảnh %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"Tiêu đề"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"Chọn khung bìa"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s giây"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"Thời gian khung (giây)"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"Cắt đoạn phim"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"Bản gốc được giữ lại"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"Khoảng video"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"Bắt đầu và kết thúc trong giây"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"Bắt đầu"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"Kết thúc"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"Ứng dụng"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"Kiểm tra tầm bắn."</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"Một bức tranh ghép cần ít nhất hai bức ảnh."</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"Dữ liệu cho sự thay đổi này quá lớn để đồng bộ."</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"Thích"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"Bình luận"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"Không có video nào trong danh sách theo dõi"</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"Theo dõi các nhà tạo ra để xem bài đăng của họ."</string>
+    <string name="kadr_de57206c51381643" formatted="false">" Đang đợi đồng bộ hóa"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"Bật âm thanh"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"Tắt âm thanh"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"Đóng tiếng"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"Bật âm thanh"</string>
+    <string name="kadr_bf2b07380ccaa58f">"Mở hồ sơ @%1$s"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"Tác giả video trình diễn"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"Xoá thích"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"Xoá từ lưu"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"Ngừng lại"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"Đóng đoạn phim"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"Vị trí chơi"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s - Được rồi. %2$s giây"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"Bắt đầu xem phim"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"Bắt đầu"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", được ghép"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"Trò chuyện riêng tư của bạn"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"Thông điệp lưu, Trả lời riêng tư, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"nhiều hơn"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"Mở mô tả đầy đủ"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"Bảng tin"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"Hồ sơ"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"Thêm"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"Hộp thư đến"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"Đăng xuất"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"Thảo luận mới"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"Sửa hồ sơ"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"Tìm kiếm"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"Bộ lọc cuộc nói chuyện"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"Chế độ toàn màn hình"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"Mã QR của hồ sơ"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"Chọn ảnh hoặc video"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"Xoá cờ"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"Thay đổi ảnh hồ sơ"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"Thay đổi cờ"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"Vật liệu này vẫn chưa có sẵn tại địa phương."</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"Ảnh @"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"Khoảng trống tác giả"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"Truy cập hoặc tạo tài khoản"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"Đoạn phim đã lưu"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"Không có đoạn phim được lưu"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"Xin hãy đăng nhập để lưu video vào thiết bị này."</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"Nhấn vào dấu lưu dưới video để thêm nó vào đây."</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"Người, bài viết và #tag"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"Tất cả"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"Người"</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"Xoá lịch sử"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"Không tìm thấy gì"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"Thử tên, mô tả hoặc #tag khác."</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"Tác giả"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"Ảnh và Video"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"Tìm kiếm gần đây"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"Từ khóa trong Kadr"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"Không thể mở dữ liệu cục bộ."</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"Tên người dùng phải chứa 3-24 ký tự Latin, số hoặc _."</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"@username này đã được dùng. Thay đổi ít nhất một ký tự."</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"Nhập tên của bạn."</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"Không thể lưu hồ sơ."</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"Đăng nhập trước."</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"Tên phải chứa từ 1 đến 200 ký tự."</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"Không thể lưu ảnh hồ sơ."</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"Không thể lưu hình tượng video."</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"Không thể lưu cờ."</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"Chọn một tập phim hay ảnh đơn."</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"Không thể lưu bài viết. Kiểm tra bộ nhớ có sẵn."</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"Xin hãy đợi cho đến khi phục hồi sao lưu hoàn tất."</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"Dữ liệu cục bộ không thể ghi."</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"Lỗi lưu dữ liệu cục bộ. Để chỗ và thử lại."</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"Bắt đầu ghi âm"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"Dừng ghi âm"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"Đã ghi lại. Anh có thể nghe trước khi gửi."</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"Nghe này."</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"Gửi"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"Cho phép truy cập microphone trong cài đặt iOS."</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"Đang ghi âm..."</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"Đã lưu"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"Bắt đầu"</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"Tắt"</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"Dành cho bạn"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"Khám phá"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"Thảo luận"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"Hoạt động"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"Mô tả bài viết"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"Không có mô tả"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"Anh quan tâm gì?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"Xong"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"Du lịch"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"Nhạc"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"Thể thao"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"Phim ảnh"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"Nghệ thuật"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"Công nghệ"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"Tự nhiên"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"Thức ăn."</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"Trò chơiName"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"Tâm trạng"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"Ảnh"</string>
+    <string name="kadr_27cd4734c9c724e6">"Ảnh %1$s của %2$s"</string>
+    <string name="kadr_6ab2caf995be372d">"Ảnh %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"Chọn khu vực ảnh"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"Kéo ảnh và phóng to bằng hai ngón tay."</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"Đến tập hợp"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"Tập hợp mới"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"Tên"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"Ghi chú riêng"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"Ghi chú"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"Chỉ có anh mới thấy."</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"Bài trước"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"Kiểu bài viết"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"Điện ảnh"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"Ảnh"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"Tốc độ"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"Không thú vị"</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"Còn nhiều như thế này"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"Ẩn tác giả"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"Tác giả khối"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"Sửa bài viết"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"Gửi bình luận"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"Thứ tự"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"Mới"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"Được ưa chuộng"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"Từ tác giả"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"Đăng nhập để bình luận"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"Viết một bình luận"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"Không thể lưu ghi chú."</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"Chưa có bình luận"</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" Tác giả"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"Truy cập để tương tác"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"Trả lời @"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"Đóng / Mở"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"Bình luận"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"Tất cả bài viết"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"Hình ảnh, video và các câu chuyện ảnh"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"Thống kê"</string>
+    <string name="kadr_014d9d168aa977b9">"Tùy chọn: %1$s"</string>
+    <string name="kadr_ac209022ef93f490">"Sau:%1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"Thư viện của bạn"</string>
+    <string name="kadr_36d49bba5583a553">"Lưu:%1$s · Dự thảo:%2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"Lượt thích"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"Bài viết bạn thích"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"Ghi chú của bạn"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"Trở lại cuộc nói chuyện"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"Thiết kế, thư viện, riêng tư và ứng dụng"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"Không có bài viết nào ở đây"</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"Mã QR"</string>
+    <string name="kadr_dffcff971a1d72f9">"Mã QR của hồ sơ @%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"Nền"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"Mã"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"Bảng màu"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"Màu đầu tiên"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"Màu thứ hai"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"Hình nền"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"Mẫu"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"Nền mã QRName"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"Đánh dấu mã QR trònName"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"Dấu tròn"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"Mã vẫn tương phản trên nền trắng. Màu sắc và mẫu thay đổi nền xung quanh nó."</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"Xem mã"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"Không thể tạo mã QR. Thử lại đi."</string>
+    <string name="kadr_73081346de28c243" formatted="false">"Gửi mã QR"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"Ảnh với thiết kế của bạn"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"Sao chép liên kết"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"Liên kết đã sao chép"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"Sử dụng mã QR"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"Cho phép truy cập camera trong cài đặt iOS."</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"Đã lưu"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"Kiểu dáng hồ sơ"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"Tình trạng thực của hồ sơ của anh. Chọn một phong cách, nó sẽ áp dụng ngay lập tức."</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"Nhập vào để cấu hình bố trí."</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"Chọn"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"Đã chọn: "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"Chọn: "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"Hồ sơ của bạn"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"Tạo một tài khoản để thêm ảnh, tên người dùng và video của riêng bạn."</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"Thay đổi ảnh"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"Sửa tên"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"Sửa tên người dùng"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"Tên người dùng"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"Tên"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"@username duy nhất: 3-30 ký tự Latin, số, chấm, hoặc _."</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"@username duy nhất: 3-24 ký tự Latin, số, hoặc _."</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"Kích thước"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"Không thể mở video banner."</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"Không thể chơi đoạn phim này."</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"Lỗi tạo xem thử video."</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"Không thể mở ảnh."</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"Không thể lưu ảnh cờ."</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"Hình ảnh. "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"Video. "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"Bài viết mới"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"#travel #inspiration"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"Thêm vị trí"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"Đóng bài viết"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"Dự thảo"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"Tập hợp lại hoặc xóa phương tiện"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"Tạo câu chuyện của bạn"</string>
+    <string name="kadr_53c815f3db34302b">"Truyền thông ·%1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"Về thư"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"Nhấn để xem trước. Đưa một hàng sang trái để chọn bìa hoặc xóa nó. Nhấn Edit để sắp xếp lại ảnh."</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"Các bài viết và bản thảo được lưu trữ trên iPhone này."</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"Đang tải..."</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"Thêm ảnh"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"Chọn Video"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"Điền mô tả bài viết của bạn"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"Công cụ, Tín hiệu và Bề ngoài"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"Cho phép ghi chú"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"Chỉ có tôi thôi."</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"Công bố"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"Lưu bản thảo"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"Draft · "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"Chọn ảnh"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"Xem"</string>
+    <string name="kadr_94496cfd4edf3476">"Không thể nhập các tập tin này:%1$s. Các tập tin còn lại đã được thêm vào."</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"Xem thử"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"Bản bìa"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"Mô tả có thể lên đến 2200 ký tự."</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"Không thể lưu bài viết."</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"Lưu bài viết?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"Đóng trình biên tập"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"Tiếp tục"</string>
+    <string name="kadr_68b7be5b27055e64">"Ảnh %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"Hình ảnh"</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"Đại dương"</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"AuroraCity in Alaska USA"</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"Đường"</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"Ngọc lamcolor"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"Lavendercolor"</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"Mang"</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"Hồng"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"Xích thạch"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"Ruby"</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"Dawn."</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"Nửa đêm"</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"Không có"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"Quỹ đạo"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"Sóng"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"Chấm"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"Đường chéo"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"Vòng tròn"</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"Sao chổi"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"Sóng"</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"Cánh hoaName"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"Đường viền"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"Tìm tính năng hay thiết lập"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"Tài khoản, kết nối và tải lên"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"Bản cập nhật"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"Trả lời cảm ứng"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"Âm thanh tự động"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"Tốc độ chơi"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"Ai có thể bắt đầu trò chuyện"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"Người dùng bị chặn"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"Chặn"</string>
+    <string name="kadr_97ae3286724d659a">"Tắt chặn @%1$s"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"Bộ lọc từ chú thíchName"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"Từ tách bằng dấu chấm"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"Bộ nhớ tạm"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"Bản sao"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"Phục hồi bản sao lưu"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"Tài khoản máy chủ được khôi phục bằng cách đăng nhập. Các kho lưu trữ Prototype địa phương chỉ có sẵn trong chế độ địa phương."</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"Ngôn ngữ ứng dụng"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"Tính truy cập"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"Cỡ chữ, VoiceOver, giảm chuyển động, độ trong suốt - Thiết lập hệ thống iOS"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"Thông tin cá nhân và Trình bày"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"Kiểu dáng, giọng điệu, liên kết và mã QRName"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"Mã QR của tôi"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"Độ dốc, mẫu và chia sẻ"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"Xem thử hồ sơ"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"Báo cáo và phân tích"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"Bài viết, Dự thảo và Thống kê"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"Bài viết của tôi"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"Sửa đổi, phủ bìa và ghi chú riêng"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"Thống kê của tôi"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"Dữ liệu trên thiết bị này"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"Thư viện"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"Lưu, Tập hợp và xem lịch sử"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"Tập hợp và lưu"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"Xem lịch sử"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"Tiếp tục xem"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"Đưa và chơi lại"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"Tốc độ âm thanh và video"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"Sở thích của tôi"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"Tình cảm và giao tiếpName"</string>
+    <string name="kadr_0388132352634024" formatted="false">"Bộ lọc thông điệp, khối và từ"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"Dữ liệu và đồng bộ hóa"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"Kết nối, bộ nhớ đệm và sao lưu cục bộ"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"Ứng dụng"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"Trả lời cảm xúc, khả năng truy cập và cập nhật"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"Không gian của anh."</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"Bạn thích"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"Ứng dụngComment"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"Tìm kiếm tìm thấy các hàm trong tất cả các loại."</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"Trông như thế nào"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"Kiểu dáng"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"Giọng điệu"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"Về anh"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"Hãy gặp tác giả"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"Trái"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"Nội dung hồ sơ"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"Bộ khung bắt đầu của tờ rơi video"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"Bài viết được ghép"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"Chia sẻ hồ sơ"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"Kết nối và lưu trữName"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"Dữ liệu cục bộ"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"Các bản sao chế độ địa phương vẫn có sẵn. Tài khoản máy chủ được khôi phục thông qua đăng nhập và đồng bộ."</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"Nội dung của bạn"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"Tính toán"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"Thống kê trên thiết bị này được lưu trữ riêng biệt từ phân tích bên máy chủ."</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"Tương tác"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"Về Kadr"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"Hồ sơ này chưa có sẵn ở địa phương."</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"Dùng đồng bộ hóa cho tài khoản máy chủ. Tắt việc xuất bộ nhớ đệm chia sẻ của nhiều tài khoản."</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"Phục hồi dữ liệu cục bộ?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"Các hồ sơ và bài viết hiện tại sẽ được thay thế bằng bản sao lưu."</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"Phục hồi"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"Sửa bài viết"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"Mô tả"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"Thư riêng"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"Chỉ có thể dùng cho anh thôi"</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"Số ảnh"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"Theo người dùng này để bắt đầu trò chuyện."</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"Không thể tải dữ liệu. Thử lại đi."</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"Thông điệp phải chứa từ 1 đến 4000 ký tự."</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7 ngày"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30 ngày"</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90 ngày"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"Thời gian thống kê"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"Xem"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"Biểu đồ mét"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"Nhấn vào biểu đồ để xem ngày và giá trị chính xác."</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"Ngày hoạt động"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"Tối đa mỗi ngày"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"Hiện tại"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"Định dạng bài viết"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"Xem số lượng bài đăng khác nhau được xem trong mỗi ngày. Ngừng lại một lần nữa không tăng số lượng. Cùng một bài đăng vào các ngày khác nhau được tính một lần mỗi ngày. Bài viết được nhóm theo ngày tạo ra; các bài viết không có ngày chỉ xuất hiện trong tổng số. Tổng số profile cho thấy dữ liệu hiện tại thay vì tăng trưởng. Cường độ nền theo các lượt xem và đăng trong khoảng thời gian đã chọn."</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"Cách đọc thống kê"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"Thư mục mỗi khoảng thời gian"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"Xem trong thời gian này"</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"Thư mục theo ngày"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"Mục xem theo ngày"</string>
+    <string name="kadr_f3ae3454e3c8579b">"Điện ảnh ·%1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"Ảnh ·%1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"Dữ liệu hiện tại đã tải về thiết bị này. Tất cả các phân tích về tầm xa bên máy chủ chưa được kết nối."</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"Thống kê của thiết bị này."</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" Lượt xem được tính riêng biệt cho mỗi ngày. Các bản thảo của anh bị loại khỏi các bài đăng được xuất bản."</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" Các ghi chép cũ chỉ chứa những thông tin mới nhất về mỗi bài viết, vì vậy các ngày trước có thể không hoàn chỉnh."</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"Ngày"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"Số lượng"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"Ngày đã chọn"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"Không có dữ liệu cho khoảng thời gian này"</string>
+    <string name="kadr_010ec971a3396e06">"Đoạn video: %1$s, Photo: %2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"Chưa có hoạt động nào"</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"Có hoạt động sau thời gian im lặng"</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"Giống như thời gian trước"</string>
+    <string name="kadr_1eea7bd378d88ea7">"%1$s so với thời gian trước"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"Bắt đầu mềm"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"Anh đang dần hiểu nhịp điệu."</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"Thời gian hoạt động"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"Thật là năng lượng."</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"Bầu khí quyển"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"Tối thiểu hóa"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"Điện ảnh"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"Độ sáng"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"Đường"</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"Hồng"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"Tím"</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"Xanh lá cây"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"Hồng"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"Người tôi theo dõi"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"Không ai cả."</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"Toàn bộ ảnh"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"Phân cấp"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"Thẳng đứng"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"Theo ngày"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"Theo tác giả"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"Theo kiểu phương tiện"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"Văn bản chào mừng"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"Liên kết HTTPS, tách bằng dấu chấm"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"Bắt đầu trong giây"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"Cho đến ba"</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"Tên tập hợp đầu tiên"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"Tập hợp"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"Tập hợp"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"Tất cả"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"Tập hợp mới"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"Tên tập hợp"</string>
+    <string name="kadr_60b85cc257c3f5fc">"Đăng: %1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"Bản bìa tập hợp"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"Chuyển tất cả vào tập hợp khác"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"Di chuyển"</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"Lịch sử"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s - Được rồi. %2$s giây"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"Tính năng"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Kadr"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"Được rồi"</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"Cập nhật Kadr"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"Phiên bản ứng dụng mới đã được cài đặt."</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"Điều gì mới · "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"Thiết lập → Cập nhật"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"Ngôn ngữ giao diện và hồ sơ ổn định"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"Tiếng Anh là ngôn ngữ cơ bản. Giao diện tự động theo ngôn ngữ iPhone."</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"Dịch thuật gói, định dạng khu vực và hỗ trợ cho các ngôn ngữ từ phải sang trái."</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"Đã ổn định, cuộn, ảnh, mờ, màu nền."</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"Ngôn ngữ thiết bị"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"Văn bản giao diện, lỗi, gợi ý, nhãn dễ tiếp cận và ghi chú cập nhật sử dụng các nguồn ngôn ngữ gói. Hệ thống chọn ngôn ngữ, với tiếng Anh là ngôn ngôn dự phòng. Thông điệp, tên và bài viết của bạn vẫn giữ nguyên ngôn ngữ gốc."</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"Định dạng khu vực"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"Ngày và số theo địa phương của hệ thống. Các trường số chấp nhận phân cách thập phân địa phương. Các đối số định dạng trong các bản dịch được kiểm tra riêng biệt với văn bản."</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"Chuyển động lướt mượt"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"Bỏ bỏ các nút cuộn và khoảng cách dưới không ổn định. Bức ảnh, mờ và gradient di chuyển cùng nhau. Các thay đổi thiết lập không liên quan không còn tải lại hình ảnh hoặc khởi động lại màu sắc của nó."</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"Biểu tượng mới, nền QR và thông điệp đã lưu"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"Một logo mới không có chữ cái: một khung mềm và một biểu tượng chơi."</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"Một nền xanh và xanh lá cây với biểu tượng Icon Composer lớp."</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"12 bộ màu và 12 mẫu cho nền mã QR của bạn."</string>
+    <string name="kadr_14412c788af470db" formatted="false">"Một cuộc trò chuyện Saved Messages cá nhân cho văn bản, liên kết, ảnh và tập tin."</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"Biểu tượng ứng dụng"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"Ứng dụng iOS sử dụng một AppIcon mới. Biểu tượng khung và biểu tượng chơi là các lớp vector riêng biệt. Hệ thống hiển thị vật liệu thủy tinh, phản xạ và độ sâu."</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"Bảng màu và đơn giản"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"Một nền xanh và xanh lá cây nhạt, một biểu tượng trung tâm sáng và các góc mềm. Biểu tượng không có chữ K, văn bản hoặc các chi tiết trang trí nhỏ."</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"Nền QR khácName"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"Các màu sắc và mẫu mới bao gồm lưới, đường chéo, vòng tròn, chòm sao, tia, cánh hoa, mozaic và đường viền. Palette sử dụng một lưới trong tờ nền. Các mẫu có một menu riêng biệt. Màn hình trực tiếp và hình ảnh xuất khẩu sử dụng hình học mẫu tương tự."</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"Thư đã lưu trong hộp nhận"</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"Thông điệp lưu giữ ở trên cùng của các cuộc nói chuyện sau khi đăng nhập. Nó hỗ trợ văn bản, liên kết, ảnh, tin nhắn âm thanh, tập tin, chia sẻ bài đăng, tìm kiếm, chỉnh sửa và xóa. Mỗi tài khoản có dữ liệu riêng và bản thảo tồn tại sau khi khởi động lại ứng dụng."</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"Đang chuẩn bị cho lưu trữ máy chủ"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"Saved Messages có giao diện lưu trữ riêng với UUID tin nhắn ổn định và quyền sở hữu tài khoản. Nhà kho hiện tại là địa phương. Thông điệp, các file gửi kèm, bản thảo và xóa của nó vẫn ở ngoài đồng bộ chat thường lệ cho đến khi lưu trữ máy chủ chuyên dụng được kết nối."</string>
+    <string name="kadr_d352236519023da3" formatted="false">"Thống kê màu sắc và các chuyển đổi bản địa"</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"Màn hình thống kê mới với đồ thị tương tác và thời gian 7/30/90 ngày."</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"Độ dốc động phản ứng với hoạt động, và thang màu thấp hơn được lấp đầy một cách mịn màng."</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"Hệ thống chuyển đổi thay vì văn bản mở và tắt."</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"Thống kê từ dữ liệu thực"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"Các biểu đồ hàng ngày cho thấy các bài đăng được xem và các bài đăng mới, so sánh với thời gian trước đó, giá trị chính xác hàng ngày, các ngày hoạt động và tối đa hàng ngày. Ngày không hoạt động cho thấy số 0. Không có tỷ lệ tăng trưởng nào được phát minh khi dữ liệu trước đó bị thiếu."</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"Hồ sơ và định dạng"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"Bài viết hiện tại, thích, theo dõi và bình luận được hiển thị riêng biệt. Một biểu đồ vòng cung cho thấy tỷ lệ ảnh-video. Các hồ sơ khác không bao giờ bao gồm lịch sử xem riêng tư của bạn."</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"Màn hình nền sốngName"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"Màu sắc vẫn bình tĩnh với không hoạt động và trở nên giàu có hơn khi các cuộc xem và bài đăng tăng lên. Một gradient thấp dần dần tăng và vẫn ẩn ở mức không. Hoạt hình tuân theo Reduce Motion."</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"Định dạng"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"Lặp lại các dừng trên cùng một bài không tăng số lượng hàng ngày. Lịch sử cũ được bảo tồn, và dữ liệu lịch sử không hoàn chỉnh được đánh dấu. Tất cả các phân tích về tầm xa bên máy chủ chưa được kết nối. Tổng hồ sơ sử dụng dữ liệu tải xuống vào thiết bị."</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"Chuyển đổi theo mục đích"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"Haptic phản hồi, âm thanh tự động, bình luận, đăng ký riêng tư và ẩn thích sử dụng các điều khiển UISwitch bản địa. Các thay đổi được lưu mà không cần tải lại toàn bộ danh sách trong quá trình hoạt hình."</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"Mã QR lớn và nền toàn màn hìnhName"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"Mã QR lớn ở giữa màn hình."</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"Độ dốc và mẫu lấp đầy toàn bộ màn hình."</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"Ba hành động trong thanh kính dưới; tùy chỉnh mở trong các tờ."</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"Mã ở giữa"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"Một mã QR lớn, tương phản cao với các góc mềm thay thế thẻ nhỏ. Tên và tên người dùng của bạn nằm dưới nó, với một nền màu đậm đầy màn hình."</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"Điều khiển nhỏ gọn"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"Thanh bên dưới chứa Background, Code và Share. Bảng màu, màu gradient tùy chỉnh và mẫu mở trong một trang bản địa. Sự thay đổi nền không tái tạo mã QR."</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"Trình bày và chia sẻ"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"Thiết lập tài khoản đã lưu của bạn vẫn hoạt động. Dùng bảng chia sẻ để gửi hình ảnh mã QR hoặc sao chép liên kết hồ sơ của bạn."</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"Thiết lập tổ chức và mã QR của bạn"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"Tất cả các tính năng Studio được nhóm thành bảy loại thiết lập được định nghĩa rõ ràng."</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"Tìm kiếm tìm thấy các chức năng cụ thể trong tất cả các loại."</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"Mã QR mới với góc mềm, gradient, mẫu và xuất ảnh."</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"Trung tâm điều khiển One"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"Settings thay thế Studio riêng biệt. Bảy loại tổ chức hình ảnh cá nhân, bài đăng và phân tích, thư viện, feed và chơi lại, riêng tư và truyền thông, dữ liệu và đồng bộ, và các tùy chọn ứng dụng. Các tính năng liên quan được nhóm trong mỗi loại."</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"Tất cả các tính năng đã được lưu"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"Drafts, post editing, pinning, collections and covers, private notes, history, continue watching, local statistics, interests, accents, blocking, word filters và local backup vẫn còn có sẵn."</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"Mã QR với ký tự"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"Một màn hình QR riêng biệt với thẻ gradient, bốn bảng màu, màu tùy chỉnh, bốn mẫu, tùy chọn marker và chia sẻ hình ảnh. Mật mã của bạn được lưu theo tài khoản. Một vùng yên tĩnh sáng xung quanh mã bảo tồn độ tin cậy scan."</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"Sửa lỗi định hướng và xem ảnh mới"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"Bộ chuyển đổi trò chuyện và nút được gắn vào hộp trên cùng mà không có nút tìm kiếm."</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"Nút quay lại hệ thống và cử chỉ để trở lại đăng."</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"Instant photo page chấm và nền mờ xung quanh các phương tiện phù hợp."</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"Thảo luận không có đảo nổi"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"Các bộ lọc, nút trò chuyện mới và Chats / Activity switcher chia sẻ thanh điều hướng. Chúng ở trên cùng khi cuộn xuống. Các bộ chuyển đổi thức ăn và chat sử dụng một thành phần với một chuyển tiếp mượt mà."</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"Tạo trang"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"Bộ biên tập bài viết sử dụng nút Back tiêu chuẩn. Hệ thống định tuyến xử lý cử chỉ trở lại, và các thay đổi chưa hoàn thành được lưu như một bản thảo."</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"Hình ảnh không có sự trì hoãn chỉ thị"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"Một chỉ báo trang bản địa với một chấm hoạt động lớn hơn thay thế cho con số. Nó theo vị trí ảnh hiện tại ngay lập tức, không đợi cho đến khi hoạt hình cuộn xong."</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"Nền mờ"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"Bức ảnh của bất kỳ hướng nào sử dụng một phiên bản mờ của nội dung của riêng họ như nền. Video được ghép không còn có thanh đen bao phủ không gian chưa sử dụng."</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"Đảo và hệ thống chuyển tiếp"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"Một bộ chuyển đổi cuộc nói chuyện nhỏ gọn không có kính trùng lặp."</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"Giảm khoảng cách trên cùng trong danh sách trò chuyện."</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"Bộ biên tập post mở với một chuyển tiếp bản địa và một thanh điều hướng chia sẻ."</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"Danh sách trò chuyện"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"Bỏ đi nền kính thêm xung quanh bộ chuyển đổi bản địa và giảm khoảng cách trên. Các bộ lọc, các loại và nút trò chuyện mới hiện nay chia sẻ một hàng và chiều cao."</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"Bộ biên tập mở như một màn hình riêng biệt trong đống duyệt hiện tại. iOS phối hợp màn hình và chuyển đổi nút thanh công cụ, bao gồm cử chỉ trở lại. Dự án studio mở theo cách tương tự."</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"Xoá tài khoản và các cuộc nói chuyện mới"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"Video thử nghiệm không còn được thêm vào nguồn trực tuyến."</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"Cập nhật đăng ký, cắt hình tượng và các khu vực kính."</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"Chat riêng và màn hình đăng, bong bóng chat mới và nền."</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"Bắt đầu với tài khoản trống"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"Đã sửa video demo xuất hiện sau khi đăng ký. Tài khoản trực tuyến sử dụng các bài đăng thực sự; nội dung thử nghiệm vẫn còn trong một chế độ địa phương riêng biệt."</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"Đăng ký"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"Tấm ảnh mở trong một trình biên tập cắt toàn màn hình với nút Hủy và Đã hoàn thành. Các trường nhập liệu mới sử dụng các điều khiển UITextField bản địa trong Liquid Glass. Một hình ảnh có thể nhìn thấy xuất hiện trước khi bạn chọn một bức ảnh."</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"Thảo luận mới"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"Thẻ trò chuyện bằng kính và một cái máy chuyển đổi dạng profile. Mỗi cuộc trò chuyện có một màn hình riêng biệt, truy cập hồ sơ thông qua avatar, các nút gửi và gửi riêng biệt, bong bóng hoạt hình mới và vị trí đọc được bảo tồn. Hình nền ảnh được lưu cho mỗi cuộc nói chuyện trên thiết bị này."</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"Truyền thông và bài viết"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"Bộ biên tập post mở như một trang toàn màn hình riêng biệt với các nút trên cùng nhỏ gọn. Chat hỗ trợ ảnh, video và audio attachments. Các loại tài liệu khác chưa có sẵn."</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"Kadr lên mạng"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"Tài khoản Cloud với tên người dùng độc nhất."</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"Server đồng bộ hóa hồ sơ, phản ứng, theo dõi và trò chuyện."</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"Màn hình trạng thái đồng bộ mới và truyền thông truyền tải."</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"Tài khoản Cloud"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"Nhập thông qua email bằng mã hoặc liên kết. Keychain bảo vệ phiên họp. Tên người dùng là duy nhất trên Kadr: một tên người dùng mới phải khác nhau ít nhất một ký tự. Chữ cái không tạo ra tên người dùng riêng biệt."</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"Đồng bộ thực"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"Profile, posts, reactions, follows, comments, private bookmarks và messages có tích hợp server. Các thay đổi đang chờ được lưu trữ địa phương. Dự thảo không bao giờ được xuất bản tự động. Tài khoản thử nghiệm cũ không được chuyển đổi mà không xác minh danh tính."</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"Thông điệp trực tiếp"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"Cập nhật thời gian thực các cuộc trò chuyện, phản ứng và hoạt động trong khi ứng dụng mở. Nó kết nối lại sau khi mất kết nối. Thông báo nhấn nền chưa được cấu hình."</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"Truyền thông"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"Tập tin gốc tải lên theo các mảnh không mã hóa. Các khối hoàn thành không được tải lên lại. Video từ xa sử dụng các liên kết truyền tải với sự hỗ trợ tìm kiếm. Sự có sẵn tải lên phụ thuộc vào hoạt động lưu trữ máy chủ."</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"Tình trạng kết nối"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"Sync có sẵn trong Studio và Settings. Nó hiển thị trạng thái máy chủ và lưu trữ, đồng bộ thành công cuối cùng, các thay đổi đang chờ và một hành động thử lại. Sự có sẵn của nhà cung cấp đăng nhập phụ thuộc vào cấu hình máy chủ. Google và Apple yêu cầu cài đặt riêng biệt."</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"Màu sắc và hình ảnh của anh."</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"Video avatars với không giới hạn thời gian."</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"Tiêu đề ứng dụng: Màu tùy chỉnh hoặc màu nền hồ sơ."</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"Chọn phong cách mới, cập nhật hồ sơ cổ điển và danh sách nhanh hơn."</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"Tên người dùng"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"Chọn một bức ảnh hoặc video. Video gốc được lưu trữ không có mã hóa hoặc giới hạn thời gian và vòng lặp im lặng. Danh sách sử dụng một bản xem trước tĩnh. Nhà kho cục bộ, sao lưu và chuyển qua giao diện đồng bộ hiện có được hỗ trợ. Máy phục vụ chưa được kết nối."</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"Từ vựng trong ứng dụng"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"Trong Settings → App Accent, chọn một màu cố định hoặc một màu tối từ ảnh cá nhân hoặc cờ của bạn. Các điều khiển hoạt động, thanh tab và biểu tượng nhấn cập nhật mà không cần khởi động lại."</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"Một bộ chọn kiểu dáng đầy đủ"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"Một màn hình đầy đủ thay thế menu ngắn, với thẻ lớn cho thấy mỗi phong cách hồ sơ và nền ảnh của nó. Mở xem thử đầy đủ và áp dụng kiểu dáng."</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"Ba hồ sơ cổ điển"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"Chủ nghĩa tối thiểu có một bản sắc ngang và thống kê hạn chế. Cinematic sử dụng một bìa lớn, bố cục trung tâm và phông chữ dày. Bright có một bản sắc không đối xứng, thẻ màu sắc và hành động giọng nói. Thiết kế Atmosphere được bảo tồn."</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"Hiệu suất và sửa lỗi"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"Sắp xếp và lọc chat được lưu trữ tạm thời cho đến khi dữ liệu hoặc câu hỏi thay đổi. Video avatar tạo ra một người chơi chỉ khi có thể nhìn thấy và tạm dừng ở nền. Các cử chỉ bản địa và chuyển đổi được bảo tồn. Các màn hình thiết lập sử dụng hiệu ứng Soft scroll-edge."</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"Cập nhật lịch sử"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"Một thông điệp cập nhật ngắn xuất hiện một lần sau khi cài đặt mỗi build mới. Nút của nó mở Settings → Updates với các ghi chú đầy đủ. Lịch sử cũng có sẵn trong Studio. Ghi chú được gói gọn với build tương ứng."</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"Nhiều ảnh và nhiều cuộc nói chuyện mới"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"Thông điệp"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"Một bức ảnh cá nhân lớn hơn, một tiêu đề hiển thị và biểu tượng đồng nhất. Hộp thư nhận giờ có một bộ chuyển đổi kính, menu lọc và hàng đối thoại đồng đều."</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"Hồ sơ, Tìm kiếm và Hộp nhận"</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"Thư viện tìm kiếm và phương tiệnName"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"Tìm kiếm hiện có các bộ lọc tạo và đăng, xem trước phương tiện, thẻ và tìm kiếm gần đây. Các loại khí quyển được chuyển sang các trang cá nhân riêng biệt. Thông điệp hiện hỗ trợ các bản thảo, ghim và hành động ngữ cảnh."</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"Ghi âm tin nhắn giọng nói trước khi gửi."</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"Skanning profile QR codes."</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"Truyền thông cá nhân của bạn cho ghi chú, liên kết và tập tin. Thông điệp được lưu trữ trên máy chủ và đồng bộ hóa trên tất cả các thiết bị của bạn."</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"Thông báo máy phục vụ"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"Thông điệp đã lưu đồng bộ với máy chủ. Tập tin được tải lên trước khi toàn bộ thông điệp được gửi. Thử lại không tạo ra bản sao. Sửa đổi, xóa và phản ứng đồng bộ giữa các người tham gia."</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"Cloud Saved Messages và hoàn tất việc gửi thư."</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"Phẫu thuật thất bại."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"Dùng email đăng nhập."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"Không thể đọc dữ liệu đã lưu. Tập tin đã được lưu không thay đổi."</string>
+    <string name="kadr_05be0b161b4085f9">"Lỗi lưu thay đổi: %1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"Dữ liệu cục bộ chưa sẵn sàng hoặc chỉ đọc."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"Tập tin không có"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"Đăng nhập hoặc tạo tài khoản để thực hiện hành động này."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"Không hỗ trợ ảnh."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"Tài khoản thay đổi."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"Tác giả đã tắt lời bình luận."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"Ghi chú phải chứa 1-500 ký tự."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"Chỉ tác giả bài viết có thể dán bình luận."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"Thông điệp phải chứa 1-4000 ký tự."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"Theo người dùng này trước."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"Không có thông điệp cho người dùng này."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"Chọn một ảnh hoặc đoạn phim."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"Thêm ảnh hoặc video."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"Quá nhiều tập tin trong bản sao lưu."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"Đường dẫn không hợp lệ trong bản sao lưu."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"Không đủ chỗ để khôi phục bản sao lưu."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"Dữ liệu sao lưu không hợp lệ."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"Một tập tin phương tiện bị thiếu trong bản sao lưu."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"Tài khoản đã thay đổi trong khi khôi phục bản sao lưu."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"Tên người dùng: 3–30 ký tự Latin, số, dấu chấm hoặc dấu gạch ngang."</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"@username này đã được dùng. Thay đổi ít nhất một ký tự."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"Hãy nhập tên giữa 1 và 80 ký tự."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"Người dùng"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"Bắt đầu cuộc nói chuyện mới"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"Tìm người dùng, theo dõi họ và nhấn Message."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"Mở tập tin"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"Sửa bài viết"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"Bài viết mới"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"Chia sẻ quan điểm của bạn"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"Tấm ảnh, video hoặc toàn bộ câu chuyện - các bản gốc được giữ không nén."</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"Đang thêm gốc..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"Thêm ảnh hoặc video"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"Bản bìa"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"Tạo bìa"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"Chuyển lên"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"Xoá"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"Tiêu đề ảnh"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"Mô tả"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"#Thẻ"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"Địa điểm"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"Tập"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"Đánh dấu"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"Cắt không phá hủy"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"Bắt đầu, giây"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"Giây kết thúc (tự chọn)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"Bộ khung bao bì, giây"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"Chỉ có tôi mới thấy được."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"Ẩn như số lượng"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"Bản thảo sẽ tự động được lưu trên thiết bị này."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"Bắt đầu video không hợp lệ"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"Kết thúc video không hợp lệ"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"Thời gian bao phủ không hợp lệ"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"Kiểm tra tầm ảnh."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"Lưu thay đổi"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"Phòng thu"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"Thiết kế"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"Một nơi cho ý tưởng của anh"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"Thiết kế hồ sơ"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"Tạo"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"Quay lại"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"Tạo một hồ sơ để đăng, lưu và trò chuyện."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"Tạo tài khoản"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"Thông tin cá nhân Kadr của anh"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"Tài khoản cục bộ trên thiết bị này. Đăng nhập Google/ Apple sẽ có sẵn sau khi kết nối máy chủ."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"@name của người dùng duy nhất"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"Về tôi"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"Ảnh đã chọn"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"Truy cập vào tài khoản cục bộ"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"Tác giả"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"Mở hồ sơ tác giả"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"Đóng"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"Tìm bài viết tiếp theo"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"Tìm tác giả"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"Người, ảnh, video và #tag"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"Tìm theo tên hoặc @username"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"Chúng ta đang tìm gì vậy?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"Tên hoặc @username"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"Xoá tìm kiếm"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"Đóng"</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"Xoá tìm kiếm"</string>
+    <string name="kadr_6f96c0f58708d2f4">"Tác giả ·%1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"Vẫn chưa có tác giả ở đây"</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"Không tìm thấy tác giả"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"Các hồ sơ sẽ xuất hiện ở đây sau khi được tạo."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"Thử tên hoặc @nickname khác."</string>
+    <string name="kadr_606c0471eaac7ba4">"Bài viết ·%1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"Không tìm thấy bài viết"</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"Thử mô tả hoặc #tag khác."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"Tiểu sử"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"Video"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"Tên, tên người dùng và tự truyện"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"Tên người dùng ảnh và videoName"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"Bốn bảng sắp xếp khác nhau"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"Màu ảnh hoặc sắc thái"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"Mô tả, liên kết và sở thích"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"Tạp chí chưa hoàn thành"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"Bài viết yêu thích"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"Bộ sưu tập và bìa"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"Xem lịch sử"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"Tiếp tục từ nơi bạn đã ngừng"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"Các chủ đề bạn quan tâm"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"Đánh dấu"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"Âm thanh, tốc độ và bố trí nguồn"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"Kiểm soát truy cập"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"Từ và cụm từ ẩn"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"Tình trạng máy chủ, lưu trữ và kết nốiName"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"Truyền thông và Tập tin tạm thời"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"Chế độ xuất và phục hồi cục bộ"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"Tương tác nút"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"Thiết lập hệ thống Android"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"Những điều mới trong Kadr"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"Thử một câu hỏi khác"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"Chọn một bức ảnh hoặc video. Video được lưu trữ không có giới hạn mã hóa và thời gian."</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"Tắt chặn"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"Tài khoản máy phục vụ"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"Chế độ cục bộ"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"Sửa đổi đang chờ: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"Bộ nhớ tạm đã được xoá"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"Xoá bộ nhớ tạm"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"Dữ liệu cục bộ và phương tiện gốc"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"Cỡ chữ, chuyển động, tương phản và trình đọc màn hình"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"Phục hồi bản sao?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"Không có bản sao lưu"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"Nguyên bản chưa tải"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"Ghi chú ·%1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"Bắt đầu cuộc nói chuyện"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"Câu bình luận đầu tiên có thể truyền cảm hứng cho tác giả."</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" · tác giả"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"Được tác giả ghim"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"Như bình luận"</string>
+    <string name="kadr_cd29c666aab21950">"Trả lời:%1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"Từ chối trả lời"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"Để lại bình luận..."</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"Tác giả đã tắt ghi chú"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"Sửa ghi chú"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"Các ghi chép cũ chỉ chứa những quan điểm cuối cùng về vật liệu, vì vậy những ngày xưa có thể không hoàn chỉnh."</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"Cho phép truy cập microphone trong cài đặt Android."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"Kadr trên Android và iPhone"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"Email đăng nhập, chia sẻ hồ sơ và tin nhắn máy chủ."</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"Thiết lập mới, hồ sơ, mã QR và thống kê."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"Ngôn ngữ giao diện, avatar video và lựa chọn giọng nói."</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"Máy chủ đơn"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"Đăng nhập với mã email, giữ phiên bạn dạng của bạn an toàn, chọn một tên người dùng độc nhất, tìm kiếm người và mở hồ sơ bằng mã QR. Bài đăng, phản ứng, theo dõi, bình luận và tin nhắn sử dụng cùng một máy chủ như iPhone."</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"Một màn hình chat riêng biệt, thông điệp lưu trữ cá nhân, trả lời, phản ứng, chỉnh sửa, xóa, liên kết, tin nhắn âm thanh và nền tảng địa phương. Tập tin gốc được tải lên trước khi một thông điệp được tạo ra."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"Tạo hồ sơ và thiết lập"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"Bốn phong cách với bản xem trước lớn. Atmosphere kết hợp một bức ảnh lớn, mờ dần và một nền được vẽ từ hình ảnh. Các tính năng Studio hiện đang sống trong bảy loại Settings tìm kiếm được."</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"Mã QR và thống kê"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"Độ dốc toàn màn hình, 12 bảng màu, 13 mẫu, mã QR tròn, xuất ảnh và quét với máy ảnh hoặc ảnh. Thống kê sử dụng dữ liệu địa phương thực, biểu đồ tương tác và 7, 30 và 90 ngày."</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"Ngôn ngữ và bố trí"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"Ngôn ngữ thiết bị, tiếng Anh mặc định, giọng nói cố định hoặc tự động từ ảnh hồ sơ. Video avatar được lưu trữ mà không cần chuyển mã và giới hạn thời gian."</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"Tên không hợp lệ."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"Tên tập tin không hợp lệ."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"Yêu cầu quá lớn."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"Yêu cầu trống."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"JSON không hợp lệ."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"Tên giả hay nhận dạng này đã được dùng. Thay đổi ít nhất một ký tự."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"Bạn không có đủ quyền cho thao tác này."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"Máy phục vụ tạm thời không thể sử dụng."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"Giai đoạn không hợp lệ."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"Giai đoạn của bạn đã hết hạn. Đăng nhập lại."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"Hành động này cần một tài khoản đầy đủ."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"Vẫn đang cấu hình bộ nhớ."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"Không tìm thấy tập tin."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"Không tìm thấy tập tin tải lên."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"Bắt đầu tải lên trước."</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"Phần không hợp lệ."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"Cỡ phần không khớp."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"Không phải tất cả các phần đều đã được tải lên."</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"Lỗi kiểm tra kích thước tập tin."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"Không tìm thấy đường đi."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"Vẫn chưa bật lưu trữ phương tiện. Thử lại sau."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"Cỡ tập tin không hợp lệ."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"Kiểu phương tiện không được hỗ trợ."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"Con trỏ không hợp lệ."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"Tối đa 50 thay đổi mỗi yêu cầu."</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"Không thể thay đổi tài khoản của người khác."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"Dữ liệu đồng bộ không hợp lệ."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"Đăng nhập vào tài khoản của anh."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"Tạo hồ sơ."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"Anh không thể theo mình."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"Máy phục vụ tạm thời không thể sử dụng. Thử lại đi."</string>
+</resources>

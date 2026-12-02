@@ -5772,5 +5772,47 @@
       "file": "Updates.json",
       "version": "0.7.9"
     }
+  ],
+  "Live availability of Inbox": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.10"
+    }
+  ],
+  "Inbox availability is managed separately for iOS and Android.": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.10"
+    }
+  ],
+  "Tabs and profile buttons adapt without restarting the app.": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.10"
+    }
+  ],
+  "Server-controlled messaging": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.10"
+    }
+  ],
+  "When Inbox is disabled for this platform, its tab, chat screens and Message actions disappear. Open chats close, while existing messages and pending changes remain stored. Realtime delivers changes; a 15-second foreground refresh handles interruptions.": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.10"
+    }
+  ],
+  "Independent platform settings": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.10"
+    }
+  ],
+  "Only project administrators can change app_features in Supabase. The ios and android rows have independent inbox_enabled switches. Authentication, participant permissions and other app features remain enforced.": [
+    {
+      "file": "Updates.json",
+      "version": "0.7.10"
+    }
   ]
 }

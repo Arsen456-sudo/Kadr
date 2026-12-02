@@ -24,8 +24,9 @@ final class AppServices: SocialRepository {
     }
     func search(handle: String) async throws -> [Profile] { try await backend.search(handle: handle) }
     func setFollowing(_ following: Bool, profileID: UUID) async throws { try await backend.setFollowing(following, profileID: profileID) }
-    func conversations() async throws -> [ConversationSummary] { try await backend.conversations() }
+    func conversations() async throws -> [ConversationSummary] { guard AppFeatures.shared.inboxEnabled else { return [] }; return try await backend.conversations() }
     func messages(with profileID: UUID) async throws -> [ChatMessage] {
+        guard AppFeatures.shared.inboxEnabled else { return [] }
         if !store.isCloudEnabled, profileID == store.active?.id { return try await savedMessages.messages(ownerID: profileID) }
         return try await backend.messages(with: profileID)
     }

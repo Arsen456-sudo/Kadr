@@ -26,7 +26,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     private let composerEdge = UIScrollEdgeElementContainerInteraction()
     private var attachmentTask: Task<Void, Never>?
     private var canCompose: Bool {
-        accountID != nil && accountID == store.active?.id && (isSaved || !store.studio.preferences.blocked.contains(peer.id))
+        AppFeatures.shared.inboxEnabled && accountID != nil && accountID == store.active?.id && (isSaved || !store.studio.preferences.blocked.contains(peer.id))
     }
     private let send = UIButton(configuration: .glass())
     private var rows: [ChatMessage] = []
@@ -205,6 +205,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         ])
         NotificationCenter.default.addObserver(self, selector: #selector(loadMessages), name: .kadrMessagesDidChange, object: store)
         NotificationCenter.default.addObserver(self, selector: #selector(permissionsChanged), name: .kadrLocalDidChange, object: store)
+        NotificationCenter.default.addObserver(self, selector: #selector(permissionsChanged), name: .kadrFeaturesDidChange, object: nil)
         updateSend()
     }
     override func viewDidLayoutSubviews() {

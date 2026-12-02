@@ -1,5 +1,8 @@
 package app.kadr.android.ui
 
+import app.kadr.android.L
+
+
 import android.content.ClipData
 import android.content.Context
 import android.content.Intent
@@ -22,7 +25,7 @@ suspend fun sharePost(context: Context, repository: LocalRepository, post: Post)
                         context.assets.open(uri.path!!.trimStart('/')).use { input -> target.outputStream().use(input::copyTo) }
                     }
                 } else File(requireNotNull(uri.path))
-                require(file.isFile) { "Оригінал ще не завантажено" }
+                require(file.isFile) { L("Оригінал ще не завантажено") }
                 FileProvider.getUriForFile(context, "${context.packageName}.files", file)
             }
         }
@@ -35,6 +38,6 @@ suspend fun sharePost(context: Context, repository: LocalRepository, post: Post)
     val intent = Intent(if (uris.size == 1) Intent.ACTION_SEND else Intent.ACTION_SEND_MULTIPLE).setType(mime)
         .putExtra(Intent.EXTRA_TEXT, post.caption).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
     if (uris.size == 1) intent.putExtra(Intent.EXTRA_STREAM, uris.first()) else intent.putParcelableArrayListExtra(Intent.EXTRA_STREAM, ArrayList(uris))
-    intent.clipData = ClipData.newRawUri("Кадр", uris.first()).apply { uris.drop(1).forEach { addItem(ClipData.Item(it)) } }
-    context.startActivity(Intent.createChooser(intent, "Поділитися"))
+    intent.clipData = ClipData.newRawUri(L("Кадр"), uris.first()).apply { uris.drop(1).forEach { addItem(ClipData.Item(it)) } }
+    context.startActivity(Intent.createChooser(intent, L("Поділитися")))
 }

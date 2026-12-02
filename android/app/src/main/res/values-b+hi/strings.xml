@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"कादरी पर प्रोफ़ाइल"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"पसंद, टिप्पणी और वीडियो अपलोड करने के लिए एक स्थानीय प्रोफ़ाइल बनाएँ."</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"स्थानीय खाता बनाएँ"</string>
+    <string name="kadr_d5baefbf5017d9b5">"इस रूप में जारी रखें @%1$s"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"प्रोफ़ाइल खोल नहीं सका."</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"विन्यास बहाल करें (R)"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"खाता के बिना देखें"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"प्रोफ़ाइल फोटो"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"फोटो चुनें"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"अगला"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"फोटो छोड़ें"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"फोटो खोल नहीं सका."</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"उपयोक्ता नाम"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"@username अन्य लोगों को आपका प्रोफ़ाइल ढूंढने देता है."</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"उपयोक्ता नाम"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"आपका नाम"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"नाम"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"प्रोफ़ाइल वर्णन"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"समाप्त"</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"अनुप्रयोग उच्चारण"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"प्रोफ़ाइल पृष्ठभूमि जोड़ें"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"फोटो या बैनर से स्वचालित"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"चयनित"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"स्थिर उच्चारण"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"पोस्ट"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"अनुयायी"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"फ़ॉलो किए गए"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"निम्न"</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"फॉलो करें"</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"संदेश"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"सेटिंग्ज़"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"साझा करें"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"अधिक"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"खाता से लॉगआउट करें"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"लेखक के बारे में"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"सेव किए गए संदेश"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"वार्तालाप में वापस जाएँ"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"प्रोफ़ाइल खोलें@ info: whatsthis"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"सहेजे गए के बारे में"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"संदेश"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"संदेश पाठ"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"संदेश भेजें"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"संलग्नक जोड़ें"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"फोटो"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"आवाज संदेश"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"पोस्ट"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"डाक भेजें"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"फ़ाइल"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"फोटो वालपेपर"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"वालपेपर मिटाएँ"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"वार्तालाप पिन करें / अनपिन करें"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"नोट्स, लिंक, फोटो और फ़ाइल यहाँ रखें. यह अनुप्रयोग पुनः शुरू करने के बाद उपलब्ध रहते हैं।"</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"@ के साथ गपशप प्रारंभ करें"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"जवाब"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"को जवाब दें: "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"संपादन"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"सेव करें"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"रद्द करें"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"मिटाएँ (D)"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"टिप्पणियों, लिंक तथा संलग्नक के लिए आपका निजी गपशप. यह वर्तमान में इस उपकरण पर संग्रहित है, प्रत्येक खाते के लिए अलग से."</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"संदेशों को सहेजें"</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"संवाद"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"सभी"</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"पिन्ड"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"मीडिया के साथ"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"आपके संदेश"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"संवाद प्रारंभ करने के लिए लॉगइन करें."</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"साइन इन करें"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"अभी कोई क्रिया नहीं"</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"कोई संवाद नहीं मिला"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"इसमें नए विचार, विचारधाराएँ और विचारधाराओं के अनुयायी शामिल होते हैं।"</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"अन्य क्वैरी की कोशिश करें, फ़िल्टर बदलें या नया गपशप प्रारंभ करें."</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"आपका अनुसरण करना शुरू किया"</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"आपका पोस्ट पसंद आया"</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"टिप्पणी छोड़ा"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"उपयोक्ता"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"ड्राफ्ट: "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"संलग्नक"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"नोट्स, लिंक, फोटो तथा फ़ाइलेंName"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"अनपिन"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"पिन"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"संदेश मिटाएँ"</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"प्रोफ़ाइल खोलें"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"आपका कैडर"</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"आपकी कहानी यहाँ शुरू होती है."</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"पोस्ट करने के लिए लॉगइन करें, पसंदीदा सहेजें और चैट करें. इसका कोई खुला स्रोत नहीं है।"</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"ईमेल"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"लॉगइन ईमेल प्राप्त करें"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"गूगल के साथ जारी रखें"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"अपना ईमेल भरें."</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"डाक जाँचें"</string>
+    <string name="kadr_4cc82a41bb0687c5">"हमने%1$s को एक ईमेल भेजा. कोड भरें. यदि ईमेल में लॉगइन बटन है, तो आप इसकी लिंक की नक़ल बनाकर इसे यहाँ चिपका सकते हैं."</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"मेल से कोड या लिंक"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"अन्य ईमेल इस्तेमाल करें"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"प्रोफ़ाइल बनाएँ"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"लोग कैसे आपसे मिल सकते हैं?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"आपका उपयोक्ता नाम कादर में अद्वितीय है. 3-30 अक्षरों का प्रयोग करें:a–z, अंक, बिंदु या अधोरेखा."</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"प्रोफ़ाइल फोटो चुनें"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"फोटो जोड़ने के लिए सिलेबस को छुएँ"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"प्रोफ़ाइल बनाएँ"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"नाम और उपयोक्ता नाम जाँचें."</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"सर्वर लॉगइन पुष्टि करने में असफल."</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"एप्पल ने लॉगइन की पुष्टि नहीं की है."</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"यह लॉगइन लिंक नहीं है."</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"कुंजीपट में सत्र सुरक्षित नहीं कर सका."</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"सत्र सहेजने में असफल."</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"लॉगइन नहीं कर सका. अपने मेल और कोड की जाँच करें."</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" · संपादित"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"आवाज संदेशName"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"फ़ाइल खोलें"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"पोस्ट देखें"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"जवाब: "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"सिंक"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"खाता"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"लॉगइन के बिना देखें"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"कनेक्शन"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"सर्वर उपलब्ध"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"कोई कनेक्शन नहीं"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"सत्यापित कर रहा है..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"मीडिया फ़ाइलें"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"उपलब्ध अपलोड"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"भंडारण अस्थायी रूप से अनुपलब्ध"</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"अंतिम सिंक"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"अभी तक पूरा नहीं हुआ"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"इसमें अपेक्षित परिवर्तन हैं"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"यह यंत्र सफल सिंक्रोनाइज़ेशन तक उपकरण पर रहता है।"</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"समाप्त नहीं कर सका"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"सिंक दोहराएँ"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"सर्वर से संपर्क नहीं कर सका."</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"फ़ाइल खाली है."</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"अपलोड के दौरान फ़ाइल बदल गया."</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"प्रकाशन औज़ारName"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"गिनती के रूप में छुपाएँ"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"एलबम फ़ॉर्मेट"</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"फ़ॉर्मेट"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"कोलाजेट बनाएँ"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"टैम्प्लेट"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"ग्रिड"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"खड़ा फीड"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"मोज़ेक"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"कॉलाज स्पेसिंग"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"स्पेसिंग: 0-32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"फोटो कैप्शन %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"शीर्षक"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"आवरण फ्रेम चुनें"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s सेकण्ड"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"फ्रेम समय सेकण्ड में"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"वीडियो काटें"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"मूल संरक्षित है"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"वीडियो सीमा"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"सेकण्ड में प्रारंभ और अंत"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"प्रारंभ"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"अंत"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"लागू करें"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"सीमा जाँचें."</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"एक कोलाज के लिए कम से कम दो तस्वीरों की आवश्यकता होती है।"</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"इस परिवर्तन के लिए डाटा सिंक्रोनाइज़ करने के लिए बहुत बड़ा है."</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"पसंद करें"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"टिप्पणियाँ"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"अभी तक कोई वीडियो नहीं है"</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"इनके लेखों को देखने के लिए लेखकों का अनुसरण करें।"</string>
+    <string name="kadr_de57206c51381643" formatted="false">" सिंक्रोनाइज़ेशन के लिए इंतजार कर रहा है"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"ध्वनि चालू करें"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"ध्वनि बन्द करें"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"ध्वनि मौन"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"ध्वनि सक्षम करें"</string>
+    <string name="kadr_bf2b07380ccaa58f">"खोलें@ action %1$s प्रोफ़ाइल"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"डेमो वीडियो लेखक"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"पसंदीदा मिटाएँ"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"सहेजे गए से हटाएँ"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"ठहरा"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"वीडियो ठहराएँ"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"बजाने की स्थिति"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s / %2$s सेकण्ड"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"वीडियो बजाएँ"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"बजाएँ"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", पिन्ड"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"आपका निजी गपशप"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"सहेजे संदेश, निजी चैट, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"अधिक"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"पूरा वर्णन खोलें"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"फ़ीड"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"प्रोफ़ाइल"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"जोड़ें"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"इनबॉक्स"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"साइन आउट करें"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"नया संवाद"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"प्रोफ़ाइल संपादित करें"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"खोजें"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"संवाद फ़िल्टर"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"पूर्ण स्क्रीन मोड"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"प्रोफ़ाइल क्यूआर कोड"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"फोटो या वीडियो चुनें"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"बैनर मिटाएँ"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"प्रोफ़ाइल फोटो बदलें"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"बैनर बदलें"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"यह स्थान अभी तक स्थानीय लोगों के लिए उपलब्ध नहीं है।"</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"फोटो @"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"लेखक स्पेस"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"खाता बनाएँ"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"सहेजे गए वीडियो"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"कोई सहेजा गया वीडियो नहीं"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"इस उपकरण में वीडियो को सहेजने के लिए कृपया लॉगइन करें."</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"इस वीडियो को यहाँ जोड़ने के लिए नीचे दिए गए पसंदीदा पर क्लिक करें।"</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"लोग, पोस्ट और # टैग"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"सभी"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"लोग"</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"इतिहास साफ करें"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"कुछ नहीं मिला"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"एक अलग नाम, वर्णन या # टैग का प्रयोग करें."</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"लेखक"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"फोटो तथा वीडियो"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"हालिया खोज"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"में"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"स्थानीय डाटा खोल नहीं सका."</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"उपयोक्ता नाम में 3-24 लैटिन अक्षर, संख्याएँ या _ होना चाहिए."</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"यह @username पहले से प्रयोग में है. कम से कम एक अक्षर बदलें."</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"अपना नाम भरें."</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"प्रोफ़ाइल सहेज नहीं सका."</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"पहले लॉगइन करें."</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"नाम में 1 से 200 अक्षरों के बीच होना चाहिए."</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"प्रोफ़ाइल छवि सहेज नहीं सका."</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"वीडियो अवतार सहेज नहीं सका."</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"बैनर सहेजा नहीं जा सका."</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"एकल वीडियो या फोटो एलबम चुनें."</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"पोस्ट सहेजा नहीं जा सका. उपलब्ध भंडारण जाँचें."</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"बैकअप पुनर्प्राप्ति पूर्ण होने तक कृपया प्रतीक्षा करें."</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"स्थानीय डाटा लिखने योग्य नहीं है."</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"स्थानीय डाटा सहेजने में असफल. जगह बनाएँ और फिर कोशिश करें."</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"रिकॉर्डिंग प्रारंभ करें"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"रिकॉर्डिंग रोकें"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"रिकॉर्ड किया गया. भेजने से पहले आप सुन सकते हैं."</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"सुनो"</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"भेजें"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"आईओएस विन्यास में माइक्रोफोन पहुँच की अनुमति दें."</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"रिकॉर्डिंग...3मिनट तक"</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"सेव किया गया"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"चालू"</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"बन्द"</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"आपके लिए"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"एक्सप्लोर करें"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"गपशप"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"क्रिया"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"पोस्ट वर्णन"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"कोई वर्णन नहीं"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"क्या आपका मन है?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"हो गया"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"यात्रा"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"संगीत"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"खेल"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"फिल्में"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"कला"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"प्रौद्योगिकी"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"प्रकृति"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"भोजन"</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"खेल"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"हास्य"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"फोटो"</string>
+    <string name="kadr_27cd4734c9c724e6">"फोटो %1$s के %2$s"</string>
+    <string name="kadr_6ab2caf995be372d">"फोटो %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"फोटो क्षेत्र चुनें"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"दो उँगलियों से फोटो खींचना और ज़ूम करना।"</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"संग्रह में"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"नया संग्रह"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"नाम"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"निजी नोट"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"नोट्स"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"केवल आप देख सकते हैं."</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"पिछला पोस्ट"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"पोस्ट का प्रकार"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"वीडियो"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"फोटो"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"गति"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"दिलचस्प नहीं"</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"इस तरह के और"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"लेखक छुपाएँ"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"ब्लॉक लेखक"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"पोस्ट संपादित करें"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"टिप्पणी जमा करें"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"अनुक्रम"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"नया"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"लोकप्रिय"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"लेखक से"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"टिप्पणी के लिए लॉगइन करें"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"टिप्पणी लिखें"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"टिप्पणी सहेज नहीं सका."</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"अभी कोई टिप्पणी नहीं"</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" लेखक"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"संवाद करने के लिए लॉगइन करें"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"जवाब भेजें@ info: whatsthis"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"पिन / अनपिन"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"कमांड"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"सभी पोस्ट"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"चित्र, वीडियो और फोटो"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"आँकड़े"</string>
+    <string name="kadr_014d9d168aa977b9">"पसंदीदा: %1$s"</string>
+    <string name="kadr_ac209022ef93f490">"निम्न: %1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"आपका लाइब्रेरी"</string>
+    <string name="kadr_36d49bba5583a553">"सहेजा:%1$s · मसौदा:%2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"पसंद"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"पोस्ट जो आपको पसंद आया"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"आपकी टिप्पणियाँ"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"संवाद में वापस जाएँ"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"डिजाइन, लाइब्रेरी, गोपनीयता तथा अनुप्रयोग"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"यहाँ अभी कोई पोस्ट नहीं है"</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"क्यूआर कोड"</string>
+    <string name="kadr_dffcff971a1d72f9">"प्रोफ़ाइल क्यूआर कोड @%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"पृष्ठभूमि"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"कोड"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"रंगदानी"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"प्रथम रंग"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"द्वितीय रंग"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"पृष्ठभूमि पैटर्न"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"पैटर्न"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"क्यूआर कोड पृष्ठभूमिName"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"गोल क्यूआर कोड मार्कर"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"गोल चिह्न"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"यह सफेद पृष्ठभूमि पर एक सफेद रेखा के साथ अंकित है। रंग और आकार के अनुसार इसका आकार बदलता है।"</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"कोड दृश्य"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"क्यूआर कोड उत्पन्न नहीं कर सका. फिर कोशिश करें."</string>
+    <string name="kadr_73081346de28c243" formatted="false">"क्यूआर कोड भेजें"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"आपके डिजाइन के साथ छवि"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"लिंक की नक़ल बनाएँ"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"लिंक नक़ल किया गया"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"क्यूआर कोड स्कैन करें"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"कैमरा के लिए सेंसर का प्रयोग किया जाता है।"</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"सेव किए गए"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"प्रोफ़ाइल शैली"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"अपने प्रोफ़ाइल की असली दिखती है. एक शैली चुनें, यह तुरंत लागू होगा."</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"खाका कॉन्फ़िगर करने के लिए लॉगइन करें."</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"चुनें"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"चुना गया: "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"चुनें: "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"आपका प्रोफ़ाइल"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"एक फोटो, उपयोक्ता नाम और अपने स्वयं के वीडियो जोड़ने के लिए एक खाता बनाएँ."</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"फोटो बदलें"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"नाम संपादित करें"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"उपयोक्ता नाम संपादित करें"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"उपयोक्ता नाम"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"नाम"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"अद्वितीय @username: 3-30 लैटिन अक्षर, संख्या, बिंदु, या _."</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"अद्वितीय @username: 3-24 लैटिन अक्षर, संख्या, या _."</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"ब्लॉक"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"बैनर वीडियो खोल नहीं सका."</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"यह वीडियो बजाया नहीं जा सकता है."</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"वीडियो पूर्वावलोकन बनाने में असफल."</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"फोटो खोल नहीं सका."</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"बैनर फोटो सहेज नहीं सका."</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"फोटो. "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"वीडियो "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"नया पोस्ट"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"#यात्रा #प्रेरणा"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"स्थान जोड़ें"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"पोस्ट बन्द करें"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"ड्राफ्ट"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"मीडिया को पुनः अनुक्रमित या मिटाएँ"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"अपनी कहानी बनाएँ"</string>
+    <string name="kadr_53c815f3db34302b">"मीडिया ·%1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"पोस्ट के बारे में"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"पूर्वावलोकन के लिए टैप करें. एक कवर चुनने या इसे मिटाने के लिए पंक्ति को बाएँ स्विच करें. फोटो को पुनः क्रमबद्ध करने के लिए संपादन पर क्लिक करें."</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"पोस्ट और मसौदा अब इस आईफोन पर संग्रहीत हैं."</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"लोड कर रहा है..."</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"फोटो जोड़ें"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"वीडियो चुनें"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"अपने पोस्ट का वर्णन जोड़ें"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"औज़ार, शीर्षक तथा उपस्थिति"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"टिप्पणी स्वीकारें"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"सिर्फ मैं"</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"प्रकाशित करें"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"ड्राफ्ट सहेजें"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"ड्राफ्ट · "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"फोटो चुनें"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"दृश्य"</string>
+    <string name="kadr_94496cfd4edf3476">"इन फ़ाइलों को आयात नहीं कर सका:%1$s. बाकी फ़ाइलों को जोड़ा गया था।"</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"पूर्वावलोकन"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"कवर"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"इसकी क्षमता 2,200 दर्शकों की है।"</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"पोस्ट सहेजा नहीं जा सका."</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"पोस्ट सहेजें?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"संपादक बन्द करें"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"जारी रखें"</string>
+    <string name="kadr_68b7be5b27055e64">"फोटो %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"Twilight (तेज प्रकाश)"</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"महासागर"</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"ऑरोराstar name"</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"पीचcolor"</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"सफ़ाईर"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"लैवेंडर"</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"मंगा"</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"मिंट"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"ग्रेफाइट"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"रूबी"</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"दोपहर"</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"आधी रात"</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"कोई नहीं"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"कक्षाएँ"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"तरंग"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"बिन्दु"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"विकर्ण"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"रिंग्स"</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"तारामंडल"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"रेज़"</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"पुष्पक्रम"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"किनारा"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"विशेषता या विन्यास ढूंढें"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"खाता, कनेक्शन तथा अपलोड"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"अपडेट"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"हाप्टिक फीडबैक"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"स्वचालित ध्वनि"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"प्लेबैक गति"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"कौन गपशप प्रारंभ कर सकता है"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"प्रतिबंधित उपयोक्ता"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"ब्लॉक किया गया"</string>
+    <string name="kadr_97ae3286724d659a">"अनब्लॉक @%1$s"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"टिप्पणी शब्द फ़िल्टरName"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"अल्पविराम से अलग शब्द"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"कैश"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"बैकअप"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"बैकअप बहाल करें"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"सर्वर खाता लॉगइन द्वारा बहाल किया जाता है. स्थानीय प्रोटोटाइप अभिलेखागार केवल स्थानीय मोड में उपलब्ध हैं."</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"अनुप्रयोग भाषा"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"पहुँच"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"पाठ आकार, वॉयसओवर, गति की कमी, पारदर्शिता - iOS तंत्र विन्यास"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"प्रोफ़ाइल तथा उपस्थिति"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"शैली, उच्चारण, लिंक तथा क्यूआर कोडName"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"क्यूआर कोड"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"ग्रेडिएंट, पैटर्न तथा साझा"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"प्रोफ़ाइल पूर्वावलोकन"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"पोस्ट तथा विश्लेषण"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"पोस्ट, ड्राफ्ट तथा आंकड़े"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"मेरे पोस्ट"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"संपादन, कवर तथा निजी नोट्स"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"मेरे आंकड़े"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"इस उपकरण पर डाटा"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"लाइब्रेरी"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"सहेजे गए, संग्रह तथा इतिहास देखें"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"संग्रह तथा सहेजा गया"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"इतिहास देखें"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"देखना जारी रखें"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"फीड तथा प्लेबैक"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"रुचि, ऑडियो और वीडियो गति"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"मेरे रुचि"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"गोपनीयता तथा संचारName"</string>
+    <string name="kadr_0388132352634024" formatted="false">"संदेश, ब्लॉक तथा शब्द फ़िल्टर"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"डाटा तथा सिंक"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"कनेक्शन्स, कैश तथा स्थानीय बैकअप"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"अनुप्रयोग"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"हाप्टिक फीडबैक, पहुँचता और अद्यतन"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"आपका स्थान"</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"आपकी पसंद"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"अनुप्रयोग व्यवहार"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"सभी वर्गों में कार्यों की संख्या समान होती है।"</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"उपस्थिति"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"शैली"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"उच्चारण"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"आपके बारे में"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"लेखक से मिलिए"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"बायाँ"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"प्रोफ़ाइल विषय- वस्तु"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"वीडियो बैनर प्रारंभ फ्रेम"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"पिन किए पोस्ट"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"प्रोफ़ाइल साझा करें"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"कनेक्शन और भंडारणName"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"स्थानीय डाटा"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"स्थानीय मॉडल की प्रतियां उपलब्ध हैं। इसका उपयोग रिकॉर्डिंग और रिकॉर्डर के लिए किया जाता है।"</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"आपकी सामग्री"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"विश्लेषण"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"इस उपकरण पर आंकड़े सर्वर-साइड विश्लेषण से अलग संग्रहित किए जाते हैं।"</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"इंटरैक्टिव"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"के- एड्रेस"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"यह प्रोफ़ाइल अभी स्थानीय रूप से उपलब्ध नहीं है."</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"सर्वर खाता के लिए सिंक्रोनाइज़ेशन इस्तेमाल करें. बहु खाता साझा कैश निर्यात अक्षम है."</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"स्थानीय डाटा बहाल करें?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"वर्तमान प्रोफ़ाइल तथा पोस्ट बैकअप द्वारा प्रतिस्थापित होंगे."</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"बहाल करें"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"पोस्ट संपादन"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"वर्णन"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"निजी डाक"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"सिर्फ आपके लिए उपलब्ध"</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"फोटो संख्या"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"गपशप प्रारंभ करने के लिए इस उपयोक्ता को फॉलो करें."</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"डाटा लोड नहीं कर सका. फिर कोशिश करें."</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"संदेश में 1 से 4000 अक्षर होना चाहिए."</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7 दिन"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30 दिन"</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90 दिन"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"आंकड़े अवधि"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"दृश्य"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"चार्ट मेट्रिक"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"इस दिन को देखने के लिए आप ग्राफ को छुए और सही मूल्य देखें।"</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"सक्रिय दिन"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"अधिकतम प्रति दिन"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"प्रोफ़ाइल अब"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"पोस्ट फ़ॉर्मेट"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"प्रत्येक दिन के दौरान विभिन्न पोस्टों को देखा गया है। फिर भी, यह संख्या बढ़ने से नहीं रोकती है। इस प्रकार के विभिन्न प्रकार के व्रतों को प्रत्येक दिन एक बार किया जाता है। पोस्ट को बनाने की तिथि के अनुसार समूहीकृत किया जाता है; अनडेटेड पोस्ट केवल कुल में दिखाई देते हैं। वर्तमान में, नए शोधों ने विकास के बजाय विकास की दिशा में प्रगति की है। पृष्ठभूमि तीव्रता चयनित अवधि में दृश्यों तथा पोस्ट का अनुसरण करती है."</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"आंकड़े कैसे पढ़ें"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"पोस्ट प्रति अवधि"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"इस अवधि में देखें"</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"दिन के अनुसार पोस्ट"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"दिनों के अनुसार देखे गए वस्तुएँ"</string>
+    <string name="kadr_f3ae3454e3c8579b">"वीडियो %1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"फोटो ·%1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"इस उपकरण में डाउनलोड किए गए मौज़ूदा डाटा. पूर्ण सर्वर-साइड पहुंच विश्लेषण अभी तक जुड़ा नहीं है।"</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"इस उपकरण के आंकड़े."</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" प्रत्येक दिन के लिए अलग-अलग दृश्य गिनती की जाती है। आपके मसौदे प्रकाशित पोस्ट से बाहर हैं."</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" पुराने रिकॉर्डों में प्रत्येक पोस्ट का केवल सबसे हालिया दृश्य होता है, इसलिए पहले दिनों के अपूर्ण हो सकते हैं।"</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"दिन"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"मात्रा"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"चयनित दिन"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"इस अवधि के लिए कोई डाटा उपलब्ध नहीं है"</string>
+    <string name="kadr_010ec971a3396e06">"वीडियो: %1$sफोटो: %2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"अभी कोई क्रिया नहीं"</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"शांत अवधि के बाद कोई क्रिया है"</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"पिछला अवधि जैसा ही"</string>
+    <string name="kadr_1eea7bd378d88ea7">"पिछले अवधि के साथ तुलना में%1$s"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"सॉफ्टस्टार्ट"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"आप धीरे-धीरे लय मिल रहा है."</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"सक्रिय अवधि"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"ऊर्जा से भरा"</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"वातावरण"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"न्यूनतम"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"सिनेमाई"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"चमकीला"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"पीचcolor"</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"मिंट"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"बैंगनी"</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"नीला"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"गुलाबी"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"लोग जिन्हें मैं फॉलो करता हूँ"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"कोई नहीं"</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"पूर्ण छवि"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"वर्ग"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"पोर्टेट"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"तारीख़ द्वारा"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"लेखक द्वारा"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"मीडिया क़िस्म द्वारा"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"स्वागत पाठ"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"HTTPS लिंक, स्पेस से अलग"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"सेकण्ड में प्रारंभ करें"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"तीन तक"</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"प्रथम संग्रह का नाम"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"संग्रह"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"संग्रह"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"सभी सहेजे गए"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"नया संग्रह"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"संग्रह नाम"</string>
+    <string name="kadr_60b85cc257c3f5fc">"पोस्ट: %1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"संग्रह कवर"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"अन्य संग्रह में सभी खिसकाएँ"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"खिसकाएँ"</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"इतिहास"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s / %2$s सेकण्ड"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"रुचि"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Kadr"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"ठीक है"</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"अद्यतन"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"नया अनुप्रयोग संस्करण संस्थापित है."</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"क्या नया है · "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"विन्यास → अद्यतन"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"इंटरफेस भाषाएँ तथा स्थिर प्रोफ़ाइल"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"अंग्रेजी भाषा मुख्य भाषा है। यह भाषा फ़िलिपीन्ज़ की आधिकारिक भाषा है।"</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"भाषा, साहित्य और संस्कृति के क्षेत्र में उनकी अपार उपलब्धियाँ हैं।"</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"स्थिर प्रोफ़ाइल स्क्रॉल, फोटो, धुंधला, पृष्ठभूमि रंग."</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"उपकरण भाषा"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"इंटरफेस पाठ, त्रुटियाँ, संकेत, पहुँच लेबल और अद्यतन नोट्स बंडल भाषा संसाधनों का उपयोग करते हैं। इसका प्रकाशन अंग्रेजी भाषा में होता है और इसका प्रकाशन गूगल द्वारा किया जाता है। आपके संदेश, नाम और पोस्ट उनकी मूल भाषा में बने रहेंगे."</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"क्षेत्रीय फ़ॉर्मेट"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"तारीख़ तथा संख्याएँ तंत्र लोकेल के अनुरूप हैं. यह क्षेत्र स्थानीय जनजातियों के लिए एक महत्वपूर्ण स्थल है। अनुवाद में प्रारूप तर्कों को पाठ से अलग-अलग जाँचा जाता है।"</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"प्रोफ़ाइल स्क्रॉल को सुचारू करें"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"यह अस्थिरता और अस्थिरता के कारण उत्पन्न होती है। फोटो, ब्लर और ग्रेडिएंट एक साथ चल सकते हैं। अपरिवर्तनीय परिवर्तनों को पुनः प्राप्त करने के लिए, या तो एक नया रंग चुनना होगा या फिर एक पुराना रंग बदलना होगा।"</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"नया प्रतीक, क्यूआर पृष्ठभूमि तथा सहेजे संदेश"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"एक नया लोगो बिना अक्षरों के: एक सॉफ्ट फ्रेम और एक खेल प्रतीक।"</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"एक नीला और हरा पृष्ठभूमि एक परतदार प्रतीक कम्पोजर प्रतीक के साथ."</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"12 पैलेट और 12 आपके QR कोड पृष्ठभूमि के लिए पैटर्न."</string>
+    <string name="kadr_14412c788af470db" formatted="false">"पाठ, लिंक, तस्वीर और फ़ाइल के लिए एक निजी सहेजा संदेश गपशप."</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"अनुप्रयोग प्रतीक"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"iOS ऐप एक नया एप्लिकेशन आइकन का उपयोग करता है। फ्रेम और खेल प्रतीक अलग वैक्टर परत हैं। यह प्रणाली कांच की सामग्री, प्रतिबिंब और गहराई को दर्शाती है।"</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"रंगदानी तथा सरलता"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"एक नीला और हरा रंग का पृष्ठभूमि, एक हल्का केंद्र प्रतीक और नरम कोने। इस आइकन में अक्षर K, पाठ या छोटे सजावटी विवरण नहीं हैं।"</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"अधिक क्यूआर पृष्ठभूमिName"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"नए रंगों और पैटर्न में ग्रिड, विकर्ण, अंगूठियां, नक्षत्र, किरण, पुष्प, मोज़ाइक और परिधि शामिल हैं। रंगदानी पृष्ठभूमि शीट में ग्रिड का उपयोग करता है. कोशिकाओं में एक अलग कोशिका कोशिकामंडल होता है। लाइव स्क्रीन और निर्यातित छवि समान पैटर्न ज्यामिति का उपयोग करते हैं।"</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"इनबॉक्स में सहेजे संदेश"</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"सहेजे संदेश लॉगइन के बाद आपके वार्तालापों के शीर्ष पर रहते हैं. यह पाठ, लिंक, तस्वीरें, आवाज संदेश, फ़ाइलें, साझा पोस्ट, खोज, संपादन और मिटाने का समर्थन करता है। प्रत्येक खाता अलग डेटा और ड्राफ्ट है जो एप्लिकेशन रीस्टार्ट से बच जाता है।"</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"सर्वर भंडारण के लिए तैयार"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"इसका मुख्य उद्देश्य है कि एक स्थिर संदेश UUID और खाता स्वामित्व के साथ अपने स्वयं के भंडारण इंटरफेस है। वर्तमान में यह स्थान हरियाणा राज्य में है। इसके संदेश, संलग्नक, मसौदे और मिटाने के लिए नियमित चैट सिंक्रोनाइज़ेशन से बाहर रहते हैं जब तक समर्पित सर्वर भंडारण जुड़ा है।"</string>
+    <string name="kadr_d352236519023da3" formatted="false">"रंगीन आंकड़े तथा स्वचालित स्विच"</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"यह एक 30-दिन की अवधि के साथ 7/30/90 दिन के लिए एक अंतर्क्रियाशील ग्राफ के साथ नया आंकड़े स्क्रीन है।"</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"इसका रंग नीला होता है और इसकी पत्तियाँ छोटी होती हैं।"</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"इसका प्रयोग मुद्रण तथा पाठ के स्थान पर किया जाता है।"</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"वास्तविक डाटा से आंकड़े"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"दैनिक चार्ट देखे गए पोस्ट और नए पोस्ट, पिछले अवधि के साथ तुलना, सटीक दैनिक मूल्य, सक्रिय दिनों और दैनिक अधिकतम दिखाते हैं। निष्क्रिय दिन शून्य दिखाएँ. कोई भी विकास प्रतिशत तब नहीं बनाया जाता है जब पूर्व डेटा अनुपस्थित हो।"</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"प्रोफ़ाइल तथा फ़ॉर्मेट"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"वर्तमान पोस्ट, पसंद, अनुयायी और टिप्पणी अलग-अलग दिखाई देती हैं। एक रिंग चार्ट फोटो-टू-वीडियो अनुपात दिखाता है। अन्य प्रोफ़ाइल कभी भी आपका निजी दृश्य इतिहास शामिल नहीं करते हैं."</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"लाइव वालपेपर"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"रंगों को कोई गतिविधि के साथ शांत रहता है और दृश्य और पोस्ट बढ़ने के रूप में समृद्ध हो जाता है। एक निचला ढाल धीरे-धीरे बढ़ता है और शून्य पर छिपा रहता है। वायुमंडलीय दबाव कम करने के लिए।"</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"अधिक सटीक गणना"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"एक ही पोस्ट पर बार-बार ठहराव दैनिक गिनती में वृद्धि नहीं करता है। प्राचीन इतिहास संरक्षित है और अपूर्ण ऐतिहासिक डेटा चिह्नित है। पूर्ण सर्वर-साइड पहुंच विश्लेषण अभी तक जुड़ा नहीं है। प्रोफ़ाइल कुल उपकरण में डाउनलोड डाटा का उपयोग करता है."</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"उद्देश्य द्वारा स्विच"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"हप्तिक प्रतिक्रिया, स्वचालित ध्वनि, टिप्पणी, पोस्ट गोपनीयता और छिपी पसंद मूल यूआईएसवीच नियंत्रण का उपयोग करते हैं। इस प्रकार के परिवर्तनों को बिना किसी त्रुटि के पूरा किया जा सकता है।"</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"बड़ा क्यूआर कोड तथा पूर्ण स्क्रीन पृष्ठभूमिName"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"इसका मुख्यालय मध्य प्रदेश के लखनऊ में है।"</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"यह वृत्त और समतल सभी वृत्तों के मध्य में होता है।"</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"तीनों ग्रहों के बीच का अंतराल 100 प्रकाशवर्ष है; यह ग्रहों की कक्षाओं में स्थित है।"</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"केंद्रित कोड"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"एक बड़ा, उच्च-विभेदन क्यूआर कोड, नरम कोनों के साथ, छोटे कार्ड की जगह लेता है। इसका नाम और उपयोक्ता नाम इसके नीचे बैठता है, एक पृष्ठभूमि के साथ जो स्क्रीन को भर देता है।"</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"कंप्रेस नियंत्रण"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"इसकी मुख्य शाखाएँ हैं- कोश, उपकोश और उपसंहार। रंगदानी, मनपसंद ग्रेडिएंट रंग और पैटर्न एक मूल शीट में खोलें. पृष्ठभूमि परिवर्तन क्यूआर कोड को पुनर्जीवित नहीं करते हैं."</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"उपस्थिति तथा साझेदारी"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"आपके सहेजे गए खाता विन्यास कार्य जारी रखें. क्यूआर कोड छवि भेजने या अपने प्रोफ़ाइल लिंक की नक़ल करने के लिए साझा शीट का उपयोग करें."</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"संगठित विन्यास तथा आपका क्यूआर कोडName"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"सभी स्टूडियो विशेषताओं को सात स्पष्ट रूप से परिभाषित सेटअप श्रेणियों में समूहीकृत किया गया है।"</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"सभी प्रकार के कार्यों में विशेषज्ञता प्राप्त करने की क्षमता।"</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"नए क्यूआर कोड सॉफ्ट कोने, ग्रेडिएंट, पैटर्न और छवि निर्यात के साथ।"</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"एक नियंत्रण केंद्र"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"यह अलग-अलग अध्ययनों के आधार पर किया जाता है। सात श्रेणियों प्रोफ़ाइल उपस्थिति, पोस्ट और विश्लेषण, लाइब्रेरी, फीड और प्लेबैक, गोपनीयता और संचार, डेटा और सिंक, और ऐप प्राथमिकताओं को व्यवस्थित करते हैं। प्रत्येक वर्ग में कुछ विशेष विशेषताएँ होती हैं।"</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"सभी विशेषताएँ सहेजी गईं"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"मसौदे, पोस्ट संपादन, पिनिंग, संग्रह और कवर, निजी नोट्स, इतिहास, देखना जारी रखें, स्थानीय आंकड़े, रुचि, उच्चारण, ब्लॉक, शब्द फ़िल्टर और स्थानीय बैकअप उपलब्ध रहते हैं।"</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"अक्षर के साथ क्यूआर कोड"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"एक ग्रेडिएंट कार्ड, चार रंग पैलेट, अनुकूलित रंग, चार पैटर्न, मार्कर विकल्प और छवि साझा करने के साथ एक अलग क्यूआर स्क्रीन। इसका उपयोग मुद्रण के लिए किया जाता है। एक स्थिर रेखा के चारों ओर एक वृत्ताकार क्षेत्र होता है।"</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"तयशुदा नेविगेशन तथा नया फोटो दृश्य"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"1. गूगल खोज बटन के बिना चैट स्विचर और बटन ऊपरी पट्टी में डॉक किए जाते हैं।"</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"पोस्टिंग में वापस जाने के लिए तंत्र पीछे बटन और गेस्ट"</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"इनमें से कुछ चित्रों में कमल और पुष्पों के साथ कमल की पत्तियां दिखाई देती हैं।"</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"तैरते द्वीपों के बिना गपशप"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"फ़िल्टर, नया बातचीत बटन और चैट / गतिविधि स्विचर नेविगेशन पट्टी साझा करते हैं। वे ऊपरी भाग में लटके रहते हैं। वायु और जल के संयोग से एक अणु बनता है।"</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"नेटिव बैक नेविगेशन"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"पोस्ट संपादक मानक बैक बटन का उपयोग करता है। प्रणाली नेविगेशन बैक गेस्ट को संभालता है और अपूर्ण परिवर्तनों को ड्राफ्ट के रूप में सहेजा जाता है।"</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"संकेतक देरी के बिना फोटो"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"एक अधिक सक्रिय बिंदु के साथ एक मूल पृष्ठ संकेतक संख्यात्मक गिनती को बदल देता है। यह वर्तमान फोटो स्थिति को तुरंत अनुसरण करता है, स्क्रॉल एनिमेशन के अंत तक इंतजार किए बिना।"</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"धुंधला पृष्ठभूमि"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"किसी भी दिशा की तस्वीरें अपने स्वयं के सामग्री के धुंधले संस्करण को पृष्ठभूमि के रूप में उपयोग करती हैं। फिट वीडियो अब अप्रयुक्त स्थान को कवर करने वाली काली पट्टी नहीं हैं।"</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"पंक्तिबद्ध द्वीप तथा तंत्र संक्रमण"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"एक संक्षिप्त बातचीत स्विचर बिना ओवरलैप ग्लास।"</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"गपशप सूची में शीर्ष अंतराल कम किया गया."</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"पोस्ट संपादक एक मूल संक्रमण और एक साझा नेविगेशन बार के साथ खुलता है।"</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"गपशप सूची"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"इसका मुख्य उद्देश्य वायुमंडल में कार्बन डाईऑक्साइड को कम करना और वायुमंडलीय प्रदूषण को कम करना है। फ़िल्टर, श्रेणियाँ और नया संवाद बटन अब एक पंक्ति और ऊंचाई साझा करते हैं।"</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"संपादक वर्तमान नेविगेशन स्टैक में एक अलग स्क्रीन के रूप में खुलता है. आईओएस स्क्रीन और टूलबार बटन संक्रमणों को समन्वित करता है, जिसमें वापसी गेस्ट शामिल है। इस प्रकार के यंत्रों का निर्माण भी इसी तरह होता है।"</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"खाता और नए संवाद साफ करें"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"अब इनकी पुस्तकें ऑनलाइन उपलब्ध नहीं हैं।"</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"1. वायुमंडलीय प्रदूषण, वायुमण्डलीय विकिरण और वायुमंडल के कणों का अध्ययन।"</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"अलग चैट और पोस्ट स्क्रीन, नए चैट बुलबुले और वालपेपर."</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"खाली खाता के साथ प्रारंभ करें"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"1. मुद्रण के बाद चित्रों को मुद्रित करने की विधि। ऑनलाइन खाते वास्तविक पोस्ट का उपयोग करते हैं; परीक्षण सामग्री अलग स्थानीय मोड में रहती है।"</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"साइन अप"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"फोटोग्राफ्स रद्द और किया बटन के साथ पूर्ण स्क्रीन कट संपादक में खोलें। नए इनपुट फील्ड्स नेचुरल यूआईटेक्स्टफील्ड नियंत्रणों को तरल ग्लास में उपयोग करते हैं। एक दृश्य चित्र के लिए एक दृश्य चित्र चुनना आवश्यक है।"</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"नई बातचीत"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"एक कोशिका के भीतर एक प्रोटीन और एक प्रोटीन से युक्त एक कोशिक कोशिका। प्रत्येक चैट में एक अलग स्क्रीन, अवतार के माध्यम से प्रोफ़ाइल पहुंच, अलग संलग्नक और भेजें बटन, नए एनिमेटेड बुलबुले और संरक्षित पढ़ने की स्थिति है। इस उपकरण पर प्रत्येक गपशप के लिए फोटो वालपेपर भंडारित हैं."</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"मीडिया तथा पोस्ट"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"पोस्ट संपादक एक अलग पूर्ण स्क्रीन पृष्ठ के रूप में खुलता है, जिसमें कंपैक्ट शीर्ष बटन होते हैं। चैट फोटो, वीडियो और ऑडियो संलग्नक का समर्थन करता है। अन्य दस्तावेज़ क़िस्म अभी उपलब्ध नहीं हैं."</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"ऑनलाइन"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"अद्वितीय उपयोक्ता नामों के साथ क्लाउड खाते."</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"प्रोफ़ाइल, प्रतिक्रियाओं, अनुपालन और चैट का सर्वर सिंक्रोनाइज़ेशन."</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"नया सिंक स्थिति स्क्रीन और स्ट्रीमिंग मीडिया."</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"क्लाउड खाता"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"ईमेल द्वारा कोड या लिंक के उपयोग से लॉगइन करें. 1. स्वामी का संरक्षण करना। उपयोक्ता नाम कादर में अद्वितीय हैं: एक नया उपयोक्ता का नाम कम से कम एक अक्षर से अलग होना चाहिए। 1. एक अलग उपयोक्ता नाम नहीं बनाता है।"</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"ट्रू सिंक"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"प्रोफ़ाइल, पोस्ट, प्रतिक्रियाएं, फॉलो, टिप्पणी, निजी पसंदीदा और संदेश सर्वर एकीकरण हैं। इसका स्थान बदलते हुए स्थानीय रूप से पाया जाता है। मसौदे कभी भी स्वचालित रूप से प्रकाशित नहीं होते हैं. पुराने परीक्षण खाते पहचान सत्यापन के बिना स्थानांतरित नहीं किए जाते हैं।"</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"संदेश"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"इसका प्रयोग वार्तालाप, प्रतिक्रिया और गतिविधियों को खोलने के लिए किया जाता है। यह एक संयोजन के बाद एक संयोजन है। पृष्ठभूमि पुश अधिसूचना अभी कॉन्फ़िगर नहीं है."</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"मीडिया"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"मूल फ़ाइलें बिना ट्रांसकोडिंग के टुकड़ों में अपलोड करें. पूर्णतया समाप्त टुकड़े फिर से अपलोड नहीं किए जाते हैं। दूरस्थ वीडियो समर्थन की तलाश के साथ स्ट्रीमिंग लिंक का उपयोग करते हैं। इसका उपयोग सर्वर के डेटाबेस को संपादित करने के लिए किया जाता है।"</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"कनेक्शन"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"यह कोशिकाओं और ऊतकों में पाया जाता है। यह सर्वर और भंडारण की स्थिति, अंतिम सफल सिंक, अपेक्षित परिवर्तन और एक फिर से कोशिश क्रिया दिखाता है। इसका उपयोग सर्वर के विन्यास पर निर्भर करता है। गूगल और एप्पल को अलग सेटिंग की आवश्यकता होती है।"</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"आपका रंग और आपका प्रोफ़ाइल"</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"10. कोई भी शुल्क नहीं, बिना किसी समय सीमा के।"</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"अनुप्रयोग लहजा: मनपसंद रंग या प्रोफ़ाइल पृष्ठभूमि रंग."</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"नई शैली चयन, अद्यतन क्लासिक प्रोफ़ाइल और तेज सूची."</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"वीडियो अवतार"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"एक फोटो या वीडियो चुनें. मूल वीडियो ट्रांसकोडिंग या अवधि सीमा के बिना संग्रहित किया जाता है और चुपके से लूप करता है। इसका प्रयोग एक स्थिर रेखा के रूप में किया जाता है। स्थानीय भंडारण, बैकअप और मौजूदा सिंक इंटरफेस के माध्यम से स्थानांतरण समर्थित हैं। सर्वर अभी कनेक्टेड नहीं है."</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"अनुप्रयोग में उच्चारण"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"सेटिंग्स → ऐप एक्सेंट में, अपने प्रोफ़ाइल फोटो या बैनर से एक निश्चित रंग या छाया चुनें। सक्रिय नियंत्रण, टैब पट्टी तथा एक्सेंट प्रतीक फिर से प्रारंभ किए बिना अद्यतन करें."</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"एक पूर्ण शैली चयनक"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"एक पूर्ण स्क्रीन छोटे मेनू को बदल देता है, जिसमें बड़े कार्ड प्रत्येक प्रोफ़ाइल शैली और इसकी फोटो पृष्ठभूमि दिखाते हैं। पूर्ण पूर्वावलोकन खोलें तथा शैली लागू करें."</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"तीन क्लासिक प्रोफ़ाइल"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"न्यूनतमवाद एक संक्षिप्त क्षैतिज पहचान और सीमित आंकड़े है। फिल्म एक बड़े कवर, केंद्रित लेआउट और bold टाइपोग्राफी का उपयोग करती है। इसका एक अर्ध-सक्रिय, अर्ध-संतृप्त और अर्ध-असंतृप्त रूप है। इसका डिजाइन अत्यंत सुव्यवस्थित है।"</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"प्रदर्शन तथा बग सुधार"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"वार्तालाप क्रमबद्ध और फ़िल्टर डेटा या क्वेरी परिवर्तन तक कैश किए जाते हैं। वीडियो अवतार केवल तब एक प्लेयर बनाते हैं जब वे दृश्यमान होते हैं और पृष्ठभूमि में ठहर जाते हैं। भारतीय संस्कृति और परंपराओं को संरक्षित किया जाता है। सेल्युलर नेटवर्किंग के लिए सॉफ्टवेयर का उपयोग किया जाता है।"</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"इतिहास अद्यतन करें"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"प्रत्येक नए बिल्ड को स्थापित करने के बाद एक छोटा अद्यतन संदेश दिखाई देता है। इसका बटन सेटिंग्स खोलता है → पूर्ण नोटों के साथ अपडेट करता है। इतिहास में भी इसका उल्लेख मिलता है। इसका निर्माण कमलेश्वर द्वारा किया गया है।"</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"अधिक फोटो और नए संवाद"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"प्रोफ़ाइल तथा संदेश"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"एक बड़ा प्रोफ़ाइल फोटो, एक दृश्य शीर्षक और एक समान प्रतीक. इनबॉक्स में अब एक ग्लास स्विचर, फ़िल्टर मेनू और समान रूप से संरेखित बातचीत पंक्तियाँ हैं।"</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"प्रोफ़ाइल, खोज तथा इनबॉक्स"</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"खोज तथा मीडिया लाइब्रेरी"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"खोज में अब निर्माता और पोस्ट फ़िल्टर, मीडिया पूर्वावलोकन, टैग और हाल ही की खोज शामिल हैं। वायुमंडलीय श्रेणियों को अलग प्रोफ़ाइल पृष्ठों पर स्थानांतरित किया गया। संदेश अब ड्राफ्ट, पिन और संदर्भ क्रियाओं का समर्थन करते हैं।"</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"भेजने से पहले आवाज संदेश रिकॉर्ड करें."</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"प्रोफ़ाइल QR कोड स्कैन कर रहा है."</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"टिप्पणियों, लिंक तथा फ़ाइलों के लिए आपका निजी गपशप. संदेश सर्वर पर भंडारित हैं और आपके उपकरणों के बीच सिंक किए जाते हैं."</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"सर्वर संदेश"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"सहेजे संदेश सर्वर के साथ सिंक करें. पूर्ण संदेश भेजने से पहले फ़ाइलें अपलोड करें. फिर से कोशिश करने पर एक नक़ल नहीं बनाया जाएगा. 1. संकल्प, संकल्पना और क्रियाओं के बीच संबंध।"</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"10. वायुयान के लिए आवश्यक सभी उपकरणों और उपकरणों की आपूर्ति।"</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"ऑपरेशन असफल."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"ईमेल लॉगइन इस्तेमाल करें."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"सहेजा गया डाटा पढ़ नहीं सका. फ़ाइल अपरिवर्तित सहेजा गया."</string>
+    <string name="kadr_05be0b161b4085f9">"परिवर्तनों को सहेजने में असफल: %1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"स्थानीय डाटा अभी तक तैयार नहीं है या सिर्फ पढ़ने योग्य है."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"फ़ाइल उपलब्ध नहीं है"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"इस क्रिया को करने के लिए लॉगइन करें या एक खाता बनाएँ."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"फोटो समर्थित नहीं है."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"खाता बदल गया."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"लेखक ने टिप्पणी अक्षम कर दिया है."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"टिप्पणी में 1-500 अक्षर होना चाहिए."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"सिर्फ पोस्ट लेखक टिप्पणी पिन कर सकता है."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"संदेश में 1-4000 अक्षर होना चाहिए."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"इस उपयोक्ता को पहले फॉलो करें."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"इस उपयोक्ता के लिए संदेश उपलब्ध नहीं है."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"एक फोटो या वीडियो चुनें."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"एक फोटो या वीडियो जोड़ें."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"बैकअप में बहुत सी फ़ाइलें हैं."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"बैकअप में अवैध पथ."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"बैकअप को बहाल करने के लिए पर्याप्त जगह नहीं है."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"अवैध बैकअप डाटा."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"बैकअप से एक मीडिया फ़ाइल गुम है."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"बैकअप को बहाल करने के दौरान खाता बदल गया."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"उपयोक्ता नाम: 3-30 लैटिन अक्षर, अंक, बिंदु या अधोरेखा।"</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"यह @username लिया गया है. कम से कम एक अक्षर बदलें."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"1 से 80 अक्षरों के बीच एक नाम भरें."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"उपयोक्ता"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"नया संवाद प्रारंभ करें"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"एक उपयोक्ता ढूंढें, उन्हें फॉलो करें और संदेश को टैप करें."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"फ़ाइल खोलें"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"पोस्ट संपादित करें"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"नया पोस्ट"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"अपने दृश्य को साझा करें"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"चित्र, वीडियो या पूरी कहानियां - मूल को बिना संपीड़न के रखा जाता है।"</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"मूल जोड़ रहे..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"फोटो या वीडियो जोड़ें"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"कवर"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"कवर बनाएँ"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"ऊपर जाएँ"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"मिटाएँ (R)"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"फोटो कैप्शन"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"पोस्ट वर्णन"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"टैग"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"स्थान"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"एलबम"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"कोलाजेट"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"गैर- विनाशकारी काँटछाँट"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"प्रारंभ, सेकण्ड"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"अंत सेकण्ड (वैकल्पिक)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"फ्रेम कवर, सेकण्ड"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"केवल मैं इसे देख सकते हैं."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"गिनती के रूप में छुपाएँ"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"ड्राफ्ट इस उपकरण पर स्वचालित सहेजा जाता है."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"अवैध वीडियो प्रारंभ"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"अवैध वीडियो अंत"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"अवैध कवर समय"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"वीडियो सीमा जाँचें."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"परिवर्तन सहेजें"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"स्टूडियो"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"डिज़ाइन"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"आपके विचारों के लिए एक जगह"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"प्रोफ़ाइल डिजाइन"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"बनाएँ"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"वापस"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"पोस्ट, सहेजें और चैट के लिए एक प्रोफ़ाइल बनाएँ."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"खाता बनाएँ"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"आपका Kadr प्रोफ़ाइल"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"इस उपकरण पर स्थानीय खाता. सर्वर कनेक्शन के बाद गूगल/ एप्पल लॉगइन उपलब्ध होगा."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"अद्वितीय @username"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"मेरे बारे में"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"फोटो चुना गया"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"स्थानीय खाता में लॉगइन करें"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"लेखक"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"लेखक प्रोफ़ाइल खोलें"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"बंद करें"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"अगला पोस्ट ढूंढें"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"लेखक ढूंढें"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"लोग, फोटो, वीडियो और # टैग"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"नाम या @username के द्वारा ढूंढें"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"हम क्या देख रहे हैं?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"नाम या @username"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"खोज साफ करें"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"साफ करें"</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"खोज मिटाएँ"</string>
+    <string name="kadr_6f96c0f58708d2f4">"लेखक ·%1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"यहाँ अभी कोई लेखक नहीं है"</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"कोई लेखक नहीं मिला"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"प्रोफ़ाइल बनाए जाने के बाद यहाँ दिखाई देंगे."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"अन्य नाम या @nickname की कोशिश करें."</string>
+    <string name="kadr_606c0471eaac7ba4">"पोस्ट ·%1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"कोई पोस्ट नहीं मिला"</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"अन्य वर्णन या # टैग की कोशिश करें."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"फोटो कहानी"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"वीडियो पोस्ट"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"नाम, उपयोक्ता नाम तथा जीवनी"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"फोटो तथा वीडियो अवतारName"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"चार अलग ख़ाका"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"फोटो रंग या लहजा"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"वर्णन, लिंक तथा रुचि"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"अपूर्ण प्रकाशन"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"पसंदीदा पोस्ट"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"संग्रह तथा कवर"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"इतिहास देख रहा है"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"जहाँ से छोड़ा था वहीं जारी रखें"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"विषय जो आप में रुचि रखते हैं"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"प्लेबैक"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"ध्वनि, गति तथा फीड लेआउट"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"पहुँच नियंत्रण"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"छुपे शब्द तथा वाक्यांश"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"सर्वर, भंडारण तथा कनेक्शन स्थितिName"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"मीडिया तथा अस्थायी फ़ाइलें"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"स्थानीय मोड निर्यात तथा बहाल करें"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"बटन इंटरफेस"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"तंत्र विन्यास"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"क्या नया है?"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"अन्य क्वैरी कोशिश करें"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"एक फोटो या वीडियो चुनें. वीडियो को बिना ट्रांसकोडिंग और अवधि सीमा के सहेजा जाता है।"</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"अनब्लॉक"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"सर्वर खाता"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"स्थानीय मोड"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"प्रतीक्षारत परिवर्तन: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"कैश साफ किया गया"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"कैश साफ करें"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"स्थानीय डाटा तथा मीडिया मूल"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"पाठ आकार, गति, कंट्रास्ट तथा स्क्रीन रीडर"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"बैकअप बहाल करें?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"बैकअप उपलब्ध नहीं"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"मूल अभी लोड नहीं किया गया है"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"टिप्पणियाँ ·%1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"एक बातचीत प्रारंभ करें"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"इसका पहला उदाहरण लेखक के लिए प्रेरणा का स्रोत है।"</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" · लेखक"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"लेखक द्वारा पिन किया गया"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"टिप्पणी पसंदीदा"</string>
+    <string name="kadr_cd29c666aab21950">"जवाबः %1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"जवाब रद्द करें"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"टिप्पणी लिखें..."</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"लेखक ने टिप्पणी अक्षम किया"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"टिप्पणी संपादित करें"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"पुराने रिकॉर्ड में केवल सामग्री का अंतिम दृश्य होता है, इसलिए पुराने दिनों को अपूर्ण माना जा सकता है।"</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"एंड्रॉइड सेटिंग में माइक्रोफोन पहुँच की अनुमति दें."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"एंड्रॉइड और आईफोन पर काडर"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"ईमेल साइन-इन, साझा प्रोफ़ाइल और सर्वर संदेशन।"</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"नए विन्यास, प्रोफ़ाइल, QR कोड और आंकड़े."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"भाषा, चित्रकला और साहित्य के क्षेत्र में उनकी अपार प्रतिभा थी।"</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"एकल सर्वर"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"ईमेल कोड के साथ लॉगइन करें, अपने सत्र को सुरक्षित रखें, एक अद्वितीय उपयोक्ता नाम चुनें, लोगों को ढूंढें और क्यूआर कोड का उपयोग करके प्रोफ़ाइल खोलें. पोस्ट, प्रतिक्रियाएं, अनुकूलन, टिप्पणी और संदेश आईफोन के समान सर्वर का उपयोग करते हैं।"</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"एक अलग चैट स्क्रीन, व्यक्तिगत सहेजे संदेश, जवाब, प्रतिक्रियाएं, संपादन, मिटाना, संलग्नक, आवाज संदेश और स्थानीय वालपेपर. एक संदेश बनाने से पहले मूल फ़ाइलें अपलोड की जाती हैं."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"प्रोफ़ाइल तथा विन्यास"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"चारों ओर से चारों ओर चारों ओर चौदह द्वार हैं। वातावरण एक बड़ी तस्वीर, धीरे-धीरे धुंधला और एक पृष्ठभूमि से चित्रित है। इसकी रचना सात अध्यायों में है जो क्रमशः निम्नलिखित हैं।"</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"क्यूआर कोड तथा आंकड़े"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"पूर्ण स्क्रीन ग्रेडिएंट, 12 पैलेट, 10 पैटर्न, गोल QR कोड, छवि निर्यात और कैमरा या फोटो के साथ स्कैनिंग। सांख्यिकी वास्तविक स्थानीय डेटा, इंटरैक्टिव चार्ट और7दिन, 30 और 90 दिनों की अवधि का उपयोग करती है।"</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"भाषा तथा खाका"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"उपकरण भाषा, डिफ़ॉल्ट अंग्रेजी, प्रोफ़ाइल फोटो से तय या स्वचालित उच्चारण. वीडियो अवतार बिना ट्रांसकोडिंग और अवधि सीमा के संग्रहित किए जाते हैं।"</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"अवैध पहचानकर्ता."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"अवैध फ़ाइलनाम."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"निवेदन बहुत बड़ा है."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"रिक्त निवेदन."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"अवैध जेसन."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"यह उपनाम या पहचानकर्ता पहले से ही उपयोग में है. कम से कम एक अक्षर बदलें."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"इस ऑपरेशन के लिए आपके पास पर्याप्त अनुमतियाँ नहीं हैं."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"सर्वर अस्थायी रूप से अनुपलब्ध है."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"अवैध सत्र."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"आपका सत्र ख़त्म हो गया है. फिर से लॉगइन करें."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"इस क्रिया के लिए पूर्ण खाता आवश्यक है."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"भंडारण अभी भी कॉन्फ़िगर किया जा रहा है."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"फ़ाइल नहीं मिला."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"अपलोड नहीं मिला."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"अपलोड प्रारंभ करें"</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"अवैध भाग."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"भाग आकार मेल नहीं खाता."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"सभी भागों को अभी अपलोड नहीं किया गया है।"</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"फ़ाइल आकार जाँच असफल."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"पथ नहीं मिला."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"मीडिया भंडार अभी सक्षम नहीं है. बाद में फिर कोशिश करें."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"अवैध फ़ाइल आकार."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"असमर्थित मीडिया क़िस्म."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"अवैध संकेतक."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"प्रत्येक 50 मिनट में एक परिवर्तन होता है।"</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"किसी अन्य का खाता बदल नहीं सकता है."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"अवैध सिंक डाटा."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"अपने खाता में लॉगइन करें."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"प्रोफ़ाइल बनाएँ."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"आप खुद को नहीं देख सकते हैं."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"सर्वर अस्थायी रूप से अनुपलब्ध है. फिर कोशिश करें."</string>
+</resources>

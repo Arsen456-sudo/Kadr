@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"Profil na stranici HNS-a"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"Izradite lokalni profil za lajkanje, komentiranje i prijenos videozapisa."</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"Stvaranje lokalnog računa"</string>
+    <string name="kadr_d5baefbf5017d9b5">"Nastavi kao @%1$s"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"Nisam mogao otvoriti profil."</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"Postavke i vraćanje"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"Gledajte bez računa"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"Profilna fotografija"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"Odaberi fotografiju"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"Sljedeće"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"Preskoči fotografiju"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"Nisam mogao otvoriti fotografiju."</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"Korisničko ime"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"@username omogućuje drugima da pronađu vaš profil."</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"@ username"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"Ime"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"Ime"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"Opis profila"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"Završi"</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"Akcent aplikacije"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"Pozadina profila"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"Automatski iz fotografije ili bannera"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"Odabrano"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"Fiksni naglasak"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"Objave"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"Slijedeća"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"Pratim"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"Slijedi"</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"Slijedi me."</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"Poruka"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"Postavke"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"Podijeli"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"Više"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"Odjava od računa"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"O autoru"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"Spremljene poruke"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"Povratak na razgovore"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"Otvori profil @"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"O spremljenom"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"Poruka"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"Tekst poruke"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"Pošaljite poruku"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"Dodaj privitak"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"Fotografija"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"Glasovna poruka"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"Sljedeće"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"Pošalji poruku"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"Datoteka"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"Pozadine za fotografije"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"Ukloni pozadinu"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"Prikvačite / otkačite razgovor"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"Ovdje možete čuvati bilješke, veze, fotografije i datoteke. Oni ostaju dostupni nakon ponovnog pokretanja aplikacije."</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"Započnite razgovor s @"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"Odgovori"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"Odgovori: "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"Uredi"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"Spremi"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"Odustani"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"Izbriši"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"Vaš osobni chat za bilješke, veze i privitke. Trenutno je pohranjen na ovom uređaju, zasebno za svaki račun."</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"Spremljene poruke Bilješke"</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"Razgovori"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"Svima."</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"Prikvačeno"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"S medijem"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"Vaše poruke"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"Prijavite se da biste započeli razgovor."</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"Prijava"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"Nema aktivnosti"</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"Nema pronađenih razgovora"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"Novi pratitelji, reakcije i komentari pojavit će se ovdje."</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"Pokušajte s drugim upitnikom, promijenite filtar ili pokrenite novi chat."</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"Počeo sam te pratiti."</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"Sviđa mi se tvoj post"</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"Ostavio komentar"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"korisnik"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"Nacrt: "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"Prilozi"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"Bilješke, veze, fotografije i datoteke"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"Otprič"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"Igle"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"Otvori spremljene poruke"</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"Otvori profil"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"Vaš Kadr"</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"Tvoja priča počinje ovdje."</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"Prijavite se da biste objavljivali, spremali favorite i razgovarali. Nema računa potreban za prikaz otvorenih postova."</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"E-pošta"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"Pribavi e-poštu za prijavu"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"Nastavi s Googleom"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"Unesite svoju e-poštu."</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"Provjera pošte"</string>
+    <string name="kadr_4cc82a41bb0687c5">"Poslali smo poruku e- pošte na %1$s. Unesite kôd. Ako e-pošta sadrži gumb za prijavu, možete kopirati vezu i zalijepiti je ovdje."</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"Kod ili link iz e-pošte"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"Upotrijebi drugu e- poštu"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"Napravi profil"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"Kako vas ljudi mogu pronaći?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"Vaše korisničko ime je jedinstveno na Kadru. Koristite 3–30 znakova: a–z, znamenke, točke ili podcrtavanje."</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"Odaberite profilnu fotografiju"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"Dodirnite siluetu da biste dodali fotografiju"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"Napravi profil"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"Provjerite ime i korisničko ime."</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"Poslužitelj nije uspio potvrditi prijavu."</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"Apple nije potvrdio prijavu."</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"Ovo nije poveznica za prijavu."</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"Nisam mogao osigurati sesiju u privjesku ključeva."</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"Neuspješno spremanje sesije."</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"Nisam se mogao prijaviti. Provjerite svoju poštu i kod."</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" · uređeno"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"▶ Glasovna poruka"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"↓ Otvori datoteku"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"Pogledaj post"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"Odgovor: "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"Sinkronizacija"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"Račun"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"Pogledaj bez prijave"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"Veza"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"Poslužitelj dostupan"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"Nema veze"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"Provjeravam..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"Multimedijske datoteke"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"Dostupni prijenosi"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"Privremeno nedostupno"</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"Zadnja sinkronizacija"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"Još nije završeno"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"Ima promjene u tijeku"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"Oni ostaju na uređaju dok se uspješno sinkronizira."</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"Nije mogao završiti"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"Ponovi sinkronizaciju"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"Nisam mogao kontaktirati poslužitelj."</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"Datoteka je prazna."</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"Datoteka je promijenjena tijekom prijenosa."</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"Alati za objavljivanje"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"Sakrij kao broj"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"Format albuma"</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"Format"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"Napravi kolaž"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"Predložak"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"Rešetka"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"Okomiti unos"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"Mozaik"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"Razmak kolaža"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"Razmak: 0-32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"Natpis fotografije %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"Naslov"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"Odaberite okvir za pokrov"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s sekunda"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"Vrijeme okvira u sekundama"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"Odreži videozapis"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"Original je zadržan"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"Raspon videozapisa"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"Početak i kraj u sekundi"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"Početak"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"Kraj"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"Primjeni"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"Provjerite raspon."</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"Za kolaž su potrebne najmanje dvije fotografije."</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"Podaci za ovu promjenu su preveliki da bi se sinkronizirali."</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"Sviđa mi se"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"Komentari"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"Nema videozapisa u ovoj kategoriji."</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"Pratite stvaratelje da biste vidjeli njihove postove."</string>
+    <string name="kadr_de57206c51381643" formatted="false">" · Čekanje za sinkronizaciju"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"Uključivanje zvuka"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"Izvuci zvuk"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"Zvučni signal je utišan"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"Zvučni signal"</string>
+    <string name="kadr_bf2b07380ccaa58f">"Otvori %1$s profil"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"Demo video autor"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"Ukloni &amp; sviđanje"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"Ukloni iz spremljenih"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"Pauza"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"Pauziraj videozapis"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"Pozicija reprodukcije"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s - Ne. %2$s sekunda"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"Reproduciraj videozapis"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"Igraj"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", prikvačen"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"Vaš privatni chat"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"Spremljene poruke, osobni chat, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"više"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"Otvaranje punog opisa"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"Novosti"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"Profil"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"Dodaj"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"Pristigla pošta"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"Odjava"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"Novi razgovor"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"Uredi profil"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"Pretraži"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"Filtar razgovora"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"Način rada preko cijelog zaslona"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"Profil QR Code"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"Odabir fotografije ili videozapisa"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"Ukloni banner"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"Promjena profilne fotografije"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"Promijeni banner"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"Ovaj materijal još nije dostupan lokalno."</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"Fotografija"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"Autorski prostor"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"Prijavite se ili izradite račun"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"Spremljeni videozapisi"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"Nema spremljenih videozapisa"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"Prijavite se kako biste spremili videozapis na ovaj uređaj."</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"Kliknite na oznaku ispod videozapisa da biste ga dodali ovdje."</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"Osobe, postovi i #oznake"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"Sve"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"Ljudi"</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"Očisti povijest"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"Ništa nije pronađeno"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"Pokušajte s drugim imenom, opisom ili #oznakom."</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"Autori"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"Foto i video"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"Nedavna pretraživanja"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"Teme u Kadr"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"Nije moguće otvoriti lokalne podatke."</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"Korisničko ime mora sadržavati 3-24 latinica, brojeva ili _."</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"Ovo @username je već u uporabi. Promijenite barem jedan znak."</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"Unesite svoje ime."</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"Nisam mogao spremiti profil."</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"Prvo se prijavite."</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"Ime mora sadržavati između 1 i 200 znakova."</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"Nisam mogao spremiti sliku profila."</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"Nisam mogao spremiti video avatara."</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"Nisam mogao spremiti banner."</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"Odaberite jedan videozapis ili album fotografija."</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"Ne mogu spremiti post. Provjerite raspoloživu pohranu."</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"Pričekajte dok se sigurnosna kopija ne završi."</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"Lokalni podaci nisu zapisivi."</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"Nije uspjelo spremanje lokalnih podataka. Napravite mjesta i pokušajte ponovo."</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"Započni snimanje"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"Zaustavi snimanje"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"Snimljeno. Možete slušati prije slanja."</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"Slušajte."</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"Pošalji"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"Dopustite pristup mikrofonu u iOS postavkama."</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"Snimanje… Do 3 minute"</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"Spremljeno"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"- On."</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"Isključeno"</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"Za tebe"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"Istraži"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"Chatovi"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"Aktivnost"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"Opis postova"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"Nema opisa"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"Što vas zanima?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"Gotovo"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"Putovanja"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"Glazba"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"Sport"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"Filmovi"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"Vrsta"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"Tehnologija"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"Priroda"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"Hrana."</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"Igre"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"Humor"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"Fotografije"</string>
+    <string name="kadr_27cd4734c9c724e6">"Fotografija %1$s od %2$s"</string>
+    <string name="kadr_6ab2caf995be372d">"Fotografija %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"Odaberite područje fotografije"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"Povucite fotografije i zumirajte s dva prsta."</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"U zbirku"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"Nova kolekcija"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"Ime"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"Privatna bilješka"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"Bilješka"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"Samo vi možete vidjeti."</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"Prethodni post Nastavi"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"Vrsta posla"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"Videozapisi"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"Fotografije"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"Brzina"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"Nije zanimljivo"</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"Više poput ovoga"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"Sakrij autora"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"Blokiraj autora"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"Uredi post"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"Pošalji komentar"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"Redoslijed"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"Novi"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"Popularno"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"Od autora"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"Prijavite se za komentiranje"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"Napišite komentar"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"Nisam mogao spremiti komentar."</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"Nema komentara još"</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" Autor"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"Prijavite se za interakciju"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"Odgovori @"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"Prikvači / otprikaži"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"Komentar"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"Svi postovi"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"Fotografije, videozapisi i fotopriče"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"Statistika"</string>
+    <string name="kadr_014d9d168aa977b9">"Sviđa mi se:%1$s"</string>
+    <string name="kadr_ac209022ef93f490">"Slijedi:%1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"Vaša knjižnica"</string>
+    <string name="kadr_36d49bba5583a553">"Spremljeno:%1$s · Nacrt:%2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"Sviđanja"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"Postovi koji su vam se svidjeli"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"Vaši komentari"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"Vraćanje na razgovore"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"Dizajn, biblioteka, privatnost i primjena"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"Nema postova sa oznakom 1."</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"QR kod"</string>
+    <string name="kadr_dffcff971a1d72f9">"QR kod profila @%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"Pozadina"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"Kod"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"Paleta"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"Prva boja"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"Druga boja"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"Pozadina"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"Uzorak"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"QR kod pozadina"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"Zaobljeni QR Code markeri"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"Zaobljeni markeri"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"Kod ostaje kontrastan na bijeloj pozadini. Boja i uzorak mijenjaju pozadinu oko njega."</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"Prikaz koda"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"Ne mogu generirati QR kod. Pokušajte ponovo."</string>
+    <string name="kadr_73081346de28c243" formatted="false">"Pošalji QR kod"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"Slika s vašim dizajnom"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"Kopiraj vezu"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"Link kopiran"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"Skeniranje QR koda"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"Dopustite pristup fotoaparatu u iOS postavkama."</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"Spremljene"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"Stil profila"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"Pravi izgled vašeg profila. Odaberite stil, to će se primijeniti odmah."</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"Prijavite se kako biste konfigurirali izgled."</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"Izaberi"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"Odabrano: "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"Odaberi: "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"Vaš profil"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"Napravite račun za dodavanje fotografije, korisničkog imena i vlastitih videozapisa."</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"Promijeni fotografiju"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"Uredi ime"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"Uredi korisničko ime"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"Korisničko ime"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"Ime"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"Jedinstveno @korisničko ime: 3-30 latinskih slova, brojeva, točaka ili _."</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"Jedinstveno @korisničko ime: 3-24 latinica, brojeva ili _."</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"Blok"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"Nisam mogao otvoriti videozapis s natpisom."</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"Ovaj videozapis ne može se reproducirati."</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"Nije moguće stvoriti pretpregled videozapisa."</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"Nisam mogao otvoriti fotografiju."</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"Nisam mogao spremiti fotografiju bannera."</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"Fotografija. "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"Video. "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"Novi post"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"#putovanje #nadahnuće"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"Dodaj lokaciju"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"Zatvori post"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"Nacrt"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"Preuređivanje ili brisanje medijskih sadržaja"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"Napravite svoju priču"</string>
+    <string name="kadr_53c815f3db34302b">"Medij ·%1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"O Postu"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"Dodirnite za pretpregled. Prijeđite prstom ulijevo po retku da biste odabrali naslovnicu ili je izbrisali. Dodirnite Uredi da biste promijenili redoslijed fotografija."</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"Postovi i skice trenutačno su pohranjeni na ovom iPhoneu."</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"- Ne."</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"Dodaj fotografije"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"Odaberi videozapis"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"Dodaj opis svoje objave"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"Alati, natpisi i izgled"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"Dopusti komentare"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"Samo ja"</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"Objavi"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"Spremi skicu"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"Nacrt "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"Odaberi fotografije"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"Pogled"</string>
+    <string name="kadr_94496cfd4edf3476">"Nisam mogao uvesti ove datoteke:%1$s. Ostali su podaci sadržani u tablici."</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"Pregled"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"Poklopac"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"Opis može biti dulji od 2200 znakova."</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"Nisam mogao spremiti post."</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"Spremi post?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"Zatvori uređivač"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"Nastavi"</string>
+    <string name="kadr_68b7be5b27055e64">"Fotografija %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"Sumrak."</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"Ocean"</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"Aurora."</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"Breskva."</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"Safircolor"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"Lavanda."</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"Mango."</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"Metvica"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"Grafit"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"Ruby."</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"Dawn."</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"Ponoć."</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"Nema"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"Orbitalni"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"Valovi"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"Točke"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"Dijagonalno"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"Prstenovi"</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"Zviježđa"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"Rays."</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"Latice"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"Kontura"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"Pronalaženje značajke ili postavki"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"Račun, veza i prijenos"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"Ažuriranja"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"Haptička povratna informacija"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"Automatski zvuk"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"Brzina reprodukcije"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"Tko može pokrenuti razgovor"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"Blokirani korisnici"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"Blokirano"</string>
+    <string name="kadr_97ae3286724d659a">"Odblokiraj @%1$s"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"Filtar riječi komentara"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"Riječi odvojene zarezom"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"Priprema"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"Sigurnosna kopija"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"Vraćanje sigurnosne kopije"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"Poslužiteljski račun se vraća prijavom. Lokalni Prototip arhive su dostupni samo u lokalnom načinu rada."</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"Jezik aplikacije"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"Pristup"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"Veličina teksta, VoiceOver, smanjenje pokreta, prozirnost - iOS Postavke sustava"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"Profil i izgled"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"Stil, naglasak, poveznica i QR kod"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"QR kod"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"Gradijenti, uzorci i dijeljenje"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"Pregled profila"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"Postovi i analitika"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"Postovi, skice i statistika"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"Moji postovi"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"Uređivanje, naslovnica i privatne bilješke"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"Moja statistika"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"Podaci na ovom uređaju"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"Knjižnica"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"Spremljeno, zbirke i povijest pregleda"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"Zbirke i arhive"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"Prikaži povijest"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"Nastavi gledati"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"Feed i reprodukcija"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"Interesi, brzina zvuka i videozapisa"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"Moji interesi"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"Privatnost &amp; komunikacija"</string>
+    <string name="kadr_0388132352634024" formatted="false">"Filtar za poruke, blokiranje i riječi"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"Podaci i sinkronizacija"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"Veze, predmemorija i lokalne sigurnosne kopije"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"Aplikacija"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"Haptičke povratne informacije, pristupačnost i ažuriranja"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"Vaš prostor"</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"Vaše sviđa"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"Ponašanje aplikacije"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"Pretraživanje pronalazi funkcije u svim kategorijama."</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"Izgled"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"Stil"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"Akcent"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"O tebi"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"Upoznajte autora"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"Lijevo"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"Sadržaj profila"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"Početni okvir video bannera"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"Prikvačeni postovi"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"Podijeli profil"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"Povezivanje i pohrana"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"Lokalni podaci"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"Kopije u lokalnom načinu rada ostaju dostupne. Račun poslužitelja vraća se putem prijave i sinkronizacije."</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"Vaš sadržaj"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"Analitički"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"Statistika na ovom uređaju pohranjena je odvojeno od analitike na poslužiteljskoj strani."</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"Interakcija"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"O kadru"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"Ovaj profil još nije dostupan lokalno."</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"Koristi sinkronizaciju za poslužiteljski račun. Izvoz zajedničkog predmemorije više računa je onemogućen."</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"Obnovi lokalne podatke?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"Trenutni profili i postovi bit će zamijenjeni sigurnosnom kopijom."</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"Obnovi"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"Uređivanje postova"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"Opis"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"Privatna poruka"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"Dostupno samo vama"</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"Broj fotografije"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"Pratite ovog korisnika da biste započeli razgovor."</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"Nisam mogao učitati podatke. Pokušajte ponovo."</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"Poruka mora sadržavati od 1 do 4000 znakova."</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7 dana"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30 dana"</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90 dana"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"Razdoblje statistike"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"Prikazi"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"Grafikon metrički"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"Dodirnite graf da biste vidjeli dan i točnu vrijednost."</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"Aktivni dani"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"Maksimalno po danu"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"Profilirajte se sada"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"Formati postova"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"Prikazi broje različite postove gledane tijekom svakog dana. Ponovnim pauziranjem ne povećava se broj. Isti post u različitim danima računa se jednom svaki dan. Postovi su grupirani prema datumu stvaranja; nedatirani postovi pojavljuju se samo u ukupnom broju. Ukupni profili prikazuju trenutne podatke, a ne rast. Intenzitet pozadine prati preglede i postove u odabranom razdoblju."</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"Kako čitati statistiku"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"Postovi po razdoblju"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"Pogleda u ovom razdoblju"</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"Postovi po danima"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"Stavke pregledane po danima"</string>
+    <string name="kadr_f3ae3454e3c8579b">"Videozapis %1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"Fotografija ·%1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"Trenutni podaci preuzeti na ovaj uređaj. Potpuna analitika dosega na poslužiteljskoj strani još nije povezana."</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"Statistika ovog uređaja."</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" Pogleda se računaju zasebno za svaki dan. Vaše skice isključene su iz objavljenih postova."</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" Stariji zapisi sadrže samo najnoviji pogled na svaki post, tako da raniji dani mogu biti nepotpuni."</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"Dan"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"Količina"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"Odabrani dan"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"Nema dostupnih podataka za ovo razdoblje"</string>
+    <string name="kadr_010ec971a3396e06">"Videozapis:%1$s, Fotografija:%2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"Nema aktivnosti"</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"Postoji aktivnost nakon tihog razdoblja"</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"Isto kao i u prethodnom razdoblju"</string>
+    <string name="kadr_1eea7bd378d88ea7">"%1$s u usporedbi s prethodnim razdobljem"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"Mekani start"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"Polako dobivaš ritam."</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"Aktivno razdoblje"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"Ispunjen energijom"</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"Atmosfera"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"Minimalizam"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"Kinematski"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"Svijetlo"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"Breskva."</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"Metvica"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"Ljubičasta"</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"Plava"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"Roza"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"Ljudi koje pratim"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"Nitko."</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"Cijela slika"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"Kvadrat"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"Portret"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"Prema datumu"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"Prema autoru"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"Prema vrsti medija"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"Tekst dobrodošlice"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"HTTPS veze, odvojene razmacima"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"Pokrenite za nekoliko sekundi"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"Do tri"</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"Naziv prve zbirke"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"Zbirka"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"Zbirke"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"Sve spremljeno"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"Nova kolekcija"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"Naziv zbirke"</string>
+    <string name="kadr_60b85cc257c3f5fc">"Postovi:%1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"Poklopac kolekcije"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"Premjesti sve u drugu zbirku"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"Pomakni se."</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"Povijest"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s - Ne. %2$s sekunda"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"Interesi"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Kadr"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"-Dobro."</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"Kadr ažuriranja"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"Instalirana je nova verzija aplikacije."</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"Što je novo · "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"Postavke → Ažuriranja"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"Jezici sučelja i stabilni profil"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"Engleski je osnovni jezik. Sučelje automatski slijedi iPhone jezik."</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"Paketni prijevodi, regionalni formati i podrška za jezike s desne na lijevu stranu."</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"Stabilizirano pomicanje profila, fotografije, zamućenje, boja pozadine."</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"Jezik uređaja"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"Tekst sučelja, pogreške, savjeti, oznake pristupačnosti i bilješke o ažuriranju koriste paketne jezične resurse. Sustav će odabrati jezik, a engleski će biti rezervni jezik. Vaše poruke, imena i postovi ostaju na izvornom jeziku."</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"Regionalni formati"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"Datumi i brojevi slijede sustavno područje. Numerička polja prihvaćaju lokalni decimalni razdjelnik. Argumenti formata u prijevodima provjeravaju se odvojeno od teksta."</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"Glatko pomicanje profila"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"Uklonili su prisilno resetiranje pomicanja i nestabilni razmak dna. Fotografija, zamućenje i gradijent kreću se zajedno. Nepovezane promjene postavki više ne ponovno učitavaju sliku ili vraćaju njezinu boju."</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"Nova ikona, QR pozadine i spremljene poruke"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"Novi logotip bez slova: mekani okvir i simbol igre."</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"Plava i plava pozadina s slojevitom ikonom Icon Composer."</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"12 paleta i 12 uzoraka za pozadinu QR koda."</string>
+    <string name="kadr_14412c788af470db" formatted="false">"Osobni Spremljene poruke chat za tekst, linkove, fotografije i datoteke."</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"Ikona aplikacije"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"iOS aplikacija koristi novi AppIcon. Okvir i simbol reprodukcije su odvojeni vektorski slojevi. Sustav renderira stakleni materijal, refleksije i dubinu."</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"Paleta i jednostavnost"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"Prigušena plava i plava pozadina, svjetlosni središnji simbol i mekani uglovi. Ikona nema slovo K, tekst ili male dekorativne detalje."</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"Više QR pozadina"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"Nove boje i uzorci uključuju rešetke, dijagonale, prstenove, zviježđa, zrake, latice, mozaike i konture. Palete koriste rešetku u pozadinskom listu. Obrasci imaju zaseban izbornik. Zaslon uživo i izvezena slika koriste identičnu geometriju uzorka."</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"Spremljene poruke u ulaznom pretincu"</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"Spremljene poruke ostaju na vrhu razgovora nakon prijave. Podržava tekst, veze, fotografije, glasovne poruke, datoteke, dijeljene postove, pretraživanje, uređivanje i brisanje. Svaki račun ima zasebne podatke i nacrte koji preživljavaju ponovno pokretanje aplikacije."</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"Priprema za pohranu poslužitelja"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"Spremljene poruke imaju vlastito sučelje za pohranu sa stabilnim UUID-ovima poruka i vlasništvom računa. Pohranjivač je trenutno lokalni. Njegove poruke, privici, nacrti i brisanja ostaju izvan redovite sinkronizacije razgovora dok se ne poveže namjenska pohrana poslužitelja."</string>
+    <string name="kadr_d352236519023da3" formatted="false">"Šarene statistike i nativne sklopke"</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"Novi zaslon statistike s interaktivnim grafovima i 7/30/90-dnevnim razdobljima."</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"Dinamični gradijent reagira na aktivnost, a niža ljestvica boja glatko se ispunjava."</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"Sustav prekidači umjesto teksta za uključivanje i isključivanje."</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"Statistika iz stvarnih podataka"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"Dnevni grafikoni prikazuju pregledane postove i nove postove, usporedbe s prethodnim razdobljem, točne dnevne vrijednosti, aktivne dane i dnevni maksimum. Neaktivni dani prikazuju nulu. Nema postotka rasta izmišljenog kada nedostaju prethodni podaci."</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"Profil i formati"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"Trenutni postovi, sviđanja, pratitelji i komentari prikazuju se odvojeno. Prstenasti grafikon prikazuje omjer fotografija i videozapisa. Drugi profili nikada ne uključuju vašu privatnu povijest gledanja."</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"Živa pozadina"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"Boje ostaju mirne bez aktivnosti i postaju bogatije kako se povećava broj pregleda i postova. Niži gradijent postupno raste i ostaje skriven na nuli. Animacije poštuju Reduce Motion."</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"Točniji izračun"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"Ponavljanje pauza na istom postovu ne povećava dnevni broj. Očuvana je stara povijest, a nepotpuni povijesni podaci su označeni. Potpuna analitika dosega na poslužiteljskoj strani još nije povezana. Ukupni profili koriste podatke preuzete na uređaj."</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"Prekidači po namjeni"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"Haptički povratni podaci, automatski zvuk, komentari, privatnost post i skrivene likes koriste native UISwitch kontrole. Promjene se spremaju bez ponovnog učitavanja cijelog popisa tijekom animacije."</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"Veliki QR kod i pozadina preko cijelog zaslona"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"Veliki QR kod je u sredini zaslona."</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"Gradijent i uzorak ispunjavaju cijeli zaslon."</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"Tri radnje u donjoj staklenoj traci; prilagodba se otvara u listovima."</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"Centurirani kod"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"Veliki, visokokontrastni QR kod s mekim kutovima zamjenjuje malu karticu. Vaše ime i korisničko ime nalaze se ispod njega, a pozadina ispunjava zaslon."</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"Kompaktna kontrola"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"Donja traka sadrži Pozadina, Kod i Dijeli. Palete, prilagođene boje gradijenta i uzorci otvaraju se u izvornom listu. Promjene pozadine ne regeneriraju QR kod."</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"Izgled i dijeljenje"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"Spremljene postavke računa i dalje će raditi. Upotrijebite tablicu za dijeljenje da biste poslali sliku QR koda ili kopirali vezu na profil."</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"Organizirane postavke i vaš QR kod"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"Sve značajke Studio grupirane su u sedam jasno definiranih kategorija postavki."</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"Pretraživanje pronalazi određene funkcije u svim kategorijama."</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"Novi QR kod s mekim kutovima, gradijentima, uzorcima i izvozom slika."</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"Jedan kontrolni centar"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"Postavke zamjenjuju zasebni Studio. Sedam kategorija organizira izgled profila, postove i analitiku, biblioteku, feed i reprodukciju, privatnost i komunikaciju, podatke i sinkronizaciju te postavke aplikacija. Povezane značajke grupirane su unutar svake kategorije."</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"Sve značajke spremljene"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"Nacrti, uređivanje nakon uređivanja, pričvršćivanje, zbirke i naslovnice, privatne bilješke, povijest, nastavak gledanja, lokalne statistike, interesi, naglasci, blokiranje, filtri riječi i lokalne sigurnosne kopije ostaju dostupni."</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"QR kod s znakom"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"Zasebni QR zaslon s gradijentnom karticom, četiri palete, prilagođene boje, četiri uzorka, opcije markera i dijeljenje slika. Izgled vašeg koda sprema se po računu. Svjetlosna tiha zona oko koda čuva pouzdanost skeniranja."</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"Fiksna navigacija i novi prikaz fotografija"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"Prebacivač čavrljanja i gumbi usidreni su u gornjem oknu bez gumba za pretraživanje."</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"Sustav natrag gumb i gesta za povratak na objavljivanje."</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"Instant fotografija stranice točkice i zamućene pozadine oko ugrađenih medija."</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"Chatovi bez plutajućih otoka"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"Filtri, novi gumb za razgovor i prekidač za razgovore / aktivnosti dijele navigacijsku traku. Oni ostaju na vrhu dok se pomičete. Prekidači za feed i chat koriste jednu komponentu s glatkim prijelazom."</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"Natrag navigacija"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"Uređivač postova koristi standardni gumb Natrag. Sustavna navigacija upravlja gestom vraćanja, a nedovršene promjene spremaju se kao skica."</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"Fotografija bez kašnjenja indikatora"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"Nativni indikator stranice s većom aktivnom točkom zamjenjuje numerički brojač. Odmah slijedi trenutačnu poziciju fotografije, bez čekanja da animacija pomicanja završi."</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"Zamućena pozadina"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"Fotografije bilo koje orijentacije koriste zamućenu verziju vlastitog sadržaja kao pozadinu. Prilagođeni videozapisi više nemaju crne trake koje pokrivaju neiskorišteni prostor."</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"Poravnati otoci i sustavni prijelazi"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"Jedan kompaktan prekidač razgovora bez preklapanja stakla."</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"Smanjio je gornji razmak na popisu razgovora."</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"Uređivač postova otvara se s izvornim prijelazom i zajedničkom navigacijskom trakom."</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"Popis čavrljanja"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"Uklonio je dodatnu staklenu pozadinu oko izvornog prebacivanja i smanjio gornji razmak. Filtri, kategorije i novi gumb razgovora sada dijele jedan redak i visinu."</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"iOS koordinira prijelaze gumba zaslona i alatne trake, uključujući gestu povratka, a urednik se otvara kao zasebni zaslon u trenutnom navigacijskom sloju. Studio skice otvaraju se na isti način."</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"Čišćenje računa i novi razgovori"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"Testni videozapisi više se ne dodaju u internetski feed."</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"Ažurirano registracija, avatar obrezivanje i staklena polja."</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"Zasebni zasloni za razgovor i objavu, novi mjehurići za razgovor i pozadine."</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"Započnite s praznim računom"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"Fiksni demo videozapisi koji se pojavljuju nakon registracije. Online računi koriste stvarne postove; testni sadržaj ostaje u zasebnom lokalnom načinu rada."</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"Prijavite se"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"Fotografije se otvaraju u uređivaču za obrezivanje preko cijelog zaslona s gumbima Odustani i Gotovo. Nova polja za unos koriste nativne UITextField kontrole u Liquid Glass. Prije nego što odaberete fotografiju, pojavit će se vidljiva silueta."</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"Novi razgovori"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"Staklene kartice za razgovor i profilni prekidač. Svaki chat ima zasebni zaslon, pristup profilu putem avatara, odvojene gumbe za privitke i slanje, nove animirane mjehuriće i očuvanu poziciju čitanja. Foto pozadine su pohranjeni za svaki chat na ovom uređaju."</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"Mediji i objave"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"Uređivač postova otvara se kao zasebna stranica preko cijelog zaslona s kompaktnim gornjim gumbima. Chatovi podržavaju fotografije, videozapise i audio privitke. Ostale vrste dokumenata još nisu dostupne."</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"Kadr ide na mrežu"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"Cloud računi s jedinstvenim korisničkim imenima."</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"Sinkronizacija profila, reakcija, praćenja i razgovora s poslužiteljem."</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"Novi zaslon statusa sinkronizacije i streaming medija."</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"Račun u oblaku"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"Prijavite se putem e-pošte pomoću koda ili poveznice. Keychain štiti sesiju. Korisnička imena su jedinstvena u Kadru: novo korisničko ime mora se razlikovati barem za jedan znak. Velika i mala slova ne stvaraju odvojeno korisničko ime."</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"TrueSync"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"Profili, postovi, reakcije, praćenje, komentari, privatni bookmarki i poruke imaju integraciju poslužitelja. Promjene na čekanju pohranjuju se lokalno. Skice se nikada ne objavljuju automatski. Stari testni računi se ne prenose bez provjere identiteta."</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"Poruke uživo"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"Realtime ažurira razgovore, reakcije i aktivnosti dok je aplikacija otvorena. Ponovno se povezuje nakon gubitka veze. Push obavijesti u pozadini još nisu konfigurirane."</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"Mediji"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"Izvorne datoteke se prenose u komadima bez transkodiranja. Završeni komadi se ne ponovno prenose. Udaljeni videozapisi koriste streaming veze s traženjem podrške. Dostupnost prijenosa ovisi o aktivaciji pohrane poslužitelja."</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"Status veze"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"Sinkronizacija je dostupna u Studiju i Postavkama. Prikazuje status poslužitelja i pohrane, posljednju uspješnu sinkronizaciju, promjene na čekanju i akciju ponovnog pokušaja. Dostupnost davatelja usluga prijave ovisi o konfiguraciji poslužitelja. Google i Apple zahtijevaju odvojeno postavljanje."</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"Vaša boja i vaš profil"</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"Video avatari bez ograničenja trajanja."</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"Naglasak aplikacije: Prilagođena boja ili pozadinska boja profila."</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"Novi izbor stila, ažurirani klasični profili i brži popisi."</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"Video avatari"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"Odaberite fotografiju ili videozapis. Izvorni videozapis pohranjuje se bez transkodiranja ili ograničenja trajanja i tiho se ponavlja. Popisi koriste statički pretpregled. Podržana je lokalna pohrana, sigurnosne kopije i prijenos putem postojećeg sučelja za sinkronizaciju. Poslužitelj još nije povezan."</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"Akcent kroz aplikaciju"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"U Postavke → App naglasak, odaberite fiksnu boju ili sjenu iz vaše profilne fotografije ili banner. Aktivne kontrole, traka s karticama i ikone naglasaka ažuriraju se bez ponovnog pokretanja."</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"Potpuni odabir stila"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"Kratki izbornik zamijenio je prikaz preko cijelog zaslona s velikim karticama koje prikazuju svaki stil profila i pozadinu fotografije. Otvorite potpuni pretpregled i primijenite stil."</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"Tri klasična profila"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"Minimalizam ima kompaktan horizontalni identitet i suzdržane statistike. Film je snimljen u visokoj rezoluciji, s velikim brojem detalja i oštrim kadrovima. Bright ima asimetrični identitet, šarene kartice i akcentne akcije. Atmosfera je očuvana."</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"Performanse i ispravci pogrešaka"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"Sortiranje i filtriranje čavrljanja u predmemoriji se čuvaju dok se podaci ili upit ne promijene. Video avatari stvaraju player samo kada su vidljivi i pauziraju u pozadini. Očuvane su native geste i prijelazi. Zasloni s postavkama koriste efekt Mekog pomicanja rubova."</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"Povijest ažuriranja"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"Kratka poruka o ažuriranju pojavljuje se jednom nakon instalacije svake nove verzije. Njegov gumb otvara Postavke → Ažuriranja s punim bilješkama. Povijest je također dostupna u programu Studio. Bilješke su u paketu s odgovarajućim gradnjom."</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"Više fotografija i novih razgovora"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"Profil i poruke"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"Veća profilna fotografija, vidljivi naslov i dosljedne ikone. U ulaznom pretincu sada se nalazi stakleni prekidač, izbornik filtra i ravnomjerno poravnati redak razgovora."</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"Profil, pretraživanje i ulazna pošta"</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"Pretraživanje i medijska knjižnica"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"Pretraživanje sada ima filtre za kreatore i objave, preglede medija, oznake i nedavna pretraživanja. Kategorije atmosfere premještene su na zasebne profilne stranice. Poruke sada podržavaju skice, pribadače i kontekstualne radnje."</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"Snimanje glasovne poruke prije slanja."</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"Skeniranje profila QR kodova."</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"Vaš osobni chat za bilješke, veze i datoteke. Poruke se pohranjuju na poslužitelju i sinkroniziraju na svim uređajima."</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"Poslužitelj za razmjenu poruka"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"Spremljene poruke sinkroniziraju se s poslužiteljem. Datoteke se prenose prije slanja cijele poruke. Ponovnim pokušajem ne stvara se duplicirani zapis. Uređivanja, brisanja i reakcije sinkroniziraju se među sudionicima."</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"Cloud Spremljene poruke i potpuna dostava privitaka."</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"Operacija nije uspjela."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"Koristite prijavu e-pošte."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"Nisam mogao pročitati spremljene podatke. Datoteka je spremljena nepromijenjena."</string>
+    <string name="kadr_05be0b161b4085f9">"Neuspješno spremanje promjena: %1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"Lokalni podaci još nisu spremni ili su samo za čitanje."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"Datoteka nije dostupna"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"Prijavite se ili izradite račun kako biste izvršili ovu radnju."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"Fotografija nije podržana."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"Račun je promijenjen."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"Autor je onemogućio komentare."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"Komentar mora sadržavati 1-500 znakova."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"Samo autor objave može prikvačiti komentare."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"Poruka mora sadržavati 1-4000 znakova."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"Prvi pratite ovog korisnika."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"Poruke za ovog korisnika nisu dostupne."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"Odaberite fotografiju ili videozapis."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"Dodajte fotografiju ili videozapis."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"Previše datoteka u sigurnosnoj kopiji."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"Nevažeći put u sigurnosnoj kopiji."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"Nema dovoljno prostora za vraćanje sigurnosne kopije."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"Nevažeći sigurnosni podaci."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"Multimedijska datoteka nedostaje iz sigurnosne kopije."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"Račun je promijenjen tijekom vraćanja sigurnosne kopije."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"Korisničko ime: 3–30 latinskih slova, znamenki, točaka ili podcrtavanja."</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"Ovo @username je zauzeto. Promijenite barem jedan znak."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"Unesite naziv između 1 i 80 znakova."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"Korisnik"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"Započinjanje novog razgovora"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"Pronađite korisnika, pratite ga i dodirnite Poruka."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"Otvori datoteku"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"Uredi post"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"Novi post"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"Podijelite svoj pogled"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"Fotografije, videozapisi ili cijele priče - originali se čuvaju bez kompresije."</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"Dodajem originale..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"Dodaj fotografiju ili videozapis"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"Poklopac"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"Napravi naslovnicu"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"Pomakni gore"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"Ukloni"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"Fotografija"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"Opis postova"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"Oznake"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"Lokacija"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"Album"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"Kolaž"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"Nedestruktivno obrezivanje"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"Početak, sekunde"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"Krajnje sekunde (neobavezno)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"Okvir poklopca, sekunde"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"Samo ja to mogu vidjeti."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"Sakrij kao broj"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"Skica se automatski sprema na taj uređaj."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"Nevažeći početak videozapisa"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"Nevažeći kraj videozapisa"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"Nevažeće vrijeme pokrivenosti"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"Provjerite raspon videozapisa."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"Spremi promjene"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"Studio"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"Dizajn"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"Mjesto za vaše ideje"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"Dizajn profila"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"Stvaranje"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"Natrag"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"Izradite profil za objavljivanje, spremanje i razgovor."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"Napravi račun"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"Vaš Kadr profil"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"Lokalni račun na ovom uređaju. Google / Apple prijava bit će dostupna nakon povezivanja s poslužiteljem."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"Jedinstveni @username"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"O meni"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"Odabrana fotografija"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"Prijavite se na lokalni račun"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"Autor"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"Otvori profil autora"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"Zatvori"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"Pronađite svoj sljedeći post"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"Pronađi autora"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"Ljudi, fotografije, videozapisi i #oznake"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"Pretraži po imenu ili @username"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"Što tražimo?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"Ime ili @username"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"Očisti pretraživanje"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"Čisti"</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"Ukloni pretraživanje"</string>
+    <string name="kadr_6f96c0f58708d2f4">"Autori ·%1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"Nema autora ovdje još"</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"Nema autora"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"Profili će se pojaviti ovdje nakon što su izrađeni."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"Pokušajte s drugim imenom ili @nadimkom."</string>
+    <string name="kadr_606c0471eaac7ba4">"Postovi ·%1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"Nema postova."</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"Pokušajte s drugim opisom ili #oznakom."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"Foto priča"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"Video post"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"Ime, korisničko ime i biografija"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"Foto i video avatari"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"Četiri različita izgleda"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"Boja ili nijansa fotografije"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"Opis, poveznice i interesi"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"Nedovršeni članak"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"Omiljeni postovi"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"Zbirke i naslovnice"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"Pregled povijesti"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"Nastavite tamo gdje ste stali"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"Teme koje vas zanimaju"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"Reprodukcija"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"Zvuk, brzina i raspored hranjenja"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"Kontrola pristupa"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"Skrivene riječi i fraze"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"Status poslužitelja, pohrane i veze"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"Mediji i privremene datoteke"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"Izvoz i vraćanje lokalnog načina rada"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"Interakcija gumba"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"Android postavke sustava"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"Što je novo u Kadr"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"Pokušajte s drugim upitnikom"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"Odaberite fotografiju ili videozapis. Videozapis se sprema bez ograničenja transkodiranja i trajanja."</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"Deblokiranje"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"Račun poslužitelja"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"Lokalni način rada"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"Nedovršene promjene: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"Pričuvni memorija je očišćena"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"Očisti predmemoriju"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"Lokalni podaci i medijski izvornici"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"Veličina teksta, kretanje, kontrast i čitač zaslona"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"Vratiti sigurnosnu kopiju?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"Sigurnosna kopija nije dostupna"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"Izvorni još nije učitan"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"Komentari ·%1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"Započnite razgovor"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"Prvi komentar može inspirirati autora."</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" · autor"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"Prijavio autor"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"Sviđa mi se komentar"</string>
+    <string name="kadr_cd29c666aab21950">"Odgovor:%1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"Odustani od odgovora"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"Napišite komentar..."</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"Autor je onemogućio komentare"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"Uredi komentar"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"Stari zapisi sadrže samo posljednji pogled na materijal, tako da stari dani mogu biti nepotpuni."</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"Dopustite pristup mikrofonu u postavkama Androida."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"Kadr preko Android i iPhone"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"Prijava e-pošte, dijeljeni profili i poruke poslužitelja."</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"Nove postavke, profili, QR kodovi i statistika."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"Jezici sučelja, video avatari i odabir naglaska."</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"Jedan poslužitelj"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"Prijavite se s e-mail kodom, držite sesiju sigurnom, odaberite jedinstveno korisničko ime, pronađite ljude i otvorite profile pomoću QR kodova. Postovi, reakcije, praćenje, komentari i poruke koriste isti poslužitelj kao iPhone."</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"Zasebni zaslon za razgovor, osobne spremljene poruke, odgovori, reakcije, uređivanje, brisanje, privici, glasovne poruke i lokalne pozadine. Izvorne datoteke prenose se prije stvaranja poruke."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"Profili i postavke"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"Četiri stila s velikim pregledima. Atmosfera kombinira veliku fotografiju, postupno zamućenje i pozadinu izvlečenu iz slike. Studio značajke sada žive u sedam pretraživanih kategorija postavki."</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"QR kod i statistika"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"Gradijenti preko cijelog zaslona, 12 paleta, 13 uzoraka, zaobljeni QR kodovi, izvoz slika i skeniranje fotoaparatom ili fotografijom. Statistika koristi stvarne lokalne podatke, interaktivne grafikone i 7, 30 i 90-dnevna razdoblja."</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"Jezik i izgled"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"Jezik uređaja, engleski prema zadanim postavkama, fiksni ili automatski naglasak s profilne fotografije. Video avatari se spremaju bez transkodiranja i ograničenja trajanja."</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"Nevažeći identifikator."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"Nevažeći naziv datoteke."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"Zahtjev je prevelik."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"Prazan zahtjev."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"Nevažeći JSON."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"Ovaj nadimak ili identifikator već je u uporabi. Promijenite barem jedan znak."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"Nemate dovoljne dozvole za ovu operaciju."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"Web stranica je privremeno nedostupna."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"Nevažeća sesija."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"Vaša je sesija istekla. Ponovno se prijavite."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"Ova radnja zahtijeva potpuni račun."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"Pohranjivač se još konfigurira."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"Datoteka nije pronađena."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"Stranica nije pronađena."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"Prvo pokrenite prijenos."</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"Nevažeći dio."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"Veličina dijela ne podudara se."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"Još nisu svi dijelovi učitani."</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"Provjera veličine datoteke nije uspjela."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"Ruta nije pronađena."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"Multimedijska pohrana još nije omogućena. Pokušajte ponovno kasnije."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"Nevažeća veličina datoteke."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"Nepodržana vrsta medija."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"Nevažeći kursor."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"Maksimalno 50 promjena po zahtjevu."</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"Ne možete promijeniti tuđi račun."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"Nevažeći podaci o sinkronizaciji."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"Prijavite se na svoj račun."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"Napravite profil."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"Ne možeš slijediti sebe."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"Web stranica je privremeno nedostupna. Pokušajte ponovo."</string>
+</resources>

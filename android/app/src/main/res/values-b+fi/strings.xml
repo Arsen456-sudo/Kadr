@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kadr</string>
+    <string name="kadr_3d95a4e15c9a5e2e" formatted="false">"Profiili Kadriorgissa"</string>
+    <string name="kadr_72fbe4638174dfc9" formatted="false">"Luo paikallinen profiili tykkäyksiä, kommentteja ja videoiden lataamista varten."</string>
+    <string name="kadr_6d73384a29d05ec9" formatted="false">"Luo paikallinen tili"</string>
+    <string name="kadr_d5baefbf5017d9b5">"Jatka nimellä @%1$s"</string>
+    <string name="kadr_3971433ec253f952" formatted="false">"Profiilia ei voi avata."</string>
+    <string name="kadr_bd46de5b584617c2" formatted="false">"Asetukset &amp; palauttaminen"</string>
+    <string name="kadr_3034b43514104e34" formatted="false">"Katso ilman tiliä"</string>
+    <string name="kadr_216840e1eee620c6" formatted="false">"Profiilikuva"</string>
+    <string name="kadr_2b50d9502db4ab1f" formatted="false">"Valitse valokuva"</string>
+    <string name="kadr_b3a40cbe74c3e02d" formatted="false">"Seuraava"</string>
+    <string name="kadr_cb927263218350c4" formatted="false">"Skip Photo -kuva"</string>
+    <string name="kadr_201a9c5d710da381" formatted="false">"Kuvaa ei voi avata."</string>
+    <string name="kadr_5b93c4804fbd50bd" formatted="false">"Käyttäjätunnus"</string>
+    <string name="kadr_47b9486218b1b016" formatted="false">"@käyttäjänimi antaa muille mahdollisuuden löytää profiilisi."</string>
+    <string name="kadr_2719354ece5a5c29" formatted="false">"@ käyttäjätunnus"</string>
+    <string name="kadr_a87e1c9299a1071c" formatted="false">"Nimesi *"</string>
+    <string name="kadr_889b99ca3698446b" formatted="false">"Nimi"</string>
+    <string name="kadr_b341d4d9717c9f4b" formatted="false">"Profiilin kuvaus"</string>
+    <string name="kadr_e455a3db38854a0f" formatted="false">"Loppu"</string>
+    <string name="kadr_fa26261a89fa007b" formatted="false">"App Accent -sovellus"</string>
+    <string name="kadr_2fb8353eeb9cff07" formatted="false">"Match profiili tausta"</string>
+    <string name="kadr_5569c32f73a14a17" formatted="false">"Automaattinen valokuvasta tai bannerista"</string>
+    <string name="kadr_f19e9118d081ca90" formatted="false">"Valittu"</string>
+    <string name="kadr_c5c8f3f20af76afa" formatted="false">"Kiinteä aksentit"</string>
+    <string name="kadr_3597849782ea7951" formatted="false">"Julkaisut"</string>
+    <string name="kadr_161900c06548e679" formatted="false">"Seuraajat"</string>
+    <string name="kadr_49997e918f84c7ae" formatted="false">"Seuratut"</string>
+    <string name="kadr_360166b0742a8d7c" formatted="false">"Seuraava"</string>
+    <string name="kadr_885a480e17bc7a17" formatted="false">"Seuraa"</string>
+    <string name="kadr_a0503ed62ae7011f" formatted="false">"Viesti"</string>
+    <string name="kadr_2aac46060bb48e2c" formatted="false">"Asetukset"</string>
+    <string name="kadr_ea01ebd4ed72bd7d" formatted="false">"Osuus"</string>
+    <string name="kadr_562849a6ea054d39" formatted="false">"Lisää"</string>
+    <string name="kadr_1086567bfe07cb79" formatted="false">"Kirjaudu ulos"</string>
+    <string name="kadr_ad3ba43ee77e903a" formatted="false">"Tietoa kirjailijasta"</string>
+    <string name="kadr_4c53cb625f20f8e4" formatted="false">"Tallennetut viestit"</string>
+    <string name="kadr_29de43b3286f3e47" formatted="false">"Takaisin keskusteluihin"</string>
+    <string name="kadr_fc3120f76bc5af70" formatted="false">"Avaa profiili @"</string>
+    <string name="kadr_a96089a3f6d7a51b" formatted="false">"Tietoja kohteesta Saved"</string>
+    <string name="kadr_21af786076061ff0" formatted="false">"Viesti"</string>
+    <string name="kadr_ecc722d0a86196d0" formatted="false">"Viestiteksti"</string>
+    <string name="kadr_f23304d931feace0" formatted="false">"Lähetä viesti"</string>
+    <string name="kadr_eb8444140ed8813b" formatted="false">"Lisää liite"</string>
+    <string name="kadr_d3f35679519d80c1" formatted="false">"Valokuva"</string>
+    <string name="kadr_43c8afcc3fd19584" formatted="false">"Ääniviesti"</string>
+    <string name="kadr_2da6cce953a7bc26" formatted="false">"Posti"</string>
+    <string name="kadr_07ce7fdcc88b5e15" formatted="false">"Lähetä viesti"</string>
+    <string name="kadr_94b8df93b6ecdec9" formatted="false">"Tiedosto"</string>
+    <string name="kadr_23ca09fd29ca70d2" formatted="false">"Valokuva taustakuvia"</string>
+    <string name="kadr_5a0bc26f2a4ad53d" formatted="false">"Poista taustakuva"</string>
+    <string name="kadr_0e4b95bd26396ad1" formatted="false">"Pin / Unpin keskustelu"</string>
+    <string name="kadr_4d8da15d65bdf046" formatted="false">"Säilytä muistiinpanoja, linkkejä, valokuvia ja tiedostoja täällä. Ne pysyvät käytettävissä sovelluksen uudelleenkäynnistyksen jälkeen."</string>
+    <string name="kadr_4a714585b41627ee" formatted="false">"Aloita keskustelu käyttäjällä @"</string>
+    <string name="kadr_f06c330cd6b629bc" formatted="false">"Vastaa"</string>
+    <string name="kadr_807e35418a13806c" formatted="false">"Vastaa käyttäjälle: "</string>
+    <string name="kadr_c542d0ba7da5db6b" formatted="false">"Muokkaa"</string>
+    <string name="kadr_bf610d493cb40992" formatted="false">"Tallenna"</string>
+    <string name="kadr_8b4c2025378a5fe1" formatted="false">"Kumoa"</string>
+    <string name="kadr_eaf989c38a771dd4" formatted="false">"Poista"</string>
+    <string name="kadr_9bf64f794973743c" formatted="false">"Henkilökohtainen chat muistiinpanoja, linkkejä ja liitteitä varten. Se on tällä hetkellä tallennettu tähän laitteeseen, erikseen jokaiselle tilille."</string>
+    <string name="kadr_58637e53eb30e2ff" formatted="false">"Tallennettujen viestien muistiinpanot"</string>
+    <string name="kadr_5ace6d083df5add3" formatted="false">"Keskustelut"</string>
+    <string name="kadr_f89e450b3905175b" formatted="false">"Kaikki"</string>
+    <string name="kadr_e84d1623436f28ad" formatted="false">"Kiinnitetty"</string>
+    <string name="kadr_d6553a94a72e0fda" formatted="false">"Median kanssa"</string>
+    <string name="kadr_f46e67acda5f1ae6" formatted="false">"Sinun viestisi"</string>
+    <string name="kadr_6a42a9c6c02128ff" formatted="false">"Kirjaudu sisään aloittaaksesi keskustelun."</string>
+    <string name="kadr_7b9092f80870ab2a" formatted="false">"Kirjaudu sisään"</string>
+    <string name="kadr_d2bf107dc2fb164d" formatted="false">"Ei toimintaa vielä"</string>
+    <string name="kadr_27ac1cb7d749658b" formatted="false">"Keskustelua ei löytynyt"</string>
+    <string name="kadr_6658b1e38f76ad90" formatted="false">"Uudet seuraajat, reaktiot ja kommentit näkyvät täällä."</string>
+    <string name="kadr_340dbe44f7055b42" formatted="false">"Kokeile toista hakua, vaihda suodatin tai aloita uusi chat."</string>
+    <string name="kadr_362c449989d05dc1" formatted="false">"Aloitin seuraamisen"</string>
+    <string name="kadr_5de9857b4a94ce37" formatted="false">"Tykkäsin viestistäsi"</string>
+    <string name="kadr_9cf585249cc3c753" formatted="false">"Jätä kommentti"</string>
+    <string name="kadr_61fbd6162885d8a1" formatted="false">"käyttäjä"</string>
+    <string name="kadr_1f8d18857cbea24e" formatted="false">"Luonnos: "</string>
+    <string name="kadr_75e1f42d75da9e58" formatted="false">"Liitteet"</string>
+    <string name="kadr_c72289eb1860722d" formatted="false">"Muistiinpanot, linkit, valokuvat ja tiedostot"</string>
+    <string name="kadr_830a3a0d9654a401" formatted="false">"Irrota kiinnitys"</string>
+    <string name="kadr_645b295b7381aa30" formatted="false">"Tappi"</string>
+    <string name="kadr_9a54f38884447dfc" formatted="false">"Avaa tallennetut viestit"</string>
+    <string name="kadr_d7ed18847e32d846" formatted="false">"Avaa profiili"</string>
+    <string name="kadr_a87dd6be2c46748f" formatted="false">"Sinun Kadr"</string>
+    <string name="kadr_dda0863497c59222" formatted="false">"Tarinasi alkaa täältä."</string>
+    <string name="kadr_fe300861f63ec1d0" formatted="false">"Kirjaudu sisään, niin voit julkaista, tallentaa suosikkeja ja keskustella. Ei tiliä tarvita avointen viestien katseluun."</string>
+    <string name="kadr_3c5fd4bb06c6d13c" formatted="false">"Sähköpostiosoite"</string>
+    <string name="kadr_fd1d976e32cf1040" formatted="false">"Hanki kirjautumissähköposti"</string>
+    <string name="kadr_9cbc5c203fd0c2c9" formatted="false">"Jatka Googlella"</string>
+    <string name="kadr_aa35dd06abca3617" formatted="false">"Anna sähköpostiosoitteesi."</string>
+    <string name="kadr_ad8ea33c3374e3d7" formatted="false">"Tarkista sähköposti"</string>
+    <string name="kadr_4cc82a41bb0687c5">"Lähetämme sähköpostiviestin osoitteeseen %1$s. Syötä koodi. Jos sähköpostiviestissä on kirjautumispainike, voit kopioida sen linkin ja liittää sen tähän."</string>
+    <string name="kadr_d55e4855a5e4fbad" formatted="false">"Koodi tai linkki sähköpostista"</string>
+    <string name="kadr_25cbba75fae5af94" formatted="false">"Käytä toista sähköpostiosoitetta"</string>
+    <string name="kadr_e9bfbd514c808e97" formatted="false">"Luo profiili"</string>
+    <string name="kadr_6de0d9e926a7f545" formatted="false">"Miten ihmiset voivat löytää sinut?"</string>
+    <string name="kadr_085aad2ffc1be765" formatted="false">"Käyttäjätunnuksesi on yksilöllinen kaikkialla Kadrissa. Käytä 3–30 merkkiä: a–z, numeroita, pisteitä tai alaviivoja."</string>
+    <string name="kadr_ba58f75f4fc0f47a" formatted="false">"Valitse profiilikuva"</string>
+    <string name="kadr_32742a9c3a742c91" formatted="false">"Lisää kuva koskettamalla siluettia"</string>
+    <string name="kadr_183ab86de29016e0" formatted="false">"Luo profiili"</string>
+    <string name="kadr_73aff3f89bcb5c69" formatted="false">"Tarkista nimi ja käyttäjätunnus."</string>
+    <string name="kadr_9bbfc9f587dbb8d4" formatted="false">"Palvelin ei voinut vahvistaa kirjautumista."</string>
+    <string name="kadr_f59e7fc9d18ca863" formatted="false">"Apple ei ole vahvistanut kirjautumista."</string>
+    <string name="kadr_8256a711d24bacd1" formatted="false">"Tämä ei ole kirjautumislinkki."</string>
+    <string name="kadr_825cc7086414a978" formatted="false">"Istuntoa ei voitu suojata avainnipun avulla."</string>
+    <string name="kadr_d54157ac4281b2dd" formatted="false">"Istuntoa ei voitu tallentaa."</string>
+    <string name="kadr_85b3574a5d4d20cd" formatted="false">"Kirjaudu sisään. Tarkista sähköpostisi ja koodi."</string>
+    <string name="kadr_dabdae0575fa3015" formatted="false">" · muokattu"</string>
+    <string name="kadr_7e3d111f8fd04315" formatted="false">"▶ Ääniviesti"</string>
+    <string name="kadr_b2e1199a9d8424cb" formatted="false">"↓ Avaa tiedosto"</string>
+    <string name="kadr_edf900f25351d50c" formatted="false">"▶ Näytä viesti"</string>
+    <string name="kadr_31226a0e429f9637" formatted="false">"Vastaus: "</string>
+    <string name="kadr_a02f77b31ba7294b" formatted="false">"Sync"</string>
+    <string name="kadr_a6bf296f413132cf" formatted="false">"Tili"</string>
+    <string name="kadr_9143fcb372009c83" formatted="false">"Katso ilman kirjautumista"</string>
+    <string name="kadr_d5823b720a942863" formatted="false">"Yhteys"</string>
+    <string name="kadr_dd48bac0ec0ad561" formatted="false">"Palvelin käytettävissä"</string>
+    <string name="kadr_e6f74489c32c6e60" formatted="false">"Ei yhteyttä"</string>
+    <string name="kadr_0f41214897d30640" formatted="false">"Tarkistetaan..."</string>
+    <string name="kadr_a46d4fe2b7eee6e6" formatted="false">"Mediatiedostot"</string>
+    <string name="kadr_21dfa7725b89d79c" formatted="false">"Ladattavat tiedostot saatavilla"</string>
+    <string name="kadr_8ebda812054bc8cb" formatted="false">"Sivusto on tilapäisesti pois käytöstä"</string>
+    <string name="kadr_a2d7edcbe9709bfb" formatted="false">"Viimeksi synkronoitu"</string>
+    <string name="kadr_9386ae64242a5f0f" formatted="false">"Ei vielä valmis"</string>
+    <string name="kadr_ef1e46363a95cf37" formatted="false">"On odottavat muutokset"</string>
+    <string name="kadr_3fc65bcb43abf6cf" formatted="false">"Ne pysyvät laitteessa, kunnes synkronointi onnistuu."</string>
+    <string name="kadr_2e1d75094c4e19c6" formatted="false">"Ei voitu lopettaa"</string>
+    <string name="kadr_be965ade5b09dc0a" formatted="false">"Toista synkronointi"</string>
+    <string name="kadr_63fcd4be69a9d877" formatted="false">"Palvelimeen ei voinut ottaa yhteyttä."</string>
+    <string name="kadr_968bf892613a6101" formatted="false">"Tiedosto on tyhjä."</string>
+    <string name="kadr_125db45a64ea93a9" formatted="false">"Tiedosto muuttui latauksen aikana."</string>
+    <string name="kadr_4979622838cbd50d" formatted="false">"Julkaisutyökalut ja -palvelut"</string>
+    <string name="kadr_1d82ad58966e05b2" formatted="false">"Piilota kuten count"</string>
+    <string name="kadr_22db14c26f1a2089" formatted="false">"Albumin muoto: CD"</string>
+    <string name="kadr_b9563c38abcedf4b" formatted="false">"Muoto"</string>
+    <string name="kadr_7b4d6d620e8cc29a" formatted="false">"Luo kollaasi"</string>
+    <string name="kadr_7bd54e89985213b9" formatted="false">"Malli"</string>
+    <string name="kadr_dcb258fca45491bf" formatted="false">"Ruudukko"</string>
+    <string name="kadr_c992ea8d9c191fdd" formatted="false">"Pystysuora syöttö"</string>
+    <string name="kadr_b956bc78889beade" formatted="false">"Mosaiikki"</string>
+    <string name="kadr_726bb2d5307b5b0d" formatted="false">"Kollaasin välistys"</string>
+    <string name="kadr_56ab212ece3d351f" formatted="false">"Välitys: 0–32"</string>
+    <string name="kadr_fc7a7ab7239149d2">"Kuvateksti %1$s"</string>
+    <string name="kadr_010835bee8a18c64" formatted="false">"Kuvateksti"</string>
+    <string name="kadr_ce74b84076567b35" formatted="false">"Valitse kansikehys"</string>
+    <string name="kadr_39fa54a50bc34bfd">"%1$s sek"</string>
+    <string name="kadr_c76080bd4102df65" formatted="false">"Kehysaika sekunneissa"</string>
+    <string name="kadr_fed40fcb33d6dbaa" formatted="false">"Trimmaa video"</string>
+    <string name="kadr_dc6d574c22ba1b49" formatted="false">"Alkuperäinen säilytetään"</string>
+    <string name="kadr_32e0a3131432f7b6" formatted="false">"Videoalue"</string>
+    <string name="kadr_45b3a46def2b17e8" formatted="false">"Aloita ja lopeta sekunneissa"</string>
+    <string name="kadr_c410a4485b6be75d" formatted="false">"Aloita"</string>
+    <string name="kadr_7c049dd5cb60ba62" formatted="false">"Loppu"</string>
+    <string name="kadr_387b53c5275170e4" formatted="false">"Käytä"</string>
+    <string name="kadr_e174db583882f8d8" formatted="false">"Tarkista alue."</string>
+    <string name="kadr_2311f1bc63dd1efe" formatted="false">"Kollaasiin tarvitaan vähintään kaksi kuvaa."</string>
+    <string name="kadr_41aed33a1902c226" formatted="false">"Tämän muutoksen tiedot ovat liian suuria synkronoitaviksi."</string>
+    <string name="kadr_a0ac0364cb7b62e6" formatted="false">"Tykkää"</string>
+    <string name="kadr_2070de11609f3ddf" formatted="false">"Kommentit"</string>
+    <string name="kadr_6a823bc02f1d4147" formatted="false">"Seuraavissa kategorioissa ei ole videoita."</string>
+    <string name="kadr_38a7c66ae325dd4f" formatted="false">"Seuraa luojia nähdäksesi heidän julkaisunsa."</string>
+    <string name="kadr_de57206c51381643" formatted="false">" · Odotetaan synkronointia"</string>
+    <string name="kadr_5633b3613f423d5f" formatted="false">"Äänen kytkeminen päälle"</string>
+    <string name="kadr_0810cbb63b916f24" formatted="false">"Mykistä ääni"</string>
+    <string name="kadr_6ebaebdce9ddd340" formatted="false">"Ääni mykistetty"</string>
+    <string name="kadr_5f5296588e47e8e3" formatted="false">"Ääni käytössä"</string>
+    <string name="kadr_bf2b07380ccaa58f">"Avaa @%1$s - profiili"</string>
+    <string name="kadr_ff593dae26fcbfcb" formatted="false">"Demo video tekijä"</string>
+    <string name="kadr_919806a69183cdd3" formatted="false">"Poista tykkäys"</string>
+    <string name="kadr_7647e68bbfdcf943" formatted="false">"Poista tallenteista"</string>
+    <string name="kadr_ade3ea646a47629f" formatted="false">"Tauko"</string>
+    <string name="kadr_a8a1903bbbb4215d" formatted="false">"Keskeytä video"</string>
+    <string name="kadr_c3e93c04bf0603bf" formatted="false">"Toistoasento"</string>
+    <string name="kadr_ada106ef9b9b5abb">"%1$s - Ei. %2$s sek"</string>
+    <string name="kadr_e58dac0949aaf5a8" formatted="false">"Toista video"</string>
+    <string name="kadr_0a339d479f43d16c" formatted="false">"Toista"</string>
+    <string name="kadr_1d6fdbfcd990c0b6" formatted="false">", kiinnitetty"</string>
+    <string name="kadr_4bd64fc639c4386e" formatted="false">"Yksityinen chat"</string>
+    <string name="kadr_a8df039348e7b2cf" formatted="false">"Tallennetut viestit, henkilökohtainen chat, "</string>
+    <string name="kadr_4fd6ed318b2f6a1d" formatted="false">"lisää"</string>
+    <string name="kadr_625e5065e10292f3" formatted="false">"Avaa täydellinen kuvaus"</string>
+    <string name="kadr_bea1b16f56349683" formatted="false">"Syöte"</string>
+    <string name="kadr_4a34db696fb21a52" formatted="false">"Profiili"</string>
+    <string name="kadr_71835a2a7bce2763" formatted="false">"Lisää"</string>
+    <string name="kadr_ce25e67150b1b125" formatted="false">"Saapuneet"</string>
+    <string name="kadr_cc3b5e919ded8d49" formatted="false">"Kirjaudu ulos"</string>
+    <string name="kadr_200c2ca4eea3e55c" formatted="false">"Uusi keskustelu"</string>
+    <string name="kadr_f1bb3613071e939f" formatted="false">"Muokkaa profiilia »"</string>
+    <string name="kadr_208f606bed909485" formatted="false">"Haku"</string>
+    <string name="kadr_b27f94751420c6eb" formatted="false">"Keskustelusuodatin"</string>
+    <string name="kadr_406082b4aae9e265" formatted="false">"Koko näytön tila"</string>
+    <string name="kadr_6a03595d8d3410bc" formatted="false">"QR-koodin luonti"</string>
+    <string name="kadr_4f6bfd3537bf1548" formatted="false">"Valitse valokuva tai video"</string>
+    <string name="kadr_93e6527624337621" formatted="false">"Poista banneri"</string>
+    <string name="kadr_7e830693072bfdf4" formatted="false">"Vaihda profiilikuvaa"</string>
+    <string name="kadr_51af4bed7a9d2f84" formatted="false">"Vaihda banneri"</string>
+    <string name="kadr_d14179b3bde3158d" formatted="false">"Tätä materiaalia ei ole vielä saatavilla paikallisesti."</string>
+    <string name="kadr_6c2b4b3766bd1d7d" formatted="false">"Kuva @"</string>
+    <string name="kadr_4dfc8187d8af4351" formatted="false">"AUTHOR SPACE -sivusto"</string>
+    <string name="kadr_c60e1fb6bf8437b8" formatted="false">"Kirjaudu sisään tai luo tili"</string>
+    <string name="kadr_3344f158c0338fd4" formatted="false">"Tallennettujen videoiden määrä"</string>
+    <string name="kadr_6619914c587717e2" formatted="false">"Ei tallennettuja videoita"</string>
+    <string name="kadr_b438983be65a5cf7" formatted="false">"Kirjaudu sisään tallentaaksesi videon tälle laitteelle."</string>
+    <string name="kadr_db824594444c3c0f" formatted="false">"Klikkaa videon alla olevaa kirjanmerkkiä lisätäksesi sen tänne."</string>
+    <string name="kadr_cbcf5beb01f17785" formatted="false">"Ihmiset, julkaisut ja #tunnisteet"</string>
+    <string name="kadr_4637914b9a00dbb7" formatted="false">"Kaikki"</string>
+    <string name="kadr_f3920df09cfb7dbc" formatted="false">"Ihmiset"</string>
+    <string name="kadr_5ba8c64cd1594005" formatted="false">"Tyhjennä historia"</string>
+    <string name="kadr_74b66710cd59107b" formatted="false">"Mitään ei löytynyt"</string>
+    <string name="kadr_ff964523ae4c4384" formatted="false">"Kokeile eri nimeä, kuvausta tai #tagia."</string>
+    <string name="kadr_8c8dd0f001f04e8c" formatted="false">"Tekijät"</string>
+    <string name="kadr_2a3530d63e399b99" formatted="false">"Valokuva ja video"</string>
+    <string name="kadr_56989b670ebe20d2" formatted="false">"Viimeisimmät haut"</string>
+    <string name="kadr_f26c38e74ccf3bb1" formatted="false">"Aiheet kohteessa Kadr"</string>
+    <string name="kadr_f234f8d9af787015" formatted="false">"Paikallista dataa ei voitu avata."</string>
+    <string name="kadr_96f217dd7af77c57" formatted="false">"Käyttäjätunnuksen tulee sisältää 3-24 latinalaista kirjainta, numeroita tai _."</string>
+    <string name="kadr_7ec9d2ad6fcd1db2" formatted="false">"Tämä @käyttäjätunnus on jo käytössä. Vaihda vähintään yksi merkki."</string>
+    <string name="kadr_a20f148d43aa7d17" formatted="false">"Kirjoita nimesi."</string>
+    <string name="kadr_af3d22eed84086c0" formatted="false">"Profiilia ei voitu tallentaa."</string>
+    <string name="kadr_bb6f742a02bd64f0" formatted="false">"Kirjaudu ensin sisään."</string>
+    <string name="kadr_ac4a67c9ac46f60d" formatted="false">"Nimen tulee sisältää 1-200 merkkiä."</string>
+    <string name="kadr_a5aaca71061efa87" formatted="false">"Profiilikuvaa ei voitu tallentaa."</string>
+    <string name="kadr_4bb59c017904abc5" formatted="false">"Videoavataria ei voitu tallentaa."</string>
+    <string name="kadr_3948d8fb3e4a84a5" formatted="false">"Banneria ei voitu tallentaa."</string>
+    <string name="kadr_c173560af6bdabd7" formatted="false">"Valitse yksittäinen video tai valokuva-albumi."</string>
+    <string name="kadr_7b6deb68e5e62be6" formatted="false">"Viestiä ei voitu tallentaa. Tarkista käytettävissä oleva tallennustila."</string>
+    <string name="kadr_f616e7f27daf17b5" formatted="false">"Odota, kunnes varmuuskopiointi on valmis."</string>
+    <string name="kadr_a49793e02dab7152" formatted="false">"Paikalliset tiedot eivät ole kirjoitettavissa."</string>
+    <string name="kadr_c4726eb26fb17e00" formatted="false">"Paikallisten tietojen tallentaminen epäonnistui. Tee tilaa ja yritä uudelleen."</string>
+    <string name="kadr_3fddba757d4e37e0" formatted="false">"Aloita tallennus"</string>
+    <string name="kadr_05651a842d399b7e" formatted="false">"Lopeta tallennus"</string>
+    <string name="kadr_d526502c07ae2823" formatted="false">"Nauhoitettu. Voit kuunnella ennen lähettämistä."</string>
+    <string name="kadr_c1410fc47d2dbf38" formatted="false">"Kuuntele."</string>
+    <string name="kadr_ab958fa6d7d224c5" formatted="false">"Lähetä"</string>
+    <string name="kadr_8aaafd4961fd6cc7" formatted="false">"Salli mikrofonin käyttö iOS-asetuksissa."</string>
+    <string name="kadr_3692fc7f825f3952" formatted="false">"Enintään 3 minuuttia"</string>
+    <string name="kadr_f95960e9e4317b4e" formatted="false">"Tallennettu"</string>
+    <string name="kadr_beba41b98c73ab3a" formatted="false">"- On."</string>
+    <string name="kadr_ca6de284d40c9ab9" formatted="false">"Pois"</string>
+    <string name="kadr_5c0567a7d167a1de" formatted="false">"Sinulle"</string>
+    <string name="kadr_9f448319e1ccfbd5" formatted="false">"Tutustu"</string>
+    <string name="kadr_51a68aa066ea6198" formatted="false">"Chatit"</string>
+    <string name="kadr_32203e4d93ca84d8" formatted="false">"Toiminto"</string>
+    <string name="kadr_bf84db9d7fe0c228" formatted="false">"Post description:"</string>
+    <string name="kadr_528358e2c2b6ee64" formatted="false">"Ei kuvausta"</string>
+    <string name="kadr_d7c3907d1d818083" formatted="false">"Mikä kiinnostaa sinua?"</string>
+    <string name="kadr_398c7d4f7b0d522a" formatted="false">"Valmis"</string>
+    <string name="kadr_1e8b1765ca934b78" formatted="false">"Matkailu"</string>
+    <string name="kadr_5e45b488b7bf6d24" formatted="false">"Musiikki"</string>
+    <string name="kadr_9dfe189252e2e2cf" formatted="false">"Urheilu"</string>
+    <string name="kadr_ef8b4c28dc740c89" formatted="false">"Elokuvat"</string>
+    <string name="kadr_41e8996d9cc8f2c9" formatted="false">"Laji"</string>
+    <string name="kadr_df1ebc4458a344a4" formatted="false">"Teknologia"</string>
+    <string name="kadr_210960fc31af7cdc" formatted="false">"Luonnonvara"</string>
+    <string name="kadr_23e429c9f38e7161" formatted="false">"Elintarvikkeet"</string>
+    <string name="kadr_bda01b98ebee4c42" formatted="false">"Pelit"</string>
+    <string name="kadr_d4ae18294645b6c2" formatted="false">"Huumori"</string>
+    <string name="kadr_0da456dd1e014bbb" formatted="false">"Valokuvat"</string>
+    <string name="kadr_27cd4734c9c724e6">"Kuva %1$s /%2$s"</string>
+    <string name="kadr_6ab2caf995be372d">"Valokuva %1$s"</string>
+    <string name="kadr_a36a839f398b8ee4" formatted="false">"Valitse valokuva-alue"</string>
+    <string name="kadr_2740f87c6fa0254a" formatted="false">"Vedä kuvia ja zoomaa kahdella sormella."</string>
+    <string name="kadr_a80bb68a00d5b3ea" formatted="false">"Siirry kokoelmaan"</string>
+    <string name="kadr_2990f46f23fef125" formatted="false">"Uusi kokoelma"</string>
+    <string name="kadr_382c87f95f482cbe" formatted="false">"Nimi"</string>
+    <string name="kadr_df6476175a5c0f35" formatted="false">"Yksityinen muistiinpano"</string>
+    <string name="kadr_2d5d3a58b6b82ec7" formatted="false">"Huomautus"</string>
+    <string name="kadr_bdb91b003a2eeae1" formatted="false">"Vain sinä voit nähdä."</string>
+    <string name="kadr_1f4ecf09bd45eb55" formatted="false">"Edellinen artikkeli"</string>
+    <string name="kadr_9172529b3915cfd9" formatted="false">"Työtyyppi"</string>
+    <string name="kadr_8f001a54ce19966f" formatted="false">"Videot"</string>
+    <string name="kadr_fb8ffc7377b8ad16" formatted="false">"Valokuvat"</string>
+    <string name="kadr_d8c69ef04dda6988" formatted="false">"Nopeus"</string>
+    <string name="kadr_a67d0cf3c6261c0e" formatted="false">"Ei kiinnostavaa"</string>
+    <string name="kadr_17aacc7da3a8ae0b" formatted="false">"Lisää tällaisia"</string>
+    <string name="kadr_09ccd7b7fc658856" formatted="false">"Piilota tekijä"</string>
+    <string name="kadr_b041c239fb084019" formatted="false">"Estä tekijä"</string>
+    <string name="kadr_92162d74b03de70c" formatted="false">"Muokkaa viestiä"</string>
+    <string name="kadr_62b45d3f477e231c" formatted="false">"Lähetä kommentti"</string>
+    <string name="kadr_f6f1e5272fd39ea7" formatted="false">"Järjestys"</string>
+    <string name="kadr_068ebfe72fc0207d" formatted="false">"Uusi"</string>
+    <string name="kadr_8ac522b3261a985c" formatted="false">"Suosittu"</string>
+    <string name="kadr_66ab6453c8de0b5a" formatted="false">"Kirjailijalta"</string>
+    <string name="kadr_f247efea298181a4" formatted="false">"Kirjaudu sisään kommentoidaksesi"</string>
+    <string name="kadr_2ebc96709ab5b719" formatted="false">"Kirjoita kommentti"</string>
+    <string name="kadr_9bc9a38ad0a2df06" formatted="false">"Kommenttia ei voitu tallentaa."</string>
+    <string name="kadr_a44a6a9d82b93d0f" formatted="false">"Ei kommentteja vielä"</string>
+    <string name="kadr_66aaec9d02703ace" formatted="false">" · Tekijä"</string>
+    <string name="kadr_617c6674db4ee62d" formatted="false">"Kirjaudu sisään vuorovaikutukseen"</string>
+    <string name="kadr_9f92eb9fe6e724ed" formatted="false">"Vastaa @"</string>
+    <string name="kadr_6f82cd69955985ac" formatted="false">"Kiinnitä / poista kiinnitys"</string>
+    <string name="kadr_0d6ebd8e6f882a40" formatted="false">"Kommentti"</string>
+    <string name="kadr_644f922b44320994" formatted="false">"Kaikki viestit (0)"</string>
+    <string name="kadr_21d5a97d3d1c5aeb" formatted="false">"Kuvia, videoita ja kuvatarinoita"</string>
+    <string name="kadr_a77d7f6c0d08b691" formatted="false">"Tilastot"</string>
+    <string name="kadr_014d9d168aa977b9">"Tykkäykset:%1$s"</string>
+    <string name="kadr_ac209022ef93f490">"Seuraava:%1$s"</string>
+    <string name="kadr_f24e7f9ae8583ba4" formatted="false">"Kirjastoasi koskevat tiedot"</string>
+    <string name="kadr_36d49bba5583a553">"Tallennettu:%1$s · Luonnokset:%2$s"</string>
+    <string name="kadr_e9900174e907e6df" formatted="false">"Tykkäykset"</string>
+    <string name="kadr_a3f48dd2fa605873" formatted="false">"Tykkäämäsi viestit"</string>
+    <string name="kadr_533bd163b0837b86" formatted="false">"Kommenttisi / Comments"</string>
+    <string name="kadr_dbeb1726359f5a29" formatted="false">"Palaa keskusteluihin"</string>
+    <string name="kadr_65042a0303e6e8a0" formatted="false">"Muotoilu, kirjasto, yksityisyys ja sovellus"</string>
+    <string name="kadr_1a05a6a8cdb560d2" formatted="false">"Ei vielä viestejä täällä"</string>
+    <string name="kadr_f91f5592a983d695" formatted="false">"QR-koodin tunnistus"</string>
+    <string name="kadr_dffcff971a1d72f9">"Profiilin QR-koodi @%1$s"</string>
+    <string name="kadr_b59390bb25d4a1a0" formatted="false">"Taustaa"</string>
+    <string name="kadr_6708837459ab47b6" formatted="false">"Koodi"</string>
+    <string name="kadr_11194c5fa5644356" formatted="false">"Paletti"</string>
+    <string name="kadr_1cf2cb20ec0a8220" formatted="false">"Ensimmäinen väri"</string>
+    <string name="kadr_adc9a9da9c00577e" formatted="false">"Toinen väri"</string>
+    <string name="kadr_770bee8908abf59b" formatted="false">"Taustakuvio"</string>
+    <string name="kadr_55f2316554253d4a" formatted="false">"Malli"</string>
+    <string name="kadr_f61b1d229e2c3340" formatted="false">"QR-koodin tausta"</string>
+    <string name="kadr_be32ff35e1515dbd" formatted="false">"QR-koodin merkinnät"</string>
+    <string name="kadr_8f2e1f9aa4cb1ba0" formatted="false">"Pyöristetyt merkinnät"</string>
+    <string name="kadr_2b1f102d4b003b56" formatted="false">"Koodi pysyy kontrastina valkoisella taustalla. Väri ja kuvio muuttaa taustaa sen ympärillä."</string>
+    <string name="kadr_bdcfb7915e14eb99" formatted="false">"Koodinäkymä"</string>
+    <string name="kadr_e716f192ea38fcb1" formatted="false">"QR-koodin luominen ei onnistunut. Yritä uudelleen."</string>
+    <string name="kadr_73081346de28c243" formatted="false">"Lähetä QR-koodi"</string>
+    <string name="kadr_506c94dd5b9c35ca" formatted="false">"Kuva omalla designillasi"</string>
+    <string name="kadr_e5b1a3b3480673a2" formatted="false">"Kopioi linkki"</string>
+    <string name="kadr_23f36c1e0cb68b2c" formatted="false">"Linkki kopioitu"</string>
+    <string name="kadr_cab118ffb3dcd871" formatted="false">"QR-koodin skannaus"</string>
+    <string name="kadr_54c0a3e83f3a5d23" formatted="false">"Salli kameran käyttö iOS-asetuksissa."</string>
+    <string name="kadr_f7075c5964859345" formatted="false">"Tallennetut"</string>
+    <string name="kadr_50a69c8f3d4f41b5" formatted="false">"Profiilin tyyli"</string>
+    <string name="kadr_e96e60ad48266cdc" formatted="false">"Profiilisi todellinen ulkonäkö. Valitse tyyli, se koskee välittömästi."</string>
+    <string name="kadr_10853e2342bd7c64" formatted="false">"Kirjaudu sisään määrittääksesi ulkoasun."</string>
+    <string name="kadr_3a7e76fc14cdebbe" formatted="false">"Valitse"</string>
+    <string name="kadr_9fa0dfee4f5c9a58" formatted="false">"Valittu: "</string>
+    <string name="kadr_0076e0e5387f161c" formatted="false">"Valitse: "</string>
+    <string name="kadr_0cb1f266550c8c8c" formatted="false">"Profiilisi »"</string>
+    <string name="kadr_128641d898edb569" formatted="false">"Luo tili, jotta voit lisätä valokuvan, käyttäjätunnuksen ja omat videot."</string>
+    <string name="kadr_c943a3de60d52409" formatted="false">"Vaihda kuva"</string>
+    <string name="kadr_a64cdb69cf34c45e" formatted="false">"Muokkaa nimeä"</string>
+    <string name="kadr_2603cde783eb1d01" formatted="false">"Muokkaa käyttäjätunnusta"</string>
+    <string name="kadr_dc87b53fff7c1a83" formatted="false">"Käyttäjätunnus"</string>
+    <string name="kadr_b61143e69cf0f46b" formatted="false">"Nimi"</string>
+    <string name="kadr_9017c8586b8f1945" formatted="false">"@käyttäjänimi: 3–30 latinalaista kirjainta, numeroa, pistettä tai _."</string>
+    <string name="kadr_22f1adecba168f9f" formatted="false">"@käyttäjänimi: 3–24 latinalaista kirjainta, numeroa tai _."</string>
+    <string name="kadr_526ba0327a9b39c7" formatted="false">"Lohko"</string>
+    <string name="kadr_027575900c30eeef" formatted="false">"Bannerivideota ei voitu avata."</string>
+    <string name="kadr_6d7726c7ea123dc7" formatted="false">"Tätä videota ei voi toistaa."</string>
+    <string name="kadr_b2de98a322527898" formatted="false">"Videon esikatselua ei voitu luoda."</string>
+    <string name="kadr_d508de09d3f4e78f" formatted="false">"Kuvaa ei voi avata."</string>
+    <string name="kadr_f4b94ece126d3b5e" formatted="false">"Bannerikuvaa ei voitu tallentaa."</string>
+    <string name="kadr_8ab621fdee22e474" formatted="false">"Kuva. "</string>
+    <string name="kadr_fa6582fdbb85cc03" formatted="false">"Video. "</string>
+    <string name="kadr_aeb70de35cde4bd1" formatted="false">"Uusi viesti »"</string>
+    <string name="kadr_0c7f8aaf3f4e4f86" formatted="false">"#matkailu #inspiraatio"</string>
+    <string name="kadr_2720d1011c8cce15" formatted="false">"Lisää sijainti"</string>
+    <string name="kadr_3e872bf99caf38f6" formatted="false">"Sulje viesti"</string>
+    <string name="kadr_247a79f63004a803" formatted="false">"Luonnokset"</string>
+    <string name="kadr_0a6ee0587a848b0a" formatted="false">"Järjestä tai poista mediaa"</string>
+    <string name="kadr_283d002d6a577035" formatted="false">"Luo oma tarinasi"</string>
+    <string name="kadr_53c815f3db34302b">"Media ·%1$s"</string>
+    <string name="kadr_51f0d714fe5afe18" formatted="false">"Tietoja kohteesta Post"</string>
+    <string name="kadr_3f9f1a54132e462f" formatted="false">"Napauta esikatselua varten. Pyyhkäise rivi vasemmalle, jos haluat valita kansion tai poistaa sen. Voit järjestää kuvat uudelleen napauttamalla Muokkaa."</string>
+    <string name="kadr_129a690aa160f0f3" formatted="false">"Julkaisut ja luonnostyöt tallennetaan tähän iPhoneen toistaiseksi."</string>
+    <string name="kadr_09fa21f2ecc74f45" formatted="false">"Katso lisää..."</string>
+    <string name="kadr_79aa99073eb490ff" formatted="false">"Lisää kuvia"</string>
+    <string name="kadr_421af5e89704b4cc" formatted="false">"Valitse video"</string>
+    <string name="kadr_2f262d0292273262" formatted="false">"Lisää viestisi kuvaus"</string>
+    <string name="kadr_25914e750b53f0c3" formatted="false">"Työkalut, kuvatekstit ja ulkoasu"</string>
+    <string name="kadr_e373ce7ff759633f" formatted="false">"Salli kommentit"</string>
+    <string name="kadr_0f379b39be05e980" formatted="false">"Vain minä"</string>
+    <string name="kadr_c46f45d964271534" formatted="false">"Julkaise"</string>
+    <string name="kadr_d17568048205c721" formatted="false">"Tallenna luonnos"</string>
+    <string name="kadr_ac6c1dce4fe89974" formatted="false">"Luonnos · "</string>
+    <string name="kadr_0056805e0672443c" formatted="false">"Valitse valokuvat"</string>
+    <string name="kadr_75ebad64d71f6b71" formatted="false">"Näytä"</string>
+    <string name="kadr_94496cfd4edf3476">"Näitä tiedostoja ei voitu tuoda: %1$s. Loput tiedostot lisättiin."</string>
+    <string name="kadr_17a3b30730555b95" formatted="false">"Esikatselu"</string>
+    <string name="kadr_55874d2d66633c49" formatted="false">"Kansi"</string>
+    <string name="kadr_e2ac6a017214ac18" formatted="false">"Kuvaus voi olla enintään 2200 merkkiä."</string>
+    <string name="kadr_49a8eca05bf0f4f2" formatted="false">"Postitusta ei voitu tallentaa."</string>
+    <string name="kadr_68ee7915b2d4b819" formatted="false">"Tallenna viesti?"</string>
+    <string name="kadr_34ce4655abe43c96" formatted="false">"Sulje editori"</string>
+    <string name="kadr_a50d268827d25abf" formatted="false">"Jatka"</string>
+    <string name="kadr_68b7be5b27055e64">"Valokuva %1$s"</string>
+    <string name="kadr_8ef5b0535312a6ca" formatted="false">"Hämärä"</string>
+    <string name="kadr_fa58852bac261ae5" formatted="false">"Valtameri"</string>
+    <string name="kadr_6ae2f9910b642a65" formatted="false">"Revontulet"</string>
+    <string name="kadr_77f57755f64709bb" formatted="false">"Persikka"</string>
+    <string name="kadr_7ea5c5126d2f1ace" formatted="false">"Safiiri"</string>
+    <string name="kadr_f03361f0b4302771" formatted="false">"Laventeli"</string>
+    <string name="kadr_c1689554f44bb451" formatted="false">"Mangot"</string>
+    <string name="kadr_6367a16bbaa8ad9e" formatted="false">"Minttu"</string>
+    <string name="kadr_87fb07f98aa37475" formatted="false">"Grafiitti"</string>
+    <string name="kadr_c6eada3b258301e4" formatted="false">"Rubiini"</string>
+    <string name="kadr_20c4e24711cee07a" formatted="false">"Dawn."</string>
+    <string name="kadr_552a349cd54ca8a8" formatted="false">"Keskiyö"</string>
+    <string name="kadr_382fee35c10f0a37" formatted="false">"Ei mitään"</string>
+    <string name="kadr_128d712a289b4bca" formatted="false">"Kiertoradat"</string>
+    <string name="kadr_5e63bb3007b2e0f1" formatted="false">"Aallot"</string>
+    <string name="kadr_f1d9fb06a23fcd49" formatted="false">"Pisteet"</string>
+    <string name="kadr_230022e3f7863dd6" formatted="false">"Diagonaalit"</string>
+    <string name="kadr_4045d50f63472bf9" formatted="false">"Renkaat"</string>
+    <string name="kadr_6c8bec6729db2d8f" formatted="false">"Tähdistöt"</string>
+    <string name="kadr_271b36a5a494c9a5" formatted="false">"Säteet"</string>
+    <string name="kadr_f2be98301e6d40a4" formatted="false">"Terälehdet"</string>
+    <string name="kadr_8c2c2c2e63a82c0a" formatted="false">"Muotokuva"</string>
+    <string name="kadr_5ea1a10a1923173b" formatted="false">"Ominaisuuden tai asetuksen etsiminen"</string>
+    <string name="kadr_8c7a14a5e494e8f2" formatted="false">"Tili, yhteys ja lataus"</string>
+    <string name="kadr_265f4a4330f88c8b" formatted="false">"Päivitykset"</string>
+    <string name="kadr_9f7b712a1f96aa62" formatted="false">"Haptinen palaute"</string>
+    <string name="kadr_63bac38a80f35f6b" formatted="false">"Automaattinen äänenvoimakkuus"</string>
+    <string name="kadr_2cc465765014f670" formatted="false">"Toistonopeus 1000 Hz"</string>
+    <string name="kadr_b312d8b9b94f6d32" formatted="false">"Kuka voi aloittaa keskustelun"</string>
+    <string name="kadr_70f78630f7e2c5c4" formatted="false">"Estetyt käyttäjät"</string>
+    <string name="kadr_b4e6ff2da627a19f" formatted="false">"Estetty"</string>
+    <string name="kadr_97ae3286724d659a">"Poista esto @%1$s"</string>
+    <string name="kadr_8308148e5b187a23" formatted="false">"Kommentti sana suodatin"</string>
+    <string name="kadr_cd0e8cffc7a67530" formatted="false">"Pilkulla erotetut sanat"</string>
+    <string name="kadr_cc9b9c71da121bc2" formatted="false">"Välimuisti"</string>
+    <string name="kadr_7b42594381e597de" formatted="false">"Varmuuskopiointi"</string>
+    <string name="kadr_70ca0a34362f7ae0" formatted="false">"Palauta varmuuskopio"</string>
+    <string name="kadr_a5720197acf7ee84" formatted="false">"Palvelintili palautetaan kirjautumalla sisään. Paikalliset Prototype-arkistot ovat käytettävissä vain paikallisessa tilassa."</string>
+    <string name="kadr_dd15b975cd014ede" formatted="false">"Sovelluksen kieli"</string>
+    <string name="kadr_b2f560ceb193b3ef" formatted="false">"Esteettömyys"</string>
+    <string name="kadr_f24ddc8cd925780d" formatted="false">"Tekstin koko, VoiceOver, liikkeen vähentäminen, läpinäkyvyys - iOS Järjestelmäasetukset"</string>
+    <string name="kadr_3ca512a3b0475cfb" formatted="false">"Profiili ja ulkonäkö"</string>
+    <string name="kadr_f4605bd8d8cd9164" formatted="false">"Tyyli, korostus, linkki ja QR-koodi"</string>
+    <string name="kadr_f55d95b0f845344c" formatted="false">"QR-koodin luonti"</string>
+    <string name="kadr_5e429ad83d76ece8" formatted="false">"Liukuvärit, kuviot ja jakaminen"</string>
+    <string name="kadr_19216e7ca9c30ca5" formatted="false">"Profiilin esikatselu"</string>
+    <string name="kadr_0e404b7a23c78eb2" formatted="false">"Julkaisut ja analytiikka"</string>
+    <string name="kadr_f6957bf8ca192bb5" formatted="false">"Viestit, luonnoksia ja tilastoja"</string>
+    <string name="kadr_4fff3067d175a50d" formatted="false">"Omat viestini"</string>
+    <string name="kadr_5b458296bdccb862" formatted="false">"Muokkaa, kansi ja yksityiset muistiinpanot"</string>
+    <string name="kadr_2a9367e559a3da22" formatted="false">"Omat tilastoni"</string>
+    <string name="kadr_ae28788504c8bc52" formatted="false">"Tässä laitteessa olevat tiedot"</string>
+    <string name="kadr_6c0252ec30692fde" formatted="false">"Kirjasto"</string>
+    <string name="kadr_f9654045c4a5b76b" formatted="false">"Tallennetut, kokoelmat ja tarkastushistoria"</string>
+    <string name="kadr_7aa65aec6c51a598" formatted="false">"Kokoelmat ja tallennus"</string>
+    <string name="kadr_c954fe0d007a6ae4" formatted="false">"Näytä historia"</string>
+    <string name="kadr_7643f903be392ad0" formatted="false">"Jatka katselua »"</string>
+    <string name="kadr_28ed693630f130f6" formatted="false">"Syöttö ja toisto"</string>
+    <string name="kadr_c80b51e9fcba4b5a" formatted="false">"Kiinnostuksen kohteet, äänen ja kuvan nopeus"</string>
+    <string name="kadr_23e882d8ddd24622" formatted="false">"Kiinnostuksen kohteet"</string>
+    <string name="kadr_718d93e2277d19cc" formatted="false">"Yksityisyys &amp; viestintä"</string>
+    <string name="kadr_0388132352634024" formatted="false">"Viesti-, esto- ja sanasuodatin"</string>
+    <string name="kadr_1fe6853d4b5bd4f0" formatted="false">"Data ja synkronointi"</string>
+    <string name="kadr_7a4e1bd1c23f2719" formatted="false">"Yhteydet, välimuisti ja paikallinen varmuuskopiointi"</string>
+    <string name="kadr_c93e45e25b3b144d" formatted="false">"Sovellus"</string>
+    <string name="kadr_d8d8a677be99b49d" formatted="false">"Haptinen palaute, käytettävyys ja päivitykset"</string>
+    <string name="kadr_4b9f75bffa8f2692" formatted="false">"Sinun tilasi"</string>
+    <string name="kadr_8f62ab763bd5dcf9" formatted="false">"Sinun tykkäyksesi"</string>
+    <string name="kadr_a1c74a49de9cd3f0" formatted="false">"Sovelluksen käyttäytyminen"</string>
+    <string name="kadr_58d8697315f3bc47" formatted="false">"Haku löytää funktiot kaikista luokista."</string>
+    <string name="kadr_8a6d341dae2e7182" formatted="false">"Ulkonäkö"</string>
+    <string name="kadr_f6a2879f703d0fb6" formatted="false">"Tyyli"</string>
+    <string name="kadr_2dd965ee95b488cf" formatted="false">"Aksentti"</string>
+    <string name="kadr_5c29e2fbc90ed83b" formatted="false">"Tietoja sinusta"</string>
+    <string name="kadr_c63d29c02f97e117" formatted="false">"Tapaa kirjailija"</string>
+    <string name="kadr_9c1c7bc08b71db30" formatted="false">"Linkit"</string>
+    <string name="kadr_88925a17716e2d8f" formatted="false">"Profiilin sisältö"</string>
+    <string name="kadr_a2fd4692f3168264" formatted="false">"Videobannerin aloituskehys"</string>
+    <string name="kadr_ddb09345816e7ebd" formatted="false">"Nastat"</string>
+    <string name="kadr_249af49958b62814" formatted="false">"Jaa profiili"</string>
+    <string name="kadr_c5ef8c69f952d602" formatted="false">"Yhteys ja tallennus"</string>
+    <string name="kadr_aa7e31ba53b8c7e8" formatted="false">"Paikalliset tiedot"</string>
+    <string name="kadr_793970e2b67d54a7" formatted="false">"Paikalliset kopiot ovat edelleen käytettävissä. Palvelintili palautetaan kirjautumisen ja synkronoinnin avulla."</string>
+    <string name="kadr_2284add8ec578bbb" formatted="false">"Sinun sisältösi"</string>
+    <string name="kadr_fec204c3c5f6cd75" formatted="false">"Analytiikka"</string>
+    <string name="kadr_35d111fd5fceb440" formatted="false">"Tämän laitteen tilastot tallennetaan erillään palvelimen analytiikasta."</string>
+    <string name="kadr_18856e003016abbe" formatted="false">"Yhteisvaikutukset"</string>
+    <string name="kadr_c51c1979c1b80a57" formatted="false">"Tietoja kohteesta Kadr"</string>
+    <string name="kadr_5142950c0b90ef43" formatted="false">"Tämä profiili ei ole vielä paikallisesti käytettävissä."</string>
+    <string name="kadr_33ede4ea3b998e86" formatted="false">"Käytä synkronointia palvelintilille. Useiden tilien jaetun välimuistin vieminen on poistettu käytöstä."</string>
+    <string name="kadr_93333327d1d94384" formatted="false">"Palauta paikalliset tiedot?"</string>
+    <string name="kadr_6581bcd207f0a65d" formatted="false">"Nykyiset profiilit ja julkaisut korvataan varmuuskopioinnilla."</string>
+    <string name="kadr_11b6e5a88fd6c475" formatted="false">"Palauta"</string>
+    <string name="kadr_9de02988b0f549c7" formatted="false">"Muokataan viestiä"</string>
+    <string name="kadr_67097ec342e65121" formatted="false">"Kuvaus"</string>
+    <string name="kadr_3d1337144fdf30f2" formatted="false">"Yksityinen viesti"</string>
+    <string name="kadr_e6b13b5dfd02cba2" formatted="false">"Vain sinun käytettävissäsi"</string>
+    <string name="kadr_b1949b65cb2b7988" formatted="false">"Valokuvan numero"</string>
+    <string name="kadr_d9f29475cbc13883" formatted="false">"Seuraa tätä käyttäjää aloittaaksesi keskustelun."</string>
+    <string name="kadr_755b01dc3fcd8d35" formatted="false">"Tiedot eivät latautuneet. Yritä uudelleen."</string>
+    <string name="kadr_80d427ead669661a" formatted="false">"Viestissä tulee olla 1-4000 merkkiä."</string>
+    <string name="kadr_6b12689af1aa9c50" formatted="false">"7 päivää"</string>
+    <string name="kadr_d6cd8430e759899f" formatted="false">"30 päivää"</string>
+    <string name="kadr_4df71a631df0c169" formatted="false">"90 päivää"</string>
+    <string name="kadr_93f6c4b37984326d" formatted="false">"Tilastojakso"</string>
+    <string name="kadr_845a673e87f8a4a4" formatted="false">"Näkymät"</string>
+    <string name="kadr_37f9cbdb11f9cfc3" formatted="false">"Kaavion metrijärjestelmä"</string>
+    <string name="kadr_b5f9ac33734ee354" formatted="false">"Napauta kaaviota nähdäksesi päivämäärän ja tarkan arvon."</string>
+    <string name="kadr_74ecda0b6e55aede" formatted="false">"Aktiiviset päivät"</string>
+    <string name="kadr_6757c2495be68d81" formatted="false">"Enimmäismäärä päivässä"</string>
+    <string name="kadr_f2615fe3a5157e17" formatted="false">"Profiili nyt"</string>
+    <string name="kadr_e32451cb2c4f275f" formatted="false">"Post Formats -sivut"</string>
+    <string name="kadr_e614e242e0139075" formatted="false">"Näkymät laskevat eri päivinä katsotut eri julkaisut. Keskeytys ei lisää laskutoimitusta. Sama postaus eri päivinä lasketaan kerran joka päivä. Julkaisut on ryhmitelty luontipäivän mukaan; päiväämättömät julkaisut näkyvät vain kokonaismäärässä. Profiilien kokonaismäärät näyttävät nykyiset tiedot kasvun sijaan. Taustan voimakkuus seuraa valitun ajanjakson katselukertoja ja julkaisuja."</string>
+    <string name="kadr_c00effbc5d9c05d7" formatted="false">"Kuinka lukea tilastoja"</string>
+    <string name="kadr_8b4eeb2c7b4132f3" formatted="false">"Viestejä per kausi"</string>
+    <string name="kadr_ae4c8bcb31eec57b" formatted="false">"Näkymät tällä ajanjaksolla"</string>
+    <string name="kadr_e26a7c334ce8e882" formatted="false">"Viestejä päiväkohtaisesti"</string>
+    <string name="kadr_e7b7ccfbe5a43793" formatted="false">"Katsottuja kohteita päivämäärän mukaan"</string>
+    <string name="kadr_f3ae3454e3c8579b">"Video ·%1$s"</string>
+    <string name="kadr_339c4be71ca0a01e">"Valokuva ·%1$s"</string>
+    <string name="kadr_52ad5a7a7f2242b0" formatted="false">"Tähän laitteeseen ladatut nykyiset tiedot. Täydellistä palvelinpuolen ulottuvuusanalytiikkaa ei ole vielä yhdistetty."</string>
+    <string name="kadr_95a0ba7c48c5deba" formatted="false">"Tämän laitteen tilastot."</string>
+    <string name="kadr_35b105a031e3f0f2" formatted="false">" Katselukerrat lasketaan erikseen joka päivä. Luonnokset jätetään julkaistujen viestien ulkopuolelle."</string>
+    <string name="kadr_e14b918b414a0c35" formatted="false">" Vanhemmat tietueet sisältävät vain viimeisimmän näkymän jokaisesta viestistä, joten aikaisemmat päivämäärät saattavat olla epätäydellisiä."</string>
+    <string name="kadr_b6ef08401fe6ef24" formatted="false">"Päivä"</string>
+    <string name="kadr_df256936fe87c30e" formatted="false">"Määrä"</string>
+    <string name="kadr_fa22c632364f2ea0" formatted="false">"Valittu päivä"</string>
+    <string name="kadr_dc6c52add2abf91a" formatted="false">"Tältä ajanjaksolta ei ole tietoja"</string>
+    <string name="kadr_010ec971a3396e06">"Video:%1$s, kuva:%2$s"</string>
+    <string name="kadr_3a04948dbd43f7e2" formatted="false">"Ei toimintaa vielä"</string>
+    <string name="kadr_a40112a5e0893926" formatted="false">"Hiljaisen jakson jälkeen on toimintaa"</string>
+    <string name="kadr_87dcd31e83c3c85d" formatted="false">"Sama kuin edellisellä kaudella"</string>
+    <string name="kadr_1eea7bd378d88ea7">"%1$s verrattuna edelliseen jaksoon"</string>
+    <string name="kadr_8df908badc472619" formatted="false">"Pehmeä käynnistys"</string>
+    <string name="kadr_acfe83e07f599275" formatted="false">"Olet hitaasti saamassa rytmiä."</string>
+    <string name="kadr_a0c052158df9ada2" formatted="false">"Aktiivinen aika"</string>
+    <string name="kadr_e2d501040a1ccf76" formatted="false">"Täynnä energiaa"</string>
+    <string name="kadr_acaff626b025b86b" formatted="false">"Ilmakehä"</string>
+    <string name="kadr_7bac29262de4cecf" formatted="false">"Minimalismi"</string>
+    <string name="kadr_3acd115ec9c89b6f" formatted="false">"Elokuvamainen"</string>
+    <string name="kadr_301cfc1f425530a3" formatted="false">"Kirkas"</string>
+    <string name="kadr_d57aa79bf15a5408" formatted="false">"Persikka"</string>
+    <string name="kadr_45fffff49fe9df01" formatted="false">"Minttu"</string>
+    <string name="kadr_07a4ea6774019c77" formatted="false">"Violetti"</string>
+    <string name="kadr_11ec40333c56d87f" formatted="false">"Sininen"</string>
+    <string name="kadr_5b9261a39daecea7" formatted="false">"Vaaleanpunainen"</string>
+    <string name="kadr_2db3f198ce8b3434" formatted="false">"Ihmiset, joita seuraan"</string>
+    <string name="kadr_b6ee007c9599f3dc" formatted="false">"Ei kukaan."</string>
+    <string name="kadr_f1c6e0a0792a23e1" formatted="false">"Koko kuva"</string>
+    <string name="kadr_c9c7b4210b0ae54b" formatted="false">"Neliö"</string>
+    <string name="kadr_64ecc1a02b355bd8" formatted="false">"Pystysuora"</string>
+    <string name="kadr_8bdd0538a7332a71" formatted="false">"Päivämäärän mukaan"</string>
+    <string name="kadr_25c76335f2cd5b0d" formatted="false">"Kirjailijan mukaan"</string>
+    <string name="kadr_f748d7eb7eada7a7" formatted="false">"Mediatyypin mukaan"</string>
+    <string name="kadr_b95c93d2e544fe75" formatted="false">"Tervetuloteksti"</string>
+    <string name="kadr_504a7f36396a90dd" formatted="false">"HTTPS-linkit, välilyönneillä erotetut"</string>
+    <string name="kadr_efc183cc38f7d922" formatted="false">"Aloita sekunneissa"</string>
+    <string name="kadr_0be121a25ef5b5d4" formatted="false">"Jopa kolme"</string>
+    <string name="kadr_54378d321b3eddf1" formatted="false">"Ensimmäisen kokoelman nimi"</string>
+    <string name="kadr_8bddb3787f22bfe1" formatted="false">"Kokoelma"</string>
+    <string name="kadr_befb43ccabb04bb9" formatted="false">"Kokoelmat"</string>
+    <string name="kadr_b37dc80e8af073eb" formatted="false">"Kaikki tallennetut"</string>
+    <string name="kadr_365d3d5a7f42163b" formatted="false">"Uusi kokoelma"</string>
+    <string name="kadr_4073bfd8eca09aee" formatted="false">"Kokoelman nimi"</string>
+    <string name="kadr_60b85cc257c3f5fc">"Viestejä:%1$s"</string>
+    <string name="kadr_1a583651c4535377" formatted="false">"Kokoelman kansikuva"</string>
+    <string name="kadr_e16a3b018db010fe" formatted="false">"Siirrä kaikki toiseen kokoelmaan"</string>
+    <string name="kadr_9d5559eae3086c0e" formatted="false">"Siirrä"</string>
+    <string name="kadr_1799199fab673ae0" formatted="false">"Historia"</string>
+    <string name="kadr_9496beb2b53590b5">"%1$s - Ei. %2$s sek"</string>
+    <string name="kadr_4c8c8b9334d02da2" formatted="false">"Korko"</string>
+    <string name="kadr_0112d57d0bf4d794" formatted="false">"Kadr"</string>
+    <string name="kadr_7bc1463b5c9412da" formatted="false">"- Selvä."</string>
+    <string name="kadr_102e3b32b5b278c2" formatted="false">"Kadr-päivitykset"</string>
+    <string name="kadr_14a624518954ec6f" formatted="false">"Uusi sovellusversio asennettu."</string>
+    <string name="kadr_d4de2f9baa116bc6" formatted="false">"Mitä uutta · "</string>
+    <string name="kadr_37a88262cac6b7de" formatted="false">"Asetukset → päivitykset"</string>
+    <string name="kadr_265bb9770759e3da" formatted="false">"Käyttöliittymäkielet ja vakaa profiili"</string>
+    <string name="kadr_b0dd9ffea79a6314" formatted="false">"Englanti on peruskieli. Käyttöliittymä seuraa automaattisesti iPhonen kieltä."</string>
+    <string name="kadr_209125a381c458bd" formatted="false">"Niputettu käännökset, alueelliset muodot ja tuki oikealta vasemmalle kieliä."</string>
+    <string name="kadr_220caaff89ffc57e" formatted="false">"Stabiloitu profiili vieritys, kuvia, epätarkkuus, taustaväri."</string>
+    <string name="kadr_459c84368d970a49" formatted="false">"Laitteen kieli"</string>
+    <string name="kadr_792ae38646c4f123" formatted="false">"Käyttöliittymän teksti, virheet, vinkit, helppokäyttöisyysmerkinnät ja päivitystiedot käyttävät niputettuja kieliresursseja. Järjestelmä valitsee kielen, ja englanti on varakieli. Viestisi, nimesi ja viestisi pysyvät alkuperäisellä kielellään."</string>
+    <string name="kadr_8a475c10a3598f10" formatted="false">"Alueelliset formaatit"</string>
+    <string name="kadr_75927a8ad77f9a3f" formatted="false">"Päivämäärät ja numerot noudattavat järjestelmän kieliasetuksia. Numerokentät hyväksyvät paikallisen desimaalierottimen. Käännöksissä muotoiluargumentit tarkistetaan erikseen tekstistä."</string>
+    <string name="kadr_78201b1a2fb40c87" formatted="false">"Tasainen profiilin vieritys"</string>
+    <string name="kadr_847b55b2a3d1ce11" formatted="false">"Poistettiin pakotettuja vieritysnollauksia ja epävakaa pohjaväli. Kuva, sumennus ja liukuväri liikkuvat yhdessä. Muut kuin asetuksiin liittyvät muutokset eivät enää lataa kuvaa uudelleen tai nollaa sen väriä."</string>
+    <string name="kadr_905d6112f4e49e62" formatted="false">"Uusi kuvake, QR taustat ja tallennetut viestit"</string>
+    <string name="kadr_4a6cfa40fe2d772c" formatted="false">"Uusi logo ilman kirjaimia: pehmeä kehys ja leikkisymboli."</string>
+    <string name="kadr_3d08c848afdd40f5" formatted="false">"Sininen ja turkoosi tausta, jossa on kerrostettu Icon Composer -kuvake."</string>
+    <string name="kadr_4cf19f5d356db78d" formatted="false">"12 palettia ja 12 kuviota QR-koodi taustalle."</string>
+    <string name="kadr_14412c788af470db" formatted="false">"Henkilökohtainen Tallennettu viesti -keskustelu tekstiä, linkkejä, kuvia ja tiedostoja varten."</string>
+    <string name="kadr_6f9be358662e2130" formatted="false">"Sovelluksen kuvake"</string>
+    <string name="kadr_a5197cd24046f850" formatted="false">"iOS-sovellus käyttää uutta AppIconia. Kehys ja toistosymboli ovat erillisiä vektorikerroksia. Järjestelmä muodostaa lasin materiaalin, heijastukset ja syvyyden."</string>
+    <string name="kadr_a0a0fa0bc3e32a07" formatted="false">"Paletti ja yksinkertaisuus"</string>
+    <string name="kadr_feb5b3e944360a88" formatted="false">"Hillitty sininen ja turkoosi tausta, vaalea keskeinen symboli ja pehmeät kulmat. Ikonilla ei ole K-kirjainta, tekstiä tai pieniä koristeellisia yksityiskohtia."</string>
+    <string name="kadr_5ba1bd877e6f5a2d" formatted="false">"Lisää QR-taustoja"</string>
+    <string name="kadr_a5740723fb2a9018" formatted="false">"Uusia värejä ja kuvioita ovat esimerkiksi ruudukot, vinoviivoja, renkaita, tähtikuvioita, säteitä, terälehtiä, mosaiikkeja ja ääriviivoja. Paletit käyttävät tausta-arkkia ruudukon kanssa. Kuviot on erillinen valikko. Live-näyttö ja viety kuva käyttävät samaa kuviogeometriaa."</string>
+    <string name="kadr_d764cc995060631e" formatted="false">"Tallennettuja viestejä Saapuneet-kansiossa"</string>
+    <string name="kadr_63456a1b1641d8a7" formatted="false">"Tallennettujen viestien valikko pysyy keskustelujen yläreunassa sisäänkirjautumisen jälkeen. Se tukee tekstiä, linkkejä, valokuvia, ääniviestejä, tiedostoja, jaettuja viestejä, hakua, muokkaamista ja poistamista. Jokaisella tilillä on erilliset tiedot ja luonnos, jotka säilyvät sovelluksen uudelleenkäynnistyksen jälkeen."</string>
+    <string name="kadr_14fa6e34eed8079d" formatted="false">"Valmistautuminen palvelintallennukseen"</string>
+    <string name="kadr_0739006d2e03c06a" formatted="false">"Tallennettu Viestit on oma tallennusrajapinta vakaa viesti UUIDs ja tilin omistajuus. Tallennustila on tällä hetkellä paikallinen. Sen viestit, liitteet, luonnos ja poisto pysyvät normaalin chat-synkronoinnin ulkopuolella, kunnes oma palvelintallennus on yhdistetty."</string>
+    <string name="kadr_d352236519023da3" formatted="false">"Värikäs tilastot ja Native kytkimet."</string>
+    <string name="kadr_491311655d9ed162" formatted="false">"Uusi tilastonäyttö interaktiivisilla kaavioilla ja 7/30/90 päivän jaksoilla."</string>
+    <string name="kadr_3d49aa0c2117354d" formatted="false">"Dynaaminen liukuväri reagoi toimintaan ja alempi väriasteikko täyttyy tasaisesti."</string>
+    <string name="kadr_4c67407600e3bc94" formatted="false">"Järjestelmä kytkeytyy tekstin sijaan päälle ja pois."</string>
+    <string name="kadr_ae47fd0403d8a168" formatted="false">"Tilastoja todellisista tiedoista"</string>
+    <string name="kadr_da08d6f5e0781368" formatted="false">"Päivittäinen kaavio näyttää katsotut viestit ja uudet viestit, vertailut edelliseen ajanjaksoon, tarkat päiväarvot, aktiiviset päivät ja päivittäisen maksimin. Ei-aktiiviset päivät näyttävät nollan. Kasvuprosenttia ei keksitä, kun aiempaa tietoa ei ole."</string>
+    <string name="kadr_5f1dfdbaa93252e2" formatted="false">"Profiili ja muodot"</string>
+    <string name="kadr_acfb3909b4204461" formatted="false">"Nykyiset julkaisut, tykkäykset, seuraajat ja kommentit näkyvät erikseen. Rengaskaaviossa näkyy kuvan ja videon suhde. Muut profiilit eivät koskaan sisällä yksityistä katseluhistoriaasi."</string>
+    <string name="kadr_97e341d0fff9c98a" formatted="false">"Live Wallpaper -kuvat"</string>
+    <string name="kadr_577411c7a59b043b" formatted="false">"Värit pysyvät rauhallisina, kun toimintaa ei ole, ja ne muuttuvat rikkaammiksi, kun katselukerrat ja julkaisut lisääntyvät. Alempi gradientti nousee vähitellen ja pysyy piilotettuna nolla-arvoissa. Animaatiot noudattavat Vähennä liikettä -toimintoa."</string>
+    <string name="kadr_adc9f6cd5957db08" formatted="false">"Tarkempi laskelma"</string>
+    <string name="kadr_9d8a909c2465121a" formatted="false">"Toistuvat tauot samassa viestissä eivät lisää päivittäistä määrää. Vanha historia säilytetään ja puutteelliset historialliset tiedot merkitään. Täydellistä palvelinpuolen ulottuvuusanalytiikkaa ei ole vielä yhdistetty. Profiilien kokonaismäärät käyttävät laitteeseen ladattuja tietoja."</string>
+    <string name="kadr_831d43bf9a41a3b1" formatted="false">"Kytkimet käyttötarkoituksen mukaan"</string>
+    <string name="kadr_6cd1cf36f8d01fbe" formatted="false">"Haptinen palaute, automaattinen ääni, kommentit, viestin yksityisyys ja piilotetut tykkäykset käyttävät natiiveja UISwitch-ohjaimia. Muutokset tallennetaan ilman, että koko luetteloa ladataan uudelleen animaation aikana."</string>
+    <string name="kadr_41289bc8a939422c" formatted="false">"Suuri QR-koodi ja koko näytön tausta"</string>
+    <string name="kadr_4ee82aaef39ba6a7" formatted="false">"Suuri QR-koodi on näytön keskellä."</string>
+    <string name="kadr_7170a1f6ce2b4d9b" formatted="false">"Liukuväri ja kuvio täyttävät koko näytön."</string>
+    <string name="kadr_60a04e9d6e3a1669" formatted="false">"Kolme toimintoa alaosan lasipalkissa; mukautus avautuu taulukoissa."</string>
+    <string name="kadr_f84daa1d95297d10" formatted="false">"Keskitetyt koodit"</string>
+    <string name="kadr_2b20f7d160be3df9" formatted="false">"Suuri, kontrastikäs QR-koodi pehmeillä kulmilla korvaa pienen kortin. Nimesi ja käyttäjätunnuksesi ovat sen alla, ja tausta täyttää näytön."</string>
+    <string name="kadr_4b37d44d735fd19c" formatted="false">"Kompakti ohjausjärjestelmä"</string>
+    <string name="kadr_27ff06b9514e3fbd" formatted="false">"Alapalkki sisältää tausta, koodi ja jakaa. Paletit, mukautetut liukuvärit ja kuviot avautuvat alkuperäisessä taulukossa. QR-koodin voi myös kopioida ja liittää muihin sovelluksiin."</string>
+    <string name="kadr_ac9fe280bb2d77a2" formatted="false">"Ulkonäkö ja jakaminen"</string>
+    <string name="kadr_ee6bfedea2d305ec" formatted="false">"Tallennetut tiliasetukset toimivat edelleen. Jako-sivun avulla voit lähettää QR-koodikuvan tai kopioida profiililinkkisi."</string>
+    <string name="kadr_aa3851a1a5728034" formatted="false">"Järjestelty asetukset ja QR-koodi"</string>
+    <string name="kadr_a11acb6a9b12caa5" formatted="false">"Kaikki Studion ominaisuudet on ryhmitelty seitsemään selkeästi määriteltyyn asetusluokkaan."</string>
+    <string name="kadr_317ed1a1244c81dc" formatted="false">"Haku löytää tiettyjä toimintoja kaikista luokista."</string>
+    <string name="kadr_3c8ab8760cbe31af" formatted="false">"Uusi QR-koodi pehmeillä kulmilla, liukuväreillä, kuvioilla ja kuvien viennillä."</string>
+    <string name="kadr_d3731c6314d07262" formatted="false">"Yksi ohjauskeskus"</string>
+    <string name="kadr_d809648d51a6a1a1" formatted="false">"Asetukset korvaa erillisen Studion. Seitsemän luokkaa järjestää profiilin ulkonäkö, viestit ja analytiikka, kirjasto, syöte ja toisto, yksityisyys ja viestintä, data ja synkronointi, ja sovellus asetukset. Toisiinsa liittyvät ominaisuudet on ryhmitelty kunkin luokan sisällä."</string>
+    <string name="kadr_eaae446593a987d4" formatted="false">"Kaikki ominaisuudet tallennetaan"</string>
+    <string name="kadr_5dc4d9014e5640e0" formatted="false">"Luonnokset, muokkaus, kiinnitys, kokoelmat ja kannet, yksityiset muistiinpanot, historia, katselun jatkaminen, paikalliset tilastot, kiinnostuksen kohteet, aksentit, estäminen, sanasuodattimet ja paikalliset varmuuskopiot ovat edelleen käytettävissä."</string>
+    <string name="kadr_324e54396f35c137" formatted="false">"QR-koodi merkillä"</string>
+    <string name="kadr_ef0d3406b98ac325" formatted="false">"Erillinen QR-näyttö, jossa on gradienttikortti, neljä palettia, mukautettuja värejä, neljä kuviota, merkkivaihtoehtoja ja kuvan jakaminen. Koodin ulkoasu tallennetaan tilikohtaisesti. Koodin ympärillä oleva hiljainen vyöhyke säilyttää skannauksen luotettavuuden."</string>
+    <string name="kadr_fb82f0f3589d06c4" formatted="false">"Kiinteä navigointi ja uusi kuva näkymä"</string>
+    <string name="kadr_dccf78d05b7ce8ff" formatted="false">"Keskustelun vaihtaja ja painikkeet on kiinnitetty yläreunaan ilman hakupainiketta."</string>
+    <string name="kadr_de07a3985766bc7d" formatted="false">"Järjestelmän takaisin-painike ja ele palataksesi julkaisuun."</string>
+    <string name="kadr_7922f1fd3f1af18b" formatted="false">"Pikakuvasivun pisteet ja epäselvät taustat sovitetun median ympärillä."</string>
+    <string name="kadr_a5cdddb559e15f5a" formatted="false">"Chatit ilman kelluvia saaria"</string>
+    <string name="kadr_90ba70c0b1c06634" formatted="false">"Suodattimet, uusi keskustelupainike ja Keskustelut / Toiminnot -valitsin jakavat navigointipalkin. Ne pysyvät yläosassa vieritettäessä. Syötteen ja chat-vaihtojen vaihtajat käyttävät yhtä komponenttia, jossa on sujuva siirtyminen."</string>
+    <string name="kadr_6733456e62d0c296" formatted="false">"Takaisin navigointiin"</string>
+    <string name="kadr_d33b9a2b33ed362a" formatted="false">"Viestieditori käyttää vakiona Takaisin-painiketta. Järjestelmänavigointi käsittelee takaisin-eleen, ja kesken jääneet muutokset tallennetaan luonnoksina."</string>
+    <string name="kadr_b812f22dbd5a22ca" formatted="false">"Valokuva ilman indikaattoriviivettä"</string>
+    <string name="kadr_f2c4d174d924f06c" formatted="false">"Alkuperäinen sivun ilmaisin, jossa on suurempi aktiivinen piste, korvaa numeerisen laskurin. Se seuraa kuvan nykyistä sijaintia välittömästi, ilman että tarvitsee odottaa vieritysanimaation päättymistä."</string>
+    <string name="kadr_fe0bffb9040dd20d" formatted="false">"Sumentunut tausta"</string>
+    <string name="kadr_b98042ae388ef278" formatted="false">"Mikä tahansa suuntaus on käytössä, kuvissa käytetään taustana oman sisällön sumennettua versiota. Sovitetuissa videoissa ei enää ole mustia palkkeja, jotka peittävät käyttämättömän tilan."</string>
+    <string name="kadr_25dfc1758c624e6d" formatted="false">"Yhdenmukaistetut saaret ja järjestelmän siirtymävaiheet"</string>
+    <string name="kadr_5fad495c8d732560" formatted="false">"Yksi kompakti keskustelukytkin ilman päällekkäisiä lasia."</string>
+    <string name="kadr_62baf9dca17e3e17" formatted="false">"Vähensi chat-luettelon yläreunaväliä."</string>
+    <string name="kadr_5c2af0d41aceb1b2" formatted="false">"Julkaisueditori avautuu ja siinä on alkuperäinen siirtymä ja jaettu navigointipalkki."</string>
+    <string name="kadr_bb654e1348b2f7d1" formatted="false">"Chat-lista"</string>
+    <string name="kadr_c218568466d9176d" formatted="false">"Poisti ylimääräisen lasitaustan natiivisen kytkimen ympärille ja vähensi yläreunan välistystä. Suodattimet, luokat ja uusi keskustelupainike jakavat nyt yhden rivin ja korkeuden."</string>
+    <string name="kadr_4dcd15fd25165c4f" formatted="false">"Editori avautuu erillisenä näyttönä nykyisessä navigointipinossa. iOS koordinoi näytön ja työkalupalkin painikesiirtymät, mukaan lukien palautuseleen. Näytä kaikki Studio-luonnokset avautuvat samalla tavalla."</string>
+    <string name="kadr_002fa94a9351174c" formatted="false">"Tyhjennä tili ja uudet keskustelut"</string>
+    <string name="kadr_ca7e604b3bd515d8" formatted="false">"Testivideoita ei enää lisätä online-syötteeseen."</string>
+    <string name="kadr_7a3c55fe71be1bd6" formatted="false">"Päivitetty rekisteröinti, avatarin rajaus ja lasikentät."</string>
+    <string name="kadr_3160d9472ea4b7c1" formatted="false">"Erilliset chat- ja viestinäytöt, uudet chat-kuplat ja taustakuvat."</string>
+    <string name="kadr_696b934da7e6fd58" formatted="false">"Aloita tyhjällä tilillä"</string>
+    <string name="kadr_09ad266ced9bccfd" formatted="false">"Kiinteät demo-videot, jotka näkyvät rekisteröinnin jälkeen. Verkkotilien viestit ovat todellisia, testisisältö pysyy erillisessä paikallisessa tilassa."</string>
+    <string name="kadr_a78442030f46fba3" formatted="false">"Rekisteröidy nyt!"</string>
+    <string name="kadr_d027fc74e0507c0e" formatted="false">"Kuvat avautuvat koko näytön rajauseditoriin, jossa on Peruuta- ja Valmis-painikkeet. Uudet syöttökentät käyttävät Liquid Glassin alkuperäisiä UITextField-ohjaimia. Näkyviin tulee näkyvä siluetti, ennen kuin valitset kuvan."</string>
+    <string name="kadr_6fcd7a54f84d25a5" formatted="false">"Uudet keskustelut"</string>
+    <string name="kadr_1f2bd09edb9fa958" formatted="false">"Lasikeskustelukortit ja profiilityylinen kytkin. Jokaisessa chatissa on erillinen näyttö, profiili pääsy avatarin kautta, erilliset liite- ja lähetyspainikkeet, uudet animoidut kuplia ja säilytetty lukuasento. Kuva taustakuvat tallennetaan jokaiselle keskustelulle tässä laitteessa."</string>
+    <string name="kadr_3b15ebc2555e9788" formatted="false">"Media ja viestit"</string>
+    <string name="kadr_43429d0d4c2f818a" formatted="false">"Julkaisueditori avautuu erillisenä koko näytön sivuna, jossa on kompaktit yläpainikkeet. Keskusteluissa voi liittää valokuvia, videoita ja äänitiedostoja. Muita asiakirjatyyppejä ei ole vielä saatavilla."</string>
+    <string name="kadr_bfef51bb551af4ea" formatted="false">"Kadr menee verkkoon"</string>
+    <string name="kadr_68492cc2d5fe5608" formatted="false">"Pilvitilit, joissa on yksilölliset käyttäjätunnukset."</string>
+    <string name="kadr_01bd7429e4b7fcec" formatted="false">"Palvelimen synkronointi profiileista, reaktioista, seurannasta ja chatista."</string>
+    <string name="kadr_14c8e18fe5fe0153" formatted="false">"Uusi synkronointitilanäyttö ja streaming media."</string>
+    <string name="kadr_eaf5488d3bff970f" formatted="false">"Pilvitili"</string>
+    <string name="kadr_103ce89be7bb097b" formatted="false">"Kirjaudu sisään sähköpostitse koodin tai linkin avulla. Avainketju suojaa istuntoa. Käyttäjätunnukset ovat yksilöllisiä Kadr-palvelussa: uuden käyttäjänimen on erotuttava vähintään yhdellä merkillä. Suuret ja pienet kirjaimet eivät luo erillistä käyttäjätunnusta."</string>
+    <string name="kadr_69ef5720b0d85b68" formatted="false">"True Sync -toiminto"</string>
+    <string name="kadr_03086706b04e750e" formatted="false">"Profiilit, viestit, reaktiot, seuraukset, kommentit, yksityiset kirjanmerkit ja viestit ovat palvelinintegraatioita. Odottavat muutokset tallennetaan paikallisesti. Luonnokset eivät koskaan julkaista automaattisesti. Vanhoja testitilejä ei siirretä ilman henkilöllisyyden varmistamista."</string>
+    <string name="kadr_6aa561d4ce9effd7" formatted="false">"Live-viestit"</string>
+    <string name="kadr_f18ff29347458b44" formatted="false">"Reaaliaikaiset päivitykset keskusteluista, reaktioista ja toiminnasta sovelluksen ollessa auki. Se muodostaa yhteyden uudelleen yhteyden katkeamisen jälkeen. Tausta push-ilmoituksia ei ole vielä määritetty."</string>
+    <string name="kadr_15d558afbe9076ac" formatted="false">"Keskiarvo"</string>
+    <string name="kadr_37a78bb5abf3f8c3" formatted="false">"Alkuperäiset tiedostot ladataan paloina ilman transkoodausta. Valmiita lohkoja ei ladata uudelleen. Etävideot käyttävät suoratoistolinkkejä, joissa etsitään tukea. Lähetysten saatavuus riippuu palvelintallennustilan aktivoinnista."</string>
+    <string name="kadr_33c74af17f71d2e7" formatted="false">"Yhteyden tila"</string>
+    <string name="kadr_671f1878f6098601" formatted="false">"Synkronointi on käytettävissä Studiossa ja Asetuksissa. Se näyttää palvelimen ja tallennustilan tilan, viimeisimmän onnistuneen synkronoinnin, odottavat muutokset ja uudelleenyrityksen. Kirjautumispalvelun saatavuus riippuu palvelimen kokoonpanosta. Google ja Apple vaativat erilliset asetukset."</string>
+    <string name="kadr_dcb51d1bbc452ad9" formatted="false">"Sinun värisi ja profiilisi"</string>
+    <string name="kadr_e654e5e954f63496" formatted="false">"Videoavatarit ilman kestorajoitusta."</string>
+    <string name="kadr_0704b7efd9bb81e9" formatted="false">"Sovelluksen korostus: Mukautettu väri tai profiilin taustaväri."</string>
+    <string name="kadr_76a91b20dd915024" formatted="false">"Uusi tyyli valinta, päivitetty klassinen profiilit ja nopeampi luetteloita."</string>
+    <string name="kadr_8fd31fa44ea49d47" formatted="false">"Videoavatarit"</string>
+    <string name="kadr_e9887ee8d1f178e2" formatted="false">"Valitse kuva tai video. Alkuperäinen video tallennetaan ilman transkoodausta tai kestorajoitusta ja silmukoidaan hiljaa. Luettelot käyttävät pysyvää esikatselua. Paikallista tallennustilaa, varmuuskopiointia ja siirtoa nykyisen synkronointirajapinnan kautta tuetaan. Palvelin ei ole vielä yhteydessä."</string>
+    <string name="kadr_afae09f9195ce99f" formatted="false">"Accent koko App"</string>
+    <string name="kadr_b1a4352ad8947f77" formatted="false">"Valitse Asetukset → Sovelluksen korostus -kohdassa kiinteä väri tai sävy profiilikuvastasi tai bannerista. Aktiiviset ohjausobjektit, välilehtipalkki ja korostuskuvakkeet päivittyvät käynnistämättä tietokonetta uudelleen."</string>
+    <string name="kadr_aedfbde0a6bd8332" formatted="false">"Täydellinen tyyli Picker"</string>
+    <string name="kadr_ad4004691d99c8b2" formatted="false">"Koko näytön tila korvaa lyhyen valikon, ja suurilla korteilla näytetään kukin profiilityyli ja sen taustakuva. Avaa täydellinen esikatselu ja käytä tyyliä."</string>
+    <string name="kadr_ae5ef99e70bf69ef" formatted="false">"Kolme klassista profiilia"</string>
+    <string name="kadr_e6fd9b56998fd236" formatted="false">"Minimalismilla on kompakti horisontaalinen identiteetti ja hillitty tilasto. Cinematic käyttää suurta kansikuvaa, keskitettyä asettelua ja rohkeaa typografiaa. Bright on epäsymmetrinen identiteetti, värikkäitä kortteja ja aksentti toimia. Atmosphere-muotoilu säilyy."</string>
+    <string name="kadr_a6dfacc542190796" formatted="false">"Suorituskyky ja virheenkorjaukset"</string>
+    <string name="kadr_6f6f79a5d7095921" formatted="false">"Keskustelun lajittelu ja suodatus tallennetaan välimuistiin, kunnes tiedot tai kysely muuttuvat. Videoavatarit luovat soittimen vain, kun ne ovat näkyvissä, ja pysähtyvät taustalla. Alkuperäiset eleet ja siirtymät säilyvät. Asetusnäytöt käyttävät pehmeän vieritysreunan tehostetta."</string>
+    <string name="kadr_705c2d05f2956226" formatted="false">"Päivityshistorian tarkistaminen"</string>
+    <string name="kadr_87c8dcb57181771f" formatted="false">"Lyhyt päivitysviesti tulee näkyviin kerran jokaisen uuden koontiversion asentamisen jälkeen. Sen painike avaa Asetukset → Päivitykset, jossa on täydet muistiinpanot. Historia on käytettävissä myös Studiossa. Muistiinpanot ovat nipussa vastaavan rakennuksen kanssa."</string>
+    <string name="kadr_9e8e01e02492d8c4" formatted="false">"Lisää kuvia ja uusia keskusteluja"</string>
+    <string name="kadr_c299ae39b8fd8f0b" formatted="false">"Profiili ja viestit"</string>
+    <string name="kadr_27f2fdee26d4ba5b" formatted="false">"Suurempi profiilikuva, näkyvä otsikko ja yhtenäiset kuvakkeet. Saapuneet-kansiossa on nyt lasinen vaihtaja, suodatinvalikko ja tasaisesti kohdistetut keskustelurivit."</string>
+    <string name="kadr_bc073bfffdf60738" formatted="false">"Profiili, haku ja postilaatikko"</string>
+    <string name="kadr_1680d6e8da452db7" formatted="false">"Haku ja mediakirjasto"</string>
+    <string name="kadr_a9d6f03a03ae9c0d" formatted="false">"Haku sisältää nyt tekijä- ja julkaisusuodattimia, median esikatseluita, tunnisteita ja viimeaikaisia hakuja. Ilmapiirikategoriat siirretty erillisille profiilisivuille. Viestit tukee nyt luonnoksia, kiinnitystä ja kontekstitoimintoja."</string>
+    <string name="kadr_74e5c4d50b7f62af" formatted="false">"Tallenna ääniviestejä ennen lähettämistä."</string>
+    <string name="kadr_2e0a0c67755c0a94" formatted="false">"Profiilin QR-koodien skannaus."</string>
+    <string name="kadr_c82c2e9cb5e8875c" formatted="false">"Henkilökohtainen chat muistiinpanoja, linkkejä ja tiedostoja varten. Viestit tallennetaan palvelimelle ja synkronoidaan laitteiden välillä."</string>
+    <string name="kadr_64ee6cefe67819ca" formatted="false">"Palvelimen viestit"</string>
+    <string name="kadr_64e8d2731a6e2505" formatted="false">"Tallennetut viestit synkronoidaan palvelimen kanssa. Tiedostot ladataan ennen kuin koko viesti lähetetään. Uudelleen yrittämisen ei luo kaksoiskappaletta. Muokkaukset, poistot ja reaktiot synkronoidaan osallistujien välillä."</string>
+    <string name="kadr_1d402447490f846f" formatted="false">"Cloud Tallennetut viestit ja täydellinen liite toimitus."</string>
+    <string name="kadr_89c0298f3b014916" formatted="false">"Toiminto epäonnistui."</string>
+    <string name="kadr_0b4fa0641021eca8" formatted="false">"Käytä sähköpostikirjautumista."</string>
+    <string name="kadr_e1de2d78205290b4" formatted="false">"Tallennettuja tietoja ei voitu lukea. Tiedosto tallennetaan muuttumattomana."</string>
+    <string name="kadr_05be0b161b4085f9">"Muutosten tallentaminen epäonnistui:%1$s"</string>
+    <string name="kadr_fcad640ba006a640" formatted="false">"Paikalliset tiedot eivät ole vielä valmiita tai vain luku -tilassa."</string>
+    <string name="kadr_3c3a42f3a24603c9" formatted="false">"Tiedosto ei ole käytettävissä"</string>
+    <string name="kadr_8639fdd2860ecca6" formatted="false">"Kirjaudu sisään tai luo tili suorittaaksesi tämän toiminnon."</string>
+    <string name="kadr_66ec30d1f6ad69d7" formatted="false">"Kuva ei tueta."</string>
+    <string name="kadr_506c625d039eed09" formatted="false">"Tili on muuttunut."</string>
+    <string name="kadr_9dad6aed992c503d" formatted="false">"Kirjoittaja on poistanut kommentit käytöstä."</string>
+    <string name="kadr_1fb886371a40fbe4" formatted="false">"Kommentin tulee sisältää 1-500 merkkiä."</string>
+    <string name="kadr_015b3b7176104a8a" formatted="false">"Vain viestin kirjoittaja voi kiinnittää kommentteja."</string>
+    <string name="kadr_c7e437d533480fa8" formatted="false">"Viestissä tulee olla 1-4000 merkkiä."</string>
+    <string name="kadr_0036cb80efe8e35d" formatted="false">"Seuraa tätä käyttäjää ensin."</string>
+    <string name="kadr_90c539db3ef1ff98" formatted="false">"Tämä käyttäjä ei ole kirjautunut sisään."</string>
+    <string name="kadr_bc8fca618370373b" formatted="false">"Valitse kuva tai video."</string>
+    <string name="kadr_45f8dc10471f3e54" formatted="false">"Lisää kuva tai video."</string>
+    <string name="kadr_0b77957d94cb8ebd" formatted="false">"Varmuuskopiossa on liian monta tiedostoa."</string>
+    <string name="kadr_4fd8ced0f7417590" formatted="false">"Virheellinen polku varmuuskopiossa."</string>
+    <string name="kadr_2cdc3e2be97a2cde" formatted="false">"Ei tarpeeksi tilaa varmuuskopion palauttamiseen."</string>
+    <string name="kadr_41c20b0d9e6c0a02" formatted="false">"Virheelliset varmuuskopiotiedot."</string>
+    <string name="kadr_6d00e5d9e29f52b8" formatted="false">"Mediatiedosto puuttuu varmuuskopiosta."</string>
+    <string name="kadr_e275c316385ecc0e" formatted="false">"Tili muuttui varmuuskopion palauttamisen aikana."</string>
+    <string name="kadr_5f75762e5b13d66f" formatted="false">"Käyttäjätunnus: 3–30 latinalaista kirjainta, numeroa, pistettä tai alaviivaa."</string>
+    <string name="kadr_a64449b103a8c956" formatted="false">"Tämä @käyttäjätunnus on varattu. Vaihda vähintään yksi merkki."</string>
+    <string name="kadr_ff758d6b534a0541" formatted="false">"Anna nimi, joka on 1–80 merkkiä pitkä."</string>
+    <string name="kadr_8e5cb01b3ba45c12" formatted="false">"Käyttäjä"</string>
+    <string name="kadr_2adac810165db386" formatted="false">"Aloita uusi keskustelu"</string>
+    <string name="kadr_fea55b1193962970" formatted="false">"Etsi käyttäjä, seuraa häntä ja napauta Viesti."</string>
+    <string name="kadr_1a125192835f5054" formatted="false">"Avaa tiedosto"</string>
+    <string name="kadr_d9bb55772efca4d3" formatted="false">"Muokkaa viestiä »"</string>
+    <string name="kadr_38ccb7c285facb7c" formatted="false">"Uusi viesti »"</string>
+    <string name="kadr_dcb8ffdda851ea4a" formatted="false">"Jaa mielipiteesi"</string>
+    <string name="kadr_a6dd627d925679c7" formatted="false">"Kuvat, videot tai kokonaiset tarinat - alkuperäiset säilytetään pakkaamatta."</string>
+    <string name="kadr_27dd702ba16ef69a" formatted="false">"Lisää alkuperäisiä..."</string>
+    <string name="kadr_b70fdbe13dbe1b67" formatted="false">"Lisää kuva tai video"</string>
+    <string name="kadr_b7788db718ae02c7" formatted="false">"✓ Kansi"</string>
+    <string name="kadr_580bbdf27f01dd50" formatted="false">"Tee kansi"</string>
+    <string name="kadr_fbece07fa4b90cb7" formatted="false">"Siirrä ylös"</string>
+    <string name="kadr_bf052e77eb364a00" formatted="false">"Poista"</string>
+    <string name="kadr_0169fc6454a9f736" formatted="false">"Kuvateksti"</string>
+    <string name="kadr_4931f23623623d75" formatted="false">"Postin kuvaus"</string>
+    <string name="kadr_df787e65732cbe00" formatted="false">"Tunnisteet"</string>
+    <string name="kadr_2b0c27c43d3d75e9" formatted="false">"Sijainti"</string>
+    <string name="kadr_065996461c88850e" formatted="false">"Albumi"</string>
+    <string name="kadr_26cab4e686844fbc" formatted="false">"Kollaasi"</string>
+    <string name="kadr_9d7109dd1ff644da" formatted="false">"Tuhoamaton rajaus"</string>
+    <string name="kadr_227be58c8d6eea1f" formatted="false">"Käynnistys, sekuntia"</string>
+    <string name="kadr_1718d75221083f1f" formatted="false">"Loppusekunnit (valinnainen)"</string>
+    <string name="kadr_4fe59aba0829a837" formatted="false">"Kansikehys, sekuntia"</string>
+    <string name="kadr_7c30926574e4136c" formatted="false">"Vain minä näen sen."</string>
+    <string name="kadr_c5b3843d991a7bb8" formatted="false">"Piilota kuten count"</string>
+    <string name="kadr_f4c7aa8f28fed95c" formatted="false">"Luonnos tallennetaan automaattisesti tähän laitteeseen."</string>
+    <string name="kadr_e522011512a95067" formatted="false">"Virheellinen videon aloitus"</string>
+    <string name="kadr_5182eb0940cd3428" formatted="false">"Virheellinen videon loppu"</string>
+    <string name="kadr_620fc0b9f7bbf770" formatted="false">"Virheellinen suoja-aika"</string>
+    <string name="kadr_f150ea1c7ad03cf6" formatted="false">"Tarkista videoalue."</string>
+    <string name="kadr_2ac96ded2cf856ce" formatted="false">"Tallenna muutokset"</string>
+    <string name="kadr_6b60ffa8d7dcfe5d" formatted="false">"Studio"</string>
+    <string name="kadr_a6964b3d0d4534e8" formatted="false">"Suunnittelu"</string>
+    <string name="kadr_8fce36512f0b9ad3" formatted="false">"Paikka ideoillesi"</string>
+    <string name="kadr_f39dd920972db8c0" formatted="false">"Profiilin suunnittelu"</string>
+    <string name="kadr_492e56a1ba81be88" formatted="false">"Accent color"</string>
+    <string name="kadr_37fde0d417b6ff38" formatted="false">"Blue"</string>
+    <string name="kadr_31d864ded914c208" formatted="false">"Pinned introduction"</string>
+    <string name="kadr_f40634156dcda755" formatted="false">"Save introduction"</string>
+    <string name="kadr_2afaa386c52d9a3e" formatted="false">"HTTPS links separated by spaces"</string>
+    <string name="kadr_08eb1daf5f43d2ec" formatted="false">"Save links"</string>
+    <string name="kadr_5367f3dea585e0ec" formatted="false">"Pin up to three posts"</string>
+    <string name="kadr_7ecd8f22a99fb903" formatted="false">"Your ideas start here"</string>
+    <string name="kadr_9e4d994e55d73298" formatted="false">"Start creating a post — it will appear here automatically."</string>
+    <string name="kadr_e9d875d4120b7858" formatted="false">"Draft"</string>
+    <string name="kadr_14cfe1dac331717e">"Media files: %1$s"</string>
+    <string name="kadr_d44daf721c4a9152">"Watched: %1$s s"</string>
+    <string name="kadr_9faefe5d8b34ca61">"Posts: %1$s"</string>
+    <string name="kadr_0a68d6b25fce608f" formatted="false">"Luo"</string>
+    <string name="kadr_091b65ae66db522e" formatted="false">"Select saved posts for the collection"</string>
+    <string name="kadr_01b957b661408c4e" formatted="false">"Delete collection"</string>
+    <string name="kadr_f6dab074d7bbc4ac" formatted="false">"Takaisin"</string>
+    <string name="kadr_d3dded9dd2146ffc" formatted="false">"Your next post"</string>
+    <string name="kadr_82b469bb19926ab2" formatted="false">"Browse without an account. Sign in or create an account to post, react and message."</string>
+    <string name="kadr_b4994927fb1f47bc" formatted="false">"Continue browsing"</string>
+    <string name="kadr_b4daeff61e242671" formatted="false">"Full description"</string>
+    <string name="kadr_3bcc51963d1acb2f" formatted="false">"Sound"</string>
+    <string name="kadr_91b255f9a50048cc" formatted="false">"New posts will appear here"</string>
+    <string name="kadr_ccef38b9cf593a23" formatted="false">"Find creators or publish your first post."</string>
+    <string name="kadr_784317aa5db79cfd" formatted="false">"Like"</string>
+    <string name="kadr_4c4eb293991c61a5" formatted="false">"Post actions"</string>
+    <string name="kadr_7368b031e5651d20" formatted="false">"Pause / play"</string>
+    <string name="kadr_c4782cad1fb08c9b" formatted="false">"Kadr · Blender Foundation"</string>
+    <string name="kadr_449d12c1eb79384a" formatted="false">"  more"</string>
+    <string name="kadr_65beb6fbda56db39" formatted="false">"Full-screen mode"</string>
+    <string name="kadr_bab80b318b794196">"Could not share: %1$s"</string>
+    <string name="kadr_4e23a99c8740c729" formatted="false">"Save note"</string>
+    <string name="kadr_2fa073ffaa6f8afd" formatted="false">"Sign in for more actions"</string>
+    <string name="kadr_0684371b780a85d9" formatted="false">"Luo profiili, jotta voit julkaista, tallentaa ja keskustella."</string>
+    <string name="kadr_ea4bd4ca35fe28d3" formatted="false">"Luo tili -"</string>
+    <string name="kadr_916a70938a1c7305">"Posts: %1$s · Likes: %2$s"</string>
+    <string name="kadr_fc56be796f9c507c" formatted="false">"Community"</string>
+    <string name="kadr_bc4d0fb0fe0c418d">"Followers: %1$s"</string>
+    <string name="kadr_19168cffc59ca489">"Saved: %1$s"</string>
+    <string name="kadr_53bf6f09337d56a0" formatted="false">"Photos and accents"</string>
+    <string name="kadr_57d1cd6235e2c0ef" formatted="false">"Privacy and playback"</string>
+    <string name="kadr_9d9297a53acd5866" formatted="false">"No posts yet"</string>
+    <string name="kadr_77720955d6e5f4e3" formatted="false">"Your posts and collections will appear here."</string>
+    <string name="kadr_03d6ed7462ff993f" formatted="false">"This creator has not posted yet."</string>
+    <string name="kadr_27e095221c52125a" formatted="false">"Name and @username"</string>
+    <string name="kadr_91d4199679fd0cee" formatted="false">"Kadr-profiilisi"</string>
+    <string name="kadr_52721634f53c1569" formatted="false">"Paikallinen tili tässä laitteessa. Google / Apple kirjautuminen on käytettävissä palvelimen yhteyden jälkeen."</string>
+    <string name="kadr_c68e04340f4bebfe" formatted="false">"Yksilöllinen @käyttäjänimi"</string>
+    <string name="kadr_b659d0331bf11fd5" formatted="false">"Tietoja minusta"</string>
+    <string name="kadr_eba56b64c24ceb76" formatted="false">"Kuva valittu"</string>
+    <string name="kadr_aad77e2258488824" formatted="false">"Kirjaudu paikalliseen tiliin"</string>
+    <string name="kadr_90588f3ee3c9abba" formatted="false">"Tekijä"</string>
+    <string name="kadr_67f0fcc0cdc89f4d" formatted="false">"Avaa tekijän profiili"</string>
+    <string name="kadr_a622766452d849bb" formatted="false">"Sulje"</string>
+    <string name="kadr_1568a3aabe0cdf32" formatted="false">"This is not a Kadr profile QR code"</string>
+    <string name="kadr_1b01b8eb1069a666" formatted="false">"Could not read the QR code"</string>
+    <string name="kadr_480baca72675982b" formatted="false">"Profile QR code @"</string>
+    <string name="kadr_d9c9d5666d14e6f4" formatted="false">"Your colors"</string>
+    <string name="kadr_94a0961b7695cc26" formatted="false">"Custom colors"</string>
+    <string name="kadr_1647d981b6980922" formatted="false">"Etsi seuraava viestisi"</string>
+    <string name="kadr_db4921c9fc5519ca" formatted="false">"Etsi kirjoittaja"</string>
+    <string name="kadr_166c1ffd528acf8f" formatted="false">"Ihmiset, valokuvat, videot ja #tunnisteet"</string>
+    <string name="kadr_d1ef3a20fa1d2b58" formatted="false">"Hae nimen tai @käyttäjänimen perusteella"</string>
+    <string name="kadr_b44b8b1a11110e96" formatted="false">"Mitä etsimme?"</string>
+    <string name="kadr_f58d903283010706" formatted="false">"Nimi tai @käyttäjätunnus"</string>
+    <string name="kadr_5c760124e25e79ff" formatted="false">"Tyhjennä haku"</string>
+    <string name="kadr_85f16022e75ff3ae" formatted="false">"Tyhjennä"</string>
+    <string name="kadr_60c707e535e537f4" formatted="false">"Poista haku"</string>
+    <string name="kadr_6f96c0f58708d2f4">"Tekijät · %1$s"</string>
+    <string name="kadr_5ba1c581053c0e72" formatted="false">"Ei kirjoittajia täällä vielä"</string>
+    <string name="kadr_0a068d50bbc08f61" formatted="false">"Tekijöitä ei löytynyt"</string>
+    <string name="kadr_d287664a1a668935" formatted="false">"Profiilit näkyvät täällä sen jälkeen, kun ne on luotu."</string>
+    <string name="kadr_0ccd4eb7ad73a1a0" formatted="false">"Kokeile toista nimeä tai @nickname."</string>
+    <string name="kadr_606c0471eaac7ba4">"Viestejä · %1$s"</string>
+    <string name="kadr_959b00524bce20ee" formatted="false">"Ei viestejä"</string>
+    <string name="kadr_f61dc6d43fd7e37c" formatted="false">"Kokeile toista kuvausta tai #tag."</string>
+    <string name="kadr_a7d663cef846a15a" formatted="false">"Kuvatarina"</string>
+    <string name="kadr_b907c2ee9beb0413" formatted="false">"Videopostaus"</string>
+    <string name="kadr_7c4b0043fd252c3c" formatted="false">"Nimi, käyttäjätunnus ja bio"</string>
+    <string name="kadr_99ee97875164eaae" formatted="false">"Valokuva- ja videoavatarit"</string>
+    <string name="kadr_34bacf5b3fe7adf7" formatted="false">"Neljä erilaista asettelua"</string>
+    <string name="kadr_a642f73ef8b3bef6" formatted="false">"Valokuvan väri tai sävy"</string>
+    <string name="kadr_bac1b64a2addc8dd" formatted="false">"Kuvaus, linkit ja kiinnostuksen kohteet"</string>
+    <string name="kadr_377049b70dda3145" formatted="false">"Kesken jääneet julkaisut"</string>
+    <string name="kadr_87d74f8bf710ef93" formatted="false">"Suosikki artikkelit"</string>
+    <string name="kadr_0f05379b92e9b586" formatted="false">"Kokoelmat ja kansilehdet"</string>
+    <string name="kadr_9d1311fc65dd0df4" formatted="false">"Historian tarkasteleminen"</string>
+    <string name="kadr_6e9a16aba11e0233" formatted="false">"Jatka siitä, mihin jäit"</string>
+    <string name="kadr_0971467e942f1fb1" formatted="false">"Aiheet, joista olet kiinnostunut"</string>
+    <string name="kadr_c9c6405ae9e14f51" formatted="false">"Toisto"</string>
+    <string name="kadr_01f5814c8737e710" formatted="false">"Ääni, nopeus ja syöttö"</string>
+    <string name="kadr_bf1ddb8badbafc91" formatted="false">"Kulunvalvonta ja turvallisuus"</string>
+    <string name="kadr_d64efc1a10f11799" formatted="false">"Piilotettuja sanoja ja lauseita"</string>
+    <string name="kadr_2db7b12382f0c67f" formatted="false">"Palvelimen, tallennustilan ja yhteyden tila"</string>
+    <string name="kadr_c0d9f73bbe24dad2" formatted="false">"Media ja väliaikaiset tiedostot"</string>
+    <string name="kadr_440c474cda3fb9c7" formatted="false">"Paikallisen tilan vieminen ja palauttaminen"</string>
+    <string name="kadr_697bba839d1630d4" formatted="false">"Painikkeen vuorovaikutus"</string>
+    <string name="kadr_a6a497811dd8a21c" formatted="false">"Android-järjestelmän asetukset"</string>
+    <string name="kadr_95f780ec0d3ce7be" formatted="false">"Mitä uutta Kadrissa"</string>
+    <string name="kadr_1d9814a90216ed5c" formatted="false">"Kokeile toista hakua"</string>
+    <string name="kadr_b400410ee4fe7b0c" formatted="false">"Valitse kuva tai video. Video tallennetaan ilman transkoodausta ja kestorajoituksia."</string>
+    <string name="kadr_c9eaf0723c805312" formatted="false">"Poista esto"</string>
+    <string name="kadr_ef10e08557e59b69" formatted="false">"Palvelintili"</string>
+    <string name="kadr_5c03892675f8e17e" formatted="false">"Paikallinen tila"</string>
+    <string name="kadr_7e2ee1ed66c0b32d" formatted="false">"Odotettavissa olevat muutokset: "</string>
+    <string name="kadr_fc03dc7dfc343589" formatted="false">"Välimuisti tyhjennetty"</string>
+    <string name="kadr_1240f8f9fb122d83" formatted="false">"Tyhjennä välimuisti"</string>
+    <string name="kadr_01ad3913b9551fd1" formatted="false">"Paikallistiedot ja mediaalkuperäiset"</string>
+    <string name="kadr_954a56613a4bdbc3" formatted="false">"Tekstin koko, liike, kontrasti ja näytönlukuohjelma"</string>
+    <string name="kadr_0e89166404b2affe" formatted="false">"Palauta varmuuskopio?"</string>
+    <string name="kadr_011c2cec53163561" formatted="false">"Varmuuskopiointi ei ole käytettävissä"</string>
+    <string name="kadr_01cfd5e8b9d2e06a" formatted="false">"Alkuperäinen ei ole vielä ladattu"</string>
+    <string name="kadr_e5df0b6b61c01d4b">"Kommentit · %1$s"</string>
+    <string name="kadr_f209f4d776df8bff" formatted="false">"Aloita keskustelu"</string>
+    <string name="kadr_5dceb7f06dfc2c93" formatted="false">"Ensimmäinen kommentti voi inspiroida kirjoittajaa."</string>
+    <string name="kadr_3a2f39228a0d1e1a" formatted="false">" · tekijä"</string>
+    <string name="kadr_fde47b08f62b7a5f" formatted="false">"Kirjoittajan lisäämä"</string>
+    <string name="kadr_99364655e8c0e2a3" formatted="false">"Tykkää kommentista"</string>
+    <string name="kadr_cd29c666aab21950">"Vastaa:%1$s"</string>
+    <string name="kadr_14754337c5e66ef8" formatted="false">"Peruuta vastaus"</string>
+    <string name="kadr_51ff20fb04170d27" formatted="false">"Kirjoita kommentti..."</string>
+    <string name="kadr_9c6eeced806d42ec" formatted="false">"Kirjoittaja pois käytöstä kommentit"</string>
+    <string name="kadr_6b3b4658a8bf7fc8" formatted="false">"Muokkaa kommenttia"</string>
+    <string name="kadr_614b4fb51d589dda" formatted="false">"Vanhat tiedot sisältävät vain viimeisimmän näkymän materiaalista, joten vanhat päivät voivat olla epätäydellisiä."</string>
+    <string name="kadr_2be7dd051147337e" formatted="false">"Salli mikrofonin käyttö Android-asetuksissa."</string>
+    <string name="kadr_4a304a159518d5ed" formatted="false">"Kadr Android- ja iPhone-laitteilla"</string>
+    <string name="kadr_3283ef75001fb680" formatted="false">"Sähköpostikirjautuminen, jaetut profiilit ja palvelinviestit."</string>
+    <string name="kadr_f552568ab85ca4d3" formatted="false">"Uudet asetukset, profiilit, QR-koodit ja tilastot."</string>
+    <string name="kadr_910da3efff8e8234" formatted="false">"Käyttöliittymän kielet, videoavatarit ja aksenttivalinta."</string>
+    <string name="kadr_0a58fabb7e372685" formatted="false">"Yhden palvelimen ratkaisu"</string>
+    <string name="kadr_fec58b3c76ce0e46" formatted="false">"Kirjaudu sisään sähköpostikoodilla, pidä istuntosi turvassa, valitse yksilöllinen käyttäjätunnus, etsi ihmisiä ja avaa profiileja QR-koodien avulla. Julkaisut, reaktiot, seuraukset, kommentit ja viestit käyttävät samaa palvelinta kuin iPhone."</string>
+    <string name="kadr_689675e469fbe837" formatted="false">"Erillinen chat-näyttö, henkilökohtaiset tallennetut viestit, vastaukset, reaktiot, muokkaus, poistaminen, liitteet, ääniviestit ja paikalliset taustakuvat. Alkuperäiset tiedostot ladataan ennen kuin viesti luodaan."</string>
+    <string name="kadr_2ca52f314f3454ac" formatted="false">"Profiilit ja asetukset"</string>
+    <string name="kadr_8ca09ca3f28bebec" formatted="false">"Neljä tyyliä, joissa on suuret esikatselut. Tunnelma yhdistää suuren valokuvan, asteittaisen epätarkkuuden ja taustan, joka on piirretty kuvasta. Studio-ominaisuudet ovat nyt saatavilla seitsemässä hakukelpoisessa Asetukset-luokassa."</string>
+    <string name="kadr_2f917aba544d2f45" formatted="false">"QR-koodi ja tilastot"</string>
+    <string name="kadr_65f79789eb700423" formatted="false">"Koko näytön gradientit, 12 palettia, 13 kuviota, pyöristetty QR-koodit, kuvan vienti ja skannaus kameralla tai valokuvalla. Tilastot käyttävät todellista paikallista dataa, interaktiivisia kaavioita ja 7, 30 ja 90 päivän jaksoja."</string>
+    <string name="kadr_981ba5bb15570343" formatted="false">"Kieli ja asettelu"</string>
+    <string name="kadr_833b2779799e0ea8" formatted="false">"Laitteen kieli, Englanti oletuksena, kiinteä tai automaattinen aksentti profiilikuvasta. Video avatarit tallennetaan ilman transkoodausta ja kestorajoitusta."</string>
+    <string name="kadr_a2fb6281a7fcd29e" formatted="false">"Virheellinen tunniste."</string>
+    <string name="kadr_1fc2689988dbea28" formatted="false">"Virheellinen tiedostonimi."</string>
+    <string name="kadr_42886e90b4599161" formatted="false">"Pyyntö on liian suuri."</string>
+    <string name="kadr_c32487991cdcf81a" formatted="false">"Tyhjä pyyntö."</string>
+    <string name="kadr_7e2948b91ab7caa2" formatted="false">"Virheellinen JSON-koodi."</string>
+    <string name="kadr_8c183abb9480d423" formatted="false">"Tämä lempinimi tai tunniste on jo käytössä. Vaihda vähintään yksi merkki."</string>
+    <string name="kadr_1cb1590bc91b5148" formatted="false">"Sinulla ei ole riittäviä oikeuksia tähän toimintoon."</string>
+    <string name="kadr_98e91ed83b1725b8" formatted="false">"Palvelin on tilapäisesti poissa käytöstä."</string>
+    <string name="kadr_51bd286afc25329c" formatted="false">"Virheellinen istunto."</string>
+    <string name="kadr_4aa776141da5b306" formatted="false">"Istuntosi on vanhentunut. Kirjaudu uudelleen sisään."</string>
+    <string name="kadr_5b47047f18b20e68" formatted="false">"Tämä toiminto edellyttää täydellistä tiliä."</string>
+    <string name="kadr_df7b89a72c684dc6" formatted="false">"Tallennustilaa määritetään edelleen."</string>
+    <string name="kadr_dec5112b5bfbf4af" formatted="false">"Sivua ei löydy."</string>
+    <string name="kadr_08b0a43375fb52ad" formatted="false">"Sivua ei löydy."</string>
+    <string name="kadr_9242b1adfaa3d066" formatted="false">"Aloita lataus ensin."</string>
+    <string name="kadr_aae486f4b4e4c92b" formatted="false">"Virheellinen osa."</string>
+    <string name="kadr_420e80ab15e243ad" formatted="false">"Osan koko ei vastaa."</string>
+    <string name="kadr_b1741d8639401bb9" formatted="false">"Kaikkia osia ei ole vielä ladattu."</string>
+    <string name="kadr_e41e86a8feafda83" formatted="false">"Tiedoston koon tarkistaminen epäonnistui."</string>
+    <string name="kadr_4265c2c0e785960d" formatted="false">"Sivua ei löydy."</string>
+    <string name="kadr_fbf2bc9d92bbb9ae" formatted="false">"Mediavarasto ei ole vielä käytössä. Yritä myöhemmin uudelleen."</string>
+    <string name="kadr_93938ec1cabfaab2" formatted="false">"Virheellinen tiedostokoko."</string>
+    <string name="kadr_9e647632a1da8434" formatted="false">"Tukematon mediatyyppi."</string>
+    <string name="kadr_09f649e69be433c0" formatted="false">"Virheellinen kohdistin."</string>
+    <string name="kadr_f6fdf2bdcdc6ff66" formatted="false">"Enintään 50 muutosta pyyntöä kohti."</string>
+    <string name="kadr_912b449fdca3a735" formatted="false">"Et voi muuttaa jonkun toisen tiliä."</string>
+    <string name="kadr_0107d77c373dbd00" formatted="false">"Virheelliset synkronointitiedot."</string>
+    <string name="kadr_f34eef3fa652b8b5" formatted="false">"Kirjaudu sisään tiliisi."</string>
+    <string name="kadr_f46b4b29c39c01db" formatted="false">"Luo profiili."</string>
+    <string name="kadr_1b32e979ff99fecf" formatted="false">"Et voi seurata itseäsi."</string>
+    <string name="kadr_95022e3c8211ec27" formatted="false">"Palvelin on tilapäisesti poissa käytöstä. Yritä uudelleen."</string>
+</resources>

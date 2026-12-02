@@ -7,19 +7,21 @@ const id='fcfa522b-a741-4034-80fd-c49ac8ef9242';
 const token='header.'+Buffer.from(JSON.stringify({exp:Date.now()/1000+3600})).toString('base64url')+'.signature';
 const env={SUPABASE_URL:'https://database.test',SUPABASE_PUBLISHABLE_KEY:'public-key',ASSET_SIGNING_SECRET:'x'.repeat(48)};
 const json=value=>new Response(JSON.stringify(value),{headers:{'Content-Type':'application/json'}});
-async function request(path,{method='GET',body,existing=[],reactions=[],onRPC,authorized=true}={}) {
+async function request(path,{method='GET',body,existing=[],reactions=[],onRPC,authorized=true,platform="ios",features={ios:true,android:true},syncRecords=[]}={}) {
  const previous=globalThis.fetch; let current=existing;
  globalThis.fetch=async(input,options={})=>{
   const url=new URL(input);
   assert.equal(url.origin,'https://database.test','No external requests during worker checks');
   if(url.pathname==='/auth/v1/user')return json({id:owner});
+  if(url.pathname==='/rest/v1/app_features'){const platform=url.searchParams.get('platform').replace('eq.','');return json([{inbox_enabled:features[platform],updated_at:'2026-12-02T00:00:00Z'}]);}
+  if(url.pathname==='/rest/v1/rpc/pull_sync')return json({records:syncRecords,cursor:42});
   assert.equal(options.headers.Authorization,`Bearer ${token}`,'Database requests must retain caller scope');
   if(url.pathname==='/rest/v1/messages')return json(current);
   if(url.pathname==='/rest/v1/message_reactions')return json(reactions);
   if(url.pathname==='/rest/v1/rpc/apply_sync_batch'){const value=JSON.parse(options.body);onRPC?.(value);const message=value.items[0].payload;current=[{data:message,owner:message.senderID,recipient:message.recipientID}];return json(null);}
   throw new Error('Unexpected database call '+url.pathname);
  };
- try{return await worker.fetch(new Request('https://api.test'+path,{method,headers:{...(authorized?{Authorization:`Bearer ${token}`} : {}),'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined}),env);}
+ try{return await worker.fetch(new Request('https://api.test'+path,{method,headers:{...(authorized?{Authorization:`Bearer ${token}`} : {}),...(platform?{'X-Kadr-Platform':platform}:{}),'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined}),env);}
  finally{globalThis.fetch=previous;}
 }
 test('Complete messages keep attachment, reply and post metadata in one server write',async()=>{
@@ -50,4 +52,34 @@ test('Read messages include current reactions rather than a stale local copy',as
 });
 test('Anonymous callers cannot access conversation history',async()=>{
  const response=await request(`/conversations/${peer}/messages`,{authorized:false});assert.equal(response.status,401);
+});
+
+
+test('Availability is public, read-only configuration for an explicit platform',async()=>{
+ const response=await request('/features?platform=ios',{authorized:false,features:{ios:false,android:true}});
+ assert.equal(response.status,200);assert.equal((await response.json()).inboxEnabled,false);
+ const android=await request('/features?platform=android',{authorized:false,features:{ios:false,android:true}});
+ assert.equal((await android.json()).inboxEnabled,true);
+});
+test('Disabling iOS messaging does not disable Android messaging',async()=>{
+ const features={ios:false,android:true};let writes=0;
+ const ios=await request(`/conversations/${peer}/messages`,{method:'POST',body:{id,text:'Hello'},features,platform:'ios',onRPC:()=>writes++});
+ assert.equal(ios.status,503);assert.equal((await ios.json()).code,'inbox_disabled');assert.equal(writes,0);
+ const android=await request(`/conversations/${peer}/messages`,{method:'POST',body:{id,text:'Hello'},features,platform:'android'});
+ assert.equal(android.status,201);
+});
+test('Disabling Android messaging leaves iOS available and blocks existing chat routes',async()=>{
+ const features={ios:true,android:false};
+ assert.equal((await request(`/conversations/${peer}/messages`,{features,platform:'android'})).status,503);
+ assert.equal((await request(`/conversations/${peer}/messages`,{features,platform:'ios'})).status,200);
+});
+test('Disabled message mutations are rejected without silently acknowledging a mixed batch',async()=>{
+ let writes=0;const mutation={owner,resource:'message',entityID:id,payload:Buffer.from(JSON.stringify({id,text:'Hello'})).toString('base64')};
+ const result=await request('/sync',{method:'POST',body:[mutation],features:{ios:false,android:true},onRPC:()=>writes++});
+ assert.equal(result.status,503);assert.equal(writes,0);
+});
+test('Public sync continues while message data is hidden and its cursor still advances',async()=>{
+ const syncRecords=[{owner,resource:'message',entityID:id,payload:{id,text:'Private'}},{owner,resource:'following',entityID:owner,payload:{ids:[]}}];
+ const response=await request('/sync?after=0',{features:{ios:false,android:true},syncRecords});
+ assert.equal(response.status,200);const page=await response.json();assert.equal(page.cursor,42);assert.deepEqual(page.records.map(x=>x.resource),['following']);
 });

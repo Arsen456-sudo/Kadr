@@ -20,7 +20,7 @@ import Foundation
                     var url = URLComponents(url: configuration.supabaseURL.appending(path: "realtime/v1/websocket"), resolvingAgainstBaseURL: false)!
                     url.scheme = "wss"; url.queryItems = [URLQueryItem(name: "apikey", value: configuration.publishableKey), URLQueryItem(name: "vsn", value: "1.0.0")]
                     let socket = URLSession.shared.webSocketTask(with: url.url!); self.socket = socket; socket.resume()
-                    let tables = ["profiles", "posts", "messages", "message_reactions", "post_likes", "comments", "follows", "activities"]
+                    let tables = ["profiles", "posts", "messages", "message_reactions", "post_likes", "comments", "follows", "activities", "app_features"]
                     var payload: [String: Any] = ["config": ["private": false, "broadcast": ["ack": false, "self": false], "presence": ["enabled": false], "postgres_changes": tables.map { ["event": "*", "schema": "public", "table": $0] }]]
                     if !bearer.isEmpty { payload["access_token"] = bearer }
                     try await self.send(socket, topic: "realtime:kadr", event: "phx_join", payload: payload, join: true)
@@ -45,7 +45,12 @@ import Foundation
                         let data: Data
                         switch message { case .string(let text): data = Data(text.utf8); case .data(let value): data = value; @unknown default: continue }
                         guard let value = try? JSONSerialization.jsonObject(with: data) as? [String: Any], let event = value["event"] as? String else { continue }
-                        if event == "postgres_changes" { self.onChange?() }
+                        if event == "postgres_changes" {
+                            let payload = value["payload"] as? [String: Any]
+                            let change = payload?["data"] as? [String: Any]
+                            if (change?["table"] ?? payload?["table"]) as? String == "app_features" { await AppFeatures.shared.refresh() }
+                            else { self.onChange?() }
+                        }
                         if ["phx_error", "phx_close"].contains(event) { throw SocialError.unavailable }
                         if event == "phx_reply", let payload = value["payload"] as? [String: Any], payload["status"] as? String == "error" { throw SocialError.unavailable }
                     }

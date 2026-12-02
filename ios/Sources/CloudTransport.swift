@@ -6,6 +6,7 @@ struct CloudTransport: FeatureSyncTransport, Sendable {
     let token: @Sendable () async throws -> String
     func request(_ path: String, method: String = "GET", body: Data? = nil) async throws -> URLRequest {
         var request = URLRequest(url: baseURL.appending(path: path))
+        request.setValue("ios", forHTTPHeaderField: "X-Kadr-Platform")
         request.httpMethod = method; request.httpBody = body; request.timeoutInterval = 90
         let bearer = try await token()
         if !bearer.isEmpty { request.setValue("Bearer " + bearer, forHTTPHeaderField: "Authorization") }
