@@ -36,7 +36,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     private var retryText: String?
     private let wallpaper = UIImageView()
     private let wallpaperShade = UIView()
-    private let avatarButton = UIButton(configuration: .glass())
+    private let avatarButton = ChatAvatarButton(frame: .zero)
     private var pickingWallpaper = false
     private var hasLoaded = false
     private var animatedIDs = Set<UUID>()
@@ -76,14 +76,9 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         table.delegate = self
         navigationItem.searchController = nil
         navigationItem.hidesSearchBarWhenScrolling = true
-        avatarButton.configuration?.image = peer.avatar.flatMap { UIImage(data: $0)?.preparingThumbnail(of: CGSize(width: 30, height: 30)) }?.withRenderingMode(.alwaysOriginal) ?? AppSymbol.image("person.fill")
-        avatarButton.configuration?.cornerStyle = .capsule
-        avatarButton.configuration?.contentInsets = .init(top: 7, leading: 7, bottom: 7, trailing: 7)
-        avatarButton.layer.cornerRadius = 22; avatarButton.clipsToBounds = true
-        avatarButton.imageView?.layer.cornerRadius = 15; avatarButton.imageView?.clipsToBounds = true
+        avatarButton.setAvatar(peer.avatar.flatMap { UIImage(data: $0) })
         avatarButton.accessibilityLabel = L("Відкрити профіль @") + peer.handle
-        NSLayoutConstraint.activate([avatarButton.widthAnchor.constraint(equalToConstant: 44), avatarButton.heightAnchor.constraint(equalToConstant: 44)])
-        if isSaved { avatarButton.configuration?.image = AppSymbol.image("bookmark.fill"); avatarButton.accessibilityLabel = L("Про Збережене") }
+        if isSaved { avatarButton.setAvatar(nil, fallback: "bookmark.fill"); avatarButton.accessibilityLabel = L("Про Збережене") }
         avatarButton.addAction(UIAction { [weak self] _ in self?.openProfile() }, for: .primaryActionTriggered)
         let avatarItem = UIBarButtonItem(customView: avatarButton)
         avatarItem.hidesSharedBackground = true
@@ -92,7 +87,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
             avatarTask = Task { [weak self] in
                 let image = await PhotoLoader.image(url, maxPixel: 100)
                 guard !Task.isCancelled, let image else { return }
-                self?.avatarButton.configuration?.image = image.preparingThumbnail(of: CGSize(width: 30, height: 30))?.withRenderingMode(.alwaysOriginal)
+                self?.avatarButton.setAvatar(image)
             }
         }
         table.rowHeight = UITableView.automaticDimension; table.estimatedRowHeight = 88
