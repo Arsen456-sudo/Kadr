@@ -250868,6 +250868,2428 @@
           }
         }
       }
+    },
+    "A steadier chat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A steadier chat"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Стабільніший чат"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A steadier chat"
+          }
+        }
+      }
+    },
+    "Chat history keeps its position when new messages arrive.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Історія чату зберігає позицію під час появи нових повідомлень."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Chat history keeps its position when new messages arrive."
+          }
+        }
+      }
+    },
+    "Bubble spacing and keyboard scrolling are improved.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поліпшено відступи бульбашок і прокручування з клавіатурою."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bubble spacing and keyboard scrolling are improved."
+          }
+        }
+      }
+    },
+    "Scrolling and keyboard": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прокручування та клавіатура"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Scrolling and keyboard"
+          }
+        }
+      }
+    },
+    "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Однакові оновлення більше не запускають прокручування. Під час читання історії зберігається видима позиція. Нові повідомлення залишаються над полем введення під час руху клавіатури. Відправлення не закриває клавіатуру."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+          }
+        }
+      }
+    },
+    "Message bubble layout": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Message bubble layout"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розміщення в бульбашках"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Message bubble layout"
+          }
+        }
+      }
+    },
+    "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Короткі бульбашки відповідають розміру вмісту. Час залишається внизу, з місцем в останньому рядку. Узгоджені відступи та кеш виміряних висот зменшують зміщення списку."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "kk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "en-US": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "zh-Hant-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        },
+        "zh-HK": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+          }
+        }
+      }
     }
   },
   "version": "1.0"

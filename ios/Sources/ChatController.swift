@@ -43,6 +43,16 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     private var pickingWallpaper = false
     private var hasLoaded = false
     private var animatedIDs = Set<UUID>()
+    private var followsLatest = true
+    private var isAnimatingToLatest = false
+    private var adjustingViewport = false
+    private var updatingRows = false
+    private let sizingCell = CloudMessageCell(style: .default, reuseIdentifier: nil)
+    private struct RowSize { let message: ChatMessage; let reply: String?; let height: CGFloat }
+    private var rowSizes: [UUID: RowSize] = [:]
+    private var measuredWidth: CGFloat = 0
+    private var measuredFont: CGFloat = 0
+    private var messageWidth: CGFloat { max(80, table.bounds.width - table.safeAreaInsets.left - table.safeAreaInsets.right) }
     private var mediaOpenTask: Task<Void, Never>?
     private var avatarTask: Task<Void, Never>?
     private var previewFile: URL?
@@ -208,17 +218,52 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     }
     override func viewDidLayoutSubviews() {
         super.viewDidLayoutSubviews()
-        guard let group = composerGroup else { return }
+        updateViewport()
+    }
+    private var latestOffset: CGFloat {
+        max(-table.adjustedContentInset.top, table.contentSize.height + table.adjustedContentInset.bottom - table.bounds.height)
+    }
+    private var isNearLatest: Bool { latestOffset - table.contentOffset.y <= 32 }
+    private func updateViewport() {
+        guard !adjustingViewport, !updatingRows, let group = composerGroup, table.bounds.height > 0 else { return }
+        adjustingViewport = true; defer { adjustingViewport = false }
         let bar = navigationController?.navigationBar
-        let top = (bar.map { $0.convert($0.bounds, to: view).maxY } ?? view.safeAreaInsets.top) + 12
-        let bottom = max(12, view.bounds.maxY - group.frame.minY + 12)
-        let nearBottom = table.contentSize.height + table.contentInset.bottom - table.contentOffset.y - table.bounds.height < 100
-        if abs(table.contentInset.bottom - bottom) > 0.5 || abs(table.contentInset.top - top) > 0.5 {
+        let top = (bar.map { $0.convert($0.bounds, to: view).maxY } ?? view.safeAreaInsets.top) + 8
+        let bottom = max(12, view.bounds.maxY - group.frame.minY + 8)
+        let changed = abs(table.contentInset.bottom - bottom) > 0.5 || abs(table.contentInset.top - top) > 0.5
+        let previousOffset = table.contentOffset
+        if changed {
+            isAnimatingToLatest = false
             table.contentInset = .init(top: top, left: 0, bottom: bottom, right: 0)
-            table.verticalScrollIndicatorInsets = .init(top: top, left: 0, bottom: bottom, right: 0)
-            if !hasLoaded { table.contentOffset.y = -top }
-            else if nearBottom { table.contentOffset.y = max(-top, table.contentSize.height + bottom - table.bounds.height) }
+            table.verticalScrollIndicatorInsets = table.contentInset
+            if !followsLatest, !table.isDragging, !table.isDecelerating { table.contentOffset = previousOffset }
         }
+        if followsLatest, !isAnimatingToLatest, !table.isDragging, !table.isDecelerating {
+            let target = latestOffset
+            if abs(table.contentOffset.y - target) > 0.5 { table.setContentOffset(CGPoint(x: 0, y: target), animated: false) }
+        }
+    }
+    private func scrollToLatest(animated: Bool) {
+        guard table.bounds.height > 0 else { view.setNeedsLayout(); return }
+        let target = latestOffset
+        guard abs(table.contentOffset.y - target) > 0.5 else { return }
+        isAnimatingToLatest = animated
+        table.setContentOffset(CGPoint(x: 0, y: target), animated: animated)
+    }
+    func scrollViewWillBeginDragging(_ scrollView: UIScrollView) {
+        isAnimatingToLatest = false; followsLatest = false
+    }
+    func scrollViewDidScroll(_ scrollView: UIScrollView) {
+        if !adjustingViewport, scrollView.isDragging || scrollView.isDecelerating { followsLatest = isNearLatest }
+    }
+    func scrollViewDidEndDragging(_ scrollView: UIScrollView, willDecelerate decelerate: Bool) {
+        if !decelerate { followsLatest = isNearLatest }
+    }
+    func scrollViewDidEndDecelerating(_ scrollView: UIScrollView) { followsLatest = isNearLatest }
+    func scrollViewDidEndScrollingAnimation(_ scrollView: UIScrollView) { isAnimatingToLatest = false }
+    func textFieldDidBeginEditing(_ textField: UITextField) {
+        followsLatest = true; isAnimatingToLatest = false
+        view.setNeedsLayout()
     }
     @objc private func permissionsChanged() {
         if !canCompose { sendTask?.cancel() }
@@ -272,42 +317,51 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         }
     }
     private func applyMessages(_ messages: [ChatMessage]) {
-                let previousRows = self.rows
-                let oldIDs = Set(previousRows.map(\.id))
-                let nearBottom = self.table.contentSize.height + self.table.adjustedContentInset.bottom - self.table.contentOffset.y - self.table.bounds.height < 140
-                let anchor = self.table.indexPathsForVisibleRows?.first
-                let anchorID = anchor.flatMap { self.visibleRows.indices.contains($0.row) ? self.visibleRows[$0.row].id : nil }
-                let anchorDelta = anchor.map { self.table.rectForRow(at: $0).minY - self.table.contentOffset.y } ?? 0
-                let first = !self.hasLoaded
-                if !first { self.animatedIDs.formUnion(messages.map(\.id).filter { !oldIDs.contains($0) }) }
-                self.rows = messages; self.hasLoaded = true
-                let appending = !first && self.query.isEmpty && !previousRows.isEmpty && messages.count >= previousRows.count && Array(messages.prefix(previousRows.count).map(\.id)) == previousRows.map(\.id)
-                UIView.performWithoutAnimation {
-                    if appending {
-                        let added = (previousRows.count..<messages.count).map { IndexPath(row: $0, section: 0) }
-                        let changed = previousRows.indices.filter { previousRows[$0].text != messages[$0].text || previousRows[$0].reactions != messages[$0].reactions || previousRows[$0].edited != messages[$0].edited }.map { IndexPath(row: $0, section: 0) }
-                        self.table.performBatchUpdates {
-                            if !added.isEmpty { self.table.insertRows(at: added, with: .none) }
-                            if !changed.isEmpty { self.table.reloadRows(at: changed, with: .none) }
-                        }
-                    } else { self.table.reloadData() }
-                    self.table.layoutIfNeeded()
+        // Cache notifications and the subsequent HTTP response often carry the
+        // same rows. Do not restart layout or scrolling for an identical snapshot.
+        guard !hasLoaded || rows != messages else { return }
+        let previousRows = rows
+        let oldIDs = Set(previousRows.map(\.id))
+        let first = !hasLoaded
+        let following = first || (followsLatest && !table.isDragging && !table.isDecelerating)
+        let anchor = table.indexPathsForVisibleRows?.first
+        let anchorID = anchor.flatMap { visibleRows.indices.contains($0.row) ? visibleRows[$0.row].id : nil }
+        let anchorDelta = anchor.map { table.rectForRow(at: $0).minY - table.contentOffset.y } ?? 0
+        if !first, following { animatedIDs.formUnion(messages.map(\.id).filter { !oldIDs.contains($0) }) }
+        rows = messages; hasLoaded = true
+        let currentIDs = Set(messages.map(\.id))
+        rowSizes = rowSizes.filter { currentIDs.contains($0.key) }
+        let appending = !first && query.isEmpty && !previousRows.isEmpty && messages.count >= previousRows.count && Array(messages.prefix(previousRows.count).map(\.id)) == previousRows.map(\.id)
+        updatingRows = true
+        UIView.performWithoutAnimation {
+            if appending {
+                let added = (previousRows.count..<messages.count).map { IndexPath(row: $0, section: 0) }
+                let changed = previousRows.indices.filter { previousRows[$0] != messages[$0] }.map { IndexPath(row: $0, section: 0) }
+                table.performBatchUpdates {
+                    if !added.isEmpty { table.insertRows(at: added, with: .none) }
+                    if !changed.isEmpty { table.reloadRows(at: changed, with: .none) }
                 }
-                if !first, !nearBottom, let anchorID, let index = self.visibleRows.firstIndex(where: { $0.id == anchorID }) {
-                    let offset = self.table.rectForRow(at: IndexPath(row: index, section: 0)).minY - anchorDelta
-                    self.table.setContentOffset(CGPoint(x: 0, y: offset), animated: false)
-                }
-                if !self.visibleRows.isEmpty, first || nearBottom {
-                    self.table.scrollToRow(at: IndexPath(row: self.visibleRows.count - 1, section: 0), at: .bottom, animated: !first && !UIAccessibility.isReduceMotionEnabled)
-                }
-                if messages.isEmpty {
-                    let empty = makeLabel(.body, text: self.isSaved ? L("Зберігай тут нотатки, посилання, фото та файли. Вони залишаться після перезапуску.") : L("Почни розмову з @") + self.peer.handle, color: .secondaryLabel)
-                    empty.textAlignment = .center; empty.numberOfLines = 0; self.table.backgroundView = empty
-                } else { self.table.backgroundView = nil }
+            } else { table.reloadData() }
+            table.layoutIfNeeded()
+            if !following, let anchorID, let index = visibleRows.firstIndex(where: { $0.id == anchorID }) {
+                let target = table.rectForRow(at: IndexPath(row: index, section: 0)).minY - anchorDelta
+                let clamped = max(-table.adjustedContentInset.top, min(latestOffset, target))
+                if abs(table.contentOffset.y - clamped) > 0.5 { table.setContentOffset(CGPoint(x: 0, y: clamped), animated: false) }
+            }
+        }
+        updatingRows = false
+        if following {
+            followsLatest = true
+            scrollToLatest(animated: !first && appending && messages.count > previousRows.count && !UIAccessibility.isReduceMotionEnabled)
+        }
+        if messages.isEmpty {
+            let empty = makeLabel(.body, text: isSaved ? L("Зберігай тут нотатки, посилання, фото та файли. Вони залишаться після перезапуску.") : L("Почни розмову з @") + peer.handle, color: .secondaryLabel)
+            empty.textAlignment = .center; empty.numberOfLines = 0; table.backgroundView = empty
+        } else { table.backgroundView = nil }
     }
     private func updateSend() {
         let text = (field.text ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
-        field.isEnabled = canCompose && sendTask == nil
+        field.isEnabled = canCompose
         removeAttachment.isEnabled = sendTask == nil
         send.isEnabled = canCompose && sendTask == nil && (!text.isEmpty || attachment != nil) && text.count <= 4000
     }
@@ -320,7 +374,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         let id = retryText == retryKey ? (retryID ?? UUID()) : UUID()
         retryID = id
         retryText = retryKey
-        field.isEnabled = false
+        followsLatest = true
         send.isEnabled = false
         if !UIAccessibility.isReduceMotionEnabled { send.imageView?.addSymbolEffect(.bounce) }
         let source = attachment, kind = attachmentKind, reply = replyTo, post = sharedPost
@@ -342,15 +396,33 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
             } catch { if !Task.isCancelled { self.showFailure(error) } }
         }
     }
+    func textField(_ textField: UITextField, shouldChangeCharactersIn range: NSRange, replacementString string: String) -> Bool { sendTask == nil && canCompose }
+    func textFieldShouldClear(_ textField: UITextField) -> Bool { sendTask == nil && canCompose }
     func textFieldShouldReturn(_ textField: UITextField) -> Bool { sendMessage(); return false }
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { visibleRows.count }
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         let message = visibleRows[indexPath.row]
         let cell = tableView.dequeueReusableCell(withIdentifier: "message") as? CloudMessageCell ?? CloudMessageCell(style: .default, reuseIdentifier: "message")
         let reply = message.replyTo.flatMap { id in rows.first { $0.id == id } }.map { String($0.text.prefix(80)) }
-        cell.show(message, mine: message.senderID == accountID, reply: reply, wallpaper: wallpaper.image != nil)
+        cell.show(message, mine: message.senderID == accountID, reply: reply, wallpaper: wallpaper.image != nil, availableWidth: messageWidth)
         return cell
     }
+    private func rowHeight(at indexPath: IndexPath) -> CGFloat {
+        let width = messageWidth
+        let font = UIFont.preferredFont(forTextStyle: .body).pointSize
+        if abs(measuredWidth - width) > 0.5 || measuredFont != font {
+            rowSizes.removeAll(keepingCapacity: true); measuredWidth = width; measuredFont = font
+        }
+        let message = visibleRows[indexPath.row]
+        let reply = message.replyTo.flatMap { id in rows.first { $0.id == id } }.map { String($0.text.prefix(80)) }
+        if let cached = rowSizes[message.id], cached.message == message, cached.reply == reply { return cached.height }
+        sizingCell.show(message, mine: message.senderID == accountID, reply: reply, wallpaper: false, availableWidth: width, loadMedia: false)
+        let height = max(32, sizingCell.measuredHeight(width: table.bounds.width))
+        rowSizes[message.id] = RowSize(message: message, reply: reply, height: height)
+        return height
+    }
+    func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat { rowHeight(at: indexPath) }
+    func tableView(_ tableView: UITableView, estimatedHeightForRowAt indexPath: IndexPath) -> CGFloat { rowHeight(at: indexPath) }
     func tableView(_ tableView: UITableView, willDisplay cell: UITableViewCell, forRowAt indexPath: IndexPath) {
         guard visibleRows.indices.contains(indexPath.row) else { return }
         let id = visibleRows[indexPath.row].id

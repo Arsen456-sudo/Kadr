@@ -5824,5 +5824,12 @@
   "Safer delivery": [],
   "One atomic database operation sends each message. Retrying its ID returns the original acknowledgement without duplicates. Only transient failures have bounded retries.": [],
   "Connection and error reports": [],
-  "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens.": []
+  "Reconnection, heartbeat monitoring and synchronization backoff improve recovery. Copyable diagnostic reports contain stable codes without message contents or tokens.": [],
+  "A steadier chat": [],
+  "Chat history keeps its position when new messages arrive.": [],
+  "Bubble spacing and keyboard scrolling are improved.": [],
+  "Scrolling and keyboard": [],
+  "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open.": [],
+  "Message bubble layout": [],
+  "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections.": []
 }

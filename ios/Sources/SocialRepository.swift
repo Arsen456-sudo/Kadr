@@ -1,6 +1,6 @@
 import Foundation
 
-struct ChatMessage: Codable, Identifiable {
+struct ChatMessage: Codable, Identifiable, Equatable {
     let id: UUID
     let senderID: UUID
     let recipientID: UUID

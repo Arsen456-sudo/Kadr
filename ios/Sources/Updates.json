@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.7.12",
+    "title": "A steadier chat",
+    "summary": [
+      "Chat history keeps its position when new messages arrive.",
+      "Bubble spacing and keyboard scrolling are improved."
+    ],
+    "sections": [
+      {
+        "title": "Scrolling and keyboard",
+        "detail": "Identical updates no longer restart scrolling. Reading older messages preserves the visible position. The latest messages remain above the composer as the keyboard moves. Sending keeps the keyboard open."
+      },
+      {
+        "title": "Message bubble layout",
+        "detail": "Short bubbles fit their contents. Timestamps stay at the bottom with space reserved on the last line. Consistent edge insets and cached measured row heights reduce layout corrections."
+      }
+    ]
+  },
+  {
     "title": "Reliable messaging and diagnostics",
     "summary": [
       "Messages use atomic server acknowledgements and safer retries.",

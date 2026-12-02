@@ -13,7 +13,9 @@ final class CloudMessageCell: UITableViewCell {
     private let media = UIImageView()
     private let attachment = makeLabel(.subheadline)
     private let sent = UIImageView(image: AppSymbol.image("checkmark"))
-    private let textAndTime = UIStackView()
+    private let textAndTime = UIView()
+    private var bubbleWidth: NSLayoutConstraint!
+    private static let clearPixel = UIGraphicsImageRenderer(size: CGSize(width: 1, height: 1)).image { _ in }
     private let metadata = UIStackView()
     private var incoming: NSLayoutConstraint!
     private var outgoing: NSLayoutConstraint!
@@ -36,8 +38,17 @@ final class CloudMessageCell: UITableViewCell {
         metadata.addArrangedSubview(time); metadata.addArrangedSubview(sent)
         metadata.spacing = 3; metadata.alignment = .center
         metadata.setContentHuggingPriority(.required, for: .horizontal)
-        textAndTime.addArrangedSubview(body); textAndTime.addArrangedSubview(metadata)
-        textAndTime.spacing = 8; textAndTime.alignment = .bottom
+        body.translatesAutoresizingMaskIntoConstraints = false
+        metadata.translatesAutoresizingMaskIntoConstraints = false
+        textAndTime.addSubview(body); textAndTime.addSubview(metadata)
+        NSLayoutConstraint.activate([
+            body.leadingAnchor.constraint(equalTo: textAndTime.leadingAnchor),
+            body.trailingAnchor.constraint(equalTo: textAndTime.trailingAnchor),
+            body.topAnchor.constraint(equalTo: textAndTime.topAnchor),
+            body.bottomAnchor.constraint(equalTo: textAndTime.bottomAnchor),
+            metadata.trailingAnchor.constraint(equalTo: textAndTime.trailingAnchor),
+            metadata.bottomAnchor.constraint(equalTo: body.lastBaselineAnchor, constant: 2)
+        ])
         media.contentMode = .scaleAspectFill; media.clipsToBounds = true
         media.layer.cornerRadius = 16; media.layer.cornerCurve = .continuous
         media.backgroundColor = .tertiarySystemFill
@@ -47,23 +58,24 @@ final class CloudMessageCell: UITableViewCell {
         NSLayoutConstraint.activate([mediaHeight, mediaWidth])
         let stack = UIStackView(arrangedSubviews: [quote, media, attachment, textAndTime, reactions])
         stack.axis = .vertical; stack.spacing = 6; stack.alignment = .fill
-        stack.pin(to: bubble, insets: .init(top: 10, leading: 14, bottom: 10, trailing: 18))
-        incoming = bubble.leadingAnchor.constraint(equalTo: contentView.leadingAnchor, constant: 12)
-        outgoing = bubble.trailingAnchor.constraint(equalTo: contentView.trailingAnchor, constant: -12)
+        stack.pin(to: bubble, insets: .init(top: 9, leading: 14, bottom: 9, trailing: 14))
+        bubbleWidth = bubble.widthAnchor.constraint(equalToConstant: 76)
+        bubbleWidth.isActive = true
+        incoming = bubble.leadingAnchor.constraint(equalTo: contentView.safeAreaLayoutGuide.leadingAnchor, constant: 12)
+        outgoing = bubble.trailingAnchor.constraint(equalTo: contentView.safeAreaLayoutGuide.trailingAnchor, constant: -12)
         incoming.isActive = true
         NSLayoutConstraint.activate([
             bubble.topAnchor.constraint(equalTo: contentView.topAnchor, constant: 3),
             bubble.bottomAnchor.constraint(equalTo: contentView.bottomAnchor, constant: -3),
-            bubble.leadingAnchor.constraint(greaterThanOrEqualTo: contentView.leadingAnchor, constant: 12),
-            bubble.trailingAnchor.constraint(lessThanOrEqualTo: contentView.trailingAnchor, constant: -12),
-            bubble.widthAnchor.constraint(lessThanOrEqualTo: contentView.widthAnchor, multiplier: 0.82),
-            bubble.widthAnchor.constraint(greaterThanOrEqualToConstant: 76)
+            bubble.leadingAnchor.constraint(greaterThanOrEqualTo: contentView.safeAreaLayoutGuide.leadingAnchor, constant: 12),
+            bubble.trailingAnchor.constraint(lessThanOrEqualTo: contentView.safeAreaLayoutGuide.trailingAnchor, constant: -12),
+            bubble.widthAnchor.constraint(greaterThanOrEqualToConstant: 56)
         ])
         isAccessibilityElement = true
     }
     required init?(coder: NSCoder) { fatalError("Use init(style:reuseIdentifier:)") }
 
-    func show(_ message: ChatMessage, mine: Bool, reply: String?, wallpaper: Bool) {
+    func show(_ message: ChatMessage, mine: Bool, reply: String?, wallpaper: Bool, availableWidth: CGFloat, loadMedia: Bool = true) {
         mediaTask?.cancel(); representedID = message.id
         incoming.isActive = !mine; outgoing.isActive = mine
         isOutgoing = mine
@@ -73,10 +85,12 @@ final class CloudMessageCell: UITableViewCell {
         UIColor.kadrPeach.resolvedColor(with: traitCollection).getRed(&red, green: &green, blue: &blue, alpha: &alpha)
         let brightAccent = red * 0.2126 + green * 0.7152 + blue * 0.0722 > 0.58
         body.textColor = mine ? (brightAccent ? .black : .white) : .label
-        body.text = message.text; body.isHidden = message.text.isEmpty
+        body.isHidden = false
         quote.text = reply.map { "↪ " + $0 }; quote.isHidden = reply == nil
         reactions.text = message.reactions?.values.sorted().joined(separator: " ")
         reactions.isHidden = reactions.text?.isEmpty != false
+        body.font = .preferredFont(forTextStyle: .body)
+        time.font = .preferredFont(forTextStyle: .caption2)
         time.text = message.createdAt.formatted(date: .omitted, time: .shortened) + (message.edited == true ? L(" · змінено") : "")
         time.textColor = mine ? body.textColor.withAlphaComponent(0.68) : .secondaryLabel
         sent.isHidden = !mine; sent.tintColor = time.textColor
@@ -86,15 +100,35 @@ final class CloudMessageCell: UITableViewCell {
         attachment.isHidden = attachment.text == nil
         media.isHidden = message.attachmentKind != "photo"
         media.image = nil
-        let available = (window?.bounds.width ?? UIScreen.main.bounds.width) * 0.82 - 32
-        let textWidth = (message.text as NSString).size(withAttributes: [.font: body.font ?? UIFont.preferredFont(forTextStyle: .body)]).width
-        let timeWidth = ((time.text ?? "") as NSString).size(withAttributes: [.font: time.font ?? UIFont.preferredFont(forTextStyle: .caption2)]).width + (mine ? 15 : 0)
-        let inline = !message.text.contains("\n") && textWidth + timeWidth + 8 <= available
-        textAndTime.axis = inline ? .horizontal : .vertical
-        textAndTime.alignment = inline ? .bottom : .trailing
-        body.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
+        // A transparent trailing attachment reserves only the last line for the time.
+        // The timestamp stays at the bottom without stretching short messages or
+        // forcing all long messages into an extra metadata row.
+        let maximum = max(56, min(availableWidth - 24, availableWidth * 0.82))
+        let contentWidth = max(28, maximum - 28)
+        let naturalMetadata = metadata.systemLayoutSizeFitting(UIView.layoutFittingCompressedSize).width
+        let reserved = min(contentWidth, ceil(naturalMetadata) + 6)
+        let font = body.font ?? UIFont.preferredFont(forTextStyle: .body)
+        let paragraph = NSMutableParagraphStyle(); paragraph.lineBreakMode = .byWordWrapping
+        let attributed = NSMutableAttributedString(string: message.text, attributes: [.font: font, .foregroundColor: body.textColor ?? UIColor.label, .paragraphStyle: paragraph])
+        let spacer = NSTextAttachment(); spacer.image = Self.clearPixel
+        spacer.bounds = CGRect(x: 0, y: 0, width: reserved, height: 1)
+        let trailingSpace = NSMutableAttributedString(attributedString: NSAttributedString(attachment: spacer))
+        trailingSpace.addAttributes([.font: font, .paragraphStyle: paragraph], range: NSRange(location: 0, length: trailingSpace.length))
+        attributed.append(trailingSpace)
+        body.attributedText = attributed
+        let storage = NSTextStorage(attributedString: attributed)
+        let layout = NSLayoutManager(); let container = NSTextContainer(size: CGSize(width: contentWidth, height: .greatestFiniteMagnitude))
+        container.lineFragmentPadding = 0; container.lineBreakMode = .byWordWrapping
+        storage.addLayoutManager(layout); layout.addTextContainer(container); layout.ensureLayout(for: container)
+        let textWidth = ceil(layout.usedRect(for: container).width)
+        let quoteWidth = quote.isHidden ? 0 : min(contentWidth, ceil(((quote.text ?? "") as NSString).size(withAttributes: [.font: quote.font ?? UIFont.preferredFont(forTextStyle: .caption1)]).width))
+        let attachmentWidth = attachment.isHidden ? 0 : min(contentWidth, ceil(((attachment.text ?? "") as NSString).size(withAttributes: [.font: attachment.font ?? UIFont.preferredFont(forTextStyle: .subheadline)]).width))
+        let reactionWidth = reactions.isHidden ? 0 : min(contentWidth, ceil(((reactions.text ?? "") as NSString).size(withAttributes: [.font: reactions.font ?? UIFont.preferredFont(forTextStyle: .subheadline)]).width))
+        let mediaWidth: CGFloat = media.isHidden ? 0 : min(contentWidth, 180)
+        bubbleWidth.constant = min(maximum, max(56, ([textWidth, quoteWidth, attachmentWidth, reactionWidth, mediaWidth].max() ?? 0) + 29))
+        body.preferredMaxLayoutWidth = bubbleWidth.constant - 28
         setNeedsLayout()
-        if message.attachmentKind == "photo", let file = message.attachmentFile {
+        if loadMedia, message.attachmentKind == "photo", let file = message.attachmentFile {
             let local = LocalStore.directory.appendingPathComponent(file)
             let url = FileManager.default.fileExists(atPath: local.path) ? local : message.attachmentRemoteURL
             if let url {
@@ -107,6 +141,9 @@ final class CloudMessageCell: UITableViewCell {
         }
         accessibilityLabel = [reply.map { L("Відповідь: ") + $0 }, message.text, attachment.text, reactions.text, time.text].compactMap { $0 }.joined(separator: ", ")
         bubble.transform = .identity; bubble.alpha = 1
+    }
+    func measuredHeight(width: CGFloat) -> CGFloat {
+        ceil(contentView.systemLayoutSizeFitting(CGSize(width: width, height: 0), withHorizontalFittingPriority: .required, verticalFittingPriority: .fittingSizeLevel).height)
     }
     override func layoutSubviews() {
         super.layoutSubviews()
