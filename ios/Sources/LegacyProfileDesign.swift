@@ -2,7 +2,7 @@ import UIKit
 
 /// Three intentionally different compositions; Atmosphere retains its own renderer.
 enum LegacyProfileDesign {
-    static func header(_ profile: Profile, width: CGFloat, top: CGFloat, appearance: CreatorAppearance, own: Bool,
+    @MainActor static func header(_ profile: Profile, width: CGFloat, top: CGFloat, appearance: CreatorAppearance, own: Bool,
                        following: Bool?, counts: (Int, Int, Int), onAvatar: @escaping () -> Void,
                        onPeople: @escaping (Bool) -> Void, onSettings: @escaping () -> Void,
                        onMessage: @escaping () -> Void, onFollow: @escaping () -> Void,

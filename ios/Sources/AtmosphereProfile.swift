@@ -10,7 +10,7 @@ enum AtmosphereProfile {
         return max(top + 304, min(580, width * 1.23))
     }
 
-    static func header(_ profile: Profile, width: CGFloat, top: CGFloat, appearance: CreatorAppearance, own: Bool,
+    @MainActor static func header(_ profile: Profile, width: CGFloat, top: CGFloat, appearance: CreatorAppearance, own: Bool,
                        following: Bool?, counts: (Int, Int, Int), onPhoto: @escaping () -> Void,
                        onPeople: @escaping (Bool) -> Void, onSettings: @escaping () -> Void,
                        onMessage: @escaping () -> Void, onFollow: @escaping () -> Void,
