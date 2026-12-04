@@ -1,5 +1,31 @@
 [
   {
+    "version": "0.7.14",
+    "title": "A completely renewed chat",
+    "summary": [
+      "New message bubbles and colors inspired by your wallpaper.",
+      "Redesigned reactions, a growing composer and smoother navigation."
+    ],
+    "sections": [
+      {
+        "title": "Message layout",
+        "detail": "Long messages use smaller continuous corners, consistent padding and a separate timestamp row. Short messages keep text and time together. Date labels and sender groups make conversations easier to read."
+      },
+      {
+        "title": "Wallpaper colors",
+        "detail": "Chat colors are sampled from your wallpaper in the background. Message fills keep readable text and contrasting edges. Changing wallpaper or appearance updates visible messages without reloading the conversation."
+      },
+      {
+        "title": "Reactions and replies",
+        "detail": "Compact reaction chips sit below messages and wrap when needed. A native emoji palette replaces the old reaction list. Replies have a separate preview with a cancel button, and the message field grows as you type."
+      },
+      {
+        "title": "Navigation and performance",
+        "detail": "The avatar uses a standard navigation button. Hidden screens no longer interfere with the chat navigation bar. Message sizing avoids image decoding and glass creation, while reading position and keyboard behavior are preserved."
+      }
+    ]
+  },
+  {
     "title": "Account roles and founder profiles",
     "summary": [
       "Server-managed account roles and moderation are available.",

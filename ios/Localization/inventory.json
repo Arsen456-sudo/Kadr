@@ -5887,5 +5887,120 @@
   "Поскаржитися": [],
   "Запрошення збережено": [],
   "Роль змінено": [],
-  "Ролі акаунтів": []
+  "Ролі акаунтів": [],
+  "Шпалери чату": [
+    {
+      "file": "ChatController.swift",
+      "line": 209,
+      "canonical": false
+    }
+  ],
+  "Сьогодні": [
+    {
+      "file": "ChatController.swift",
+      "line": 408,
+      "canonical": false
+    }
+  ],
+  "Вчора": [
+    {
+      "file": "ChatController.swift",
+      "line": 409,
+      "canonical": false
+    }
+  ],
+  "Ще реакції": [
+    {
+      "file": "ChatController.swift",
+      "line": 572,
+      "canonical": false
+    }
+  ],
+  "Копіювати": [
+    {
+      "file": "ChatController.swift",
+      "line": 575,
+      "canonical": false
+    }
+  ],
+  "Відкрити файл": [
+    {
+      "file": "CloudMessageCell.swift",
+      "line": 133,
+      "canonical": false
+    }
+  ],
+  "Переглянути публікацію": [
+    {
+      "file": "CloudMessageCell.swift",
+      "line": 133,
+      "canonical": false
+    }
+  ],
+  "A completely renewed chat": [
+    {
+      "file": "Updates.json",
+      "canonical": true
+    }
+  ],
+  "New message bubbles and colors inspired by your wallpaper.": [
+    {
+      "file": "Updates.json",
+      "canonical": true
+    }
+  ],
+  "Redesigned reactions, a growing composer and smoother navigation.": [
+    {
+      "file": "Updates.json",
+      "canonical": true
+    }
+  ],
+  "Message layout": [
+    {
+      "file": "Updates.json",
+      "canonical": true
+    }
+  ],
+  "Long messages use smaller continuous corners, consistent padding and a separate timestamp row. Short messages keep text and time together. Date labels and sender groups make conversations easier to read.": [
+    {
+      "file": "Updates.json",
+      "canonical": true
+    }
+  ],
+  "Wallpaper colors": [
+    {
+      "file": "Updates.json",
+      "canonical": true
+    }
+  ],
+  "Chat colors are sampled from your wallpaper in the background. Message fills keep readable text and contrasting edges. Changing wallpaper or appearance updates visible messages without reloading the conversation.": [
+    {
+      "file": "Updates.json",
+      "canonical": true
+    }
+  ],
+  "Reactions and replies": [
+    {
+      "file": "Updates.json",
+      "canonical": true
+    }
+  ],
+  "Compact reaction chips sit below messages and wrap when needed. A native emoji palette replaces the old reaction list. Replies have a separate preview with a cancel button, and the message field grows as you type.": [
+    {
+      "file": "Updates.json",
+      "canonical": true
+    }
+  ],
+  "Navigation and performance": [
+    {
+      "file": "Updates.json",
+      "canonical": true
+    }
+  ],
+  "The avatar uses a standard navigation button. Hidden screens no longer interfere with the chat navigation bar. Message sizing avoids image decoding and glass creation, while reading position and keyboard behavior are preserved.": [
+    {
+      "file": "Updates.json",
+      "canonical": true
+    }
+  ]
 }

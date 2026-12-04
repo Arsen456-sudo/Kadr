@@ -51,7 +51,11 @@ jobs:
         run: |
           swiftc -swift-version 5 ios/Sources/KadrFailure.swift ios/ci/diagnostic-checks/main.swift -o "$RUNNER_TEMP/kadr-diagnostic-checks"
           "$RUNNER_TEMP/kadr-diagnostic-checks"
-      - name: Generate Xcode project
+      - name: Check chat reaction identity and contrast
+        run: |
+          swiftc -swift-version 5 ios/Sources/ChatPresentation.swift ios/ci/chat-checks/main.swift -o "$RUNNER_TEMP/kadr-chat-checks"
+          "$RUNNER_TEMP/kadr-chat-checks"
+      - name: Generate Xcode project and build metadata
         run: |
           xcodebuild -version
           brew install xcodegen

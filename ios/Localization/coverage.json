@@ -167,5 +167,13 @@
       "uk"
     ],
     "otherLocales": "English fallback pending review"
+  },
+  "chat0714": {
+    "strings": 18,
+    "reviewed": [
+      "en",
+      "uk"
+    ],
+    "otherLocales": "English fallback pending review"
   }
 }

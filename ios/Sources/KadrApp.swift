@@ -116,8 +116,11 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         refresh(animated: false)
     }
 
+    override func viewWillAppear(_ animated: Bool) { super.viewWillAppear(animated); observedScroll = nil }
+    override func viewWillDisappear(_ animated: Bool) { super.viewWillDisappear(animated); topEdge.view?.removeInteraction(topEdge) }
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
+        view.setNeedsLayout()
         updateChrome(for: selectedViewController, animated: false)
         updatePlayback()
         guard !welcomePresented else { return }
@@ -213,6 +216,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
                 additionalSafeAreaInsets.top = adjustment
             }
         }
+        guard ownsVisibleNavigationBar else { return }
         updateEdgeEffects(for: selectedViewController)
         guard let header = navigationController?.navigationBar else { return }
         if topEdge.view !== header { header.addInteraction(topEdge) }
@@ -280,6 +284,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
     }
 
     private func updateChrome(for controller: UIViewController?, animated: Bool) {
+        guard ownsVisibleNavigationBar else { return }
         let isFeed = controller === feed
         if !isFeed && immersive { setImmersive(false) }
         if toolbarState.feedSection != feed.section { toolbarState.feedSection = feed.section }
@@ -287,7 +292,14 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         showHeader(for: controller, animated: animated)
     }
 
+    private var ownsVisibleNavigationBar: Bool {
+        guard let navigationController else { return true }
+        var root: UIViewController = self
+        while let parent = root.parent, !(parent is UINavigationController) { root = parent }
+        return navigationController.topViewController === root
+    }
     private func updateEdgeEffects(for controller: UIViewController?) {
+        guard ownsVisibleNavigationBar else { return }
         let isFeed = controller === feed
         let scroll: UIScrollView? = isFeed ? feed.edgeScrollView
             : controller === profile ? profile.edgeScrollView : controller === inbox ? inbox.scrollView : nil
@@ -297,7 +309,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
             observedScroll = scroll
             setContentScrollView(scroll, for: .all)
             var ancestor = parent
-            while let controller = ancestor {
+            while let controller = ancestor, !(controller is UINavigationController) {
                 controller.setContentScrollView(scroll, for: .all)
                 ancestor = controller.parent
             }
@@ -668,7 +680,7 @@ final class KadrTabs: UITabBarController, UITabBarControllerDelegate, UISheetPre
         chat.hidesBottomBarWhenPushed = true
         if let navigationController {
             feed.playbackEnabled = false
-            navigationItem.backButtonDisplayMode = .minimal
+            navigationController.topViewController?.navigationItem.backButtonDisplayMode = .minimal
             navigationController.pushViewController(chat, animated: !UIAccessibility.isReduceMotionEnabled)
         } else { showFullScreen(chat) }
     }

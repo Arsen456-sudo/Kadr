@@ -198,7 +198,7 @@ extension LocalStore {
         guard let me = active?.id, message.senderID == me || message.recipientID == me else { return }
         updateState { state in
             guard let index = state.messages?.firstIndex(where: { $0.id == message.id }) else { return }
-            var reactions = state.messages?[index].reactions ?? [:]
+            var reactions = ChatReactions.normalized(state.messages?[index].reactions)
             reactions[me.uuidString] = reactions[me.uuidString] == emoji ? nil : emoji
             state.messages?[index].reactions = reactions
             if let payload = try? JSONEncoder().encode(MessageReactionResource(messageID: message.id, emoji: reactions[me.uuidString] ?? "")) {
