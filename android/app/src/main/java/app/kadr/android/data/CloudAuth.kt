@@ -26,7 +26,7 @@ object KadrHttp {
         return okhttp3.Request.Builder().url(url).method(method,content).header("X-Kadr-Request-ID",java.util.UUID.randomUUID().toString()).apply {
             if(bearer.isNotBlank())header("Authorization","Bearer $bearer")
             key?.let{header("apikey",it)}
-            if(java.net.URI(url).host==java.net.URI(CloudConfig.API).host){header("X-Kadr-Platform","android");header("User-Agent","Kadr-Android")}
+            if(java.net.URI(url).host==java.net.URI(CloudConfig.API).host){header("X-Kadr-Platform","android");header("X-Kadr-Version",app.kadr.android.ui.AndroidUpdates.VERSION);header("User-Agent","Kadr-Android")}
         }.build()
     }
     private suspend fun <T> execute(request:okhttp3.Request,read:(okhttp3.Response)->T):T=kotlinx.coroutines.suspendCancellableCoroutine { continuation ->

@@ -147,9 +147,13 @@ final class ProfileQRController: UIViewController, UIColorPickerViewControllerDe
         page.content.addArrangedSubview(makeLabel(.headline, text: L("Палітра")))
         let grid = UIStackView(); grid.axis = .vertical; grid.spacing = 8
         let columns = traitCollection.preferredContentSizeCategory.isAccessibilityCategory ? 2 : 3
-        for start in stride(from: 0, to: ProfileQRStyle.paletteNames.count, by: columns) {
+        let available = ProfileQRStyle.paletteNames.indices.filter { index in
+            index < 12 ? AppGovernance.shared.allowed("qr_palette", String(index)) : AppGovernance.shared.allowed("seasonal", ["winter","spring","summer","autumn"][index-12])
+        }
+        for start in stride(from: 0, to: available.count, by: columns) {
             let row = UIStackView(); row.distribution = .fillEqually; row.spacing = 8
-            for index in start..<min(start + columns, ProfileQRStyle.paletteNames.count) {
+            for slot in start..<min(start + columns, available.count) {
+                let index = available[slot]
                 let button = textButton(ProfileQRStyle.paletteNames[index]) { }
                 button.tag = index; button.isSelected = style.palette == index && style.gradientStart == nil && style.gradientEnd == nil
                 button.configuration?.buttonSize = .medium
@@ -182,7 +186,7 @@ final class ProfileQRController: UIViewController, UIColorPickerViewControllerDe
         showWindow(page, title: L("Фон QR-коду"))
     }
     private func patternMenu(for button: UIButton) -> UIMenu {
-        UIMenu(title: L("Візерунок"), options: .singleSelection, children: ProfileQRStyle.patternNames.enumerated().map { index, name in
+        UIMenu(title: L("Візерунок"), options: .singleSelection, children: ProfileQRStyle.patternNames.enumerated().filter { AppGovernance.shared.allowed("qr_pattern", String($0.offset)) }.map { index, name in
             UIAction(title: name, state: style.pattern == index ? .on : .off) { [weak self, weak button] _ in
                 guard let self, let button else { return }; self.style.pattern = index; self.saveStyle()
                 button.configuration?.title = name; button.menu = self.patternMenu(for: button)

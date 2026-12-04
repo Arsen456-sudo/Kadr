@@ -82,7 +82,7 @@ final class AccentSettingsController: ActionListController {
                 self.rows = self.reloadRows?() ?? []
                 self.tableView.reconfigureRows(at: (1..<self.rows.count).map { IndexPath(row: $0, section: 0) })
             }, action: {})]
-            return modes + ["peach", "mint", "violet", "blue", "rose"].map { key in
+            return modes + ["peach", "mint", "violet", "blue", "rose"].filter { AppGovernance.shared.allowed("accent", $0) }.map { key in
                 StudioRow(title: StudioLabels.title(key), detail: appearance.accentMode != "background" && appearance.accent == key ? L("Обрано") : L("Фіксований акцент"), icon: "circle.lefthalf.filled", action: { [weak self] in self?.store.changeStudio { $0.appearance.accent = key; $0.appearance.accentMode = "fixed" }; self?.reload() })
             }
         }

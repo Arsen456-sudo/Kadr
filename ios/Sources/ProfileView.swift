@@ -11,7 +11,9 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
     var isPreview: Bool { preview }
     private let appearanceOverride: CreatorAppearance?
     private func appearance(for profile: Profile?) -> CreatorAppearance {
-        appearanceOverride ?? profile.flatMap { store.state.studio?.accounts[$0.id.uuidString]?.appearance } ?? CreatorAppearance()
+        var value = appearanceOverride ?? profile.flatMap { store.state.studio?.accounts[$0.id.uuidString]?.appearance } ?? CreatorAppearance()
+        if appearanceOverride == nil, let profile, AppGovernance.shared.founder(profile) { value.theme = "atmosphere" }
+        return value
     }
     private let repository: any SocialRepository
     private var followTask: Task<Void, Never>?
@@ -107,6 +109,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
     private var compact = false
     private var topEdgeVisible = false
     private var displayedAppearance: CreatorAppearance?
+    private var displayedFounder = false
     private var displayedTheme: String?
 
     init(store: LocalStore, profileID: UUID?, repository: (any SocialRepository)? = nil, preview: Bool = false, appearanceOverride: CreatorAppearance? = nil) {
@@ -137,6 +140,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         NotificationCenter.default.addObserver(self, selector: #selector(contentSizeChanged), name: UIContentSizeCategory.didChangeNotification, object: nil)
         NotificationCenter.default.addObserver(self, selector: #selector(localAppearanceChanged), name: .kadrLocalDidChange, object: store)
         NotificationCenter.default.addObserver(self, selector: #selector(featuresChanged), name: .kadrFeaturesDidChange, object: nil)
+        NotificationCenter.default.addObserver(self, selector: #selector(founderChanged), name: .kadrGovernanceDidChange, object: nil)
         grid.dataSource = self
         grid.delegate = self
         grid.register(ClipThumbnailCell.self, forCellWithReuseIdentifier: "clip")
@@ -305,6 +309,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         backdrop.setPlaying(false)
     }
 
+    @objc private func founderChanged() { cachedHeroHeight = nil; refresh() }
     @objc private func featuresChanged() { refresh() }
     func refresh() {
         guard isViewLoaded else { return }
@@ -313,6 +318,8 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         configureBannerMenu()
         let profile = profileID.flatMap { store.profile($0) } ?? (profileID == nil ? store.active : nil)
         let appearance = appearance(for: profile)
+        let founder = profile.map { AppGovernance.shared.founder($0) } ?? false
+        let changedFounder = founder != displayedFounder; displayedFounder = founder
         let previousAppearance = displayedAppearance
         let changedAppearance = appearance != previousAppearance
         let changedStart = appearance.bannerStart != previousAppearance?.bannerStart
@@ -337,7 +344,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         let changedAvatar = visibleProfile?.avatar != profile?.avatar || visibleProfile?.avatarRevision != profile?.avatarRevision
         if resetScroll || changedAppearance || changedText || changedBanner || changedAvatar { cachedHeroHeight = nil }
         visibleProfile = profile
-        if resetScroll || changedBanner || changedTheme || changedStart || (changedAvatar && appearance.theme == "atmosphere") {
+        if changedFounder || resetScroll || changedBanner || changedTheme || changedStart || (changedAvatar && appearance.theme == "atmosphere") {
             backdrop.show(profile, start: appearance.bannerStart, theme: appearance.theme)
             backdrop.setPlaying(visible)
         }
@@ -359,7 +366,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
             title = profileID == nil ? L("Профіль") : "@\(profile.handle)"
             let newClips = posts(for: profile)
             let state: Bool? = store.active?.id != profile.id ? store.follows(profile) : nil
-            if changedFeatures || resetScroll || changedBanner || changedAvatar || changedAppearance || changedText || state != followState || clips != newClips || (atmosphere && selectedSection == .overview && changedDashboard) {
+            if changedFounder || changedFeatures || resetScroll || changedBanner || changedAvatar || changedAppearance || changedText || state != followState || clips != newClips || (atmosphere && selectedSection == .overview && changedDashboard) {
                 clips = newClips
                 followState = state
                 cachedHeroHeight = nil
@@ -464,7 +471,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
         guard let profile = visibleProfile else { return view }
         let follow = followState
         view.setCover(for: profile, width: collectionView.bounds.width, top: self.view.safeAreaInsets.top)
-        view.show(profile, store: store, appearanceOverride: appearanceOverride, own: profile.id == store.active?.id && (!preview || appearanceOverride != nil), following: follow, onPeople: { [weak self] followers in
+        view.show(profile, store: store, appearanceOverride: appearance(for: profile), own: profile.id == store.active?.id && (!preview || appearanceOverride != nil), following: follow, onPeople: { [weak self] followers in
             guard let self else { return }; self.showChild(PeopleListController(store: self.store, profile: profile, followers: followers))
         }, onSettings: { [weak self] in
             guard let self else { return }; self.showChild(SettingsController(store: self.store))
@@ -603,7 +610,7 @@ final class ProfileController: UIViewController, UICollectionViewDataSource, UIC
                     else { account.preferences.blocked.insert(profileID) }
                 }
                 self.refresh(); self.onChange?()
-            }]))
+            }, UIAction(title: L("Поскаржитися"), image: AppSymbol.image("flag")) { [weak self] _ in self?.reportContent(type: "account", id: profileID.uuidString.lowercased()) }]))
             return
         }
         guard let profileID, store.active?.id == profileID else { return }
@@ -867,6 +874,8 @@ private extension UIView {
 private final class ProfileBackdrop: UIView {
     var onPalette: ((UIColor) -> Void)?
     private let artwork = UIImageView()
+    private let founderAura = FounderAura(frame: .zero)
+    private var founder = false
     private let blurredBackdrop = UIImageView()
     private let blurMask = CAGradientLayer()
     private let edgeMask = CAGradientLayer()
@@ -900,7 +909,7 @@ private final class ProfileBackdrop: UIView {
         let alphas: [CGFloat] = [0, 0, 0.03, 0.10, 0.22, 0.38, 0.56, 0.73, 0.87, 0.96, 1]
         shade.gradient.colors = alphas.map { background.withAlphaComponent($0).cgColor }
         shade.gradient.locations = [0, 0.33, 0.43, 0.51, 0.59, 0.67, 0.74, 0.81, 0.88, 0.94, 1]
-        addSubview(shade)
+        addSubview(shade); addSubview(founderAura); founderAura.isHidden = true
     }
     required init?(coder: NSCoder) { fatalError("Use init(frame:)") }
 
@@ -916,6 +925,7 @@ private final class ProfileBackdrop: UIView {
         let stretch = max(0, -scrollOffset)
         let height = mediaHeight + stretch
         let y = -max(0, scrollOffset)
+        founderAura.frame = CGRect(x: 0, y: portrait ? y : 0, width: bounds.width, height: height)
         CATransaction.begin(); CATransaction.setDisableActions(true)
         artwork.frame = CGRect(x: 0, y: portrait ? y : 0, width: bounds.width, height: height)
         video.frame = artwork.frame; blurredBackdrop.frame = artwork.frame
@@ -928,6 +938,9 @@ private final class ProfileBackdrop: UIView {
     }
 
     func show(_ profile: Profile?, start: Double = 0, theme: String = "minimal") {
+        founder = profile.map { AppGovernance.shared.founder($0) } ?? false
+        founderAura.isHidden = !founder
+        blurMask.locations = founder ? [0, 0.40, 0.57, 0.80, 1] : [0, 0.55, 0.65, 0.78, 1]
         let portrait = theme == "atmosphere"
         let url = portrait ? profile?.portraitURL : profile?.bannerURL
         let key = "\(profile?.id.uuidString ?? "guest")|\(url?.absoluteString ?? "avatar")|\(profile?.avatarRevision?.uuidString ?? "")|\(profile?.avatar?.hashValue ?? 0)|\(theme)|\(start)"
@@ -979,7 +992,7 @@ private final class ProfileBackdrop: UIView {
         setNeedsLayout()
     }
 
-    func setPlaying(_ playing: Bool) { video.setPlaying(playing && isVideo, muted: true) }
+    func setPlaying(_ playing: Bool) { video.setPlaying(playing && isVideo, muted: true); founderAura.setPlaying(playing && founder) }
 
     private func updateShade(color: UIColor, portrait: Bool) {
         let background = color.resolvedColor(with: UITraitCollection(userInterfaceStyle: .dark))

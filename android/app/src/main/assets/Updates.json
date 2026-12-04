@@ -1,5 +1,31 @@
 [
   {
+    "title": "Account roles and founder profiles",
+    "summary": [
+      "Server-managed account roles and moderation are available.",
+      "Founder profiles have an exclusive appearance and subtle particles."
+    ],
+    "sections": [
+      {
+        "title": "Account roles",
+        "detail": "New accounts are ordinary users. The owner can assign owner, administrator or moderator roles by account ID or verified email. Pending email invitations are single-use and expire."
+      },
+      {
+        "title": "Moderation and appeals",
+        "detail": "Report accounts and posts, review reports, hide posts and restrict account actions with reasons and expiry dates. Affected users can submit appeals. Staff decisions are checked by the server and audited."
+      },
+      {
+        "title": "Updates and appearance",
+        "detail": "Separate iOS and Android policies control update suggestions and minimum supported versions. Published release notes and availability of built-in profile styles, accents, QR backgrounds and seasonal palettes refresh from the server."
+      },
+      {
+        "title": "Founder profile",
+        "detail": "The server-confirmed founder receives a dedicated badge, enhanced photo-to-blur transition, warm highlights and a lightweight particle field. Motion effects stop when the profile is hidden and respect reduced-motion settings."
+      }
+    ],
+    "version": "0.1.14"
+  },
+  {
     "title": "Reliable messaging and diagnostics",
     "summary": [
       "Messages use atomic server acknowledgements and safer retries.",

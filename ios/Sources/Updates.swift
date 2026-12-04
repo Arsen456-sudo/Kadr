@@ -7,8 +7,8 @@ struct UpdateEntry: Decodable {
     let summary: [String]
     let sections: [Section]
 }
-enum AppUpdates {
-    static let entries: [UpdateEntry] = {
+@MainActor enum AppUpdates {
+    static let bundledEntries: [UpdateEntry] = {
         guard let url = Bundle.main.url(forResource: "Updates", withExtension: "json"),
               let data = try? Data(contentsOf: url), let entries = try? JSONDecoder().decode([UpdateEntry].self, from: data) else { return [] }
         return entries.map { entry in
@@ -16,6 +16,11 @@ enum AppUpdates {
                         sections: entry.sections.map { UpdateEntry.Section(title: L($0.title), detail: L($0.detail)) })
         }
     }()
+    static var entries: [UpdateEntry] {
+        let remote = AppGovernance.shared.runtime?.releases ?? []
+        let versions = Set(remote.map(\.version))
+        return remote + bundledEntries.filter { !versions.contains($0.version) }
+    }
     static var current: UpdateEntry {
         let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
         return entries.first { $0.version == version } ?? UpdateEntry(version: version, title: L("Оновлення Кадру"), summary: [L("Встановлена нова версія застосунку.")], sections: [])
@@ -23,20 +28,24 @@ enum AppUpdates {
 }
 
 final class UpdatesController: UITableViewController {
+    private var displayedEntries: [UpdateEntry] = []
     init() { super.init(style: .insetGrouped); title = L("Оновлення") }
     required init?(coder: NSCoder) { fatalError("Use init()") }
     override func viewDidLoad() {
-        super.viewDidLoad(); tableView.topEdgeEffect.style = .soft; tableView.bottomEdgeEffect.style = .soft
+        super.viewDidLoad(); displayedEntries = AppUpdates.entries
+        NotificationCenter.default.addObserver(self, selector: #selector(reloadNotes), name: .kadrGovernanceDidChange, object: nil)
+         tableView.topEdgeEffect.style = .soft; tableView.bottomEdgeEffect.style = .soft
         tableView.rowHeight = UITableView.automaticDimension; tableView.estimatedRowHeight = 140
         tableView.allowsSelection = false
     }
-    override func numberOfSections(in tableView: UITableView) -> Int { AppUpdates.entries.count }
-    override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { AppUpdates.entries[section].sections.count }
+    @objc private func reloadNotes() { displayedEntries = AppUpdates.entries; tableView.reloadData() }
+    override func numberOfSections(in tableView: UITableView) -> Int { displayedEntries.count }
+    override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { displayedEntries[section].sections.count }
     override func tableView(_ tableView: UITableView, titleForHeaderInSection section: Int) -> String? {
-        let entry = AppUpdates.entries[section]; return entry.version + " · " + entry.title
+        let entry = displayedEntries[section]; return entry.version + " · " + entry.title
     }
     override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
-        let section = AppUpdates.entries[indexPath.section].sections[indexPath.row]
+        let section = displayedEntries[indexPath.section].sections[indexPath.row]
         let cell = tableView.dequeueReusableCell(withIdentifier: "release") ?? UITableViewCell(style: .subtitle, reuseIdentifier: "release")
         var content = cell.defaultContentConfiguration(); content.text = section.title; content.secondaryText = section.detail
         content.textProperties.numberOfLines = 0; content.secondaryTextProperties.numberOfLines = 0

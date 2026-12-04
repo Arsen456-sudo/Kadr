@@ -11,6 +11,7 @@ final class ProfileStyleController: FormController {
         content.spacing = 24
         content.addArrangedSubview(makeLabel(.body, text: L("Справжній вигляд твого профілю. Обери стиль — він застосовується одразу."), color: .secondaryLabel))
         guard let profile = store.active else { content.addArrangedSubview(makeLabel(.body, text: L("Увійди, щоб налаштувати оформлення."))); return }
+        NotificationCenter.default.addObserver(self, selector: #selector(updateAvailability), name: .kadrGovernanceDidChange, object: nil)
         for theme in ["minimal", "cinema", "vivid", "atmosphere"] {
             var appearance = store.studio.appearance; appearance.theme = theme
             let card = ProfileStylePreview(theme: theme)
@@ -19,13 +20,15 @@ final class ProfileStyleController: FormController {
             controller.view.isUserInteractionEnabled = false
             card.onSelect = { [weak self] in
                 guard let self else { return }
-                self.store.changeStudio { $0.appearance.theme = theme }
+                guard AppGovernance.shared.allowed("profile", theme) else { return }; self.store.changeStudio { $0.appearance.theme = theme }
                 self.cards.forEach { $0.setSelected($0.theme == theme) }
             }
+            card.isHidden = !AppGovernance.shared.allowed("profile", theme)
             card.setSelected(theme == store.studio.appearance.theme)
             content.addArrangedSubview(card); cards.append(card)
         }
     }
+    @objc private func updateAvailability() { cards.forEach { $0.isHidden = !AppGovernance.shared.allowed("profile", $0.theme) } }
 }
 
 private final class ProfileStylePreview: UIView {

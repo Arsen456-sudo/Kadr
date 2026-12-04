@@ -1,5 +1,6 @@
 package app.kadr.android
 
+import kotlinx.serialization.json.*
 import android.app.Application
 import android.net.Uri
 import androidx.lifecycle.AndroidViewModel
@@ -67,7 +68,10 @@ class KadrViewModel(application:Application):AndroidViewModel(application) {
             auth.accessToken()
         }
     }
+    suspend fun operatorState():JsonObject = Codec.parseToJsonElement(KadrHttp.request(CloudConfig.API+"/operator/state",bearer=auth.accessToken()).decodeToString()).jsonObject
+    suspend fun governance(command:JsonObject):JsonObject = Codec.parseToJsonElement(KadrHttp.request(CloudConfig.API+"/governance","POST",command.toString().toByteArray(),bearer=auth.accessToken()).decodeToString()).jsonObject
     private suspend fun refreshFeatures() {
+        try{RemoteGovernance.refresh(getApplication(),if(auth.session!=null)auth.accessToken()else "",auth.session?.userID)}catch(e:Exception){if(e is CancellationException)throw e}
         try{RemoteFeatures.refresh(getApplication())}catch(failure:Exception){if(failure is CancellationException)throw failure}
     }
     fun setForeground(active:Boolean) {

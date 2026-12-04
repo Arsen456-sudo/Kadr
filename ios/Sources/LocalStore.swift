@@ -14,6 +14,7 @@ struct Profile: Codable, Identifiable {
     var bannerRemoteURL: URL? = nil
     var portraitRemoteURL: URL? = nil
     var avatarVideoRemoteURL: URL? = nil
+    var accountRole: String? = nil
 
     var bannerURL: URL? { resolvedMedia(bannerFile, remote: bannerRemoteURL) }
     var portraitURL: URL? { resolvedMedia(portraitFile, remote: portraitRemoteURL) }

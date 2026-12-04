@@ -18,7 +18,9 @@ extension ProfileQRStyle {
         QRBackgroundPalette(L("Сапфір"), 0x214BA8, 0x141E50), QRBackgroundPalette(L("Лаванда"), 0x6955A6, 0x34325F),
         QRBackgroundPalette(L("Манго"), 0xA7632A, 0x51263E), QRBackgroundPalette(L("М’ята"), 0x286F69, 0x153E50),
         QRBackgroundPalette(L("Графіт"), 0x434C5B, 0x151C2B), QRBackgroundPalette(L("Рубін"), 0x943A57, 0x3E1D40),
-        QRBackgroundPalette(L("Світанок"), 0xA45A70, 0x5B3A6C), QRBackgroundPalette(L("Північ"), 0x174653, 0x101D37)
+        QRBackgroundPalette(L("Світанок"), 0xA45A70, 0x5B3A6C), QRBackgroundPalette(L("Північ"), 0x174653, 0x101D37),
+        QRBackgroundPalette(L("Зима"), 0x537A9E, 0x172A50), QRBackgroundPalette(L("Весна"), 0x7D527C, 0x284F42),
+        QRBackgroundPalette(L("Літо"), 0xB36C3C, 0x6B3157), QRBackgroundPalette(L("Осінь"), 0x9C5632, 0x39293E)
     ]
     static var paletteNames: [String] { palettes.map { $0.name } }
     static let patternNames = [L("Чистий"), L("Орбіти"), L("Хвилі"), L("Крапки"), L("Сітка"), L("Діагоналі"), L("Кільця"), L("Сузір’я"), L("Промені"), L("Пелюстки"), L("Мозаїка"), L("Контури")]

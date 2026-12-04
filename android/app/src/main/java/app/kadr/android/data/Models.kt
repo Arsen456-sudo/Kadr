@@ -12,7 +12,7 @@ fun newId(): String = UUID.randomUUID().toString()
 // Match Foundation.JSONEncoder's reference date (2001-01-01), including chat resources.
 fun now(): Double = System.currentTimeMillis() / 1000.0 - 978307200.0
 
-@Serializable data class Profile(val id: String = newId(), val handle: String, val name: String, val bio: String = "", val avatar: String? = null, val portraitFile: String? = null, val bannerFile: String? = null, val portraitRemoteURL: String? = null, val bannerRemoteURL: String? = null, val avatarVideoFile: String? = null, val avatarVideoRemoteURL: String? = null, val avatarRevision: String? = null, val avatarRemoteURL: String? = null)
+@Serializable data class Profile(val id: String = newId(), val handle: String, val name: String, val bio: String = "", val avatar: String? = null, val portraitFile: String? = null, val bannerFile: String? = null, val portraitRemoteURL: String? = null, val bannerRemoteURL: String? = null, val avatarVideoFile: String? = null, val avatarVideoRemoteURL: String? = null, val avatarRevision: String? = null, val avatarRemoteURL: String? = null, val accountRole:String?=null)
 @Serializable data class PostMedia(val id: String = newId(), val kind: String, val file: String, val remoteURL: String? = null)
 @Serializable data class PostOptions(val tags: String = "", val location: String = "", val allowsComments: Boolean = true, val onlyMe: Boolean = false, val coverIndex: Int = 0)
 @Serializable data class PostExtras(val albumLayout: String = "pages", val photoCaptions: Map<String, String> = emptyMap(), val hideLikeCount: Boolean = false, val trimStart: Double = 0.0, val trimEnd: Double? = null, val coverTime: Double = 0.5, val collageGap: Double = 4.0)

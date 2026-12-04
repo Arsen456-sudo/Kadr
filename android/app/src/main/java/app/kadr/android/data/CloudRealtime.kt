@@ -21,7 +21,7 @@ class CloudRealtime(private val scope:CoroutineScope,private val token:suspend()
                 fun event(topic:String,name:String,payload:JsonObject,ref:String=sequence.incrementAndGet().toString()):String=buildJsonObject {
                     put("topic",topic);put("event",name);put("payload",payload);put("ref",ref);if(topic!="phoenix")put("join_ref",join)
                 }.toString()
-                val tables=listOf("profiles","posts","messages","message_reactions","post_likes","comments","follows","activities","app_features")
+                val tables=listOf("profiles","posts","messages","message_reactions","post_likes","comments","follows","activities","app_features","sync_records")
                 val request=Request.Builder().url(CloudConfig.AUTH.replace("https://","wss://")+"/realtime/v1/websocket?apikey="+CloudConfig.KEY+"&vsn=1.0.0").build()
                 connection=client.newWebSocket(request,object:WebSocketListener(){
                     override fun onOpen(webSocket:WebSocket,response:Response){
@@ -40,7 +40,9 @@ class CloudRealtime(private val scope:CoroutineScope,private val token:suspend()
                         if(name=="postgres_changes")scope.launch{
                             val payload=message["payload"]?.jsonObject
                             val table=payload?.get("data")?.jsonObject?.get("table")?.jsonPrimitive?.content ?: payload?.get("table")?.jsonPrimitive?.content
-                            if(table=="app_features")featureChanged()else if(table in setOf("messages","message_reactions"))messageChanged()else changed()
+                            val record=(payload?.get("data")?.jsonObject?.get("record") ?: payload?.get("record")) as? JsonObject
+                            val chatRecord=table=="sync_records"&&record?.get("resource")?.jsonPrimitive?.content in setOf("message","messageReaction")
+                            if(table=="app_features")featureChanged()else if(table in setOf("messages","message_reactions")||chatRecord)messageChanged()else changed()
                         }
                         if(name in listOf("phx_error","phx_close") || (name=="phx_reply" && message["payload"]?.jsonObject?.get("status")?.jsonPrimitive?.content=="error"))closed.complete(Unit)
                     }

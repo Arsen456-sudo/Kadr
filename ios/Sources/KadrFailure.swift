@@ -33,7 +33,7 @@ struct KadrFailure: Error, LocalizedError, Sendable {
     }
     static func http(_ status: Int, data: Data, requestID: String?, operation: String) -> KadrFailure {
         let value = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
-        let known: Set<String> = ["KDR-2001", "KDR-2002", "KDR-3001", "KDR-3002", "KDR-4001", "KDR-4002", "KDR-6001", "KDR-6002", "KDR-6003", "KDR-7001"]
+        let known: Set<String> = ["KDR-2001", "KDR-2002", "KDR-3001", "KDR-3002", "KDR-4001", "KDR-4002", "KDR-6001", "KDR-6002", "KDR-6003", "KDR-7001", "KDR-8001"]
         let fallback = status == 401 ? "KDR-2001" : status == 403 ? "KDR-2002" : status == 409 ? "KDR-6001" : status == 429 ? "KDR-3002" : status >= 500 ? "KDR-3001" : status == 404 ? "KDR-6003" : "KDR-6002"
         let raw = value?["diagnosticCode"] as? String ?? ""
         let code = known.contains(raw) ? raw : fallback

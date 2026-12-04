@@ -19,7 +19,7 @@ final class SettingsController: ActionListController, UISearchResultsUpdating, U
     }
     private func preferenceRows() -> [StudioRow] {
         let preferences = store.studio.preferences
-        let rows = [StudioRow(title: L("Синхронізація"), detail: L("Акаунт, з’єднання та завантаження"), icon: "network", action: { [weak self] in guard let self else { return }; self.push(CloudStatusController(store: self.store)) }), StudioRow(title: L("Оновлення"), detail: AppUpdates.current.version, icon: "sparkles", action: { [weak self] in self?.push(UpdatesController()) }), StudioRow(title: L("Тактильні відгуки"), icon: "hand.tap", switchValue: preferences.haptics, onSwitch: { [weak self] value in
+        let rows = [StudioRow(title: L("Акаунт і модерація"), detail: AccountGovernanceController.roleTitle(AppGovernance.shared.role), icon: "person.badge.shield.checkmark", action: { [weak self] in self?.push(AccountGovernanceController()) }), StudioRow(title: L("Синхронізація"), detail: L("Акаунт, з’єднання та завантаження"), icon: "network", action: { [weak self] in guard let self else { return }; self.push(CloudStatusController(store: self.store)) }), StudioRow(title: L("Оновлення"), detail: AppUpdates.current.version, icon: "sparkles", action: { [weak self] in self?.push(UpdatesController()) }), StudioRow(title: L("Тактильні відгуки"), icon: "hand.tap", switchValue: preferences.haptics, onSwitch: { [weak self] value in
             self?.store.changeStudio { $0.preferences.haptics = value }
         }, action: {}), StudioRow(title: L("Автоматичний звук"), icon: "speaker.wave.2", switchValue: preferences.autoSound, onSwitch: { [weak self] value in
             self?.store.changeStudio { $0.preferences.autoSound = value }

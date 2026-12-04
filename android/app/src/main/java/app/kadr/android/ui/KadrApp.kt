@@ -76,6 +76,7 @@ import kotlinx.coroutines.launch
             onDispose { bars?.show(androidx.core.view.WindowInsetsCompat.Type.systemBars()) }
         }
         val error by vm.repository.error.collectAsStateWithLifecycle()
+        ServerUpdateNotice()
         val notice by vm.notice.collectAsStateWithLifecycle()
         LaunchedEffect(notice) {
             notice?.let { notices.showSnackbar(it); vm.notice.value = null }
@@ -120,6 +121,7 @@ import kotlinx.coroutines.launch
                         current.startsWith("chat:") && inboxEnabled -> ChatScreen(vm, state, current.substringAfter(':'), ::goBack, { auth = true }, { open("profile:$it") })
                         current.startsWith("publish") -> PublishScreen(vm, state, current.substringAfter(':', ""), ::goBack)
                         current.startsWith("qr:") -> QrScreen(vm, state, state.profiles.find { it.id == current.substringAfter(':') }, ::goBack) { open("profile:$it") }
+                        current == "settings/governance" -> GovernanceScreen(vm,::goBack)
                         current == "studio" -> SettingsScreen(vm,state,::goBack,::open)
                         current.startsWith("settings/") -> SettingsDetails(vm,state,current.removePrefix("settings/"),::goBack,::open){openedPost=it}
                         current.startsWith("statistics:") -> StatisticsScreen(vm,state,current.substringAfter(':'),::goBack)
@@ -241,6 +243,8 @@ import kotlinx.coroutines.launch
 
 @Composable fun PostActionsSheet(vm: KadrViewModel, state: AppState, post: Post, dismiss: () -> Unit, open: (String) -> Unit, account: () -> Unit) {
     val context = LocalContext.current
+    var reporting by remember{mutableStateOf(false)}
+    if(reporting){ReportContentDialog(vm,"post",post.id){reporting=false};return}
     var note by remember { mutableStateOf(state.studio.notes[post.id].orEmpty()) }
     ModalBottomSheet(onDismissRequest = dismiss) {
         Column(Modifier.padding(horizontal = 20.dp).navigationBarsPadding(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -249,6 +253,7 @@ import kotlinx.coroutines.launch
             ListItem(headlineContent = { Text(L("Поділитися")) }, leadingContent = { Icon(Icons.Outlined.Share, null) }, modifier = Modifier.clickable { scope.launch { runCatching { vm.cacheOriginals(post); sharePost(context, vm.repository, post) }.onFailure { vm.notice.value = L("Не вдалося поділитися: %1\$@", it.localizedMessage) }; dismiss() } })
             ListItem(headlineContent = { Text(L("Не цікаво")) }, leadingContent = { Icon(Icons.Outlined.VisibilityOff, null) }, modifier = Modifier.clickable { vm.act { changeStudio { it.copy(preferences = it.preferences.copy(hiddenPosts = it.preferences.hiddenPosts + post.id)) } }; dismiss() })
             if (state.active != null) {
+                if(post.authorID!=state.activeID)TextButton(onClick={reporting=true}){Text(L("Поскаржитися"))}
                 OutlinedTextField(note, { note = it }, label = { Text(L("Приватна нотатка")) }, modifier = Modifier.fillMaxWidth())
                 TextButton(onClick = { vm.act { changeStudio { it.copy(notes = it.notes + (post.id to note)) } }; dismiss() }, shapes = ButtonDefaults.shapes()) { Text(L("Зберегти нотатку")) }
                 if (post.authorID == state.activeID) {

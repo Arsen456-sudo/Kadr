@@ -1,4 +1,5 @@
 import { errorResponse } from './failures.mjs';
+import { compareVersions } from './compatibility.mjs';
 // No privileged Supabase key: every database request runs as its real caller.
 const CHUNK_BYTES = 8 * 1024 * 1024;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
@@ -6,6 +7,19 @@ const FILE = /^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$/;
 const encoder = new TextEncoder();
 const decoder = new TextDecoder('utf-8', { fatal: true });
 const validatedSessions = new Map();
+const displayedRoles = new Map();
+const releasePolicies = new Map();
+async function requireSupportedVersion(env,request) {
+  const platform=clientPlatform(request); if(!platform)return;
+  const key=`${env.SUPABASE_URL}/${platform}`;let policy=releasePolicies.get(key);
+  if(!policy||policy.until<Date.now()) {
+    const rows=await database(env,'',restPath('app_release_policy',{select:'minimum_version',platform:`eq.${platform}`,limit:1}));
+    policy={minimum:rows[0]?.minimum_version??'0.0.0',until:Date.now()+15000};releasePolicies.set(key,policy);
+  }
+  if(policy.minimum==='0.0.0')return;
+  const comparison=compareVersions(request.headers.get('X-Kadr-Version'),policy.minimum);
+  if(comparison===null||comparison<0)throw new APIError(426,'App update required.','update_required');
+}
 let signingSecret, signingKey;
 class APIError extends Error { constructor(status, message, code) { super(message); this.status = status; this.code = code; } }
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' } });
@@ -94,6 +108,13 @@ async function decorate(env, token, origin, payload, resource, actor) {
   const isPublic = resource === 'profile' || (resource === 'post' && !value.options?.onlyMe && !value.isDraft);
   const link = name => mediaLink(env, origin, name, actor, isPublic);
   if (resource === 'profile') {
+    const key = `${env.SUPABASE_URL}/${actor}`; let role = displayedRoles.get(key);
+    if (!role || role.until < Date.now()) {
+      role = {value:await rpc(env,token,'profile_role',{profile_id:actor}),until:Date.now()+15000};
+      if (displayedRoles.size>1000) displayedRoles.clear();
+      displayedRoles.set(key,role);
+    }
+    value.accountRole = ['owner','admin','moderator'].includes(role.value) ? role.value : 'user';
     for (const [file, remote] of [['bannerFile', 'bannerRemoteURL'], ['portraitFile', 'portraitRemoteURL'], ['avatarVideoFile', 'avatarVideoRemoteURL']]) if (value[file]) value[remote] = await link(value[file]);
   } else if (['post', 'privatePost', 'draft'].includes(resource)) {
     if (value.media) for (const item of value.media) item.remoteURL = await link(item.file);
@@ -175,6 +196,13 @@ function requireInbox(features) {
 async function route(request, env) {
   const url = new URL(request.url); const path = url.pathname.replace(/\/$/, '') || '/'; const method = request.method;
   if (method === 'GET' && path === '/health') return json({ service: 'kadr', apiVersion: 1, databaseConfigured: Boolean(env.SUPABASE_URL), storageConfigured: Boolean(env.MEDIA && env.ASSET_SIGNING_SECRET) });
+  if (method === 'GET' && path === '/runtime') {
+    const platform = url.searchParams.get('platform') ?? clientPlatform(request);
+    if (!['ios','android'].includes(platform)) throw new APIError(400,'Expected ios or android platform.');
+    const value=await rpc(env, '', 'runtime_configuration', {client_platform:platform});
+    releasePolicies.set(`${env.SUPABASE_URL}/${platform}`,{minimum:value.policy?.minimum_version??'0.0.0',until:Date.now()+15000});
+    return json(value);
+  }
   if (method === 'GET' && path === '/features') {
     const platform = url.searchParams.get('platform') ?? clientPlatform(request);
     if (!['ios', 'android'].includes(platform)) throw new APIError(400, 'Expected ios or android platform.');
@@ -191,6 +219,7 @@ async function route(request, env) {
     const name = fileName(decodeURIComponent(media[1])); const tail = media[2] ?? '';
     if (!tail && ['GET', 'HEAD'].includes(method)) return serveAsset(env, request, url, name);
     const user = await identity(env, request);
+    if(!['GET','HEAD'].includes(method))await requireSupportedVersion(env,request);
     if (method === 'POST' && tail === 'uploads') {
       const body = await bodyJSON(request, 10000); const bytes = Number(body.bytes);
       if (!Number.isSafeInteger(bytes) || bytes < 1 || Math.ceil(bytes / CHUNK_BYTES) > 10000) throw new APIError(400, 'Некоректний розмір файлу.');
@@ -206,6 +235,20 @@ async function route(request, env) {
     throw new APIError(404, 'Маршрут не знайдено.');
   }
   const user = await identity(env, request, !['GET', 'HEAD'].includes(method));
+  if(!['GET','HEAD'].includes(method)&&path!=='/governance')await requireSupportedVersion(env,request);
+  if (path === '/account/access' && method === 'GET') {
+    if (!user.id) throw new APIError(401,'Authentication required.');
+    return json(await rpc(env,user.token,'account_governance',{command:{op:'access'}}));
+  }
+  if (path === '/operator/state' && method === 'GET') {
+    if (!user.id) throw new APIError(401,'Authentication required.');
+    return json(await rpc(env,user.token,'operator_state'));
+  }
+  if (path === '/governance' && method === 'POST') {
+    const command = await bodyJSON(request,40000);
+    if (!command || Array.isArray(command) || typeof command.op !== 'string') throw new APIError(400,'Invalid governance command.');
+    return json(await rpc(env,user.token,'account_governance',{command}));
+  }
   const platform = clientPlatform(request);
   const features = path === '/sync' || path.startsWith('/conversations') ? await platformFeatures(env, platform) : null;
   if (path.startsWith('/conversations')) requireInbox(features);

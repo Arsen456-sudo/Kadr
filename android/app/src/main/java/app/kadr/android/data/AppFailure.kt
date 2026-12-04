@@ -19,7 +19,7 @@ data class AppFailure(val code:String,val source:String,val operation:String="ap
         }
         fun http(status:Int,body:String,requestID:String?,operation:String):AppFailure {
             val data=runCatching{Codec.parseToJsonElement(body).jsonObject}.getOrNull()
-            val known=setOf("KDR-2001","KDR-2002","KDR-3001","KDR-3002","KDR-4001","KDR-4002","KDR-6001","KDR-6002","KDR-6003","KDR-7001")
+            val known=setOf("KDR-2001","KDR-2002","KDR-3001","KDR-3002","KDR-4001","KDR-4002","KDR-6001","KDR-6002","KDR-6003","KDR-7001","KDR-8001")
             val raw=data?.get("diagnosticCode")?.jsonPrimitive?.contentOrNull
             val code=raw?.takeIf{it in known} ?: when(status){401->"KDR-2001";403->"KDR-2002";409->"KDR-6001";429->"KDR-3002";404->"KDR-6003";in 500..599->"KDR-3001";else->"KDR-6002"}
             val id=(requestID ?: data?.get("requestId")?.jsonPrimitive?.contentOrNull)?.let{runCatching{UUID.fromString(it).toString()}.getOrNull()}

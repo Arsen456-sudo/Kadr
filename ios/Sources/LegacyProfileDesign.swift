@@ -30,6 +30,7 @@ enum LegacyProfileDesign {
             let eyebrow = makeLabel(.caption2, text: L("ПРОСТІР АВТОРА"), color: color); eyebrow.textAlignment = .center; labels.addArrangedSubview(eyebrow)
         }
         labels.addArrangedSubview(name); labels.addArrangedSubview(handle)
+        if AppGovernance.shared.founder(profile) { labels.addArrangedSubview(founderBadge()) }
         if !profile.bio.isEmpty { labels.addArrangedSubview(makeLabel(.body, text: profile.bio, color: .secondaryLabel)) }
         let identity = UIStackView(arrangedSubviews: vivid ? [labels, photo] : [photo, labels])
         identity.axis = cinema ? .vertical : .horizontal; identity.alignment = .center; identity.spacing = cinema ? 16 : 18

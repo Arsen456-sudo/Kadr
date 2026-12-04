@@ -25,6 +25,7 @@ extension UIViewController {
             alert.addAction(UIAlertAction(title: L("Зберегти"), style: .default) { _ in store.changeStudio { $0.notes[clip.id] = alert.textFields?.first?.text } })
             alert.addAction(UIAlertAction(title: L("Скасувати"), style: .cancel)); self.present(alert, animated: true)
         }]
+        if store.active != nil, clip.authorID != store.active?.id { actions.append(UIAction(title: L("Поскаржитися"), image: AppSymbol.image("flag")) { [weak self] _ in self?.reportContent(type: "post", id: clip.id) }) }
         if let previous { actions.append(UIAction(title: L("Попередня публікація"), image: AppSymbol.image("arrow.uturn.backward")) { _ in previous() }) }
         actions.append(UIMenu(title: L("Тип публікацій"), children: [("all", L("Усе")), ("video", L("Відео")), ("photo", L("Фото"))].map { value, title in
             UIAction(title: title, state: store.studio.preferences.mediaFilter == value ? .on : .off) { _ in store.changeStudio { $0.preferences.mediaFilter = value }; onChange?() }

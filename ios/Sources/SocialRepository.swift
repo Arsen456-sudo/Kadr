@@ -100,6 +100,7 @@ final class RemoteSocialRepository: SocialRepository {
         if !query.isEmpty { components.queryItems = query }
         var request = URLRequest(url: components.url!)
         request.setValue("ios", forHTTPHeaderField: "X-Kadr-Platform")
+        request.setValue(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "0.0.0", forHTTPHeaderField: "X-Kadr-Version")
         request.httpMethod = method
         request.httpBody = body
         request.timeoutInterval = 20

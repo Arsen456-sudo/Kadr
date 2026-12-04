@@ -24,6 +24,7 @@ final class AppFeatures {
     func refresh() async {
         guard !refreshing, let base = CloudConfiguration.current?.apiURL else { return }
         refreshing = true; defer { refreshing = false }
+        Task { await AppGovernance.shared.refresh() }
         do {
             var components = URLComponents(url: base.appending(path: "features"), resolvingAgainstBaseURL: false)!
             components.queryItems = [URLQueryItem(name: "platform", value: "ios")]

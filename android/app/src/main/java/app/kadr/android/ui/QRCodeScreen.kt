@@ -48,8 +48,8 @@ import java.io.File
 import kotlin.math.*
 
 internal object QRArtwork {
-    val palettes=listOf(0x5C3891 to 0x1A1F47,0x08597A to 0x0A1A42,0x1F6E5C to 0x1F1F52,0x8C4247 to 0x331A3D,0x214BA8 to 0x141E50,0x6955A6 to 0x34325F,0xA7632A to 0x51263E,0x286F69 to 0x153E50,0x434C5B to 0x151C2B,0x943A57 to 0x3E1D40,0xA45A70 to 0x5B3A6C,0x174653 to 0x101D37)
-    val names get()=listOf(L("Сутінки"),L("Океан"),L("Аврора"),L("Персик"),L("Сапфір"),L("Лаванда"),L("Манго"),L("М’ята"),L("Графіт"),L("Рубін"),L("Світанок"),L("Північ"))
+    val palettes=listOf(0x5C3891 to 0x1A1F47,0x08597A to 0x0A1A42,0x1F6E5C to 0x1F1F52,0x8C4247 to 0x331A3D,0x214BA8 to 0x141E50,0x6955A6 to 0x34325F,0xA7632A to 0x51263E,0x286F69 to 0x153E50,0x434C5B to 0x151C2B,0x943A57 to 0x3E1D40,0xA45A70 to 0x5B3A6C,0x174653 to 0x101D37,0x537A9E to 0x172A50,0x7D527C to 0x284F42,0xB36C3C to 0x6B3157,0x9C5632 to 0x39293E)
+    val names get()=listOf(L("Сутінки"),L("Океан"),L("Аврора"),L("Персик"),L("Сапфір"),L("Лаванда"),L("Манго"),L("М’ята"),L("Графіт"),L("Рубін"),L("Світанок"),L("Північ"),L("Зима"),L("Весна"),L("Літо"),L("Осінь"))
     val patterns get()=listOf(L("Чистий"),L("Орбіти"),L("Хвилі"),L("Крапки"),L("Сітка"),L("Діагоналі"),L("Кільця"),L("Сузір’я"),L("Промені"),L("Пелюстки"),L("Мозаїка"),L("Контури"))
     fun colors(style:QRStyle):Pair<Int,Int> {
         val defaults=palettes[style.palette.coerceIn(palettes.indices)]
@@ -97,6 +97,7 @@ internal object QRArtwork {
 
 @Composable fun QrScreen(vm:KadrViewModel,state:AppState,profile:Profile?,back:()->Unit,openProfile:(String)->Unit) {
     if(profile==null){FloatingPage(L("QR-код"),back){EmptyMessage(L("Нічого не знайдено"),L("Профіль"))};return}
+    val runtime by RemoteGovernance.runtime.collectAsState()
     val context=LocalContext.current;val scope=rememberCoroutineScope();val own=profile.id==state.activeID
     var style by remember(profile.id){mutableStateOf(if(own)state.studio.qrAppearance ?: QRStyle() else QRStyle())}
     var menu by remember{mutableStateOf<String?>(null)}
@@ -141,7 +142,7 @@ internal object QRArtwork {
                     columns = GridCells.Fixed(3), modifier = Modifier.height(320.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    items(12) { index ->
+                    items(QRArtwork.palettes.indices.filter{if(it<12)RemoteGovernance.allowed("qr_palette",it.toString(),runtime)else RemoteGovernance.allowed("seasonal",listOf("winter","spring","summer","autumn")[it-12],runtime)}) { index ->
                         val palette = QRArtwork.palettes[index]
                         val brush = androidx.compose.ui.graphics.Brush.linearGradient(listOf(
                             Color(0xff000000.toInt() or palette.first), Color(0xff000000.toInt() or palette.second)
@@ -156,7 +157,7 @@ internal object QRArtwork {
                         }
                     }
                 }
-                "patterns"->LazyVerticalGrid(GridCells.Fixed(3),Modifier.height(320.dp),verticalArrangement=Arrangement.spacedBy(8.dp),horizontalArrangement=Arrangement.spacedBy(8.dp)){items(12){index->FilterChip(selected=style.pattern==index,onClick={update(style.copy(pattern=index))},label={Text(QRArtwork.patterns[index],maxLines=1)})}}
+                "patterns"->LazyVerticalGrid(GridCells.Fixed(3),Modifier.height(320.dp),verticalArrangement=Arrangement.spacedBy(8.dp),horizontalArrangement=Arrangement.spacedBy(8.dp)){items((0 until 12).filter{RemoteGovernance.allowed("qr_pattern",it.toString(),runtime)}){index->FilterChip(selected=style.pattern==index,onClick={update(style.copy(pattern=index))},label={Text(QRArtwork.patterns[index],maxLines=1)})}}
                 "colors"->{val first=rememberTextFieldState(style.gradientStart.orEmpty());val second=rememberTextFieldState(style.gradientEnd.orEmpty());OutlinedTextField(state=first,label={Text(L("Перший колір"))},prefix={Text("#")},modifier=Modifier.fillMaxWidth());OutlinedTextField(state=second,label={Text(L("Другий колір"))},prefix={Text("#")},modifier=Modifier.fillMaxWidth());Button(onClick={update(style.copy(gradientStart=first.text.toString(),gradientEnd=second.text.toString()))},enabled=Regex("[A-Fa-f0-9]{6}").matches(first.text)&&Regex("[A-Fa-f0-9]{6}").matches(second.text),shapes=ButtonDefaults.shapes()){Text(L("Застосувати"))}}
                 "code"->{ListItem(headlineContent={Text(L("Заокруглені маркери"))},trailingContent={Switch(style.roundedEyes,{update(style.copy(roundedEyes=it))})});IslandListItem(headlineContent={Text(L("Сканувати QR-код"))},leadingContent={Icon(Icons.Outlined.QrCodeScanner,null)},onClick={menu=null;scan()});IslandListItem(headlineContent={Text(L("Вибрати фото"))},leadingContent={Icon(Icons.Outlined.Photo,null)},onClick={fromPhoto.launch("image/*")})}
             }

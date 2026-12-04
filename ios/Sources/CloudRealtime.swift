@@ -22,7 +22,7 @@ import Foundation
                     var url = URLComponents(url: configuration.supabaseURL.appending(path: "realtime/v1/websocket"), resolvingAgainstBaseURL: false)!
                     url.scheme = "wss"; url.queryItems = [URLQueryItem(name: "apikey", value: configuration.publishableKey), URLQueryItem(name: "vsn", value: "1.0.0")]
                     let socket = URLSession.shared.webSocketTask(with: url.url!); self.socket = socket; self.lastReceived = Date(); socket.resume()
-                    let tables = ["profiles", "posts", "messages", "message_reactions", "post_likes", "comments", "follows", "activities", "app_features"]
+                    let tables = ["profiles", "posts", "messages", "message_reactions", "post_likes", "comments", "follows", "activities", "app_features", "sync_records"]
                     var payload: [String: Any] = ["config": ["private": false, "broadcast": ["ack": false, "self": false], "presence": ["enabled": false], "postgres_changes": tables.map { ["event": "*", "schema": "public", "table": $0] }]]
                     if !bearer.isEmpty { payload["access_token"] = bearer }
                     try await self.send(socket, topic: "realtime:kadr", event: "phx_join", payload: payload, join: true)
@@ -52,8 +52,11 @@ import Foundation
                         if event == "postgres_changes" {
                             let payload = value["payload"] as? [String: Any]
                             let change = payload?["data"] as? [String: Any]
-                            if (change?["table"] ?? payload?["table"]) as? String == "app_features" { await AppFeatures.shared.refresh() }
-                            else if ["messages", "message_reactions"].contains((change?["table"] ?? payload?["table"]) as? String ?? "") { self.onMessagesChanged?() }
+                            let table = (change?["table"] ?? payload?["table"]) as? String ?? ""
+                            let record = (change?["record"] ?? payload?["record"]) as? [String: Any]
+                            let chatRecord = table == "sync_records" && ["message", "messageReaction"].contains(record?["resource"] as? String ?? "")
+                            if table == "app_features" { await AppFeatures.shared.refresh() }
+                            else if ["messages", "message_reactions"].contains(table) || chatRecord { self.onMessagesChanged?() }
                             else { self.onChange?() }
                         }
                         if event == "phx_reply", value["topic"] as? String == "realtime:kadr", (value["payload"] as? [String: Any])?["status"] as? String == "ok" { delay = 1 }

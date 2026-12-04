@@ -923,4 +923,61 @@
     <string name="kadr_f46b4b29c39c01db" formatted="false">"Create profile."</string>
     <string name="kadr_1b32e979ff99fecf" formatted="false">"You cannot follow yourself."</string>
     <string name="kadr_95022e3c8211ec27" formatted="false">"Server temporarily unavailable. Try again."</string>
+    <string name="kadr_50b64059327ec5cf" formatted="false">"Reject appeal"</string>
+    <string name="kadr_23f6856f26abaf8f" formatted="false">"My report"</string>
+    <string name="kadr_a3d5913182777392" formatted="false">"The server-confirmed founder receives a dedicated badge, enhanced photo-to-blur transition, warm highlights and a lightweight particle field. Motion effects stop when the profile is hidden and respect reduced-motion settings."</string>
+    <string name="kadr_463333d1e7fd0a26" formatted="false">"Administrator"</string>
+    <string name="kadr_fa040d4699eee46c" formatted="false">"New accounts are ordinary users. The owner can assign owner, administrator or moderator roles by account ID or verified email. Pending email invitations are single-use and expire."</string>
+    <string name="kadr_2d2d6666db5d0727" formatted="false">"Moderator"</string>
+    <string name="kadr_f0a5c60beccb3492" formatted="false">"Manage Kadr"</string>
+    <string name="kadr_439129674096433f" formatted="false">"Reports to review"</string>
+    <string name="kadr_b6c79b2b96665083" formatted="false">"Update available"</string>
+    <string name="kadr_3b92ecc81b9116d9" formatted="false">"Hidden post"</string>
+    <string name="kadr_9f1f8928d7f35b39" formatted="false">"Report submitted"</string>
+    <string name="kadr_6d3eb53ba66057c7" formatted="false">"Account role"</string>
+    <string name="kadr_b3480973dd39280f" formatted="false">"Founder profile"</string>
+    <string name="kadr_97816730bbe8e2c6" formatted="false">"Account ID or verified email"</string>
+    <string name="kadr_5f1060911c1b034d" formatted="false">"Founder profiles have an exclusive appearance and subtle particles."</string>
+    <string name="kadr_31a07dc54e581ad2" formatted="false">"Minimum version"</string>
+    <string name="kadr_72abe9ea666308b1" formatted="false">"Reason for appeal"</string>
+    <string name="kadr_ca2a7aa0c0b08839" formatted="false">"Account and moderation"</string>
+    <string name="kadr_5eec75366952fae8" formatted="false">"Founder"</string>
+    <string name="kadr_64a43e620a8a7811" formatted="false">"Update link"</string>
+    <string name="kadr_478a972eb4797901" formatted="false">"Restrictions"</string>
+    <string name="kadr_7ed3671134ca05a5" formatted="false">"Reason for decision"</string>
+    <string name="kadr_fc172c7d0710594f" formatted="false">"Take action"</string>
+    <string name="kadr_05752312d7d7400f" formatted="false">"Winter"</string>
+    <string name="kadr_5dffa37b6ac3a938" formatted="false">"Account roles and founder profiles"</string>
+    <string name="kadr_4a9ea52cdacbafe0" formatted="false">"Reason"</string>
+    <string name="kadr_452daad14104fae7" formatted="false">"Spring"</string>
+    <string name="kadr_e44b30a389850ad8" formatted="false">"Account roles"</string>
+    <string name="kadr_a4616f0ca8539cc6" formatted="false">"Accept appeal"</string>
+    <string name="kadr_23c1deb6c1dd1764" formatted="false">"Dismiss report"</string>
+    <string name="kadr_50671734a0d1ab56" formatted="false">"Report accounts and posts, review reports, hide posts and restrict account actions with reasons and expiry dates. Affected users can submit appeals. Staff decisions are checked by the server and audited."</string>
+    <string name="kadr_0178a332f7d21616" formatted="false">"Summer"</string>
+    <string name="kadr_bc6802d43293035c" formatted="false">"Update required"</string>
+    <string name="kadr_d447175e966b8a8c" formatted="false">"Appearance availability"</string>
+    <string name="kadr_693985c3b107ab60" formatted="false">"Moderation and appeals"</string>
+    <string name="kadr_9bf45861d8170bbf" formatted="false">"Decision explanation"</string>
+    <string name="kadr_9f1e2ee84e5baf85" formatted="false">"Latest version"</string>
+    <string name="kadr_0cc4bb49097c167b" formatted="false">"Server-managed account roles and moderation are available."</string>
+    <string name="kadr_fe13336d0b024f6a" formatted="false">"Review report"</string>
+    <string name="kadr_e0c8fd01ec03f06f" formatted="false">"Styles and palettes"</string>
+    <string name="kadr_af74f7c5362aaee9" formatted="false">"Copy"</string>
+    <string name="kadr_079fc6b5951f891e" formatted="false">"Describe the reason for your report"</string>
+    <string name="kadr_ffd322b87ec689a2" formatted="false">"Later"</string>
+    <string name="kadr_2d08630c0263f5f8" formatted="false">"Update"</string>
+    <string name="kadr_97c967d016a18d49" formatted="false">"Separate iOS and Android policies control update suggestions and minimum supported versions. Published release notes and availability of built-in profile styles, accents, QR backgrounds and seasonal palettes refresh from the server."</string>
+    <string name="kadr_1386089ddc1792e4" formatted="false">"Account ID"</string>
+    <string name="kadr_37e7df571f7f051d" formatted="false">"Appeals"</string>
+    <string name="kadr_c3d588e2b01b5ea7" formatted="false">"New Kadr version"</string>
+    <string name="kadr_49a9ed6811271543" formatted="false">"Founder of Kadr"</string>
+    <string name="kadr_131fc0f6983128a8" formatted="false">"Updates and appearance"</string>
+    <string name="kadr_1aad1f48b620191d" formatted="false">"Assign role"</string>
+    <string name="kadr_b652182881102b44" formatted="false">"Autumn"</string>
+    <string name="kadr_16c0584aec4d8ad5" formatted="false">"Report"</string>
+
+    <string name="kadr_237234debd99f804" formatted="false">"Invitation saved"</string>
+    <string name="kadr_c8ec92d02ca10dd0" formatted="false">"Role updated"</string>
+    <string name="kadr_612edcb174291d05" formatted="false">"Account roles"</string>
 </resources>

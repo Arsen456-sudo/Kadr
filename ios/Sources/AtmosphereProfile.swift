@@ -26,6 +26,7 @@ enum AtmosphereProfile {
         let handle = makeLabel(.title2, text: "@" + profile.handle)
         handle.font = handle.font.withTraits(.traitBold); handle.textAlignment = .center
         identity.addArrangedSubview(name); identity.addArrangedSubview(handle)
+        if AppGovernance.shared.founder(profile) { identity.addArrangedSubview(founderBadge()) }
         if !profile.bio.isEmpty {
             let bio = makeLabel(.body, text: profile.bio, color: .secondaryLabel)
             bio.textAlignment = .center; identity.addArrangedSubview(bio)

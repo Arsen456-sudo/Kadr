@@ -25,15 +25,17 @@ import app.kadr.android.KadrViewModel
 import app.kadr.android.data.*
 
 @Composable fun ProfileStyleScreen(vm:KadrViewModel,state:AppState,back:()->Unit) {
+    val catalog by RemoteGovernance.runtime.collectAsState()
     val person=state.active
     if(person==null){FloatingPage(L("Стиль профілю"),back){EmptyMessage(L("Спочатку увійди в акаунт."),L("Профіль"))};return}
     var preview by remember{mutableStateOf<String?>(null)}
     val styles=listOf("atmosphere" to L("Атмосфера"),"minimal" to L("Мінімалізм"),"cinema" to L("Кінематографічний"),"vivid" to L("Яскравий"))
+    val availableStyles=styles.filter{RemoteGovernance.allowed("profile",it.first,catalog)}
     val screenWidth=LocalConfiguration.current.screenWidthDp.dp
     fun sample(theme:String):AppState=state.copy(studios=state.studios+(person.id to state.studio.copy(appearance=state.studio.appearance.copy(theme=theme))))
     FloatingPage(L("Стиль профілю"),back){padding->LazyColumn(contentPadding=padding,verticalArrangement=Arrangement.spacedBy(20.dp)){
         item{Text(L("Справжній вигляд твого профілю. Обери стиль — він застосовується одразу."),style=MaterialTheme.typography.bodyLarge)}
-        items(styles,key={it.first}){(key,title)->
+        items(availableStyles,key={it.first}){(key,title)->
             OutlinedCard(border=BorderStroke(if(state.studio.appearance.theme==key)2.dp else 1.dp,if(state.studio.appearance.theme==key)MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.outlineVariant)) {
                 BoxWithConstraints(Modifier.fillMaxWidth().height(390.dp).clip(MaterialTheme.shapes.large)) {
                     val scale=maxWidth.value/screenWidth.value

@@ -1,5 +1,6 @@
 // Stable diagnostics, shared by both native clients. Never put user payloads in reports.
 export function diagnosticCode(status, reason) {
+  if (reason === 'update_required') return 'KDR-8001';
   if (reason === 'inbox_disabled') return 'KDR-7001';
   if (status === 401) return 'KDR-2001';
   if (status === 403) return 'KDR-2002';

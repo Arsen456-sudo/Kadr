@@ -64,9 +64,12 @@ import java.io.File
 }
 
 @Composable private fun ProfileBody(vm:KadrViewModel,state:AppState,profileID:String?,onAccount:()->Unit,open:(String)->Unit,onPost:(Post)->Unit,onBack:()->Unit,preview:Boolean=false) {
+    val ownerRole by RemoteGovernance.role.collectAsState()
     val person=state.profiles.find{it.id==profileID}
     if(person==null){FloatingPage(L("Профіль"),onBack){Box(Modifier.fillMaxSize(),contentAlignment=Alignment.Center){EmptyMessage(L("Твоя історія починається тут"),L("Створи акаунт, щоб додати фото, нікнейм і власні відео."),L("Увійти або створити акаунт"),onAccount)}};return}
-    val appearance=state.studios[person.id]?.appearance ?: Appearance()
+    val founder=if(person.id==RemoteGovernance.userID)ownerRole=="owner" else person.accountRole=="owner"
+    val baseAppearance=state.studios[person.id]?.appearance ?: Appearance()
+    val appearance=if(!preview&&founder)baseAppearance.copy(theme="atmosphere")else baseAppearance
     val revision by vm.mediaRevision.collectAsStateWithLifecycle()
     LaunchedEffect(person.id,person.portraitFile){if(!preview)try{vm.prepareProfileAssets(person)}catch(failure:Exception){if(failure is CancellationException)throw failure}}
     if(appearance.theme!="atmosphere"){LegacyProfileScreen(vm,state,profileID,onAccount,open,onPost,onBack,preview);return}
@@ -78,6 +81,8 @@ import java.io.File
     val background=ProfilePalette(if(video)null else photo,MaterialTheme.colorScheme.background,revision,person.avatar)
     val ink=if(background.luminance()>.55f)Color(0xff16161a)else Color(0xfff6f4f8)
     val scheme=MaterialTheme.colorScheme.copy(background=background,surface=background,onBackground=ink,onSurface=ink,onSurfaceVariant=ink.copy(alpha=.76f),surfaceContainerHigh=lerp(background,ink,.09f),surfaceContainer=lerp(background,ink,.07f))
+    var reporting by remember{mutableStateOf(false)}
+    if(reporting)ReportContentDialog(vm,"account",person.id){reporting=false}
     var edit by remember{mutableStateOf(false)}
     val picture=rememberLauncherForActivityResult(ActivityResultContracts.GetContent()){uri->uri?.let{vm.act{if(context.contentResolver.getType(it)?.startsWith("video/")==true)setAvatarVideo(it,true)else setPhoto(it)}}}
     val mine=remember(state.posts,person.id,own){state.posts.filter{it.authorID==person.id&&!it.isDraft&&(own||!it.options.onlyMe)}}
@@ -96,11 +101,13 @@ import java.io.File
                                 Video(item,Post(id="portrait-${person.id}",media=listOf(item)),vm.repository,!preview && list.firstVisibleItemIndex==0,true,false,Modifier.matchParentSize()) { if(own)picture.launch("*/*") }
                             } else AsyncImage(photo ?: person.portraitRemoteURL ?: bytes,null,Modifier.matchParentSize(),contentScale=ContentScale.Crop)
                             PortraitBlur(if(video)null else photo,bytes,Modifier.matchParentSize())
+                            if(founder)FounderAura(Modifier.matchParentSize())
                             Box(Modifier.matchParentSize().background(Brush.verticalGradient(0f to Color.Transparent,.46f to Color.Transparent,.6f to background.copy(alpha=.06f),.72f to background.copy(alpha=.32f),.84f to background.copy(alpha=.72f),.96f to background.copy(alpha=.97f),1f to background)))
                         }
                         Column(Modifier.fillMaxWidth().padding(top=imageHeight-94.dp),horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.spacedBy(8.dp)) {
                             Text(person.name,Modifier.padding(horizontal=24.dp),textAlign=TextAlign.Center,style=MaterialTheme.typography.headlineLarge,fontWeight=FontWeight.Bold)
                             Text("@"+person.handle,style=MaterialTheme.typography.titleLarge,fontWeight=FontWeight.SemiBold)
+                            if(founder)FounderBadge()
                             if(person.bio.isNotBlank())Text(person.bio,Modifier.padding(horizontal=24.dp),textAlign=TextAlign.Center,color=MaterialTheme.colorScheme.onSurfaceVariant)
                             Row(Modifier.fillMaxWidth().padding(horizontal=20.dp,vertical=8.dp),horizontalArrangement=Arrangement.SpaceEvenly) {
                                 listOf(L("Публікації") to mine.size,L("Підписники") to state.following.values.count{person.id in it},L("Підписки") to state.following[person.id].orEmpty().size).forEachIndexed{index,(title,count)->
@@ -111,7 +118,7 @@ import java.io.File
                                 if(own)ProfileRoundAction(Icons.Outlined.Settings,L("Налаштування")){open("settings")}
                                 ProfileRoundAction(Icons.Outlined.Share,L("Поділитися")){if(!preview)context.startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT,"kadr://profile/${person.handle}"),L("Поділитися")))}
                                 Column(horizontalAlignment=Alignment.CenterHorizontally,verticalArrangement=Arrangement.spacedBy(8.dp)) {
-                                    ExpandingIslandAction(Icons.Outlined.MoreHoriz,L("Ще"),listOf(if(own)IslandMenuAction(L("Вийти з акаунта"),Icons.Outlined.Logout){if(!preview)vm.signOut()}else IslandMenuAction(L("Заблокувати"),Icons.Outlined.Block){vm.act{changeStudio{it.copy(preferences=it.preferences.copy(blocked=it.preferences.blocked+person.id))}};onBack()}),visualSize=56.dp)
+                                    ExpandingIslandAction(Icons.Outlined.MoreHoriz,L("Ще"),listOf(if(own)IslandMenuAction(L("Вийти з акаунта"),Icons.Outlined.Logout){if(!preview)vm.signOut()}else IslandMenuAction(L("Заблокувати"),Icons.Outlined.Block){vm.act{changeStudio{it.copy(preferences=it.preferences.copy(blocked=it.preferences.blocked+person.id))}};onBack()})+if(!own)listOf(IslandMenuAction(L("Поскаржитися"),Icons.Outlined.Flag){reporting=true})else emptyList(),visualSize=56.dp)
                                     Text(L("Ще"),style=MaterialTheme.typography.labelMedium)
                                 }
                             }
