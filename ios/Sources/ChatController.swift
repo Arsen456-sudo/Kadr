@@ -4,20 +4,20 @@ import AVFoundation
 import UniformTypeIdentifiers
 import QuickLook
 
-final class ChatController: UIViewController, UITableViewDataSource, UITableViewDelegate, UITextViewDelegate, UISearchResultsUpdating, PHPickerViewControllerDelegate, UIDocumentPickerDelegate, QLPreviewControllerDataSource {
+final class ChatController: UIViewController, UITableViewDelegate, UITextViewDelegate, PHPickerViewControllerDelegate, UIDocumentPickerDelegate, QLPreviewControllerDataSource {
     private let store: LocalStore
     private let repository: any SocialRepository
     private let peer: Profile
     private let accountID: UUID?
     private var isSaved: Bool { accountID == peer.id }
     private let table = UITableView()
-    private var query = ""
     private var replyTo: UUID?
     private var audioPlayer: AVAudioPlayer?
     private var attachment: URL?
     private var attachmentKind: String?
     private var sharedPost: String?
-    private var visibleRows: [ChatMessage] { query.isEmpty ? rows : rows.filter { $0.text.localizedCaseInsensitiveContains(query) } }
+    private var messagesByID: [UUID: ChatMessage] = [:]
+    private var timeline: UITableViewDiffableDataSource<Int, UUID>!
     private let field = ChatComposerTextView(frame: .zero, textContainer: nil)
     private let replyBanner = UIStackView()
     private let replyPreview = makeLabel(.caption1)
@@ -48,7 +48,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     private var retryText: String?
     private let wallpaper = UIImageView()
     private let wallpaperShade = UIView()
-    private let portraitImageView = UIImageView()
+    private var avatarItem: UIBarButtonItem?
     private var displayedAvatar: UIImage?
     private var pickingWallpaper = false
     private var hasLoaded = false
@@ -92,26 +92,16 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         wallpaperShade.backgroundColor = UIColor.systemBackground.withAlphaComponent(0.22)
         wallpaperShade.isUserInteractionEnabled = false; wallpaperShade.pin(to: view)
         restoreWallpaper()
-        table.dataSource = self
         table.delegate = self
-        navigationItem.searchController = nil
-        navigationItem.hidesSearchBarWhenScrolling = true
-        let portrait = UIButton(type: .custom)
-        portrait.translatesAutoresizingMaskIntoConstraints = false
-        portrait.widthAnchor.constraint(equalToConstant: 44).isActive = true
-        portrait.heightAnchor.constraint(equalToConstant: 44).isActive = true
-        let glass = glassIsland()
-        glass.isUserInteractionEnabled = false
-        glass.cornerConfiguration = .capsule()
-        glass.pin(to: portrait)
-        portraitImageView.contentMode = .scaleAspectFill
-        portraitImageView.layer.cornerRadius = 18
-        portraitImageView.clipsToBounds = true
-        portraitImageView.pin(to: glass.contentView, insets: .init(top: 4, leading: 4, bottom: 4, trailing: 4))
-        portrait.accessibilityLabel = isSaved ? L("Про Збережене") : L("Відкрити профіль @") + peer.handle
-        portrait.addAction(UIAction { [weak self] _ in self?.openProfile() }, for: .primaryActionTriggered)
-        let avatar = UIBarButtonItem(customView: portrait)
-        avatar.hidesSharedBackground = true
+        table.register(CloudMessageCell.self, forCellReuseIdentifier: "message")
+        timeline = UITableViewDiffableDataSource(tableView: table) { [weak self] table, indexPath, id in
+            self?.messageCell(table, at: indexPath, id: id)
+        }
+        let avatar = UIBarButtonItem(image: nil, primaryAction: UIAction { [weak self] _ in self?.openProfile() })
+        avatar.sharesBackground = false
+        avatar.accessibilityIdentifier = "header.action"
+        avatar.accessibilityLabel = isSaved ? L("Про Збережене") : L("Відкрити профіль @") + peer.handle
+        avatarItem = avatar
         navigationItem.rightBarButtonItem = avatar
         setAvatarImage(peer.avatar.flatMap { UIImage(data: $0) })
         if !isSaved, peer.avatar == nil, let url = peer.avatarRemoteURL {
@@ -171,19 +161,19 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         replyBanner.addArrangedSubview(replyPreview); replyBanner.addArrangedSubview(cancelReply)
         replyBanner.spacing = 8; replyBanner.alignment = .center; replyBanner.isHidden = true
         let input = UIStackView(arrangedSubviews: [replyBanner, previewRow]); input.axis = .vertical; input.spacing = 4
-        input.pin(to: island.contentView, insets: .init(top: 5, leading: 5, bottom: 5, trailing: 5))
+        input.pin(to: island.contentView, insets: .init(top: 10, leading: 14, bottom: 10, trailing: 14))
         field.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
         send.configuration?.image = AppSymbol.image("arrow.up", withConfiguration: UIImage.SymbolConfiguration(pointSize: 20, weight: .semibold))
         send.configuration?.cornerStyle = .capsule
         send.accessibilityLabel = L("Надіслати повідомлення")
-        send.widthAnchor.constraint(equalToConstant: 38).isActive = true
-        send.heightAnchor.constraint(equalToConstant: 38).isActive = true
+        send.widthAnchor.constraint(equalToConstant: 46).isActive = true
+        send.heightAnchor.constraint(equalToConstant: 46).isActive = true
         send.addAction(UIAction { [weak self] _ in self?.sendMessage() }, for: .primaryActionTriggered)
         let attach = UIButton(configuration: .glass()); attachmentButton = attach
         attach.configuration?.image = AppSymbol.image("plus")
         attach.accessibilityLabel = L("Додати вкладення")
-        attach.widthAnchor.constraint(equalToConstant: 38).isActive = true
-        attach.heightAnchor.constraint(equalToConstant: 38).isActive = true
+        attach.widthAnchor.constraint(equalToConstant: 46).isActive = true
+        attach.heightAnchor.constraint(equalToConstant: 46).isActive = true
         attach.configuration?.cornerStyle = .capsule
         attach.menu = UIMenu(children: [UIAction(title: L("Фотографія"), image: AppSymbol.image("photo")) { [weak self] _ in
             guard let self else { return }; var configuration = PHPickerConfiguration(); configuration.filter = .images; configuration.selectionLimit = 1
@@ -224,19 +214,15 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
             attach.menu = UIMenu(children: [media, appearance, conversation])
         }
         attach.showsMenuAsPrimaryAction = true
-        let typingRow = UIStackView(arrangedSubviews: [attach, field, send])
-        typingRow.spacing = 8
-        typingRow.alignment = .center
-        attach.configuration = .plain()
-        attach.configuration?.image = AppSymbol.image("plus")
-        send.configuration = .filled()
-        send.configuration?.cornerStyle = .capsule
-        send.configuration?.image = AppSymbol.image("arrow.up")
-        input.addArrangedSubview(typingRow)
-        let group = island
-        composerGroup = island
-        view.addSubview(island)
-        island.translatesAutoresizingMaskIntoConstraints = false
+        input.addArrangedSubview(field)
+        let group = glassGroup(spacing: 2)
+        let controls = UIStackView(arrangedSubviews: [attach, island, send])
+        controls.spacing = 8
+        controls.alignment = .bottom
+        controls.pin(to: group.contentView)
+        composerGroup = group
+        view.addSubview(group)
+        group.translatesAutoresizingMaskIntoConstraints = false
         composerEdge.scrollView = table
         composerEdge.edge = .bottom
         island.addInteraction(composerEdge)
@@ -365,51 +351,51 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         applyMessages(rows, force: true); field.updateMetrics(); view.setNeedsLayout()
     }
     private func applyMessages(_ messages: [ChatMessage], force: Bool = false) {
-        // Cache notifications and the subsequent HTTP response often carry the
-        // same rows. Do not restart layout or scrolling for an identical snapshot.
-        let nextContexts = Dictionary(messages.indices.map { (messages[$0].id, rowContext(at: $0, in: messages)) }, uniquingKeysWith: { _, value in value })
-        guard force || !hasLoaded || rows != messages || contexts != nextContexts else { return }
-        let previousContexts = contexts
-        let previousRows = rows
-        let oldIDs = Set(previousRows.map(\.id))
-        let previousText = Dictionary(previousRows.map { ($0.id, String($0.text.prefix(80))) }, uniquingKeysWith: { _, value in value })
-        let nextText = Dictionary(messages.map { ($0.id, String($0.text.prefix(80))) }, uniquingKeysWith: { _, value in value })
+        guard force || !hasLoaded || rows != messages else { return }
+        var seen = Set<UUID>()
+        let unique = messages.filter { seen.insert($0.id).inserted }
+        let newMessages = Dictionary(unique.map { ($0.id, $0) }, uniquingKeysWith: { _, newer in newer })
+        let nextContexts = Dictionary(unique.indices.map { (unique[$0].id, rowContext(at: $0, in: unique)) }, uniquingKeysWith: { _, newer in newer })
         let first = !hasLoaded
         let following = first || (followsLatest && !table.isDragging && !table.isDecelerating)
-        let anchor = table.indexPathsForVisibleRows?.first
-        let anchorID = anchor.flatMap { visibleRows.indices.contains($0.row) ? visibleRows[$0.row].id : nil }
+        let anchor = table.indexPathsForVisibleRows?.first(where: {
+            table.rectForRow(at: $0).maxY > table.contentOffset.y + table.adjustedContentInset.top
+        })
+        let anchorID = anchor.flatMap { timeline.itemIdentifier(for: $0) }
         let anchorDelta = anchor.map { table.rectForRow(at: $0).minY - table.contentOffset.y } ?? 0
-        if !first, following { animatedIDs.formUnion(messages.map(\.id).filter { !oldIDs.contains($0) }) }
-        rows = messages; contexts = nextContexts; hasLoaded = true
-        let currentIDs = Set(messages.map(\.id))
-        rowSizes = rowSizes.filter { currentIDs.contains($0.key) }
-        let appending = !force && !first && query.isEmpty && !previousRows.isEmpty && messages.count >= previousRows.count && Array(messages.prefix(previousRows.count).map(\.id)) == previousRows.map(\.id)
+        let added = unique.filter { messagesByID[$0.id] == nil }
+        let changed = unique.filter { message in
+            guard let previous = messagesByID[message.id] else { return false }
+            let oldQuote = previous.replyTo.flatMap { messagesByID[$0]?.text }
+            let newQuote = message.replyTo.flatMap { newMessages[$0]?.text }
+            return force || previous != message || contexts[message.id] != nextContexts[message.id] || oldQuote != newQuote
+        }
+        animatedIDs = !first && following ? Set(added.suffix(12).map(\.id)) : []
+        rows = unique
+        messagesByID = newMessages
+        contexts = nextContexts
+        hasLoaded = true
+        rowSizes = rowSizes.filter { newMessages[$0.key] != nil }
+        var snapshot = NSDiffableDataSourceSnapshot<Int, UUID>()
+        snapshot.appendSections([0])
+        snapshot.appendItems(unique.map(\.id))
+        snapshot.reloadItems(changed.map(\.id))
         updatingRows = true
         UIView.performWithoutAnimation {
-            if appending {
-                let added = (previousRows.count..<messages.count).map { IndexPath(row: $0, section: 0) }
-                let changed = previousRows.indices.filter { index in
-                    let previous = previousRows[index], current = messages[index]
-                    let oldReply = previous.replyTo.flatMap { previousText[$0] }
-                    let newReply = current.replyTo.flatMap { nextText[$0] }
-                    return previous != current || previousContexts[current.id] != contexts[current.id] || oldReply != newReply
-                }.map { IndexPath(row: $0, section: 0) }
-                table.performBatchUpdates {
-                    if !added.isEmpty { table.insertRows(at: added, with: .none) }
-                    if !changed.isEmpty { table.reloadRows(at: changed, with: .none) }
-                }
-            } else { table.reloadData() }
+            timeline.apply(snapshot, animatingDifferences: false)
             table.layoutIfNeeded()
-            if !following, let anchorID, let index = visibleRows.firstIndex(where: { $0.id == anchorID }) {
-                let target = table.rectForRow(at: IndexPath(row: index, section: 0)).minY - anchorDelta
+            if !following, let anchorID, let index = timeline.indexPath(for: anchorID) {
+                let target = table.rectForRow(at: index).minY - anchorDelta
                 let clamped = max(-table.adjustedContentInset.top, min(latestOffset, target))
-                if abs(table.contentOffset.y - clamped) > 0.5 { table.setContentOffset(CGPoint(x: 0, y: clamped), animated: false) }
+                if abs(table.contentOffset.y - clamped) > 0.5 {
+                    table.setContentOffset(CGPoint(x: 0, y: clamped), animated: false)
+                }
             }
         }
         updatingRows = false
         if following {
             followsLatest = true
-            scrollToLatest(animated: !first && appending && messages.count > previousRows.count && !UIAccessibility.isReduceMotionEnabled)
+            scrollToLatest(animated: !first && !added.isEmpty && !UIAccessibility.isReduceMotionEnabled)
         }
         if messages.isEmpty {
             let empty = makeLabel(.body, text: isSaved ? L("Зберігай тут нотатки, посилання, фото та файли. Вони залишаться після перезапуску.") : L("Почни розмову з @") + peer.handle, color: .secondaryLabel)
@@ -430,7 +416,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     }
     private func setAvatarImage(_ image: UIImage?) {
         displayedAvatar = image
-        portraitImageView.image = ChatAvatarArtwork.image(image, fallback: isSaved ? "bookmark.fill" : "person.fill", traits: traitCollection)
+        avatarItem?.image = ChatAvatarArtwork.image(image, fallback: isSaved ? "bookmark.fill" : "person.fill", traits: traitCollection)
     }
     private func installWallpaper(_ image: UIImage?) {
         let revision = UUID(); paletteRevision = revision
@@ -445,8 +431,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         view.backgroundColor = palette.backdrop
         wallpaperShade.backgroundColor = wallpaper.image == nil ? .clear : palette.veil
         field.textColor = .label; field.tintColor = palette.tint; replyPreview.textColor = palette.tint
-        send.configuration?.baseBackgroundColor = palette.outgoing
-        send.configuration?.baseForegroundColor = palette.outgoingText
+        send.configuration?.baseForegroundColor = palette.tint
         attachmentButton?.configuration?.baseForegroundColor = palette.tint
         for case let cell as CloudMessageCell in table.visibleCells { cell.applyPalette(palette) }
     }
@@ -465,6 +450,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     private func updateSend() {
         let text = (field.text ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
         field.isEnabled = canCompose
+        attachmentButton?.isEnabled = canCompose && sendTask == nil
         removeAttachment.isEnabled = sendTask == nil
         send.isEnabled = canCompose && sendTask == nil && (!text.isEmpty || attachment != nil) && text.count <= 4000
     }
@@ -505,12 +491,11 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         if text == "\n", textView.markedTextRange == nil { sendMessage(); return false }
         return true
     }
-    func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int { visibleRows.count }
-    func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
-        let message = visibleRows[indexPath.row]
+    private func messageCell(_ tableView: UITableView, at indexPath: IndexPath, id: UUID) -> UITableViewCell? {
+        guard let message = messagesByID[id] else { return nil }
         let cell = tableView.dequeueReusableCell(withIdentifier: "message") as? CloudMessageCell ?? CloudMessageCell(style: .default, reuseIdentifier: "message")
-        let reply = message.replyTo.flatMap { id in rows.first { $0.id == id } }.map { String($0.text.prefix(80)) }
-        cell.show(message, mine: message.senderID == accountID, reply: reply, palette: palette, context: contexts[message.id] ?? rowContext(at: indexPath.row, in: visibleRows), accountID: accountID, availableWidth: messageWidth)
+        let reply = message.replyTo.flatMap { id in messagesByID[id] }.map { String($0.text.prefix(80)) }
+        cell.show(message, mine: message.senderID == accountID, reply: reply, palette: palette, context: contexts[message.id] ?? ChatRowContext(startsRun: true, dayTitle: nil), accountID: accountID, availableWidth: messageWidth)
         cell.onReaction = { [weak self] emoji in self?.react(to: message.id, emoji: emoji) }
         cell.setReactionsEnabled(canCompose)
         cell.onOpen = { [weak self] in
@@ -526,9 +511,9 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         if abs(measuredWidth - width) > 0.5 || measuredFont != font {
             rowSizes.removeAll(keepingCapacity: true); measuredWidth = width; measuredFont = font
         }
-        let message = visibleRows[indexPath.row]
-        let reply = message.replyTo.flatMap { id in rows.first { $0.id == id } }.map { String($0.text.prefix(80)) }
-        let context = contexts[message.id] ?? rowContext(at: indexPath.row, in: visibleRows)
+        guard let id = timeline.itemIdentifier(for: indexPath), let message = messagesByID[id] else { return 44 }
+        let reply = message.replyTo.flatMap { id in messagesByID[id] }.map { String($0.text.prefix(80)) }
+        let context = contexts[message.id] ?? ChatRowContext(startsRun: true, dayTitle: nil)
         if let cached = rowSizes[message.id], cached.message == message, cached.reply == reply, cached.context == context { return cached.height }
         sizingCell.show(message, mine: message.senderID == accountID, reply: reply, palette: palette, context: context, accountID: accountID, availableWidth: width, loadMedia: false)
         let height = max(32, sizingCell.measuredHeight(width: table.bounds.width))
@@ -538,8 +523,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat { rowHeight(at: indexPath) }
     func tableView(_ tableView: UITableView, estimatedHeightForRowAt indexPath: IndexPath) -> CGFloat { rowHeight(at: indexPath) }
     func tableView(_ tableView: UITableView, willDisplay cell: UITableViewCell, forRowAt indexPath: IndexPath) {
-        guard visibleRows.indices.contains(indexPath.row) else { return }
-        let id = visibleRows[indexPath.row].id
+        guard let id = timeline.itemIdentifier(for: indexPath) else { return }
         if animatedIDs.remove(id) != nil, let bubble = cell as? CloudMessageCell {
             DispatchQueue.main.async { [weak bubble] in
                 guard bubble?.representedID == id else { return }; bubble?.animateArrival()
@@ -553,8 +537,6 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         audioPlayer?.stop()
         if isMovingFromParent || navigationController?.isBeingDismissed == true { loadTask?.cancel(); mediaOpenTask?.cancel() }
     }
-    func updateSearchResults(for searchController: UISearchController) { query = searchController.searchBar.text ?? ""; table.reloadData() }
-    func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) { openMessage(visibleRows[indexPath.row]) }
     private func openMessage(_ message: ChatMessage) {
         if message.attachmentKind == "file" { openFile(message); return }
         if let postID = message.postID, let clip = store.allClips.first(where: { $0.id == postID }) { navigationController?.pushViewController(ClipPreviewController(clip: clip, store: store), animated: true) }
@@ -576,8 +558,24 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
             navigationController?.pushViewController(album, animated: true)
         }
     }
+    func tableView(_ tableView: UITableView, leadingSwipeActionsConfigurationForRowAt indexPath: IndexPath) -> UISwipeActionsConfiguration? {
+        guard canCompose, let id = timeline.itemIdentifier(for: indexPath) else { return nil }
+        let reply = UIContextualAction(style: .normal, title: L("Відповісти")) { [weak self] _, _, complete in
+            guard let self, self.canCompose, let message = self.messagesByID[id] else {
+                complete(false)
+                return
+            }
+            complete(true)
+            self.setReply(message)
+            self.field.becomeFirstResponder()
+        }
+        reply.image = AppSymbol.image("arrowshape.turn.up.left")
+        reply.backgroundColor = palette.outgoing
+        return UISwipeActionsConfiguration(actions: [reply])
+    }
+
     func tableView(_ tableView: UITableView, contextMenuConfigurationForRowAt indexPath: IndexPath, point: CGPoint) -> UIContextMenuConfiguration? {
-        let message = visibleRows[indexPath.row]
+        guard let id = timeline.itemIdentifier(for: indexPath), let message = messagesByID[id] else { return nil }
         return UIContextMenuConfiguration(identifier: message.id.uuidString as NSString, previewProvider: nil) { [weak self] _ in
             guard let self else { return nil }
             let selected = self.accountID.flatMap { ChatReactions.normalized(message.reactions)[$0.uuidString] }
@@ -606,7 +604,8 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
                     self?.afterContextMenu { [weak self] in self?.store.deleteMessage(message) }
                 })
             }
-            return UIMenu(children: [palette, more, UIMenu(options: .displayInline, children: actions)])
+            let reactionMenu = UIMenu(options: .displayInline, children: [palette, more])
+            return UIMenu(children: self.canCompose ? [reactionMenu, UIMenu(options: .displayInline, children: actions)] : actions)
         }
     }
     func tableView(_ tableView: UITableView, willDisplayContextMenu configuration: UIContextMenuConfiguration, animator: (any UIContextMenuInteractionAnimating)?) { contextMenuActive = true }

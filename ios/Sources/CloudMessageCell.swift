@@ -14,6 +14,8 @@ private struct ConversationBubble: View {
     let open: () -> Void
     let react: (String) -> Void
 
+    private var bubbleWidth: CGFloat { min(440, max(60, (width - 28) * 0.82)) }
+
     var body: some View {
         VStack(spacing: 0) {
             if let day = context.dayTitle {
@@ -24,7 +26,8 @@ private struct ConversationBubble: View {
             VStack(alignment: mine ? .trailing : .leading, spacing: 3) {
                 VStack(alignment: .leading, spacing: 5) {
                     if let reply {
-                        Text(reply).font(.subheadline).lineLimit(2)
+                        Text(verbatim: reply).font(.subheadline).lineLimit(2)
+                            .frame(maxWidth: .infinity, alignment: .leading)
                             .padding(.leading, 8)
                             .overlay(alignment: .leading) { Capsule().frame(width: 2) }
                     }
@@ -40,38 +43,68 @@ private struct ConversationBubble: View {
                     } else if message.attachmentFile != nil || message.postID != nil {
                         Image(systemName: message.postID != nil ? "play.rectangle" : message.attachmentKind == "audio" ? "waveform" : "doc")
                     }
-                    ViewThatFits(in: .horizontal) {
-                        HStack(alignment: .lastTextBaseline, spacing: 7) {
-                            Text(verbatim: message.text).fixedSize()
-                            stamp
-                        }
-                        VStack(alignment: .trailing, spacing: 3) {
-                            Text(verbatim: message.text).frame(maxWidth: .infinity, alignment: .leading)
-                            stamp
+                    if message.text.contains("\n") {
+                        stackedText
+                    } else {
+                        ViewThatFits(in: .horizontal) {
+                            HStack(alignment: .lastTextBaseline, spacing: 7) {
+                                Text(verbatim: message.text).lineLimit(1).fixedSize()
+                                stamp
+                            }
+                            stackedText
                         }
                     }
                 }
                 .font(.body).foregroundStyle(Color(uiColor: mine ? palette.outgoingText : palette.incomingText))
                 .padding(.horizontal, 12).padding(.vertical, 8)
-                .background(Color(uiColor: mine ? palette.outgoing : palette.incoming), in: RoundedRectangle(cornerRadius: 12))
+                .background(Color(uiColor: mine ? palette.outgoing : palette.incoming), in: bubbleShape)
+                .overlay { bubbleShape.strokeBorder(Color(uiColor: palette.border), lineWidth: 0.5).allowsHitTesting(false) }
                 .onTapGesture(perform: open)
-                if !ChatReactions.groups(message.reactions).isEmpty {
-                    HStack(spacing: 4) {
-                        ForEach(ChatReactions.groups(message.reactions).map { $0.emoji }, id: \.self) { emoji in
-                            Button { react(emoji) } label: {
-                                Text(emoji + " " + String(ChatReactions.groups(message.reactions).first { $0.emoji == emoji }?.count ?? 0))
-                                    .font(.caption.weight(.medium)).padding(.horizontal, 7).padding(.vertical, 3)
-                            }.buttonStyle(.plain).background(.regularMaterial, in: Capsule())
-                            .overlay { if selected == emoji { Capsule().strokeBorder(Color(uiColor: palette.tint), lineWidth: 1) } }
-                            .disabled(!enabled)
+                let groups = ChatReactions.groups(message.reactions)
+                ReactionFlow(trailing: mine) {
+                    ForEach(groups.indices, id: \.self) { index in
+                        let group = groups[index]
+                        Button {
+                            react(group.emoji)
+                        } label: {
+                            HStack(spacing: 3) {
+                                Text(verbatim: group.emoji)
+                                Text(group.count, format: .number).monospacedDigit()
+                            }
+                            .font(.caption.weight(.semibold))
+                            .padding(.horizontal, 8)
+                            .padding(.vertical, 5)
+                            .background(.regularMaterial, in: Capsule())
+                            .overlay {
+                                if selected == group.emoji {
+                                    Capsule().strokeBorder(Color(uiColor: palette.tint), lineWidth: 1)
+                                }
+                            }
                         }
+                        .buttonStyle(.plain)
+                        .disabled(!enabled)
+                        .accessibilityAddTraits(selected == group.emoji ? .isSelected : [])
                     }
                 }
             }
-            .frame(maxWidth: min(440, width * 0.8), alignment: mine ? .trailing : .leading)
+            .frame(maxWidth: bubbleWidth, alignment: mine ? .trailing : .leading)
             .frame(maxWidth: .infinity, alignment: mine ? .trailing : .leading)
         }
         .padding(.horizontal, 14).padding(.top, context.startsRun ? 8 : 2).padding(.bottom, 2)
+    }
+
+    private var stackedText: some View {
+        VStack(alignment: .trailing, spacing: 4) {
+            Text(verbatim: message.text)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            stamp
+        }
+    }
+
+    private var bubbleShape: UnevenRoundedRectangle {
+        UnevenRoundedRectangle(topLeadingRadius: 13, bottomLeadingRadius: mine ? 13 : 5,
+                               bottomTrailingRadius: mine ? 5 : 13, topTrailingRadius: 13)
     }
 
     private var stamp: some View {
@@ -80,6 +113,52 @@ private struct ConversationBubble: View {
             if message.edited == true { Image(systemName: "pencil") }
             if mine { Image(systemName: "checkmark") }
         }.font(.caption2).opacity(0.76).fixedSize()
+    }
+}
+
+private struct ReactionFlow: Layout {
+    var trailing: Bool
+
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let rows = rows(for: proposal.width ?? .greatestFiniteMagnitude, subviews: subviews)
+        return CGSize(width: rows.map(\.width).max() ?? 0,
+                      height: rows.reduce(0) { $0 + $1.height } + CGFloat(max(0, rows.count - 1)) * 4)
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        var y = bounds.minY
+        for row in rows(for: bounds.width + 0.01, subviews: subviews) {
+            var x = trailing ? bounds.maxX - row.width : bounds.minX
+            for index in row.indices {
+                let size = subviews[index].sizeThatFits(.unspecified)
+                subviews[index].place(at: CGPoint(x: x, y: y), anchor: .topLeading, proposal: .init(size))
+                x += size.width + 4
+            }
+            y += row.height + 4
+        }
+    }
+
+    private struct Row {
+        var indices: [Int] = []
+        var width: CGFloat = 0
+        var height: CGFloat = 0
+    }
+
+    private func rows(for limit: CGFloat, subviews: Subviews) -> [Row] {
+        var result: [Row] = []
+        var row = Row()
+        for index in subviews.indices {
+            let size = subviews[index].sizeThatFits(.unspecified)
+            if !row.indices.isEmpty && row.width + 4 + size.width > limit {
+                result.append(row)
+                row = Row()
+            }
+            row.width += size.width + (row.indices.isEmpty ? 0 : 4)
+            row.height = max(row.height, size.height)
+            row.indices.append(index)
+        }
+        if !row.indices.isEmpty { result.append(row) }
+        return result
     }
 }
 
