@@ -17,7 +17,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     private var attachment: URL?
     private var attachmentKind: String?
     private var sharedPost: String?
-    private var visibleRows: [ChatMessage] { rows.filter { query.isEmpty || $0.text.localizedCaseInsensitiveContains(query) } }
+    private var visibleRows: [ChatMessage] { query.isEmpty ? rows : rows.filter { $0.text.localizedCaseInsensitiveContains(query) } }
     private let field = ChatComposerTextView(frame: .zero, textContainer: nil)
     private let replyBanner = UIStackView()
     private let replyPreview = makeLabel(.caption1)
@@ -48,7 +48,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     private var retryText: String?
     private let wallpaper = UIImageView()
     private let wallpaperShade = UIView()
-    private var avatarItem: UIBarButtonItem?
+    private let portraitImageView = UIImageView()
     private var displayedAvatar: UIImage?
     private var pickingWallpaper = false
     private var hasLoaded = false
@@ -96,10 +96,23 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         table.delegate = self
         navigationItem.searchController = nil
         navigationItem.hidesSearchBarWhenScrolling = true
-        let avatar = UIBarButtonItem(image: nil, primaryAction: UIAction { [weak self] _ in self?.openProfile() })
-        avatar.accessibilityLabel = isSaved ? L("Про Збережене") : L("Відкрити профіль @") + peer.handle
-        avatar.accessibilityIdentifier = "header.action"
-        avatarItem = avatar; navigationItem.rightBarButtonItem = avatar
+        let portrait = UIButton(type: .custom)
+        portrait.translatesAutoresizingMaskIntoConstraints = false
+        portrait.widthAnchor.constraint(equalToConstant: 44).isActive = true
+        portrait.heightAnchor.constraint(equalToConstant: 44).isActive = true
+        let glass = glassIsland()
+        glass.isUserInteractionEnabled = false
+        glass.cornerConfiguration = .capsule()
+        glass.pin(to: portrait)
+        portraitImageView.contentMode = .scaleAspectFill
+        portraitImageView.layer.cornerRadius = 18
+        portraitImageView.clipsToBounds = true
+        portraitImageView.pin(to: glass.contentView, insets: .init(top: 4, leading: 4, bottom: 4, trailing: 4))
+        portrait.accessibilityLabel = isSaved ? L("Про Збережене") : L("Відкрити профіль @") + peer.handle
+        portrait.addAction(UIAction { [weak self] _ in self?.openProfile() }, for: .primaryActionTriggered)
+        let avatar = UIBarButtonItem(customView: portrait)
+        avatar.hidesSharedBackground = true
+        navigationItem.rightBarButtonItem = avatar
         setAvatarImage(peer.avatar.flatMap { UIImage(data: $0) })
         if !isSaved, peer.avatar == nil, let url = peer.avatarRemoteURL {
             avatarTask = Task { [weak self] in
@@ -157,20 +170,20 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         replyPreview.numberOfLines = 2
         replyBanner.addArrangedSubview(replyPreview); replyBanner.addArrangedSubview(cancelReply)
         replyBanner.spacing = 8; replyBanner.alignment = .center; replyBanner.isHidden = true
-        let input = UIStackView(arrangedSubviews: [replyBanner, previewRow, field]); input.axis = .vertical; input.spacing = 8
-        input.pin(to: island.contentView, insets: .init(top: 12, leading: 12, bottom: 12, trailing: 12))
+        let input = UIStackView(arrangedSubviews: [replyBanner, previewRow]); input.axis = .vertical; input.spacing = 4
+        input.pin(to: island.contentView, insets: .init(top: 5, leading: 5, bottom: 5, trailing: 5))
         field.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
         send.configuration?.image = AppSymbol.image("arrow.up", withConfiguration: UIImage.SymbolConfiguration(pointSize: 20, weight: .semibold))
         send.configuration?.cornerStyle = .capsule
         send.accessibilityLabel = L("Надіслати повідомлення")
-        send.widthAnchor.constraint(equalToConstant: 48).isActive = true
-        send.heightAnchor.constraint(equalToConstant: 48).isActive = true
+        send.widthAnchor.constraint(equalToConstant: 38).isActive = true
+        send.heightAnchor.constraint(equalToConstant: 38).isActive = true
         send.addAction(UIAction { [weak self] _ in self?.sendMessage() }, for: .primaryActionTriggered)
         let attach = UIButton(configuration: .glass()); attachmentButton = attach
         attach.configuration?.image = AppSymbol.image("plus")
         attach.accessibilityLabel = L("Додати вкладення")
-        attach.widthAnchor.constraint(equalToConstant: 48).isActive = true
-        attach.heightAnchor.constraint(equalToConstant: 48).isActive = true
+        attach.widthAnchor.constraint(equalToConstant: 38).isActive = true
+        attach.heightAnchor.constraint(equalToConstant: 38).isActive = true
         attach.configuration?.cornerStyle = .capsule
         attach.menu = UIMenu(children: [UIAction(title: L("Фотографія"), image: AppSymbol.image("photo")) { [weak self] _ in
             guard let self else { return }; var configuration = PHPickerConfiguration(); configuration.filter = .images; configuration.selectionLimit = 1
@@ -211,17 +224,22 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
             attach.menu = UIMenu(children: [media, appearance, conversation])
         }
         attach.showsMenuAsPrimaryAction = true
-        let composer = UIStackView(arrangedSubviews: [attach, island, send])
-        composer.spacing = 10; composer.alignment = .bottom
-        composer.translatesAutoresizingMaskIntoConstraints = false
-        let group = glassGroup(spacing: 10); composerGroup = group; view.addSubview(group)
-        composerEdge.scrollView = table; composerEdge.edge = .bottom; group.addInteraction(composerEdge)
-        table.bottomEdgeEffect.style = .soft; table.bottomEdgeEffect.isHidden = false
-        group.contentView.addSubview(composer)
-        NSLayoutConstraint.activate([
-            composer.leadingAnchor.constraint(equalTo: group.contentView.leadingAnchor), composer.trailingAnchor.constraint(equalTo: group.contentView.trailingAnchor),
-            composer.topAnchor.constraint(equalTo: group.contentView.topAnchor), composer.bottomAnchor.constraint(equalTo: group.contentView.bottomAnchor)
-        ])
+        let typingRow = UIStackView(arrangedSubviews: [attach, field, send])
+        typingRow.spacing = 8
+        typingRow.alignment = .center
+        attach.configuration = .plain()
+        attach.configuration?.image = AppSymbol.image("plus")
+        send.configuration = .filled()
+        send.configuration?.cornerStyle = .capsule
+        send.configuration?.image = AppSymbol.image("arrow.up")
+        input.addArrangedSubview(typingRow)
+        let group = island
+        composerGroup = island
+        view.addSubview(island)
+        island.translatesAutoresizingMaskIntoConstraints = false
+        composerEdge.scrollView = table
+        composerEdge.edge = .bottom
+        island.addInteraction(composerEdge)
         NSLayoutConstraint.activate([
             table.topAnchor.constraint(equalTo: view.topAnchor),
             table.leadingAnchor.constraint(equalTo: view.leadingAnchor), table.trailingAnchor.constraint(equalTo: view.trailingAnchor),
@@ -412,7 +430,7 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
     }
     private func setAvatarImage(_ image: UIImage?) {
         displayedAvatar = image
-        avatarItem?.image = ChatAvatarArtwork.image(image, fallback: isSaved ? "bookmark.fill" : "person.fill", traits: traitCollection)
+        portraitImageView.image = ChatAvatarArtwork.image(image, fallback: isSaved ? "bookmark.fill" : "person.fill", traits: traitCollection)
     }
     private func installWallpaper(_ image: UIImage?) {
         let revision = UUID(); paletteRevision = revision
@@ -427,7 +445,8 @@ final class ChatController: UIViewController, UITableViewDataSource, UITableView
         view.backgroundColor = palette.backdrop
         wallpaperShade.backgroundColor = wallpaper.image == nil ? .clear : palette.veil
         field.textColor = .label; field.tintColor = palette.tint; replyPreview.textColor = palette.tint
-        send.configuration?.baseForegroundColor = palette.tint
+        send.configuration?.baseBackgroundColor = palette.outgoing
+        send.configuration?.baseForegroundColor = palette.outgoingText
         attachmentButton?.configuration?.baseForegroundColor = palette.tint
         for case let cell as CloudMessageCell in table.visibleCells { cell.applyPalette(palette) }
     }

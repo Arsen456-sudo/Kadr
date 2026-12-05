@@ -1,5 +1,18 @@
 [
   {
+    "version": "0.7.15",
+    "title": "Message layout",
+    "summary": [
+      "New message bubbles and colors inspired by your wallpaper."
+    ],
+    "sections": [
+      {
+        "title": "Message layout",
+        "detail": "Long messages use smaller continuous corners, consistent padding and a separate timestamp row. Short messages keep text and time together. Date labels and sender groups make conversations easier to read."
+      }
+    ]
+  },
+  {
     "version": "0.7.14",
     "title": "A completely renewed chat",
     "summary": [
